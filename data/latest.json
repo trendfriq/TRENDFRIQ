@@ -1,6 +1,42 @@
 {
-  "last_updated": "2026-11-28T22:06:00.971241Z",
+  "last_updated": "2026-11-28T22:49:56.253886Z",
   "articles": [
+    {
+      "id": "55d471376c576729df6188",
+      "title": "Why Spain's upcoming election matters to the world",
+      "summary": "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
+      "source": "NPR",
+      "published": "2026-11-28T22:31:17Z",
+      "category": "World",
+      "topic": "NPR",
+      "country": "",
+      "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+    },
+    {
+      "id": "e9aeb9b51e2c5bb71aa146",
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "source": "TechCrunch",
+      "published": "2026-11-28T22:28:01Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217852528.jpg?resize=1200,800"
+    },
+    {
+      "id": "d12a3b811f92da25a127f2",
+      "title": "Taiwan's local elections could have big impact on geopolitics across the region",
+      "summary": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028.",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
+      "source": "NPR",
+      "published": "2026-11-28T22:24:42Z",
+      "category": "World",
+      "topic": "NPR",
+      "country": "",
+      "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+    },
     {
       "id": "4de8d8258c608ac9109f02",
       "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
@@ -156,6 +192,18 @@
       "topic": "The Guardian",
       "country": "",
       "image": "https://i.guim.co.uk/img/media/5693a644ba2b520ca5cc7047ae682c4f6b0cb6b8/738_893_4235_3388/master/4235.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9178d41bd6c362b5b0b4f3568f6028d9"
+    },
+    {
+      "id": "089b33a44bfbd625d8f6fd",
+      "title": "Asia-Pacific Growth To Slow To 4.4% In 2027 As AI Boom Moderates",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTTRLRVZTNWpCNG1Jc25Vb0RpVV9qMlNOTHZYOGVjck1IMlNNYlh6XzJOOWV5X1BublB6S2xSU2tzSFZkdHhPcGxOZHpMRG9UUERCeHJkWWpUOThYeWJFRjlDb3FkZlFRTzVBeFZjTjdTY0gtNk9KQ1ZQdjBBcnluM1ZDNFh4N1Blai1RVERuWURjTG5oM0xuem9vaGlxc1BfS1d2a2QxdG0yVjg?oc=5",
+      "source": "BW Businessworld",
+      "published": "2026-11-28T18:40:28Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
     },
     {
       "id": "bd0ed2699aaa426921761d",
@@ -348,18 +396,6 @@
       "topic": "The Guardian",
       "country": "",
       "image": "https://i.guim.co.uk/img/media/1af99028027c11918e5e55c443acd02f43e28b82/429_0_4201_3361/master/4201.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=b75349d659b13431a7c32fb72a19502d"
-    },
-    {
-      "id": "2f6d260a72322c6cc7864b",
-      "title": "Abdelatty: Egypt to Establish Investment Entity to Boost African Investments",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPalBaTnY2VzY0QkRsYmh2VUFCU2xvUGZyYURhdWxKcm1faW9UY2RDZlR4azVnUjhKQjRvQTlveU4xNlJtRURoWkg3VzQ5VzI1TFZSdERVTlhrMVN2UU1qZXdOd0NzMUJHZnJSdTZfNWhvSmNZSmc3NmszUmQ1ZU4xR29oUE90UHA5MHc4OXZIbnhpV2FBWGo4aURfTG9SMkRLTjlYWURuV240MDRVbDdR?oc=5",
-      "source": "DNE Africa",
-      "published": "2026-11-28T15:23:00Z",
-      "category": "World",
-      "topic": "Africa",
-      "country": "",
-      "image": ""
     },
     {
       "id": "0e02b30924b5871a4391e4",
@@ -766,6 +802,18 @@
       "published": "2026-11-28T10:31:31Z",
       "category": "Technology",
       "topic": "Artificial intelligence",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "2f6d260a72322c6cc7864b",
+      "title": "Abdelatty: Egypt to Establish Investment Entity to Boost African Investments",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPalBaTnY2VzY0QkRsYmh2VUFCU2xvUGZyYURhdWxKcm1faW9UY2RDZlR4azVnUjhKQjRvQTlveU4xNlJtRURoWkg3VzQ5VzI1TFZSdERVTlhrMVN2UU1qZXdOd0NzMUJHZnJSdTZfNWhvSmNZSmc3NmszUmQ1ZU4xR29oUE90UHA5MHc4OXZIbnhpV2FBWGo4aURfTG9SMkRLTjlYWURuV240MDRVbDdR?oc=5",
+      "source": "DNE Africa",
+      "published": "2026-11-28T10:16:13Z",
+      "category": "World",
+      "topic": "Africa",
       "country": "",
       "image": ""
     },
@@ -1390,54 +1438,6 @@
       "published": "2026-11-28T01:29:20Z",
       "category": "World",
       "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "ca17ace35f98c7bf085f03",
-      "title": "President Ramaphosa to lead delegation seeking AI investment in the US",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNEpUaFVPMUtUbm5PV245UlM0Wlo2ZGxJZ2FlQ3J4WVdlRjlCMlQ0eC1WUzdqRlRyaU90RWtUbTlqRXBqNV9idE4zUC1YZU90clotaV95RWE5bzZBc2pUaV8ta3Fveklib1NETi13VW1UU2hfMXNzWWJJMzBCcFNvZ2xtVFlLbE96YWZEU3pTS2xHZG1JQlpTTmNlMW1VQ1ZycHNxbkRiMEVOWkRWU2QwdkQ5OEJSaEYwSmc?oc=5",
-      "source": "IOL",
-      "published": "2026-11-28T01:25:20Z",
-      "category": "World",
-      "topic": "Africa",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "d58dec9be4ef0625224b82",
-      "title": "NVIDIA's AI Cloud Revenues Nearly Triple: Can NVDA Keep the Pace Ahead?",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdUpadGw0UXdtbVVzOHplS1hRRHN2OGF6TmFYdWg2eWJ2WTFfQ05UdWptc1Y4dC1yRVJuQnp0SmZRMEFPLUFLYV92UEtvVzkyWHBEWXVWYTh0ZkpMSXRVSTdIWHZ3LXZxeWp2cks2b3FnRUhhVWh1N1dQVFpiZXpHd0l2Z0xSU1Z4OHdPM1R1WnhOZmdsRHVUVGdjRTBieHMzOVRPbFctSXV3dTgxNWxadnFwdm01ZVA0cHMtV2dIc1I4OGhJdm93WUxFQ3BtNXFCNkJ3WlVFNTZOR0dyQTR6dUhYQ0lfRlcxZTFv?oc=5",
-      "source": "The Globe and Mail",
-      "published": "2026-11-28T01:16:33Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "6ccc7c31dee7390a75c181",
-      "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-      "summary": "The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, said he was remorseful for his actions.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-11-28T00:56:55Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6398/live/0d6eb230-5b6c-11f1-a914-b7de1b16af02.jpg"
-    },
-    {
-      "id": "fa95235543e5d491eebc08",
-      "title": "Iran's Zarif rejects Netanyahu's nuclear claim, says he 'cries wolf'",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTGFBUWRjNl9rclRtSFFJNktxV3BqYXFCUHlwZEZUdXJjUl9uSE9icHhSWmpjd1JQRXZvX1hmYTM4WFhoTGRiNG1vcHBobUdlS0FmclA5V05NcmhMSU9sa3U2REhGbFRTZ2NQeWk5a1dROW03OWlXUi1ubWVfSEk2NTZrRkszVEw4a3hKZzJZZkF0T0ZGRGpRS1l6OW1xalE5Z2t1Sw?oc=5",
-      "source": "Yeni Safak English",
-      "published": "2026-11-28T00:33:14Z",
-      "category": "World",
-      "topic": "Middle East",
       "country": "",
       "image": ""
     }
