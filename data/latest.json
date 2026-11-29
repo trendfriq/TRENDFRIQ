@@ -1,6 +1,54 @@
 {
-  "last_updated": "2026-11-29T08:53:38.444464Z",
+  "last_updated": "2026-11-29T09:55:06.159045Z",
   "articles": [
+    {
+      "id": "5dbdf30e0c098658ff375e",
+      "title": "I spend £200 a month on fancy meals by myself - would you dine solo?",
+      "summary": "Eating alone is a symbol of \"independence, indulgence and self-care\" says food trends analyst Charles Banks.",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published": "2026-11-29T09:45:02Z",
+      "category": "Finance",
+      "topic": "BBC Business",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4715/live/6ec7a880-ea5e-11f1-99b6-a35a62fa4264.png"
+    },
+    {
+      "id": "d2a4a96babe1595af9afff",
+      "title": "Israeli occupiers shoot 3 Palestinians, seize 3 homes across West Bank",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdW1raURjWWdpMnpxRzU4ODd5TVJ6NXFVX1g0M2t0Sy1oTllWVzdMQk1aZ21zOVRGOFNRWXFfS2pjenNRNFBPdnZlSG9xQkZUOWxaRklUNjdOem9Kd2FiVjRNQ0l1ZDdwLWgwTHoxZXV6a2wtd3ROZE9DZm03ZmVOWUNCSjhNZGsyemJHOVZWcEVudW5VeC1CbXlmT3lQM041STdwT2NHM3RGRGI1?oc=5",
+      "source": "Yeni Safak English",
+      "published": "2026-11-29T09:40:58Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "49d91d154c9a4b670e68c6",
+      "title": "Spaniards vote in contentious election that could see far-right gains",
+      "summary": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+      "source": "NPR",
+      "published": "2026-11-29T09:38:16Z",
+      "category": "World",
+      "topic": "NPR",
+      "country": "",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4756x3171+0+0/resize/4756x3171!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F52%2Fe5%2Fea5e4cc141889c2aa69e0a55f084%2Fap26333312366438.jpg"
+    },
+    {
+      "id": "9fed1dea1be17427d17762",
+      "title": "Israeli leadership rivals begin talks to break election deadlock",
+      "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot are meeting after the former proposed a unity government.",
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-11-29T09:15:55Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
+    },
     {
       "id": "8f1864dd02f8e6be6a0ee7",
       "title": "Kouchouk at Al-Ahram Hebdo African Economic Forum: Egypt Seeks Stronger Economic and Investment Integration with Africa",
@@ -14,6 +62,18 @@
       "image": ""
     },
     {
+      "id": "a2b7211f3e6e29f01f6819",
+      "title": "What To Expect In Markets This Week: MRVL, OKTA, MDB, CRM, AI Earnings, Jobs Report And More",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWnNfS1dsa01vdUU5SUUtWVN6OXgyYWFkVnYxNThmZmdTMU5fN0hyT2hPeXItTW9TRHRGNlFlTlI4MHo3Sm44aXJXTEthZTdWdjFHQzJtV3lXbi1fLVRmaHlsY2V4dVpGX0FaMDVLM0J6LXNGVTRnZWZWSmo2TDlfTzNraDdtZGhYWUI2WGlYeGpDME9LVHlrTTZR?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-11-29T08:41:35Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "41a28344619617545006ae",
       "title": "My Top 2 Dividend Stocks to Hold Through Any Market Downturn",
       "summary": "",
@@ -22,6 +82,18 @@
       "published": "2026-11-29T08:23:59Z",
       "category": "Finance",
       "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "85cf443d9036a570d5060c",
+      "title": "Ballistic missile fired by Houthis at Riyadh destroyed, Saudi-led coalition says",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR0lvYmJyM3dldG9HRDQwbGRyc1pLWUNCTHdjUmZqaEdhRk45OWRMSmJzc3FwbmJOaWxMQXZDc3VFUWRHdHJ0LXdHZ01EMU82M3hmUmdGdV84Ykk5LVlvNGRYNDNlZ1ZXRFdVWXBaeG9WTlZhdDRuQVhnOHM1TXJYNzdvUXBwOWJhYjBRUDFBeW9mbmxOVGdlZjFSdDJmNlk1WnUyd0dGSlFuLWpSVmRtb0pJR1dxNWcyVWc?oc=5",
+      "source": "Yeni Safak English",
+      "published": "2026-11-29T08:15:33Z",
+      "category": "World",
+      "topic": "Middle East",
       "country": "",
       "image": ""
     },
@@ -50,6 +122,18 @@
       "image": ""
     },
     {
+      "id": "4e4b65e6cba5d6b5f4df16",
+      "title": "Billionaire Robert Citrone's Discovery Capital Raised Its Amazon Stake 159 Percent to $114 Million",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeGY1cHVVUUJJSmRFNnBGSzY5RGpZNmdtV3RMbU82UzMtcXFXbzRUWDJqcGVUcFlkQ09PX1pqNTNVNko0VmJEUG5qZlVSejFERHdXUlNGX0p1OEZnTElRTDJ1dWRWNWJVV2k5emdBM0p4bk4ydHpzZnVQVVd0XzZ4Nng5WGpReUppYVB0ZWtFYVNNY1lUdFRHeGpudjJ5VktENC1sQmRRVXZzaTktZW9VdlVEN0dPUUFDVDRPVG5yc2tTQ0hBYjJWYw?oc=5",
+      "source": "CEOWORLD magazine",
+      "published": "2026-11-29T07:53:42Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "b302febeda245154b9dcdb",
       "title": "Hundreds rally in Stockholm against Israeli attacks on Gaza",
       "summary": "",
@@ -70,6 +154,18 @@
       "published": "2026-11-29T07:46:36Z",
       "category": "World",
       "topic": "World affairs",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "2cea94872ce4b0d7466af3",
+      "title": "South Africa moves closer to investment grade after S&P upgrade",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVU85NXVtbHpQOGhjTVFQeEd5N19VTDVVY00xSENmWkkzYXZ5RWZrbXhBTTFiZ1pzUWJpaEVuNWRSc09DTzdlZklZQ2JYZ2V6enhjX3dtSUt2cDIwalRpTTRYZmUwNlY4MGRucDBZWGxhZ3c3QW56MUpBQVJsTjlKVnFhbWh0NzJxTlFFeVR3d2RQTHdWRUJkLWRlejdadXRWVmdtalRoa0F0QQ?oc=5",
+      "source": "thenational.co.za",
+      "published": "2026-11-29T07:20:16Z",
+      "category": "World",
+      "topic": "Africa",
       "country": "",
       "image": ""
     },
@@ -98,6 +194,30 @@
       "image": ""
     },
     {
+      "id": "5aec4c89d06dc75222c7cf",
+      "title": "India, Vietnam to lead Asia-Pacific economic growth in 2027: S&P Global",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdDRTNmZwcmFRZVMwcmttaGMxd2h5QlZfZzIzY2RqV2R2eWhNLVhKSGRlSlNWbWxCQV8tbGE2NGNxaDlXcGNrOGlMVThFSTFZdUtDb29FakF6NjFKZUs2TTNtUGJnejJoTWdWeG0zckhCaTJRUzBSWVVGbjMtN0pZRWxjaGdVR01nVWhyUHRTUS1DRFByWkROUnRKT3gwbmFvOUxub0doakY3VzlKT2pXWGVRUnVsbGhyTXlPOEJXakNsd1MwaUdnVFJ6dTQ0aERrOXdzetIB1AFBVV95cUxNdDRTNmZwcmFRZVMwcmttaGMxd2h5QlZfZzIzY2RqV2R2eWhNLVhKSGRlSlNWbWxCQV8tbGE2NGNxaDlXcGNrOGlMVThFSTFZdUtDb29FakF6NjFKZUs2TTNtUGJnejJoTWdWeG0zckhCaTJRUzBSWVVGbjMtN0pZRWxjaGdVR01nVWhyUHRTUS1DRFByWkROUnRKT3gwbmFvOUxub0doakY3VzlKT2pXWGVRUnVsbGhyTXlPOEJXakNsd1MwaUdnVFJ6dTQ0aERrOXdzeg?oc=5",
+      "source": "BusinessLine",
+      "published": "2026-11-29T07:07:06Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "e38e30f73b7cf7452da60c",
+      "title": "American Express Elevates Jessica Ling as Chief Marketing Officer",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbzJGQ2hJSVRMR19KU3BSWHZlUkxRWmVvcXRHQ0JSVVJuT2p1bmowUDh5cTNpMVlxclEyWk54Y0xyQWZ5QnA1eTZiX2pHZTVhc2Z2cHc0cGladEFXaGJjbTRBLWtmMDhsRmZtUENLQ0ZqMkZsS3h4V1lyakV1YXBhcnZxby1MbUs3Zy1zRER3?oc=5",
+      "source": "https://hrtoday.in/",
+      "published": "2026-11-29T06:48:19Z",
+      "category": "Brands",
+      "topic": "Brands & business",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "05413a153074bf1cc32eba",
       "title": "Lowe's Companies (LOW) Following Earnings And Guidance Faces A Fair Value Question",
       "summary": "",
@@ -108,6 +228,18 @@
       "topic": "Corporate results",
       "country": "",
       "image": ""
+    },
+    {
+      "id": "9d4e9c562e57fd09364948",
+      "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
+      "summary": "After feeling overwhelmed by AI’s power, leading professors say value in maths is more than simply finding solutions to problems The mood at the Royal Society meeting was anxious, to say the least. The gathering, a full house of more than 300 in-person and 700 online, was hastily convened to discuss the whirlwind impact of artificial intelligence on mathemat",
+      "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
+      "source": "The Guardian",
+      "published": "2026-11-29T06:00:03Z",
+      "category": "Technology",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/0c22ffcb4fedc6fcc9a3c1433860db22fbadd1be/600_0_6046_4835/master/6046.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a01f9a5fc67514d8ddc642a8487cd2a7"
     },
     {
       "id": "d90ba05eb617a8a153e620",
@@ -142,6 +274,18 @@
       "published": "2026-11-29T05:40:56Z",
       "category": "World",
       "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "9ac67d4303a6f7cb9a2856",
+      "title": "Billionaire Funds (Tepper, Gerstner and Soros) Kept Buying Micron Technology Through the AI Selloff",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVjNwV1dMdFFqTTh2MFVlT2VISHJNbGQwU0hCVlVhOWdxYU0zMlA0RGk0RkdVT3NKaXdwYWcxQlBfUlRiNnJnUjFqS05TdFhXemlyLW1HellKUzNocnFSZTNGNUpXUjFFcjhmdF9BUnRBZERIN0oxR3hGOTBsa2p6LS13TGQwRkdVZE1XT3pvOXVLMzhNUl9OMHkxRFRvMVg1WlhOQjhsdm04d2xFb2hCbEhpOVVwWjZ3NXpoMnlKaGNldTktNlI1LQ?oc=5",
+      "source": "CEOWORLD magazine",
+      "published": "2026-11-29T05:32:33Z",
+      "category": "Finance",
+      "topic": "Global finance",
       "country": "",
       "image": ""
     },
@@ -434,6 +578,18 @@
       "image": ""
     },
     {
+      "id": "2aefaee1f44267ec1533e2",
+      "title": "Interview With Kurier: ECB",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5RGpLMG8wWUJyRzRWY0hNRjdNc2RBdU5ZQWxsSldKdUdQMEc3UW1TeWlqSmFEYkhrMGZ0RHhoZkNpNS1LdmJnN2FKeUlmZzJDdEJGdGZTS2ZzbUxCaHJ6dzhVNzBlOHpoczRld2t3?oc=5",
+      "source": "Mirage News",
+      "published": "2026-11-28T23:24:00Z",
+      "category": "World",
+      "topic": "Europe",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "3e3eb4501096b622378554",
       "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
       "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
@@ -528,6 +684,18 @@
       "topic": "NPR",
       "country": "",
       "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+    },
+    {
+      "id": "04ce88fcd7715b0e6e0fb7",
+      "title": "How to make sure your investments still pay — even when the stock market crashes",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNGQ2NGVYU2FvWEh2M2ZhZ3ZsS2RhOVFkcGx5djFRdW9lMFJYckdlaTFfSENrZTR1a1pDSTlDNVVwYWlhVmN1c1hDMmtmM3N1MzdZOG43TGprSktpb0hFSGl5eFNPcWdfT1BULVgtOXpGLWdWTk10MDA0UnQtNDJ3M0FGakFsRDctWkV1YlBJX1ZmcUxXNGFEcWJHWGxrVEt5Z2FRbjZLWXFsMWRNa0FIZw?oc=5",
+      "source": "The Times",
+      "published": "2026-11-28T22:00:00Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
     },
     {
       "id": "4de8d8258c608ac9109f02",
@@ -650,6 +818,18 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Swiz1XyfhcI-HD.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
+      "id": "4b09ef741d4750e13351cd",
+      "title": "Department for Work and Pensions confirms cyber-attack on its systems",
+      "summary": "Spokesperson says DWP working to understand cause of attack after benefits and pension services taken offline The Department for Work and Pensions has confirmed it was the subject of a cyber-attack, a day after benefits and pension services were taken offline. The DWP took down several systems on Friday. Many still appeared to be offline 24 hours later. A sp",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
+      "source": "The Guardian",
+      "published": "2026-11-28T20:00:47Z",
+      "category": "Technology",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/c6984092659bb4d83cb554d43946da1a292e4a85/114_0_6630_5304/master/6630.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=75abe1bf803fba0632d0bbe2b90e5134"
+    },
+    {
       "id": "9f74dc15fd75ee20919b79",
       "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
       "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
@@ -660,6 +840,18 @@
       "topic": "BBC News",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d67/live/78face10-eb5b-11f1-9cf7-135cfa88f02c.jpg"
+    },
+    {
+      "id": "0aec1d7115a5c2c48f25d8",
+      "title": "Microsoft's Azure Turbo: Beat on Revenue and Earnings, Raised Growth Guidance, Stock Jumped 15%",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNR3ZBWnNicHhiTHRWNWRqdGlvU1dvaTh5WldIZE1DcmN5SHc3TVRDLS0xaE8tOWlRMHJBeHhhbl9IMTRaSW55RWtjYlBuaUJGTENzQlUxdWg4OWVRZ0w2SlRqOEJQbFkxZkZpYWJyWnUwUDhaenBxakxnYWt4U0dsdmF5eVpVeXp4N21oTlBNLVk5QXphOFF0RFRQQk1KUVo2bjVJSXJhSTIwNHdWdnJYVVByVl95cGpiUHA0cUE4b25ZaGFSaVUxUFQ5WnNaSUtE?oc=5",
+      "source": "TradingKey",
+      "published": "2026-11-28T19:26:45Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
     },
     {
       "id": "ea9471d72543c751bf3581",
@@ -1185,7 +1377,7 @@
       "source": "Yeni Safak English",
       "published": "2026-11-28T14:40:19Z",
       "category": "World",
-      "topic": "Middle East",
+      "topic": "Europe",
       "country": "",
       "image": ""
     },
@@ -1248,198 +1440,6 @@
       "topic": "The Verge",
       "country": "",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Iniu-P55-E2-Power-Bank-Lifestyle-Image-5.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "86dc88a31c8f86eeefb956",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "source": "TechCrunch",
-      "published": "2026-11-28T14:00:00Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200"
-    },
-    {
-      "id": "57681c892476b2bd5c99f5",
-      "title": "The Alexa Photo Frame is the Echo Show without the bits you hate",
-      "summary": "I have to face facts: I'm a digital hoarder. My son graduated high school this year, and to mark the occasion, I made him a scrapbook of his 12 years of school. He loved it, but one reaction surprised me: He said he'd never seen most of these photos. Unlike my childhood - documented in [&#8230;]",
-      "url": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
-      "source": "The Verge",
-      "published": "2026-11-28T14:00:00Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B6927_e6db04.jpeg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "004223549335d90c9687f6",
-      "title": "The Startup Ecosystem Leaders 100: India’s Most Influential Leaders Supporting Innovation & Entrepreneurship – 2026",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMHMySnZ4cDNIaGF2YlpLY2l0MU4yUENhYTZIQXgwaWNkTldTNmw4X2doZWprQnlHeXZBdkRtaV9zcUd4Mk02Qm42WFV3TFVtV3QtS0NWVWcxdnRCTTdSejg2NWVfbGNDN0R2LTBSMWQ4RW56N3NDdU5LenBaUjZueF95M3dMYm5PSl96RFVOcFotR3F4ZE9EOFZYQWNWS1B0YWVsd0RhdVFaanEwdFg2LXhmb3NLSExIemFyQzhKdVdoeHpNYmNiaVRJMF9UTFRocW5iTGJoZEcyOXEzZUR6SVZOYVYxYjloQnc?oc=5",
-      "source": "Indian Startup Times",
-      "published": "2026-11-28T13:39:13Z",
-      "category": "Technology",
-      "topic": "Technology",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "044e13be3f0540725424e0",
-      "title": "France's credit outlook cut to negative by S&P, economy minister calls it 'warning'",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR2JyeWpSTnhwaWpfMWZSdldLeTVkckRrU0JNTXZZalR3TTl3eE4zNXBBRkprMEdfOUwwVFhyQWx0ZXg4VXBoWFJhU0lUZmlLTWVscjJIT1ppVGZYcWQ3Mk1SaVlGNHVkcEtmekxKT3dTRkRGUWN2TGU2NkFlOEdKQlhwQXZaQmxCaHRVYlloQU9FMnBQMks1VzhXQkw4QkNrcGtaY3h1TnE1WjhSaW8yOGVSWlI?oc=5",
-      "source": "Euronews.com",
-      "published": "2026-11-28T13:22:35Z",
-      "category": "World",
-      "topic": "Europe",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "4a5a0790d467e2db341d0f",
-      "title": "Argentina fails to block oil drilling off Falkland Islands",
-      "summary": "UK government calls on Buenos Aires to end ‘economic pressure’ on islands after international tribunal’s ruling The UK has called on Argentina to stop its economic warfare on the Falkland islands after Buenos Aires failed in a legal attempt to terminate an offshore oil project vital to the future of the British overseas territory. An application by the South",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
-      "source": "The Guardian",
-      "published": "2026-11-28T13:22:10Z",
-      "category": "World",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/32371dbe4bb863597422e9658bc6f2ab94586f6c/301_0_2043_1635/master/2043.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5fc380308dd6d23f3228e31f41f793a4"
-    },
-    {
-      "id": "4a66ce764d83e8af93c5d5",
-      "title": "【US Pre-Market】Google, Marvell Both Fall Over 11%, Lumentum Rises Over 6%; Amazon, Intel to Report Earnings After the Close",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNUJoc3lxVk9sN2tOdS1TVTRtdUJTZHNjaFVqZGlZdVBUR0trcy1mTXFCUHpoVFdlTm1TQmtXTjk5cWtyNjRrNDR4UzNIX3ptRFNzUEZaOUhzMUEwSDVxaktiWVpMS3NKNUxKR2hNVGc4Smp6VjBlREdFSmVTTUhlc1hFYmpIUDIwemZLOWFQalc3TklISDI2UnNjbHVocjczVjNVRnNIVEdLN0JkN3RMaUxRVU55VkJ0blJJZy1YS0d1LTkwdEstcjBDaUM?oc=5",
-      "source": "TradingKey",
-      "published": "2026-11-28T13:11:39Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "8f5f6ba9e10c42ce1d11c6",
-      "title": "Here’s how to make that new Black Friday TV look its best",
-      "summary": "It's the season of great deals on TVs. But once you get a new one home and set it up in your living room, it might not meet expectations when you turn it on. Maybe it's overly bright, or things just look… off. Luckily, there are some easy tweaks you can make so that new, [&#8230;]",
-      "url": "https://www.theverge.com/tech/1042700/change-these-tv-settings",
-      "source": "The Verge",
-      "published": "2026-11-28T13:00:00Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/268335_TCL_X11L_TV_JHiggins_0007.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "a15e7565e2aa02ba1a8a04",
-      "title": "Trump Backs Iraqi Premier's Push to Halt Oil Smuggling",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRXc4NzB1SUkxODNOeHgxVUVFMWpsdllCOG9jZm1hekJGUWhPaGM2R0xVWUxVRk5MMGc2NkhFb1hGRVowY0EtR29rVkFCVTVFODgwb2ZOWURHakZoY2t1WC1iS2Rxel9BaUt4U1pmVjliZ0pKT0x6Z3Zzc3lQZDlTNmRsMWt1TDZOSVVDNEtaVVM4U25oc1Y3Yw?oc=5",
-      "source": "Seoul Economic Daily",
-      "published": "2026-11-28T12:47:55Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "b7b89ca20591e011fa4a04",
-      "title": "SA regains investment-grade status from S&P Global Ratings",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SWkFyb19xRWxBbWNGYkNMNGgwaEkwTUd1NS1xaXRPU0g0ZDdvRGhITFNjdTNtUFpBQWI3cVZhSlJ3V05tZkszSnFRVFZfZm5EYUhnVHRCWQ?oc=5",
-      "source": "SABC News",
-      "published": "2026-11-28T12:47:16Z",
-      "category": "World",
-      "topic": "Africa",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "154a35744760e6870e9688",
-      "title": "International court rejects Argentina's request to stop UK oil ac",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdFpUOERjQ2xsYlZNcU0takRFbE82ZTltZU8xSi05c2ZDbWJ1cGZHNEJxaHNjOXZES29SeURBTVgwaGg1V3RaeVQycWZVdWM4Sl9iZGQ0eDBRSlc0dDJFLXhQME1hVS1tQnAzaWFuN04yV2tFZjQ0QjQtZERjaE5oTk9BNzl5dzJ6YjlHWGQ1QXpUUk9PalZhTE5EdzZYZmVw?oc=5",
-      "source": "Global Banking & Finance Review",
-      "published": "2026-11-28T12:35:12Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "4056230e974e92ea249b8e",
-      "title": "Xiaomi Launches UMIADS: A New Global Advertising Brand",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX25JY2JtZk43bGNHY191SG9sU1FoODg5WUFtMHN4MWpfSHdlQWdtMDhmbHE5aHVLVW8xaFlDTXJQNEhfYVVCUURodXFYNXE2d0MtVEZKVG94ZXNENHhfSHNXb0dZRkRtVWxVcVg3RjZMVU8teEtIbVZUcmZVNFdjV3p3VG9zQUpUTzBwbA?oc=5",
-      "source": "MarkHub24",
-      "published": "2026-11-28T12:28:43Z",
-      "category": "Brands",
-      "topic": "Brands & business",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "8e837f16f2285068b24b2c",
-      "title": "UAE Oil Head Says OPEC Exit Gives Ability to Speed Up Investment",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaXQ1dGNTQVlqczc4M0dfV2VGM1pPQ3BiSUlaWnF3eGZZNkhXWHBDc1k5NlNMT1JRMmpoYzktT1hFbU9HOHg4aUswdU5QNnJremlSc2dzSkthZjhtMjJ4MlZRblZkZktkNjR6V0FKM2I1amQ2Tks0TkFZREJFSVZSZUJjOUdkZjBiNjlia2VsRzJoRFZvQ2xuZEdTUQ?oc=5",
-      "source": "EnergyNow.com",
-      "published": "2026-11-28T12:22:19Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "2abf46e1ef2bd5560bd569",
-      "title": "Continue investing in human resource development",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96a0ZaWU51d1g1UUIySlhreG43a19XUzEzejEwRnFuZlVkQkxCWU1iY0R4YTI3NzFEZDA0NVJMWTlWSVZDSHRScXZYVlNXOW9USldFeUFQR2FPMEo2MjkweEVkVmY1WjVqNXJJZW40QjV2OU05ZU8tRWxkRQ?oc=5",
-      "source": "Independent Observer",
-      "published": "2026-11-28T12:05:39Z",
-      "category": "World",
-      "topic": "World affairs",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "dbfd25c5794bf7832ae60b",
-      "title": "American Tower Corporation (AMT) Stock Price, News, Quote & History",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QdlBfMnVsM056U2tIWDlhSlFXMTdNVk9NSWl4TkkxdUpsMEl0RU9ORXBiTy1sTlJWdFMzNUx0QkEwWnRtT3ljOGNZUWJUeHBE?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "published": "2026-11-28T11:58:42Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "ca0c081c3f1bfe33aaef08",
-      "title": "Remitly Global CFO sells $541,750 in company stock",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSTdBUjFDc0N2LWxkMlB3M05RY1BmOWRJdkVmWUFNRm9YV01NcUlfQ0lQREstV19LeUN6QndURnhhSTBzQ2tfeXhab0luM2M3NlF2X0g1Um1PNlo1dThYTVJTWDU1c3pfVEpkOWh5UHdfZ0VISFZWTF9tT1dKWjNVbEFrenJXN0VtQ0JDMFk5bHJRWUdhQ21lVGFjcVJrODNNbGFJZDNqRkZvdEtNUEc5amdlaw?oc=5",
-      "source": "Investing.com",
-      "published": "2026-11-28T11:58:03Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "b260fb5f327c139c419537",
-      "title": "Shubhi S. Appointed Chief Marketing Officer at IndusInd Money",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeDBmYUxQbXNGbUFMaUtyaTlsOWVWcFg4dm90UVlHMU9wUHJwcDF6c1J5T1VmVEthNmw0R3l1WVNtVERfSXQ4VERIcGJlU0Z2UEtVSTV2aXdjV0EzMVJGeEtGU3RPY3ZuNUVTYXVCQ3ZDNHVIbXpHRWt3SUVwMWhoZlhCVlR5RHM?oc=5",
-      "source": "https://hrtoday.in/",
-      "published": "2026-11-28T11:51:55Z",
-      "category": "Brands",
-      "topic": "Brands & business",
-      "country": "",
-      "image": ""
     }
   ],
   "countries": [
