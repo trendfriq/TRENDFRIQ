@@ -1,6 +1,78 @@
 {
-  "last_updated": "2026-11-29T19:23:58.488017Z",
+  "last_updated": "2026-11-29T20:25:01.457042Z",
   "articles": [
+    {
+      "id": "7a2c40201f8e7eeaf409f3",
+      "title": "Is the newsletter business slowing down?",
+      "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+      "source": "TechCrunch",
+      "published": "2026-11-29T20:20:12Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/03/mailbox-letters-Getty.jpg?resize=1200,800"
+    },
+    {
+      "id": "48b45808ee9b13c56fda5f",
+      "title": "RuneScape breached, dev says change your password ASAP",
+      "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex is recommending that all players immediately change their p",
+      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+      "source": "The Verge",
+      "published": "2026-11-29T20:02:26Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lgrheader.png?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "940cfc54ff85da540ae4d2",
+      "title": "Qobuz is my streaming service of choice and it’s on sale during Cyber Monday",
+      "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20% off on streaming gift cards and up to 60% off on selected album downloads. As always, you can also try out the streaming service free for 30 days. So what is Qobuz, and why [&#8230;]",
+      "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
+      "source": "The Verge",
+      "published": "2026-11-29T20:00:00Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/qobuz-player-redesign.png?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "117a0da82d3c22700b748a",
+      "title": "These are some of our favorite Cyber Monday deals under $100",
+      "summary": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Cyber Monday deals we’ve seen. Below, we’ve rounded up a range of great stuff [&#8230;]",
+      "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
+      "source": "The Verge",
+      "published": "2026-11-29T19:48:46Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268654_Nothing_Ear_3A_JHiggins_0010.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "22d93fd2d0fd65b159feb7",
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "source": "TechCrunch",
+      "published": "2026-11-29T19:46:59Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217852528.jpg?resize=1200,800"
+    },
+    {
+      "id": "e4fbc06613c72b6829f10d",
+      "title": "Mercedes-Benz Launches Global Brand Campaign 11/30/2026",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT0hBRHNiQWZmTlM0OHRUeWRiZWgxYkp3bzRENEU0ZFFEMnUwT2xEZGhUcVFjSTBnZU5JMW1qeXluTGU3VGRPeHhOTVcwVWxScERUek1kaS1BMWJEeHRpWU5EQUhJampXQXpac2FaNjFXeDFELUlCcDV1UW4teFZ1WEFhcG1kWVBKVEV2U3BaSnhvTy1yWDFWVUhzbXMwZXJBZXdlczRjLWdOMy1TamxoQWZzX2I5eEVQMGc?oc=5",
+      "source": "MediaPost",
+      "published": "2026-11-29T19:42:55Z",
+      "category": "Brands",
+      "topic": "Brands & business",
+      "country": "",
+      "image": ""
+    },
     {
       "id": "66478772df552b3906671b",
       "title": "The Multipolar World Economy: Building a New Global Economic Order",
@@ -188,8 +260,20 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
       "source": "Bloomberg",
       "published": "2026-11-29T16:54:14Z",
+      "category": "Economy",
+      "topic": "Global economy",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "3d0db7af8126e154e9c340",
+      "title": "India showcases manufacturing and export potential at Lomé International Fair in Togo",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTWQtMVdtTGdSX1RiZm5TTC1vZG1VNHNqRzUyNS0wRTVmMTBtSGhDQm96d2lIZnJlUTdoUFJsOEhtVTJRZWVOWXBnMmtSMkx0WGJnU1NONGMwcEtJYXRuR2ZjMzNOaDJaZTR4V01GS24yR2JuMmt0UTI0M1A4bVNzdFVtYUttbWVqbGFEWGRCc0Y2cXpwWE5EMlVPT0M5cVlfOHpGa1VoWHU5dGI0c1plYw?oc=5",
+      "source": "DD News",
+      "published": "2026-11-29T16:43:46Z",
       "category": "World",
-      "topic": "Americas",
+      "topic": "Africa",
       "country": "",
       "image": ""
     },
@@ -316,7 +400,7 @@
     {
       "id": "d4185b8f0ef1b36925e602",
       "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-      "summary": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services Department for Work and Pensions confirms cyber-attack on its systems UK politics live – latest updates Cyber-attacks on UK government departments could become more frequent, a cabinet minister has said, as millions of people remain unable to ",
+      "summary": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services Department for Work and Pensions confirms cyber-attack on its systems Cyber-attacks on UK government departments could become more frequent, a cabinet minister has said, as millions of people remain unable to access online pensions and benefit",
       "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
       "source": "The Guardian",
       "published": "2026-11-29T15:47:03Z",
@@ -986,6 +1070,18 @@
       "image": ""
     },
     {
+      "id": "8a3590340097131cab9425",
+      "title": "Marksans Pharma Q2FY27 Results: Revenue hits record ₹940 crore, EBITDA up 48%",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdWQ0TEVLdnc4RkJ2Yzd1a2VlSlN6ZFRGdDQtZTlZdUR2dG9yOGZ2c1BJQm5oeDlsd0c4bEppVnBFUjBJT016RWlkZk5MeU5SX3J6NXN6Z2ZDZXR5TGYxV0txRkItVkFwNGxUOW1pa3pvdDJTanpLczlTRTFiVUhHZDJsVXY0clRvV0R1aDNNd2RtQWdwRGtBT2V0dXpORm5Oa0IxaF9R?oc=5",
+      "source": "scanx.trade",
+      "published": "2026-11-29T08:55:21Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "c25df519a7eb980158cb7d",
       "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
       "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
@@ -996,6 +1092,18 @@
       "topic": "BBC Business",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg"
+    },
+    {
+      "id": "b055eb8ca757b9c1837f2f",
+      "title": "Trump to meet with Putin and Xi in China next week, US officials say",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNm15SWM2empiOXZGQ3B2dzhqclI5dHNFNU1iSnpKa2dwRkJnLTlTMHZmWHlWQnJCeWtBYnYxLU9pNmNRSzhHR0hSMFZfYzUzOS1oQ0V5eXdUQWUwRFBFMkoxeUY4VnJxSlJNN2tKc2VRbDVsMEJ1UEYxWFhmbnQwUVpqVXlVcGM1a1Qzc1dobUM5SWdNeHfSAZsBQVVfeXFMUG9rMFdQa0lNWHV2MkVISlBWbktMZURzRjZfRl90MXBNTHduS0ZHemtvWl9qdjFUYWhEeXpoSlJpZGlMZXRJbTZxdmdUd0h4YlZnTy1jOFpJeU1LTmNHNmdBMUFJSEJrakhVTTNyNERfdVF5S0NzU3NxQkhqUVZ6WjFSR1ByZmxtY2Zvdkh1dFNUNzJTb3BnemxHUWM?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-11-29T08:51:27Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
     },
     {
       "id": "8f1864dd02f8e6be6a0ee7",
@@ -1102,6 +1210,18 @@
       "published": "2026-11-29T07:46:36Z",
       "category": "World",
       "topic": "World affairs",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "a23312fb6cea0490468d3f",
+      "title": "ManpowerGroup (MAN) Q1 2026 Earnings Call Transcript",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DSXdKQ0FldUZ1Yk9ibzJpVktOMF9oOGloaEcwOVM5bzhuQ3U3ZDIzZmZYOVhla19jYmF0UFUtaU9BNWUzZFdidkk2MDU2TWlRSkhzZnM2WHI0WFJONmZFNnZ2N2R1RXNZQ2Jz?oc=5",
+      "source": "Fortune",
+      "published": "2026-11-29T07:37:38Z",
+      "category": "Finance",
+      "topic": "Corporate results",
       "country": "",
       "image": ""
     },
@@ -1318,126 +1438,6 @@
       "published": "2026-11-29T05:27:55Z",
       "category": "World",
       "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "e3a6d8fd31730198c5ee1e",
-      "title": "UAE National Day: Dubai’s Kite Beach air show postponed",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUV9GSG14Q1RNci05eW04TzZCLXNnNDRXOHVza0NUY2hZN0JlTnVTeEU2QldpVDBWaGpjeTRFSzl6Skc1OG45ZWFQTFZoaDBHZkJNMFNIaDRkZm1CSVVVb200WGJBX1p1aGJuYzRsMFU0MW1ucHJueC1TdnBaVGxsWEE5R3VVS2hVdXNpbUYtTmZqemk2UlJJ?oc=5",
-      "source": "Gulf Business",
-      "published": "2026-11-29T05:25:52Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "b055eb8ca757b9c1837f2f",
-      "title": "Trump to meet with Putin and Xi in China next week, US officials say",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNm15SWM2empiOXZGQ3B2dzhqclI5dHNFNU1iSnpKa2dwRkJnLTlTMHZmWHlWQnJCeWtBYnYxLU9pNmNRSzhHR0hSMFZfYzUzOS1oQ0V5eXdUQWUwRFBFMkoxeUY4VnJxSlJNN2tKc2VRbDVsMEJ1UEYxWFhmbnQwUVpqVXlVcGM1a1Qzc1dobUM5SWdNeHfSAZsBQVVfeXFMUG9rMFdQa0lNWHV2MkVISlBWbktMZURzRjZfRl90MXBNTHduS0ZHemtvWl9qdjFUYWhEeXpoSlJpZGlMZXRJbTZxdmdUd0h4YlZnTy1jOFpJeU1LTmNHNmdBMUFJSEJrakhVTTNyNERfdVF5S0NzU3NxQkhqUVZ6WjFSR1ByZmxtY2Zvdkh1dFNUNzJTb3BnemxHUWM?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-11-29T04:58:35Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "fa6d250abb993e7b649375",
-      "title": "South Korean stocks face uncertain 2027 as AI-driven rally unravels",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb1lpWmRhYkpmTmt4Y3B1RDJTNHJmTkFWcmRrbkFjcmRJbFhfd0FYcTQ2aWRQRkNDOVRDY1J1VXVkUzdNUlJhSUJLdnFBZmwtb0ExQTU4TzJwZEc2V3JfVkpGVjV2OFdjUHp2SXl0N3ZWM0FlX0d2QUdkLXFIdTBtOGxNVllwa3lob2pLLVh2ZktmdlZsLXNSZG5zMWo3Nktm?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-11-29T04:18:00Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "13f7078eb8d04c27d34a14",
-      "title": "Bill Ackman's Microsoft sale hides a surprising $310 bet",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZnRZdmctVFB2YlJFbFFWRUlKNHBCT2ViQmVpVVJBcjVjVmdzMlQ1UVROa2xSM1RuZnVqN2RMNENmM1AyNzhUR3FsSzNSY3ViT1hjNnhYWkZ0VnFQRkxZM1pPZ01Va2MyN09hMTFBbTBHUGIyOHA2aWZ2OV9YY0twcG1RZjFqaWN0MFE?oc=5",
-      "source": "Yahoo Finance Singapore",
-      "published": "2026-11-29T03:03:00Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "294a7fb74e78629d3e07d0",
-      "title": "Scenarios for testing the Asia-Pacific economy.",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Sd0tfR2NXZTNVLUZqV2REWk5leFI3V3VwVjVLTTktTWx0OUMwUGE1OGlvZFhEX3ZGY0s0S2xMVEJRa20yT1IxeW5USkVRVmJGTjdmVVF6X29oV0tBNlRkWHJSTzQ1N1lCNlBBRjlVUVdrS1Q1OTlfOVNYODhNZjg?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-11-29T02:59:02Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "5b9d5d46e30de459cac980",
-      "title": "“AI Rally Hit by Midterm Election Shock and Nvidia Setback” Fed Warns of Risks From Debt-Linked Investments",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZS3hoMlMwUU14U05tZ25sYU5wb0Q0VlpNU04tajNXSXFiSGhhY1JUM0ZVU3pPY29OOHNpeTlBY1k1UzFKYkl4Yk1FU3dESDUtdEczNlZoOA?oc=5",
-      "source": "https://economy.ac/",
-      "published": "2026-11-29T02:52:24Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "6b07b1b30b997fdd237482",
-      "title": "CPAXT - Mall Revamps And Omnichannel Expansion Will Support Steadier Long Term Earnings Quality",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQeEFScFhfeW53Z0NkV25DMVhKYzVrZE52WTZsVTA2UGhEYUJLczV0ejF1V3dtclkwU0NLWUpFSHhFS0h6UmtTR1VCaFhDaEMyMjRWNmNvR1dNdHdRRnZ3SmtpOHBrcjJGMElzUU94dS1mTUkwX1F0Ym1LVjFfSVkxVk1kR3J1d0lvdjh6Q0NfQU5XMWVWRzFtRU1fWXlrc3RZZ0ZHd29fbHBYNWU2TW9WVk5DdUhnOWFqVkJINlRCQXhzcU1Zd1EtdS1jU0xPUlMzSjEyMDhhbWVrTkJiajZCSjJQV1ZsSk1JRWtMaUpDR2JVU2NyNEJXMDJXOHFOTS1mUHo2VmZOMVVLb0tJNVE1UEpHbFNpdw?oc=5",
-      "source": "Simply Wall St",
-      "published": "2026-11-29T02:47:21Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "18bdcdc923f1c5220b2088",
-      "title": "HSBC's Three Peaks: The Case for Rummaging Through the AI Wreckage",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ1NZbEhFVkQ3VlFTbXVxcG95c0xXS2M1czNIYTVVczNVaGp1TWlub2dlMUNZcDJfQkRKZ1dKbGNTeFVnVDd0ZGxXS3E2YUxxcFBlX3c0cU9YM04xYzVUTlI4N285eFZWSXJXU1Bzd05SRm9LNkdqMGVNbTJqNEMwMzNRbXJZZlRVTzM4bA?oc=5",
-      "source": "The Dark Side Of The Boom",
-      "published": "2026-11-29T02:30:53Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "50481ab0e68802f9ded3d4",
-      "title": "Ariel International Developed Markets Composite Q3 2026 Commentary",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSWFzUVE4LWd1TkNlS0NfMWtEdGlMcHhlamYwYU5uQ0NxVnZEN20zLVZqTHg3S3NxckFaWDNERl80M185U3o0Tmc2cmtheklaX1U0NVJsblNIM2RQbWl2ZExKbW5USFo1R012bVpkSENabUJyV21aaXVXZWhPS29EbnBQWFY3Q2U5aDk2S3U2Vi1KMGZsUVlqMlRsd1RyekJGcDhsdWYtU25FMkNPTWJMRHVhTHdPUXhia3N1M3Jfbw?oc=5",
-      "source": "Seeking Alpha",
-      "published": "2026-11-29T02:30:00Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "0c1d1172eaefa411cc67e1",
-      "title": "Ariel International Developed Markets Composite Q3 2026 Commentary",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOHJOQVRMTVA3VG1abi1BemRtYm5iRnRVMGU3dTJPRWRWNzMwc3hoTnVnRzZUalJ4M0tLc0hJWW1pX1dEWVA3SXpnaXpBVm80T0QzQTFtU0s5eC1wbUdDbEthNnJCam5WSmhiazIyd0ZPQ1FTckROcGlRX0UxZE1fYW5XZ2FhTkF4NWtIWUVVWEVGcTc4NGZEdXpWQ2Jydw?oc=5",
-      "source": "Seeking Alpha",
-      "published": "2026-11-29T02:30:00Z",
-      "category": "Finance",
-      "topic": "Global finance",
       "country": "",
       "image": ""
     }
