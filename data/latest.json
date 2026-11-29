@@ -1,17 +1,53 @@
 {
-  "last_updated": "2026-11-29T09:55:06.159045Z",
+  "last_updated": "2026-11-29T10:54:31.728810Z",
   "articles": [
     {
       "id": "5dbdf30e0c098658ff375e",
-      "title": "I spend £200 a month on fancy meals by myself - would you dine solo?",
-      "summary": "Eating alone is a symbol of \"independence, indulgence and self-care\" says food trends analyst Charles Banks.",
+      "title": "Table for one: Why my self-care treat is a fancy meal on my own",
+      "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
       "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
-      "published": "2026-11-29T09:45:02Z",
+      "published": "2026-11-29T10:42:17Z",
       "category": "Finance",
       "topic": "BBC Business",
       "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4715/live/6ec7a880-ea5e-11f1-99b6-a35a62fa4264.png"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f61/live/b46e53f0-ea3d-11f1-99a1-253766e7ad8b.png"
+    },
+    {
+      "id": "0d7e6fe3fd1d150565553d",
+      "title": "Nigeria eyes major role in $8T halal economy, deeper ties with Türkiye",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcXI5Y2QyWWpHb2FONU11NWtlT1RablJldWdXSHB2WjJFRFVQbnNjMVF1MVlYMVd2RGlEa19vZ053X0VBcHhsTG0wVHptUnhnTnpHdTZvMEdGTGl4LVRia3pBTjZjOFUwakRwMWRxbkF5RGhoeUFHek5Ec3dOSmNHdXdYZHBtNzk0SFZWNUhiaGJldURwcnBHOTJJek11N01TWDdzZnB4TWFDZFU?oc=5",
+      "source": "Yeni Safak English",
+      "published": "2026-11-29T10:34:10Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "469ac12467d0af2ae36f91",
+      "title": "Top 10 states set to build the most housing per cost-burdened residents, easing affordability concerns.",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMl9xeHc1ZENoVEk1MWFRdV9UQm1jZ1FqaFBJaW93emFIR25Hd2R6dXpCTkhJSGRXUjV3S2ZxSUJPNm8weXhOVHN1UWE4aEVtWDhWWXhJcnFwdmh3YWF0bzlsQjhJZkVoU3dVNFNtX19pTXI5WEdZWlFrMDZuVVFuUkJwT1V2QlRUN1Y4S0RpRGNQeU0?oc=5",
+      "source": "Business Insider",
+      "published": "2026-11-29T10:00:00Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "4e4b65e6cba5d6b5f4df16",
+      "title": "Billionaire Robert Citrone's Discovery Capital Raised Its Amazon Stake 159 Percent to $114 Million",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeGY1cHVVUUJJSmRFNnBGSzY5RGpZNmdtV3RMbU82UzMtcXFXbzRUWDJqcGVUcFlkQ09PX1pqNTNVNko0VmJEUG5qZlVSejFERHdXUlNGX0p1OEZnTElRTDJ1dWRWNWJVV2k5emdBM0p4bk4ydHpzZnVQVVd0XzZ4Nng5WGpReUppYVB0ZWtFYVNNY1lUdFRHeGpudjJ5VktENC1sQmRRVXZzaTktZW9VdlVEN0dPUUFDVDRPVG5yc2tTQ0hBYjJWYw?oc=5",
+      "source": "CEOWORLD magazine",
+      "published": "2026-11-29T09:51:49Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
     },
     {
       "id": "d2a4a96babe1595af9afff",
@@ -39,8 +75,8 @@
     },
     {
       "id": "9fed1dea1be17427d17762",
-      "title": "Israeli leadership rivals begin talks to break election deadlock",
-      "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot are meeting after the former proposed a unity government.",
+      "title": "Israeli leadership rivals hold talks to break election deadlock",
+      "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
       "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "published": "2026-11-29T09:15:55Z",
@@ -48,6 +84,30 @@
       "topic": "BBC News",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
+    },
+    {
+      "id": "b6d6c7b5cea69fc9ac36af",
+      "title": "META_TITLE_SECTORS",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XajJqX2VhUGNUSnFtR0VJV2NJNnFJZC1TZnMwaThWZW01YlpBRGROZmt6eHdSaThnYV9VMDBxQ195aUhEX2x0TFZVMlROSjJUazd0MWJyUzkyZ2tzVm9PN2RmNXlkLWV0cmRWSw?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-11-29T09:00:20Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "c25df519a7eb980158cb7d",
+      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published": "2026-11-29T08:54:20Z",
+      "category": "Finance",
+      "topic": "BBC Business",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg"
     },
     {
       "id": "8f1864dd02f8e6be6a0ee7",
@@ -122,18 +182,6 @@
       "image": ""
     },
     {
-      "id": "4e4b65e6cba5d6b5f4df16",
-      "title": "Billionaire Robert Citrone's Discovery Capital Raised Its Amazon Stake 159 Percent to $114 Million",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeGY1cHVVUUJJSmRFNnBGSzY5RGpZNmdtV3RMbU82UzMtcXFXbzRUWDJqcGVUcFlkQ09PX1pqNTNVNko0VmJEUG5qZlVSejFERHdXUlNGX0p1OEZnTElRTDJ1dWRWNWJVV2k5emdBM0p4bk4ydHpzZnVQVVd0XzZ4Nng5WGpReUppYVB0ZWtFYVNNY1lUdFRHeGpudjJ5VktENC1sQmRRVXZzaTktZW9VdlVEN0dPUUFDVDRPVG5yc2tTQ0hBYjJWYw?oc=5",
-      "source": "CEOWORLD magazine",
-      "published": "2026-11-29T07:53:42Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
       "id": "b302febeda245154b9dcdb",
       "title": "Hundreds rally in Stockholm against Israeli attacks on Gaza",
       "summary": "",
@@ -153,7 +201,7 @@
       "source": "Yeni Safak English",
       "published": "2026-11-29T07:46:36Z",
       "category": "World",
-      "topic": "World affairs",
+      "topic": "Europe",
       "country": "",
       "image": ""
     },
@@ -218,6 +266,18 @@
       "image": ""
     },
     {
+      "id": "9ac67d4303a6f7cb9a2856",
+      "title": "Billionaire Funds (Tepper, Gerstner and Soros) Kept Buying Micron Technology Through the AI Selloff",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVjNwV1dMdFFqTTh2MFVlT2VISHJNbGQwU0hCVlVhOWdxYU0zMlA0RGk0RkdVT3NKaXdwYWcxQlBfUlRiNnJnUjFqS05TdFhXemlyLW1HellKUzNocnFSZTNGNUpXUjFFcjhmdF9BUnRBZERIN0oxR3hGOTBsa2p6LS13TGQwRkdVZE1XT3pvOXVLMzhNUl9OMHkxRFRvMVg1WlhOQjhsdm04d2xFb2hCbEhpOVVwWjZ3NXpoMnlKaGNldTktNlI1LQ?oc=5",
+      "source": "CEOWORLD magazine",
+      "published": "2026-11-29T06:45:57Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "05413a153074bf1cc32eba",
       "title": "Lowe's Companies (LOW) Following Earnings And Guidance Faces A Fair Value Question",
       "summary": "",
@@ -226,6 +286,18 @@
       "published": "2026-11-29T06:09:57Z",
       "category": "Finance",
       "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "ff5e642968b70003a3317b",
+      "title": "Jamaica-EU capital cry",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGWDFBamlrelF1US1xQ05YcnI1dTBzSW96bUduYzZNRkM2SFBhSXY5Qk0tNHVZN2Z5d0oyYkVqRGZnZkVER0FLYWRhQ1JlTGsxLWlYZEdLRjVIdEVOcmdKdTZsUHJQaEprX0s5UjFiVTh3UUVUWjRPZUVsTQ?oc=5",
+      "source": "Jamaica Gleaner",
+      "published": "2026-11-29T06:06:25Z",
+      "category": "World",
+      "topic": "Europe",
       "country": "",
       "image": ""
     },
@@ -278,18 +350,6 @@
       "image": ""
     },
     {
-      "id": "9ac67d4303a6f7cb9a2856",
-      "title": "Billionaire Funds (Tepper, Gerstner and Soros) Kept Buying Micron Technology Through the AI Selloff",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVjNwV1dMdFFqTTh2MFVlT2VISHJNbGQwU0hCVlVhOWdxYU0zMlA0RGk0RkdVT3NKaXdwYWcxQlBfUlRiNnJnUjFqS05TdFhXemlyLW1HellKUzNocnFSZTNGNUpXUjFFcjhmdF9BUnRBZERIN0oxR3hGOTBsa2p6LS13TGQwRkdVZE1XT3pvOXVLMzhNUl9OMHkxRFRvMVg1WlhOQjhsdm04d2xFb2hCbEhpOVVwWjZ3NXpoMnlKaGNldTktNlI1LQ?oc=5",
-      "source": "CEOWORLD magazine",
-      "published": "2026-11-29T05:32:33Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
       "id": "2b4ff8f6dbb5b26cbefb83",
       "title": "Spaniards vote in an election dominated by housing issues and potential far-right gains",
       "summary": "",
@@ -310,6 +370,18 @@
       "published": "2026-11-29T05:25:52Z",
       "category": "Finance",
       "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "3d539cb0a16a9afcf3f9fb",
+      "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw?oc=5",
+      "source": "NBC News",
+      "published": "2026-11-29T04:56:54Z",
+      "category": "World",
+      "topic": "Americas",
       "country": "",
       "image": ""
     },
@@ -578,6 +650,18 @@
       "image": ""
     },
     {
+      "id": "572da34c489e0d20415b6a",
+      "title": "The Bank of England (BOE) has expressed its criticism of rapidly developing artificial intelligence",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51R3QxY1ctTUx6VkxnZU5nMjhnSmNZT3pyXzFGNnR1a2lpakNFcXlOdVkwNGJUdnpFTzZGUHZrN3RXYkkzakllTk9BeUtDWnM?oc=5",
+      "source": "매일경제",
+      "published": "2026-11-28T23:52:37Z",
+      "category": "Technology",
+      "topic": "Artificial intelligence",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "2aefaee1f44267ec1533e2",
       "title": "Interview With Kurier: ECB",
       "summary": "",
@@ -738,7 +822,7 @@
       "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "published": "2026-11-28T21:00:00Z",
       "category": "World",
       "topic": "Americas",
@@ -1334,6 +1418,18 @@
       "image": ""
     },
     {
+      "id": "9c08bf639ee068232baa70",
+      "title": "EU company-law reform could lift GDP by 4.4%",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tVXNyRG50RGQzUnJrellOaVBVODVkdV83cmdDSHM4NW1OUEN0VHZGaVdZR05VVmxzTkE1UzNwRVk4OWZQZ0ZoSjZSRWtjcXJzSmhtc3FDRlBHUzZXaWpCLW90a1dTWndiM1dGVg?oc=5",
+      "source": "CEO Magazyn",
+      "published": "2026-11-28T14:59:39Z",
+      "category": "World",
+      "topic": "Europe",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "9184d7ee1da2aaf8ac068a",
       "title": "Prediction: Palantir and Nvidia Will Be Worth This Much by Year-end 2027 (Hint: Only 1 Is a Buy)",
       "summary": "",
@@ -1344,102 +1440,6 @@
       "topic": "Corporate results",
       "country": "",
       "image": ""
-    },
-    {
-      "id": "7b4873999865feaaf44336",
-      "title": "HSBC Sees Improved Equity Market Prospects as Three Major Risks Could Ease in 2027",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUEVMNjJsVkZqcUtCcVROeFotLTdCVzNGUTB2aWdXUFhJdG9WS3BpbF9ldE9UN2lZdmVuVEZBNGpCZG4yNTdIZ2JJZUJvYTNacUVTUTNSTU03bmRMU0RpeklYeGxmRDg1bEpRY0lsdzRqRjZjTEw5ZGNNR3NVQmFFaEp3SHdYXzA1?oc=5",
-      "source": "Yahoo Finance UK",
-      "published": "2026-11-28T14:42:31Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "9fb851ef3dc7fed8aef6f5",
-      "title": "META_TITLE_QUOTE",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CMWpxcXI0NkV1S0FIRkJ2SHBDWXpqUlBxaGVidzJHZzY1THJtVHQ4aU9aRFdfa3VGSjBhemI2Y1I5VnRrV1A4VTdYdw?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-11-28T14:42:08Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "083f4f14fb9ac6893277cc",
-      "title": "AirAsia CEO says talks about opening Myanmar airline 'have stopped'",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUmFPMzBPXzRiNkxZYmVjVnpKS3JnM1hldWxFLUR0UnBBV1poVHZxdDF3NzFhUDVCbVZwR1lmUDZRTUdFYXhYai1NSFNLcDEyYm1rREdJVUxVU1RoQnVzRHEwSnhPUVhCNHBXbDE4dEhtcmN1ZlU4NHp5ZnpTQmZ5TmxpYXFaVHVfeXJuci1PUE9uaXBxclRpeThFeFFTeEFVSlBWcXVlU0UtUQ?oc=5",
-      "source": "Yeni Safak English",
-      "published": "2026-11-28T14:40:19Z",
-      "category": "World",
-      "topic": "Europe",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "65730a32ebcc66efc977c5",
-      "title": "Earnings Scoreboard: 12 of 13 reporting firms beat EPS and revenue estimates; 9 grow Y/Y profits",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdk9rUHhpSXJhbWtRUHFEbW9naUxVeW5WSG43cFVpRUkzUVl2TFJ4NUM1WnQzQjV4amdnaFQ4NDJnYy1NVzdtU0FaMFNaRURDTWN4WWt6b3F3LUFBSlRoc0VuUUdZeHB4LWpzR1BxZFNUcWFmT0dlN21PWVA1Vl9ZMmh0ZndfUWdrUmI3alM4a0tFSDdIb0YtcVJhbHpWNklUWlVSUDdDOXR2c3NVTXdLSGRsaUE5V3paMHB4UldNWlZrWVNucjhIeGFDdVpMRV9ONTMzMXlJRXBOY3ZuYzBWTTJ1bzFFeFNjZmJPSExB?oc=5",
-      "source": "TradingView",
-      "published": "2026-11-28T14:35:18Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "544b896a93b0e5163670bf",
-      "title": "Earnings Scoreboard: 12 of 13 reporting firms beat EPS and revenue estimates; 9 grow Y/Y profits",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMDM1VUExeHdtY1ViRVdYMjJVTUtnWVhvZnBRMVpmTHZXMDdEcXRXNjRnR2lDVy1DTE9rNjI4enpaOXJNMWsxSXl2Z0VpTThVZTNWS1ZlZnEtbnZGX1dlR2JyV0o5V0N3QVNYU2U5bHU5VXZNWGxWNE9SWi1fQ3BSNjBfNmpLTHhZSkNhaHdtWXl0dWhzdy0wd1VvR1M5alJ2Q3ppSUFkVE1SQnFUaGhZVzJhOV95OUVPaWZSVzhyNkd0ZlBRSXN2aVR4OA?oc=5",
-      "source": "Seeking Alpha",
-      "published": "2026-11-28T14:35:18Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "053281948d71fc6cb9f522",
-      "title": "Market in transition",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQVBWYjJXZHlwR0QtOGV3NjR6al95QTR2a3AtMjNuMnlmd2ZTQ0RCaXpJUVA3dHp3NjFPd3pLVEZxQVdPYmRCTi0za19Pd0ZlVGlrRU52WU9iS1JNa0diREFjdHA3NVJNWFU1blVveVJDb05mbFhXdnVjY3JnT2JkaG5qaFV5TGFnRm51c1d2SmxrWW1zZDdLc0x4bWozQnpDTnBEa1Z5ejhCMUpwM0E?oc=5",
-      "source": "The Globe and Mail",
-      "published": "2026-11-28T14:13:23Z",
-      "category": "Economy",
-      "topic": "Global economy",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "7479e0f80cfc2f0eb8fd8b",
-      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-      "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-11-28T14:10:01Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg"
-    },
-    {
-      "id": "53a840c169ed789de9ad75",
-      "title": "Here are the best Black Friday deals you can still grab for $30 or less",
-      "summary": "What can you get for $30 these days? When it comes to tech, you might be surprised. Even as gadgets get more expensive, $30 can still go a long way, especially on Black Friday. For just $8, for instance, TP-Link’s Tapo smart plug lets you control your Christmas tree lights from your phone. You can [&#8230;]",
-      "url": "https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026",
-      "source": "The Verge",
-      "published": "2026-11-28T14:03:00Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Iniu-P55-E2-Power-Bank-Lifestyle-Image-5.jpg?quality=90&strip=all&crop=0,0,100,100"
     }
   ],
   "countries": [
