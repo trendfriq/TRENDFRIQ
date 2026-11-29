@@ -1,6 +1,30 @@
 {
-  "last_updated": "2026-11-29T04:50:52.598736Z",
+  "last_updated": "2026-11-29T05:43:38.861842Z",
   "articles": [
+    {
+      "id": "54d60e3c436c0c1c764d02",
+      "title": "Saudi Arabia intercepts missiles as Houthi attacks escalate",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNjFIeDlFZVdQdjREcWJIdl9zdm1qT0gtb2F3TllKTjJnV2lmakR6TDU3SWp5TDB6cDJKWG5ibjBkeHVaUFotNU53OUZWcEdiRjlOYjRHcVQ3bXlIN255WEc3Nk1YMVpWTi1MUUI4QV9pMTFPX1F3eWJXUmR2MDhCZVZZYllPTTktVlBIT3lPaTVxUHhUdDlkWG1HSy1aSnVuV1pxMQ?oc=5",
+      "source": "Gulf Business",
+      "published": "2026-11-29T05:40:56Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "2b4ff8f6dbb5b26cbefb83",
+      "title": "Spaniards vote in an election dominated by housing issues and potential far-right gains",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWVVhbnRaUjRJRTBGa3hHNFRhTk9XSXhnMkRGbGdVWmFFQ3BSUmJtNWxQek1mSGlySnF2ekxWRC1GTnNNMWgwTGo2eVhPdzcybWhuWmVXWXNpNnZuNjJycWRCUlRTel9PT3ZubVdVOXF1dU45M1NGU25KdDJJLU1ENW9PQlYwWm40R2lnTXJLbmtVUlExQWlmMkRwVnlyMi1KUTJjUXBrOEVnY2wtVkhIaWRlTE1KQzFFSjVIS3AxaTBodC1ndG5PSXFaNndqLTlFZ2pQR2ZMdHZURUk?oc=5",
+      "source": "The Washington Post",
+      "published": "2026-11-29T05:27:55Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
     {
       "id": "b3db4424cbd388a4a0908a",
       "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
@@ -22,6 +46,18 @@
       "published": "2026-11-29T02:59:02Z",
       "category": "World",
       "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "5b9d5d46e30de459cac980",
+      "title": "“AI Rally Hit by Midterm Election Shock and Nvidia Setback” Fed Warns of Risks From Debt-Linked Investments",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZS3hoMlMwUU14U05tZ25sYU5wb0Q0VlpNU04tajNXSXFiSGhhY1JUM0ZVU3pPY29OOHNpeTlBY1k1UzFKYkl4Yk1FU3dESDUtdEczNlZoOA?oc=5",
+      "source": "https://economy.ac/",
+      "published": "2026-11-29T02:52:24Z",
+      "category": "World",
+      "topic": "Middle East",
       "country": "",
       "image": ""
     },
@@ -54,6 +90,18 @@
       "title": "Ariel International Developed Markets Composite Q3 2026 Commentary",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSWFzUVE4LWd1TkNlS0NfMWtEdGlMcHhlamYwYU5uQ0NxVnZEN20zLVZqTHg3S3NxckFaWDNERl80M185U3o0Tmc2cmtheklaX1U0NVJsblNIM2RQbWl2ZExKbW5USFo1R012bVpkSENabUJyV21aaXVXZWhPS29EbnBQWFY3Q2U5aDk2S3U2Vi1KMGZsUVlqMlRsd1RyekJGcDhsdWYtU25FMkNPTWJMRHVhTHdPUXhia3N1M3Jfbw?oc=5",
+      "source": "Seeking Alpha",
+      "published": "2026-11-29T02:30:00Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "0c1d1172eaefa411cc67e1",
+      "title": "Ariel International Developed Markets Composite Q3 2026 Commentary",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOHJOQVRMTVA3VG1abi1BemRtYm5iRnRVMGU3dTJPRWRWNzMwc3hoTnVnRzZUalJ4M0tLc0hJWW1pX1dEWVA3SXpnaXpBVm80T0QzQTFtU0s5eC1wbUdDbEthNnJCam5WSmhiazIyd0ZPQ1FTckROcGlRX0UxZE1fYW5XZ2FhTkF4NWtIWUVVWEVGcTc4NGZEdXpWQ2Jydw?oc=5",
       "source": "Seeking Alpha",
       "published": "2026-11-29T02:30:00Z",
       "category": "Finance",
@@ -225,7 +273,7 @@
       "source": "https://economy.ac/",
       "published": "2026-11-29T00:24:54Z",
       "category": "World",
-      "topic": "Americas",
+      "topic": "Middle East",
       "country": "",
       "image": ""
     },
@@ -1392,54 +1440,6 @@
       "topic": "Middle East",
       "country": "",
       "image": ""
-    },
-    {
-      "id": "cdcf4600a7bb66d488ba50",
-      "title": "“Beyond Arms Exports to Production and Technology Cooperation”: South Korea’s Defense Industry Expands Its Middle East Push, Accelerating a Shift in Global Defense Competition",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vaVpyc3g4OWM0aTJaby16Nmd0eUNhS0xrWDc1UUJfdnUzN2dMdzZtcWt0RWw3UUJBbGl0TWVLNkctUTl5S0l2VmJPMXhxRXk3dldSVGRXTQ?oc=5",
-      "source": "https://economy.ac/",
-      "published": "2026-11-28T08:27:09Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "7a66f5e7083a420b2c207f",
-      "title": "Chariot-1 Foundation Model: MeitY Launches Indigenous AI Models",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jYTRYTm1KV29hMnpnRTFlaXVBQVY1eEplSGp4dXFYeV9VTUV3SE42elU4YzZ3OGVqeG1ocWp6Zm5zTXJrTkZnbjlsOEh6bFZ3bFVRLVRQc29ONUc1RDRhSzFqbFBXNWFHVEhWMQ?oc=5",
-      "source": "StudyIQ",
-      "published": "2026-11-28T08:10:30Z",
-      "category": "Technology",
-      "topic": "Artificial intelligence",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "848699850941362fefc9dc",
-      "title": "Gemini 4 Neon Opens Wallet, Backs Itself Up",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeUh0TFdtQzI3eV80RVhiQ3JZMG8yX1pwLWVEYzI1dFpUbVhJNFBxWjJMMVB3Mzc5WkN3Ql9RNDJDQkdfVUwwcTV3STdSenBabTEwTFM5UW5ZaG1JQkpic2hRdHBub0FKNnVxWjZicURiRGstNWRhb19hNTJkRG5xUjRBWU1MZw?oc=5",
-      "source": "Wisevoter",
-      "published": "2026-11-28T08:03:01Z",
-      "category": "Technology",
-      "topic": "Artificial intelligence",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "1238713f440f690e9acc85",
-      "title": "‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings",
-      "summary": "Meta claims its Muse assistant will make users’ lives easier, but business owners say AI is driving them to go analogue Restaurant owners are battling a horde of AI bots and returning to using the telephone instead of online booking as new virtual assistants launch in the UK – but sometimes even that isn’t enough to stop them. This week, Mark Zuckerberg’s Me",
-      "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
-      "source": "The Guardian",
-      "published": "2026-11-28T08:00:34Z",
-      "category": "Technology",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/8bc6323ce50cd4f0f889dd06738199072098a24d/530_0_5223_4180/master/5223.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e666c023ca802b8b858e41f60b911c52"
     }
   ],
   "countries": [
