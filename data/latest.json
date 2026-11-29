@@ -1,6 +1,90 @@
 {
-  "last_updated": "2026-11-29T17:27:02.403508Z",
+  "last_updated": "2026-11-29T18:23:00.536722Z",
   "articles": [
+    {
+      "id": "7af7bbe500993b243d4a12",
+      "title": "Dst Global entities sell $2.09 million of Chime Financial stock",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRHRDckNSYlpkNGVpczlUMTU5V2FoZTI2d0thLWV1LWhjbm9HWjVkOTFhNV9uOUdFbUxBbHNCVzVzblRUZ1BvZmxnOGl1RmJmTFZ5ZWNCN2s3VWVabFNlcU1kUmdPbEtUT3VGYms5dzFRWjFaNVVUUEVBcWFMTDc4MUZaeG5pa0ppLXlSSDVQOXZadzRDNHNIbzJIMFlMOUVLVDdzZXREWUFPV2F1SGNadU83WnJkSjR0TFN0ZGZ2ZUxEUnEz?oc=5",
+      "source": "Investing.com",
+      "published": "2026-11-29T18:05:44Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "020f048817ceba2686e90d",
+      "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+      "summary": "At over $300, the QuietOn are a pricey purchase.",
+      "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
+      "source": "TechCrunch",
+      "published": "2026-11-29T18:00:00Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/QuietOn-4-case-and-earbuds.jpg?resize=1200,800"
+    },
+    {
+      "id": "9ca572dd04f874f061122d",
+      "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
+      "summary": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully, even with Black Friday winding down, [&#8230;]",
+      "url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
+      "source": "The Verge",
+      "published": "2026-11-29T17:53:06Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268732_Dell_XPS_13_2026_review_ADiBenedetto_0016.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "a80f49e4644d2e1f996d7d",
+      "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
+      "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time [&#8230;]",
+      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
+      "source": "The Verge",
+      "published": "2026-11-29T17:46:36Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258218_Sony_Bravia_8_II_TV_JHiggins_0015.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "373fef4c563be4ddd9b12f",
+      "title": "HK’s I&T sector plays a major role in regional AI cooperation",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUWGs3WlBmWEFRSXdYM3JXQjJScEJxTDA0TTFVS1BHYVRSa25uVnV4dFVuOUVweHdXbGNoOGNMS2FPTURBd3RpX0IxZmFEdlFVb3lEVklPWXQ?oc=5",
+      "source": "chinadailyhk",
+      "published": "2026-11-29T17:42:52Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "9298aca89c00db4fe45cb5",
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-11-29T17:36:28Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg"
+    },
+    {
+      "id": "ba1716f5280790b8ed00d9",
+      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+      "summary": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
+      "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+      "source": "TechCrunch",
+      "published": "2026-11-29T17:35:00Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/cadillac-vistiq-2027-front-mid-view.jpg?resize=1200,800"
+    },
     {
       "id": "9c39590849f5a818dae01e",
       "title": "How GoPro built a better action camera at the exact right time",
@@ -27,7 +111,7 @@
     },
     {
       "id": "51939e87db1649c947a2fc",
-      "title": "Building The Future Summit – Egypt Day 1: Unlocking Private Capital And Economic Potential",
+      "title": "Day 1 Of Building The Future Summit – Egypt: Leaders Discuss Private Capital And Economic Competitiveness",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTFBpWTFVYXAybzN6MGdpVVlwZkJmMUd2RndodGVaMkZRbXRNTHlsNEpSMEk1X245ZDhnTzRjWWFtLWZVNHpMWUVTa0VqanZpaFFOUkROQmZ5ZFJVeEN5NGlBZnJHZ2lrR0NiTks5UlFBZUJMRHdib1dQNmVpYkZwWm9HV0ZzZUV5ZkFOYTF6UEJnbldPdlo4MDIwTmQzdXpiWGxma2pyaFRwTXF5UzF5TndFSTBDdlJtU19HMFBJMTRwWDduUDJYT0pNeHMtd3FkLWdpemsweDk2bmIzOHVOdGtPZ1N4ZE0?oc=5",
       "source": "Forbes Middle East",
@@ -56,8 +140,8 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
       "source": "Bloomberg",
       "published": "2026-11-29T16:54:14Z",
-      "category": "World",
-      "topic": "Americas",
+      "category": "Economy",
+      "topic": "Global economy",
       "country": "",
       "image": ""
     },
@@ -170,6 +254,18 @@
       "image": "https://i.guim.co.uk/img/media/6322e8a1c7ec4329709ed004e549a95bbf5ffe6d/789_0_6359_5087/master/6359.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=64da6b11c80cc47135fdf070bca78efe"
     },
     {
+      "id": "3a060486e8317eca6d230d",
+      "title": "PwC at GITEX 2026",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZk1jTkd3V251emxyUndieTZPR0Q4V1JXUTY1ajNfLUdMeFBPN3NvRnozZG9vLUdVVTM3ZEE2N0FMQkVwMFN4RFJERllOcnRoWnYzaTRKWWotaEZNUDNCUHNlX016QjdnOGRKSDRXa3psVW5WeGludTd0LXNHdUxiNG53?oc=5",
+      "source": "PwC",
+      "published": "2026-11-29T15:41:24Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "6b99468b971a3e02dec1ed",
       "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
       "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
@@ -263,7 +359,7 @@
       "category": "World",
       "topic": "The Guardian",
       "country": "",
-      "image": "https://i.guim.co.uk/img/media/f2336716abcdde4f151c4a31f3c1ea3fb4611a46/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fc8eb110634a475b3b622ceeee74a81c"
+      "image": "https://i.guim.co.uk/img/media/f2336716abcdde4f151c4a31f3c1ea3fb4611a46/1103_587_4206_3365/master/4206.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2231662d3e5ba56e21e674cbcf3ff958"
     },
     {
       "id": "a852da4adafb9e0f34c4a3",
@@ -274,6 +370,18 @@
       "published": "2026-11-29T14:52:00Z",
       "category": "World",
       "topic": "Europe",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "701febb9a28c32b6ef027b",
+      "title": "Water Supply Pipes Market Forecast to 2035, Driven by Municipal Network Rehabilitation and Expansion",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdWVJQ0o3bW1PdXdjN2ctS3BwSUI4YUtIYW5hSDBnUEF0eTlwNGVoMUk4alFPRHYyS3pwYXRrVkpLaHFNZXRrWnVPcGZuR3pwVFBKWURUcjgyX2gxbGIwWGMxN2FKZ2ZMMkVSRHFHTVFqX0hUY0xKT3E2RkNCQlI0dkxxVjVvenFvLVE5SEF1MHpickxJZkU5cTc5aWI0ZU9kSE5laVhIY1NMZUswVW5pdGJTU3c5UHpJcjNzTXhoVjZXdHk0SGlKaw?oc=5",
+      "source": "IndexBox",
+      "published": "2026-11-29T14:51:04Z",
+      "category": "World",
+      "topic": "Americas",
       "country": "",
       "image": ""
     },
@@ -300,6 +408,18 @@
       "topic": "BBC News",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
+    },
+    {
+      "id": "f0f3c720e0b9f3351f8292",
+      "title": "France slips into recession: What next for ailing economy as elections loom",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZVpJaG93VWs1cXQyckVFVXUtYUdRX0xOdkNQSjVLYkZudmdxaW5oYWZjYnRBdUkyenA1TkgyY3hIWUd4cmlRaW5fZlA1WnBVMThOeDBvTE5hMkxuQldPb2lIa1lpeFU0TWZNVkgxZVYtQV9welM2Z2RWMVB5NGVuVTlSNmNsREVFS2dac1hGM1F5c0tGZnVGODV1WTY5U1ZEZWtWdDJuWmltUHNKV2N0VldpNzhLRXfSAbwBQVVfeXFMTXpGRVROQVZ4SkZKR0NVa1BRMHlZSENSOGJmSEYyaTdvZlNSZGQ0STNkUGR1SERpaF9GZlp0WlM3Z0RVOXNJRXE2cHNBY2ZwNFdoTjVQbElYcXE0Q2Zka3Q0Wm5jNFZkcTlzMXNSUjU0THBJSVUxUnlMdWhjcEtkMGZzSEh6TUxTaURzOVZXb0otM2thLTJDLTlmd1JjYVFGYU5KZlNKWG5BUWo0YUU5Q2RMNXhyZ3FOVWhmbS0?oc=5",
+      "source": "Al Jazeera",
+      "published": "2026-11-29T14:44:28Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
     },
     {
       "id": "5dbdf30e0c098658ff375e",
@@ -441,7 +561,7 @@
       "source": "Gulf Business",
       "published": "2026-11-29T12:51:08Z",
       "category": "World",
-      "topic": "Middle East",
+      "topic": "Africa",
       "country": "",
       "image": ""
     },
@@ -499,7 +619,7 @@
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVTVlWGVpdXpUdUNnVlVTUXVRY0RTMFMtRDdURXdtR2FGSTJlSDBJdTFqMjZDUTBfcHE0N3hzZzlRSG0xdFZ2NlZCaV9VNjFQNFU0ckV6TUNHUXNMV2J6U1dhdjRnd3R5cVVVX053b0VaSWwxcjhHa2FCMXMtVW91M1RVRzJSQnJGSUh1bTVZSkRaOTBQZURHLXdVRHlFUmNqc3lzdExlOA?oc=5",
       "source": "Vindobona.org",
-      "published": "2026-11-29T12:08:14Z",
+      "published": "2026-11-29T12:00:45Z",
       "category": "World",
       "topic": "World affairs",
       "country": "",
@@ -552,6 +672,18 @@
       "topic": "NPR",
       "country": "",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe2%2F3d%2F77f490a148a6b4f305f449794ccc%2Fap26321816304261.jpg"
+    },
+    {
+      "id": "3d539cb0a16a9afcf3f9fb",
+      "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw?oc=5",
+      "source": "NBC News",
+      "published": "2026-11-29T11:35:45Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
     },
     {
       "id": "544fd5bdeae19a460a17ff",
@@ -1306,138 +1438,6 @@
       "published": "2026-11-29T01:48:32Z",
       "category": "World",
       "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "3a1956fa4d802ae98cb702",
-      "title": "Mexico creates Latin America's first national financing programme to help small businesses switch to electric freight vehicles",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQU1NdFUtamRLbTRGR3RVUHB5WGFaaEI3WkVYM1FCSWRJY1k1V2VZYmVLbW5XaG4zdlVscUlhcW9UT2p1RG5MblA2QmkzbGVyWmstV2dSRXZpVkl4aEVlWXIxTERaZFV0N2xyQks3dTI4OUQ2ZVRZSXh0aFhYcmZlNVFxcW5uOXZoT2pzdVJYSXJSMGhGZ0FaSlJ5eF9JVGpXb09IdmlkYVJXRjgwTVduQUhsblVzdnFmSG1VeW55TmxERHBiZkhwOEN5ZG11TjgxYk5mT2h5aF9xblV1dmdTdEl1NVdSU3R2N1lrbjdIV0NXQQ?oc=5",
-      "source": "Pressenza - International Press Agency",
-      "published": "2026-11-29T01:35:23Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "8bab1f4d047df0faea43d6",
-      "title": "COSTEP leader: Advanced manufacturing, value-added logistics key to closing South Texas income gap",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdVk5SndkRm9rd3p4LWc1WXV6ZDR3UnVzb2dWTm5nQWx1WUpQQ2pSSFVLTTFiZlBNSDJGNXIxNHFySDJDcnVkY1hzUkh3NTZ5bS1oaEY1LVczT1lmWDhBVjVLaXFpbWEyZWRsQ1RySGVLU3dPOXRvVGJlemthLUtFaW9wOFF6YndVbGJkbS0xcjhWaE5yb01KQUtweUZ6Q2JiWVdsY085WmRYeXpVVEo2dnNVdFZ5YWpqdW9yMnlVbk9wNEJOS0llVnBBaUFXUWpYWFVqUm5ZVQ?oc=5",
-      "source": "Rio Grande Guardian",
-      "published": "2026-11-29T01:23:14Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "922c1d8ad9a17f62e9cc80",
-      "title": "Netanyahu slams Trump for inviting antisemitic guests to dinner",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRF9Md083OWRtZWY3b2lJenpSZ05LMWw1bnJYcnNBZ2tDWU9uNEliTEJEUDdCSEhUOHp6MGo3U002WWlaZ2l5dlUxNTh5NHNacW5iQ3ZSQkZoQUhORnNRbjFqVnNZZUdUQ1BlbUk5a0NwcjlfSHBBNHJYZDlQbzZLLWsyZG9wdkNrZnlrODdzblJQNTZZeUFCN1FnVERlSlpjZVU1SQ?oc=5",
-      "source": "Yeni Safak English",
-      "published": "2026-11-29T00:58:34Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "21e63cfc29f4c58356da1b",
-      "title": "Steady US job growth set to keep Fed’s focus on inflation",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Lbnk2MDJ1MnhRSGU0SzlUQWpicm1nWW5aajJFbTZPaEJpUzRWbDljQkh5bE1RcWgtZGNNS2g1YmExazFUcnpiRDlJVDFRUm9R?oc=5",
-      "source": "The Edge Malaysia",
-      "published": "2026-11-29T00:41:28Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "4a66ce764d83e8af93c5d5",
-      "title": "【US Pre-Market】Google, Marvell Both Fall Over 11%, Lumentum Rises Over 6%; Amazon, Intel to Report Earnings After the Close",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNUJoc3lxVk9sN2tOdS1TVTRtdUJTZHNjaFVqZGlZdVBUR0trcy1mTXFCUHpoVFdlTm1TQmtXTjk5cWtyNjRrNDR4UzNIX3ptRFNzUEZaOUhzMUEwSDVxaktiWVpMS3NKNUxKR2hNVGc4Smp6VjBlREdFSmVTTUhlc1hFYmpIUDIwemZLOWFQalc3TklISDI2UnNjbHVocjczVjNVRnNIVEdLN0JkN3RMaUxRVU55VkJ0blJJZy1YS0d1LTkwdEstcjBDaUM?oc=5",
-      "source": "TradingKey",
-      "published": "2026-11-29T00:38:04Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "05fed3f8dec8f3a3350c63",
-      "title": "Standardize the Model, Not the Customer: A Korean B2B SaaS Productization Test",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1obVZVR1V1Q2wtVlNaVkc3anVtOHJNVnFlMmdSdXBhMUVRdUw1M09CZWtHSEg2aERTclZFWnV1TGdzTlpGcW9oM200ck5PZjEzSmxpcmFYU01HUXJzZWwyUUIzdDN4ZG9XVnZZcWtndjB2YjA?oc=5",
-      "source": "KoreaTechDesk",
-      "published": "2026-11-29T00:33:55Z",
-      "category": "Technology",
-      "topic": "Technology",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "53dfa59d77ebe0f6bbac2b",
-      "title": "Almost every great Black Friday deal is still available",
-      "summary": "Editor’s note: Black Friday may be over, but we’ve already started pooling our favorite Cyber Monday discounts ahead of tomorrow. For an updated list of deals, check out our most recent guide. Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are [&#8230;]",
-      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "source": "The Verge",
-      "published": "2026-11-29T00:29:18Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SATURDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "3f73a5de2289138d80d2dc",
-      "title": "Not just another supply shock: Monetary policy trade-offs from climate mitigation policies",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa0dJbVlTTkZaYTAzM05OMWR1aG5UMUl4bHRRMllxU0NGTjNwV0ZCWFBtampFTjM5VlhzYW10X2s0WWR2NkVfaHRsR28taUNQblc1YW5DOEJGb2phbVNtc3JwZWtkeWNzSUNEQkphRjZCMmlTZWpETnhHR0FXbDlLVmZ0MW52bE55cDlUT2JuTzJ5c3pJd0cwNzdEdkdoU0FuOWlXX2h1bHhSdHVmRGE3YkxFR1ltdw?oc=5",
-      "source": "CEPR",
-      "published": "2026-11-29T00:25:49Z",
-      "category": "Economy",
-      "topic": "Global economy",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "760c054617fa7a1b94127b",
-      "title": "“Domestic Demand Freezes, Export Opportunities Narrow”: China Faces a Structural Economic Crisis as Consumption Recovery Remains Elusive Despite Massive Stimulus and High-Tech Investment",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RNFk2Tlp4WFJIbERuQ2RjbFBXUHEzNzR4cTZlMW4xSVdMRjlSVHdEUkxfT2kzaF9YRUtKN241bXRyMGtDV3Q5MHNSUGs4LUpwaVpUVWlLUQ?oc=5",
-      "source": "https://economy.ac/",
-      "published": "2026-11-29T00:24:54Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "52ae2b639514f7d6a90341",
-      "title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTHZZYTVLR3B2WE1oVXJ5VXFDc1lPZzhvTzktOUpGa2ktTENxZVd2REU3ZGduUHJ5M2pmaGZQMzFOQUxYMV9iQ2tfT3g0aHlJQW1MS2Z2bEphQnhiTjlfNHVxWktZXzBiTWdMOTFIU0ZYMm82M21XU2tJU1dnR2NvcDJLU3luUGF6N19tYnRBSTFfRVdFQTVvdlJiWWFubzB4b184NDAxNENGM2FoMWozRg?oc=5",
-      "source": "Bloomberg",
-      "published": "2026-11-29T00:00:00Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "572da34c489e0d20415b6a",
-      "title": "The Bank of England (BOE) has expressed its criticism of rapidly developing artificial intelligence",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51R3QxY1ctTUx6VkxnZU5nMjhnSmNZT3pyXzFGNnR1a2lpakNFcXlOdVkwNGJUdnpFTzZGUHZrN3RXYkkzakllTk9BeUtDWnM?oc=5",
-      "source": "매일경제",
-      "published": "2026-11-28T23:52:37Z",
-      "category": "Technology",
-      "topic": "Artificial intelligence",
       "country": "",
       "image": ""
     }
