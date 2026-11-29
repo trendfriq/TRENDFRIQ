@@ -1,6 +1,18 @@
 {
-  "last_updated": "2026-11-29T03:42:23.828496Z",
+  "last_updated": "2026-11-29T04:50:52.598736Z",
   "articles": [
+    {
+      "id": "b3db4424cbd388a4a0908a",
+      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+      "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-11-29T04:12:53Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db77/live/eabc95a0-eb98-11f1-bdd0-e527ae0222ff.jpg"
+    },
     {
       "id": "294a7fb74e78629d3e07d0",
       "title": "Scenarios for testing the Asia-Pacific economy.",
@@ -62,6 +74,18 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg"
     },
     {
+      "id": "5fd12e25a7a48bdf6e9a10",
+      "title": "Thailand discusses trade and legal reforms for OECD accession by 2028",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zX0EyejFvb3FsTWRWOWh5Yk1nckpBaUozTEE2RUZwTGc1N3NOR2pheUN6ME85WVVFVE1GaG5udm1YOUtZUjg5SmhHYndfSEN3M3pVQmVVa1daODV1aTZkeHo0MUVBR3M?oc=5",
+      "source": "Nation Thailand",
+      "published": "2026-11-29T02:24:00Z",
+      "category": "World",
+      "topic": "World affairs",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "739143146317ebde2a44c4",
       "title": "Economics of the World Cup | Ticket Prices, Revenue, Costs, & Social Impact",
       "summary": "",
@@ -87,13 +111,25 @@
     },
     {
       "id": "adc89108a46fd2f7c726ab",
-      "title": "Strategic Investment: Indian Businesses Eye Growth in ASEAN, Middle East, and Africa, ETLegalWorld",
+      "title": "Indian businesses must prioritise strategic growth, local partnerships and risk-adjusted returns when investing across ASEAN, the Middle East and Africa",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPOVlwWkFmSnBLNTlNblYwam9RSEwxYl9vSm0tMzdsUDdfckNQV1BZM3hNZTVsQWVldjloMzNSZjRXQnluMFVyMnRQUHhfLVU1eW9QdEh0SnhnTDdVaDM5WW4wMHp3Rk1ZbHNzRFBIUzhmVkZMUzlpbzVwUUhPd040MDR2WWZySkYzWmtGTnBvZDFIU1RkZWFEQl8tVWI4UWdOY1REZGt0dV9rMjdQaldsTFY1WTRRMXN4MmpOaTltWVljVWFrbkxVUkZrRmVQdmxoZmNYTEpTTVhkTkM4MFNMVzVabFFMSHdqcXhnZExvRGJidjUyY2FkSmxTQndla0xIV2xjN0tKNGF4c3pCb3VsMDlrWkZadTBJcWs2RmgtaFpzb2xXeTRVeUYxTXpWSldkdlM1M2s4RC1mOGcyVDgxR1BZbTVZamk1V0pZ?oc=5",
       "source": "ETLegalWorld",
       "published": "2026-11-29T02:14:46Z",
       "category": "World",
       "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "62a1647faaccc9e34d809a",
+      "title": "3 U.S. Bank Compliance Stocks Retail Investors Are Watching After Regulatory Scrutiny",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNejhPZWktczJ5SjVzbHVWaDY0RWd6M0ZaT3RULUdlQ01KUHlmd3lwU05wRUJZc0Nva25QNnptcWdOWnRrSmR3RXVIQXZCUWI5TzRmRWV5VHFfdkQxVFFGcnYxMndvOUhVcHFuNzA1UXQyNTRiNVZHdy1hbUVBaTFMUTU3bnl5QzBfWHdQbEo1THZOWUpGMGhzcW9hRmJQOW4yUHRLQmtnejUtaUZKZnNvNWt3VWVWR3JfVno2UmVBcXF2T1JxZDVBM1ZwZm80em1fcUkySmdaQnlGSHdqMndxblJWSWQyRFBtR1pGY3JkZ3JJbEhsbmVF0gH3AUFVX3lxTE16OE9laS1zMnlKNXNsdVZoNjRFZ3ozRlpPdFQtR2VDTUpQeWZ3eXBTTnBFQllzQ29rblA2em1xZ05adGtKZHdFdUhBdkJRYjlPNGZFZXlUcV92RDFUUUZydjEyd285SFVwcW43MDVRdDI1NGI1Vkd3LWFtRUFpMUxRNTdueXlDMF9Yd1BsSjVMdk5ZSkYwaHNxb2FGYlA5bjJQdEtCa2d6NS1pRkpmc281a3dVZVZHcl9WejZSZUFxcXZPUnFkNUEzVnBmbzR6bV9xSTJKZ1pCeUZId2oyd3FuUlZJZDJEUG1HWkZjcmRncklsSGxuZUU?oc=5",
+      "source": "Simply Wall St",
+      "published": "2026-11-29T02:09:11Z",
+      "category": "Finance",
+      "topic": "Global finance",
       "country": "",
       "image": ""
     },
@@ -194,18 +230,6 @@
       "image": ""
     },
     {
-      "id": "b3db4424cbd388a4a0908a",
-      "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
-      "summary": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
-      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-11-29T00:00:53Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db77/live/eabc95a0-eb98-11f1-bdd0-e527ae0222ff.jpg"
-    },
-    {
       "id": "3e3eb4501096b622378554",
       "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
       "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
@@ -242,6 +266,18 @@
       "image": ""
     },
     {
+      "id": "120bc21ef79591cc0b492d",
+      "title": "Editorial | Hong Kong can help realise Xi’s pragmatic vision for global bay areas",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTEw1QTd3czZRbi05c3RlYmNkQ3dnZ0pYN2piZ1FucjBTdVJDUW1BOV81MkhQa3JTcmZ2VHpCYmlLekFJSUV2ZWxHMkZRNmhkM2F0dVZPU1M0S1NWU0dZRHN1LVNJaFY0ZDNMQXh4Ym9wZ2VWSGJNTDA4YlN4M1FSRDVYRTRmT1I3ajdlaDhjNDJhd1RRTWhYVVBjOGdXUE9XblVXRlFxei00bjZpeXJJVVhLZ2tuMGhFUVM3enhXMDVfUFR1MXBOWkdn?oc=5",
+      "source": "South China Morning Post",
+      "published": "2026-11-28T23:00:16Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "55d471376c576729df6188",
       "title": "Why Spain's upcoming election matters to the world",
       "summary": "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
@@ -252,6 +288,18 @@
       "topic": "NPR",
       "country": "",
       "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+    },
+    {
+      "id": "3ae5aefd21e74cd5102c9d",
+      "title": "QBA, Belgian team explore avenues to boost trade ties",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONWZHNXNrclJSaUN1X01DZV9VS0F1ekVjZnVST3h6a01VMEtnRW56VE9IQWhfQnVRdzhTSDBScTNtNVV3TU5VY3dfdmFfaDI0V2ZvcncwdmdSekFNS3c3S1ByRmwzNEI0M3NoU0p6MmVWMVhNYWhNV1Z0NHN2ZHZ1WHlJaTBZQnpHSzlSc3IwMm9LUEozaG5OS01ldTJ3Nm4wSURkemlUVkhjdw?oc=5",
+      "source": "Qatar Tribune",
+      "published": "2026-11-28T22:29:52Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
     },
     {
       "id": "e9aeb9b51e2c5bb71aa146",
@@ -1358,6 +1406,18 @@
       "image": ""
     },
     {
+      "id": "7a66f5e7083a420b2c207f",
+      "title": "Chariot-1 Foundation Model: MeitY Launches Indigenous AI Models",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jYTRYTm1KV29hMnpnRTFlaXVBQVY1eEplSGp4dXFYeV9VTUV3SE42elU4YzZ3OGVqeG1ocWp6Zm5zTXJrTkZnbjlsOEh6bFZ3bFVRLVRQc29ONUc1RDRhSzFqbFBXNWFHVEhWMQ?oc=5",
+      "source": "StudyIQ",
+      "published": "2026-11-28T08:10:30Z",
+      "category": "Technology",
+      "topic": "Artificial intelligence",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "848699850941362fefc9dc",
       "title": "Gemini 4 Neon Opens Wallet, Backs Itself Up",
       "summary": "",
@@ -1380,66 +1440,6 @@
       "topic": "The Guardian",
       "country": "",
       "image": "https://i.guim.co.uk/img/media/8bc6323ce50cd4f0f889dd06738199072098a24d/530_0_5223_4180/master/5223.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e666c023ca802b8b858e41f60b911c52"
-    },
-    {
-      "id": "43587a9eefb341081d3751",
-      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-      "summary": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
-      "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-11-28T07:31:14Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/297c/live/0c5c0a20-eafd-11f1-83de-2b6b9d423090.jpg"
-    },
-    {
-      "id": "fcdc92dd9f335b53319c69",
-      "title": "Village plea for replacement Royal Mail postbox hits the rocks (literally)",
-      "summary": "Residents woke up to find their vital box missing, but despite 11 months of lobbying the company now says it cannot replace it Residents of a remote Devon village now have to drive more than a mile to send letters after their attempts to get a new postbox literally hit the rocks. Villagers in North Huish have described a farcical near 11-month battle to chal",
-      "url": "https://www.theguardian.com/business/2026/nov/28/mystery-of-the-missing-mailbox-oyal-mail-postbox-falls-on-stony-ground",
-      "source": "The Guardian",
-      "published": "2026-11-28T07:00:35Z",
-      "category": "Brands",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/821af32648b79e7ec462088a5aefe97631b1eb7a/289_0_4335_3468/master/4335.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=420f14f75648496b67b4d44924fe4913"
-    },
-    {
-      "id": "00ad9b6999e71f57d3c5ab",
-      "title": "‘The key is pricing realistically’: how to sell your home in a falling market",
-      "summary": "From small fixes such as decluttering to taking your property off the market for a break, there are ways to seal the deal Selling your home is always a big task, but when the headlines are telling you prices are falling, it can feel even more daunting. Average house prices in the UK fell by 1.2% over the year to 31&nbsp;October, according to Lloyds bank – th",
-      "url": "https://www.theguardian.com/money/2026/nov/28/how-to-sell-your-home-in-a-falling-market-house-prices",
-      "source": "The Guardian",
-      "published": "2026-11-28T07:00:32Z",
-      "category": "Economy",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/7205cccd70043b0f56f77bff4e6ad36dbcc465c0/720_0_7200_5760/master/7200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e69fa27326fb2a723621c081f49db2a5"
-    },
-    {
-      "id": "5d352816000376160a47c9",
-      "title": "Medtronic reports financial results for Q2 of fiscal year 2027",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY1VmT3FfUWduLVgwZGd0Zkctc1hfYW9laDdzMFo5NjlGWm5qVHBfZnNKTUFaVnVCMjJNQWQ4LW85a1JlWlRRdjJWT0JzemlqVnNxVDIxU2k0dmN4eG1SVU9YTkF1ajl4TWhNNGlCQWxzOTVSQUc0c2lEVHd6N2kxb0lsSGRxZ25nalhiem5lMHdabDJSeDlZaU8zaUQtODI2SkJULWJn?oc=5",
-      "source": "Today's Medical Developments",
-      "published": "2026-11-28T07:00:00Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "2b2c0817026306cbdda544",
-      "title": "Trump’s tariffs have become America’s new normal",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkRXTlVRWkRPclk0V1VrRkJ5eVIwUlh3YzdSVVQxb3FaLW9seFBGZEVGTVY4TzZMTFl4QU0zOURPSGdEQTBXdnUxaVNnOWdUNm03dk9CdTA5SUIxaGd1Q3BkS0t0d1ptdVlDeWV6WUtsdTZ2X0p6VUVBa1EtQ0NTVmU4RnpsVUg4UWZVTkk3TGVuN25ZWXdV0gGcAUFVX3lxTE1CbzQ4NGhaaDhwODNKdjZmT2JVaTRmTTVpQUZjVTBaYTNaVGJIbWdZVE04LUVQUkxwWlduN1VJc3dkNzRfcUIzU29FSmd4N084N1B5OUNrMzNkZlJ6LTYzMnlnRDVpRmN6S2ttdFpGRVp0Wm5OOU9sYkw2Mmpkc2dyeUpLSVhpLVpNMEc5WFJZOUc1bnhnUWZhNkJRaA?oc=5",
-      "source": "Al Jazeera",
-      "published": "2026-11-28T06:58:56Z",
-      "category": "World",
-      "topic": "Europe",
-      "country": "",
-      "image": ""
     }
   ],
   "countries": [
