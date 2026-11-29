@@ -1,6 +1,66 @@
 {
-  "last_updated": "2026-11-29T15:32:38.847456Z",
+  "last_updated": "2026-11-29T16:23:49.717600Z",
   "articles": [
+    {
+      "id": "b8e9be87f54bb3850e5f97",
+      "title": "Iran reportedly used Starlink in war with US",
+      "summary": "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. The incident reportedly \"enraged\" CEO Elon Musk, and SpaceX imposed strict identity-verification requirements to try to rein in abuse of the Starlink system. Those [&#8230;]",
+      "url": "https://www.theverge.com/science/1045688/iran-starlink-war",
+      "source": "The Verge",
+      "published": "2026-11-29T16:07:29Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258152_Starlink_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "ad90ebd5be13996e03605c",
+      "title": "Morocco’s inflation rate seen quadrupling to 2% in 2027, Allianz Research says",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSmhJQ1pJamNYTHlxb3ZwNjNoQjRKRGVycTJ3cWVJeHJBYzJBM2pZQ1VWUzRsMVZtTTFOY2lSSU9Sbm5wdkZhYmxkUndHbTVoNXhjTXBPWWdPZW1kZi1lWTBoVmRHQkhDbzhXcDRnT0NOcUZoTEhQVVhXd2pfVEpmckZnMjB5ZTJqbGtPUWQ1U09WTDFVUk5xcThpUnZmWU1TNkdadTdSWlZmR2xzVjk1Xw?oc=5",
+      "source": "HESPRESS English - Morocco News",
+      "published": "2026-11-29T16:06:37Z",
+      "category": "Economy",
+      "topic": "Global economy",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "faa20119abb8f6100bccb5",
+      "title": "Learn Chinese, Learn Swahili The future of languages in Chinese and Swahili Learning Mandarin Chinese gives you direct access to a major global economic, technological, and diplomatic power while opening doors to over a ",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTjRVbEJBMmxqS1MzRG1oanZ6YzdRWU5ESjlWYTE0TFVXODZwX2ZfRXFtWXVST3BHUHkyaDdhUFo0ZTNMY21pbHgwRG1JWV9MRHRzMmZ4VHktZnF2a00tUlY2YVB1dkw0NjVuTmFxeEdRekpCYlVTU0Z6X21PMGpzOS0xdnNqdGQyVFIzU0tud3dfTWRvdTkzSDFhN2U0WnhoYlZnUHdFZVN4endycVhDaU9UMzVyc3JhVm5UT2Y0eWc0VDlXYjQyckN5U0Q5aVFfaVZaX0JRTGU0enMtd1A5TXdjNA?oc=5",
+      "source": "Facebook",
+      "published": "2026-11-29T16:01:17Z",
+      "category": "World",
+      "topic": "World affairs",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "d4185b8f0ef1b36925e602",
+      "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+      "summary": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services Department for Work and Pensions confirms cyber-attack on its systems UK politics live – latest updates Cyber-attacks on UK government departments could become more frequent, a cabinet minister has said, as millions of people remain unable to ",
+      "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+      "source": "The Guardian",
+      "published": "2026-11-29T15:47:03Z",
+      "category": "Technology",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/6322e8a1c7ec4329709ed004e549a95bbf5ffe6d/789_0_6359_5087/master/6359.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=64da6b11c80cc47135fdf070bca78efe"
+    },
+    {
+      "id": "6b99468b971a3e02dec1ed",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "TechCrunch",
+      "published": "2026-11-29T15:36:00Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800"
+    },
     {
       "id": "02b3924c3cdc53734609ba",
       "title": "Labour must go further in tackling child poverty, UK voters say",
@@ -12,6 +72,18 @@
       "topic": "The Guardian",
       "country": "",
       "image": "https://i.guim.co.uk/img/media/cce2f484cc9c3efd753716a2778eb2d0a251d8ba/540_0_4680_3744/master/4680.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4e4f0161cd160620197ee0cad8f7e8bc"
+    },
+    {
+      "id": "80c8e45c2efc4c177b6821",
+      "title": "Export permits are not enough: Ukraine needs a wartime defense sales system",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMHhTMXhzaW1HREFmX182dkRCSFpDTDJQaGhBYUsyNHh2TjdYdTZLMEhuUDZPN2E5cDRPazVTbi1TQWdCSGtieFdtdFFwVk95QzY0TWRwY0MzUGJjOXh3X1FfNEdYVTByY2ZYZ240ZV9sVWdTOUN6a0RpWTdiY1RVZWJ0R2pvNGNpdTZVcGQ5UF94MllFdkJEcTJNb2w3MTVNeGgyanBrUm1NLVA4dG5US21DRUxOeDlEWlJZNmowU3ZhOXpu?oc=5",
+      "source": "Atlantic Council",
+      "published": "2026-11-29T15:16:00Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
     },
     {
       "id": "f1d35f122b1b73fb605f1c",
@@ -60,6 +132,18 @@
       "topic": "The Guardian",
       "country": "",
       "image": "https://i.guim.co.uk/img/media/f2336716abcdde4f151c4a31f3c1ea3fb4611a46/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fc8eb110634a475b3b622ceeee74a81c"
+    },
+    {
+      "id": "a852da4adafb9e0f34c4a3",
+      "title": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObUlORm1kdmFYSEY5Z196MGhIcFVIQmstOXk1cVFkREtvOXlNY1BDZUR3X1dIVGU3Nk5IcDdoMGxyNndkSEhzOXVSbk5qOE0taHhtajRFQ1I1V0NLTlc3S1NPSGs3SVhQbk5wOFJqb09JTHJiaVRlb3VNWGJsYzQxRzF5ZkRMWWJDaU41eU1OaWJFUmpUWWtGUWhzWFNsWTlVal9JdTdkOA?oc=5",
+      "source": "The Guardian",
+      "published": "2026-11-29T14:52:00Z",
+      "category": "World",
+      "topic": "Europe",
+      "country": "",
+      "image": ""
     },
     {
       "id": "6131694ce6ba016446ccaf",
@@ -111,8 +195,8 @@
     },
     {
       "id": "280d002e42020d82f3f777",
-      "title": "Switzerland votes to ease strict arms export rules, exit polls suggest",
-      "summary": "The move would allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "title": "Switzerland votes to ease strict arms export rules",
+      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
       "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "published": "2026-11-29T14:09:46Z",
@@ -132,18 +216,6 @@
       "topic": "The Verge",
       "country": "",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/1a21754fed650-screenshotUrl.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "a852da4adafb9e0f34c4a3",
-      "title": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObUlORm1kdmFYSEY5Z196MGhIcFVIQmstOXk1cVFkREtvOXlNY1BDZUR3X1dIVGU3Nk5IcDdoMGxyNndkSEhzOXVSbk5qOE0taHhtajRFQ1I1V0NLTlc3S1NPSGs3SVhQbk5wOFJqb09JTHJiaVRlb3VNWGJsYzQxRzF5ZkRMWWJDaU41eU1OaWJFUmpUWWtGUWhzWFNsWTlVal9JdTdkOA?oc=5",
-      "source": "The Guardian",
-      "published": "2026-11-29T13:38:00Z",
-      "category": "World",
-      "topic": "Europe",
-      "country": "",
-      "image": ""
     },
     {
       "id": "8805dffa6b320491ed5601",
@@ -225,7 +297,7 @@
       "source": "Gulf Business",
       "published": "2026-11-29T12:51:08Z",
       "category": "World",
-      "topic": "Africa",
+      "topic": "Middle East",
       "country": "",
       "image": ""
     },
@@ -362,18 +434,6 @@
       "image": "https://i.guim.co.uk/img/media/80138e1a08e7dbb3d5333b342c2c5210bad39a66/620_0_3647_2919/master/3647.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=6ac2562c38354ff15128b52b3d89465b"
     },
     {
-      "id": "d4185b8f0ef1b36925e602",
-      "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-      "summary": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services Department for Work and Pensions confirms cyber-attack on its systems UK politics live – latest updates Cyber-attacks on UK government departments could become more frequent, a cabinet minister has said, as millions of people remain unable to ",
-      "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
-      "source": "The Guardian",
-      "published": "2026-11-29T11:15:05Z",
-      "category": "Technology",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/6322e8a1c7ec4329709ed004e549a95bbf5ffe6d/789_0_6359_5087/master/6359.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=64da6b11c80cc47135fdf070bca78efe"
-    },
-    {
       "id": "036c25ae23f2282fcf0f2e",
       "title": "Uruguay shines in Latin America in terms of labour productivity",
       "summary": "",
@@ -392,7 +452,7 @@
       "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
       "source": "The Guardian",
       "published": "2026-11-29T11:00:07Z",
-      "category": "Technology",
+      "category": "Brands",
       "topic": "The Guardian",
       "country": "",
       "image": "https://i.guim.co.uk/img/media/54b95db96a7e335fb27a599e69442a5c7588a445/467_0_4679_3742/master/4679.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=03fc6c858f0d473da6344c0e295ac5b8"
@@ -454,6 +514,18 @@
       "published": "2026-11-29T10:34:10Z",
       "category": "World",
       "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "3d539cb0a16a9afcf3f9fb",
+      "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw?oc=5",
+      "source": "NBC News",
+      "published": "2026-11-29T10:26:39Z",
+      "category": "World",
+      "topic": "Americas",
       "country": "",
       "image": ""
     },
@@ -872,8 +944,20 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUV9GSG14Q1RNci05eW04TzZCLXNnNDRXOHVza0NUY2hZN0JlTnVTeEU2QldpVDBWaGpjeTRFSzl6Skc1OG45ZWFQTFZoaDBHZkJNMFNIaDRkZm1CSVVVb200WGJBX1p1aGJuYzRsMFU0MW1ucHJueC1TdnBaVGxsWEE5R3VVS2hVdXNpbUYtTmZqemk2UlJJ?oc=5",
       "source": "Gulf Business",
       "published": "2026-11-29T05:25:52Z",
-      "category": "Finance",
-      "topic": "Corporate results",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "b055eb8ca757b9c1837f2f",
+      "title": "Trump to meet with Putin and Xi in China next week, US officials say",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNm15SWM2empiOXZGQ3B2dzhqclI5dHNFNU1iSnpKa2dwRkJnLTlTMHZmWHlWQnJCeWtBYnYxLU9pNmNRSzhHR0hSMFZfYzUzOS1oQ0V5eXdUQWUwRFBFMkoxeUY4VnJxSlJNN2tKc2VRbDVsMEJ1UEYxWFhmbnQwUVpqVXlVcGM1a1Qzc1dobUM5SWdNeHfSAZsBQVVfeXFMUG9rMFdQa0lNWHV2MkVISlBWbktMZURzRjZfRl90MXBNTHduS0ZHemtvWl9qdjFUYWhEeXpoSlJpZGlMZXRJbTZxdmdUd0h4YlZnTy1jOFpJeU1LTmNHNmdBMUFJSEJrakhVTTNyNERfdVF5S0NzU3NxQkhqUVZ6WjFSR1ByZmxtY2Zvdkh1dFNUNzJTb3BnemxHUWM?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-11-29T04:58:35Z",
+      "category": "World",
+      "topic": "Asia Pacific",
       "country": "",
       "image": ""
     },
@@ -890,18 +974,6 @@
       "image": ""
     },
     {
-      "id": "3d539cb0a16a9afcf3f9fb",
-      "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw?oc=5",
-      "source": "NBC News",
-      "published": "2026-11-29T04:01:02Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
       "id": "13f7078eb8d04c27d34a14",
       "title": "Bill Ackman's Microsoft sale hides a surprising $310 bet",
       "summary": "",
@@ -910,18 +982,6 @@
       "published": "2026-11-29T03:03:00Z",
       "category": "Finance",
       "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "b055eb8ca757b9c1837f2f",
-      "title": "Trump to meet with Putin and Xi in China next week, US officials say",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNm15SWM2empiOXZGQ3B2dzhqclI5dHNFNU1iSnpKa2dwRkJnLTlTMHZmWHlWQnJCeWtBYnYxLU9pNmNRSzhHR0hSMFZfYzUzOS1oQ0V5eXdUQWUwRFBFMkoxeUY4VnJxSlJNN2tKc2VRbDVsMEJ1UEYxWFhmbnQwUVpqVXlVcGM1a1Qzc1dobUM5SWdNeHfSAZsBQVVfeXFMUG9rMFdQa0lNWHV2MkVISlBWbktMZURzRjZfRl90MXBNTHduS0ZHemtvWl9qdjFUYWhEeXpoSlJpZGlMZXRJbTZxdmdUd0h4YlZnTy1jOFpJeU1LTmNHNmdBMUFJSEJrakhVTTNyNERfdVF5S0NzU3NxQkhqUVZ6WjFSR1ByZmxtY2Zvdkh1dFNUNzJTb3BnemxHUWM?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-11-29T03:02:02Z",
-      "category": "World",
-      "topic": "Asia Pacific",
       "country": "",
       "image": ""
     },
@@ -1206,7 +1266,7 @@
       "title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTHZZYTVLR3B2WE1oVXJ5VXFDc1lPZzhvTzktOUpGa2ktTENxZVd2REU3ZGduUHJ5M2pmaGZQMzFOQUxYMV9iQ2tfT3g0aHlJQW1MS2Z2bEphQnhiTjlfNHVxWktZXzBiTWdMOTFIU0ZYMm82M21XU2tJU1dnR2NvcDJLU3luUGF6N19tYnRBSTFfRVdFQTVvdlJiWWFubzB4b184NDAxNENGM2FoMWozRg?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "published": "2026-11-29T00:00:00Z",
       "category": "Finance",
       "topic": "Global finance",
@@ -1378,66 +1438,6 @@
       "published": "2026-11-28T21:21:52Z",
       "category": "Economy",
       "topic": "Global economy",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "59bb668ce0f0b8102a70a9",
-      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-      "summary": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99 ($100 off) at Amazon, Walmart, and Govee, [&#8230;]",
-      "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
-      "source": "The Verge",
-      "published": "2026-11-28T21:15:00Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/govee.webp?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "d33ec146423b2fda9c4488",
-      "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
-      "source": "Bloomberg.com",
-      "published": "2026-11-28T21:00:00Z",
-      "category": "Economy",
-      "topic": "Global economy",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "4b58b1108ce0ef72b03935",
-      "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
-      "summary": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-11-28T20:57:51Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ab/live/08daa260-eb3b-11f1-b514-bbaea63b50f5.png"
-    },
-    {
-      "id": "61ee60a9181a882f7878c1",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "source": "TechCrunch",
-      "published": "2026-11-28T20:45:00Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798"
-    },
-    {
-      "id": "f58c53f7158848b3c57788",
-      "title": "South Korea’s semiconductor boom is not a guarantee of long-term prosperity",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc05NcHBTOGJOdzhpejZjaklGdzJqSjRTVHRpZlRPNDd4UkNsNDdpRnhXeW9OUk94T0FCU0stT0pETVczQ3oyYjFGRlhDRHR1c1JneEpQQ0pCcnpHd20tOHhvVE80N00zZGN3RnY4RlpvU1M2eXIyVHdTZUVXTjJodFBueXd3X1ZqaG9xbTFHZFVkWkNrYjF0OXE3RVR4bTJWTk5FUW53?oc=5",
-      "source": "Tomorrow's Affairs",
-      "published": "2026-11-28T20:21:11Z",
-      "category": "World",
-      "topic": "World affairs",
       "country": "",
       "image": ""
     }
@@ -6601,5 +6601,5 @@
       "source": "World Bank"
     }
   ],
-  "source_count": 21
+  "source_count": 22
 }
