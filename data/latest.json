@@ -1,6 +1,90 @@
 {
-  "last_updated": "2026-11-29T21:27:47.153618Z",
+  "last_updated": "2026-11-29T22:26:11.546355Z",
   "articles": [
+    {
+      "id": "f1d35f122b1b73fb605f1c",
+      "title": "The best Cyber Monday deals you can already shop",
+      "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are [&#8230;]",
+      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+      "source": "The Verge",
+      "published": "2026-11-29T22:21:43Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SUNDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "0750f881f0f491942d931a",
+      "title": "Communities say race for Congo's cobalt is poisoning their lives",
+      "summary": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and claiming lives.",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives",
+      "source": "NPR",
+      "published": "2026-11-29T22:20:49Z",
+      "category": "World",
+      "topic": "NPR",
+      "country": "",
+      "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+    },
+    {
+      "id": "38a828c2ce6cbcb79ceaa5",
+      "title": "He nearly died fighting for ISIS. Now he's starting a new life back home in America",
+      "summary": "A man is back in Minneapolis after fighting for ISIS and is now helping the US, and trying to start a new life.",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6022397/he-nearly-died-fighting-for-isis-now-hes-starting-a-new-life-back-home-in-america",
+      "source": "NPR",
+      "published": "2026-11-29T22:20:43Z",
+      "category": "World",
+      "topic": "NPR",
+      "country": "",
+      "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+    },
+    {
+      "id": "6e268610d078343825b8ce",
+      "title": "APA NTA 27-11-2026 $3.56907",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaGZrQm9hWTNtR1M4WHQyUkNFb0FhRVRsUTZicjNoZkY5Zi1feTJQMGlxWjJ3RUktNEZSTVYxSWd0SmZiNW5neHo5LTRmeEFhRzh5VncyN18tOGVsVzd2STFaNG1nME9HWU00OXRtWFhNX1dlemlpN0h3Z2dXYzlJMnZnS251R1k?oc=5",
+      "source": "BusinessDesk",
+      "published": "2026-11-29T22:02:59Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "ae1e2b094076044ef85ede",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "source": "TechCrunch",
+      "published": "2026-11-29T21:54:57Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/2.-Dubai-future-week-2026-.jpg?resize=1200,675"
+    },
+    {
+      "id": "512e6210ed674ab4cd6294",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will s",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source": "The Verge",
+      "published": "2026-11-29T21:43:48Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "112d25bcea387f34c2a0cd",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch",
+      "published": "2026-11-29T21:29:31Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/02/variston-spyware-barcelona.jpg?resize=1200,675"
+    },
     {
       "id": "6aee9d60456b7905d1d3d9",
       "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
@@ -64,7 +148,7 @@
     {
       "id": "08658cab222f0a8c2f4ae4",
       "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
-      "summary": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving Day leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This [&#8230;]",
+      "summary": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This isn&#8217;t [&#8230;]",
       "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
       "source": "The Verge",
       "published": "2026-11-29T20:30:00Z",
@@ -99,8 +183,8 @@
     },
     {
       "id": "940cfc54ff85da540ae4d2",
-      "title": "Qobuz is my streaming service of choice and it’s on sale during Cyber Monday",
-      "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20% off on streaming gift cards and up to 60% off on selected album downloads. As always, you can also try out the streaming service free for 30 days. So what is Qobuz, and why [&#8230;]",
+      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
+      "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads. As always, you can also try out the streaming service free for 30 days. So what is Qobuz, [&#8230;]",
       "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
       "source": "The Verge",
       "published": "2026-11-29T20:00:00Z",
@@ -554,18 +638,6 @@
       "image": ""
     },
     {
-      "id": "f1d35f122b1b73fb605f1c",
-      "title": "The best Cyber Monday deals you can already shop",
-      "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are [&#8230;]",
-      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-      "source": "The Verge",
-      "published": "2026-11-29T15:14:23Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SUNDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "id": "cc6743a47b97ff0d373fe1",
       "title": "Iranian commander says military plans to break US blockade under consideration",
       "summary": "",
@@ -825,7 +897,7 @@
       "source": "Gulf Business",
       "published": "2026-11-29T12:51:08Z",
       "category": "World",
-      "topic": "Africa",
+      "topic": "Middle East",
       "country": "",
       "image": ""
     },
@@ -838,6 +910,18 @@
       "published": "2026-11-29T12:49:37Z",
       "category": "World",
       "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "b12b0b308a7a246522e436",
+      "title": "Opinion | Dynamic US vs ossified Europe? Not so fast",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbVU5TEZMMWFoTEZscnV5VlFyWUthZGZMdUUyQ1NmcFlPWF93RTB0cFEwV1BBSFRrLVdTbXp4RlVNQVNXSG9pS3ZsTWFmQlJOUmVJdlpuWDh0OGtVOHhhMlNjLXhrLUJiWTY1QVl5UXhNOTVON0FYOV9nTFV3Z0ZscWxEaElqXzZ1U3dJM3RvOUZxbnhKUm1DRHRWek55S3l0OGfSAaIBQVVfeXFMTld3SFN2ak9nU0o1RG1RZDZLYkxGU0pNdzRoVGQ5QTdnMjBuNDh2a2Jld1JuZm9KM3RobDVPWFF5Ym1NcGVUaFlQWmx1RW9hdzVta1hGTVhpLTBHcWhIc3M2NkQ2YXJhaDFEaGFmTkpDM1lFV0ZWd0JLSnZ3cWVVM2tWRGZHNjlHTnZzLXNQT0d5VXNrUWFlUWJOdXlOU0ItaWhB?oc=5",
+      "source": "South China Morning Post",
+      "published": "2026-11-29T12:30:09Z",
+      "category": "World",
+      "topic": "Europe",
       "country": "",
       "image": ""
     },
@@ -1022,6 +1106,18 @@
       "image": ""
     },
     {
+      "id": "8a3590340097131cab9425",
+      "title": "Marksans Pharma Q2FY27 Results: Revenue hits record ₹940 crore, EBITDA up 48%",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdWQ0TEVLdnc4RkJ2Yzd1a2VlSlN6ZFRGdDQtZTlZdUR2dG9yOGZ2c1BJQm5oeDlsd0c4bEppVnBFUjBJT016RWlkZk5MeU5SX3J6NXN6Z2ZDZXR5TGYxV0txRkItVkFwNGxUOW1pa3pvdDJTanpLczlTRTFiVUhHZDJsVXY0clRvV0R1aDNNd2RtQWdwRGtBT2V0dXpORm5Oa0IxaF9R?oc=5",
+      "source": "scanx.trade",
+      "published": "2026-11-29T10:51:42Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "79709eca2daeebb8c8cae1",
       "title": "The Beach Boys co-founder Mike Love dies aged 85",
       "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
@@ -1032,6 +1128,18 @@
       "topic": "BBC News",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/713f/live/1ffb15b0-ebdb-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "id": "b055eb8ca757b9c1837f2f",
+      "title": "Trump to meet with Putin and Xi in China next week, US officials say",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNm15SWM2empiOXZGQ3B2dzhqclI5dHNFNU1iSnpKa2dwRkJnLTlTMHZmWHlWQnJCeWtBYnYxLU9pNmNRSzhHR0hSMFZfYzUzOS1oQ0V5eXdUQWUwRFBFMkoxeUY4VnJxSlJNN2tKc2VRbDVsMEJ1UEYxWFhmbnQwUVpqVXlVcGM1a1Qzc1dobUM5SWdNeHfSAZsBQVVfeXFMUG9rMFdQa0lNWHV2MkVISlBWbktMZURzRjZfRl90MXBNTHduS0ZHemtvWl9qdjFUYWhEeXpoSlJpZGlMZXRJbTZxdmdUd0h4YlZnTy1jOFpJeU1LTmNHNmdBMUFJSEJrakhVTTNyNERfdVF5S0NzU3NxQkhqUVZ6WjFSR1ByZmxtY2Zvdkh1dFNUNzJTb3BnemxHUWM?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-11-29T10:47:47Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
     },
     {
       "id": "76d974d0cd407d058ddea1",
@@ -1166,18 +1274,6 @@
       "image": ""
     },
     {
-      "id": "8a3590340097131cab9425",
-      "title": "Marksans Pharma Q2FY27 Results: Revenue hits record ₹940 crore, EBITDA up 48%",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdWQ0TEVLdnc4RkJ2Yzd1a2VlSlN6ZFRGdDQtZTlZdUR2dG9yOGZ2c1BJQm5oeDlsd0c4bEppVnBFUjBJT016RWlkZk5MeU5SX3J6NXN6Z2ZDZXR5TGYxV0txRkItVkFwNGxUOW1pa3pvdDJTanpLczlTRTFiVUhHZDJsVXY0clRvV0R1aDNNd2RtQWdwRGtBT2V0dXpORm5Oa0IxaF9R?oc=5",
-      "source": "scanx.trade",
-      "published": "2026-11-29T08:55:21Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
       "id": "c25df519a7eb980158cb7d",
       "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
       "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
@@ -1188,18 +1284,6 @@
       "topic": "BBC Business",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg"
-    },
-    {
-      "id": "b055eb8ca757b9c1837f2f",
-      "title": "Trump to meet with Putin and Xi in China next week, US officials say",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNm15SWM2empiOXZGQ3B2dzhqclI5dHNFNU1iSnpKa2dwRkJnLTlTMHZmWHlWQnJCeWtBYnYxLU9pNmNRSzhHR0hSMFZfYzUzOS1oQ0V5eXdUQWUwRFBFMkoxeUY4VnJxSlJNN2tKc2VRbDVsMEJ1UEYxWFhmbnQwUVpqVXlVcGM1a1Qzc1dobUM5SWdNeHfSAZsBQVVfeXFMUG9rMFdQa0lNWHV2MkVISlBWbktMZURzRjZfRl90MXBNTHduS0ZHemtvWl9qdjFUYWhEeXpoSlJpZGlMZXRJbTZxdmdUd0h4YlZnTy1jOFpJeU1LTmNHNmdBMUFJSEJrakhVTTNyNERfdVF5S0NzU3NxQkhqUVZ6WjFSR1ByZmxtY2Zvdkh1dFNUNzJTb3BnemxHUWM?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-11-29T08:51:27Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
     },
     {
       "id": "8f1864dd02f8e6be6a0ee7",
@@ -1354,90 +1438,6 @@
       "published": "2026-11-29T07:16:24Z",
       "category": "Finance",
       "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "6ff5963a5c25c1784f4aa2",
-      "title": "India, Vietnam to lead Asia-Pacific economic growth in 2027: S&P Global",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ0EwZWFhQzYwclNITnAzWXFFYklLaGJ6UXVMMFQycUlZUG9aUHRqZUtSNzg2azhIWXB3SnI1SkNsS3RkLS1BeEd6ajY1bHBYRTBfSlJtZHlrS1hFVjM3d3Jxd01ma3BnUGNpOTFfWVYxYkVYRzg5WmY5VGxOWVE1am9FVmQyRHNMZUREcGE0eU5EOGFEVDFBQlUzTDRpRTE5bWVYYXhEQXRNZ3paOVJLRnJEeGF5X1BIN0t4dVpJRzEyVTYzLXdwbkFfSkdSQdIB1AFBVV95cUxNdDRTNmZwcmFRZVMwcmttaGMxd2h5QlZfZzIzY2RqV2R2eWhNLVhKSGRlSlNWbWxCQV8tbGE2NGNxaDlXcGNrOGlMVThFSTFZdUtDb29FakF6NjFKZUs2TTNtUGJnejJoTWdWeG0zckhCaTJRUzBSWVVGbjMtN0pZRWxjaGdVR01nVWhyUHRTUS1DRFByWkROUnRKT3gwbmFvOUxub0doakY3VzlKT2pXWGVRUnVsbGhyTXlPOEJXakNsd1MwaUdnVFJ6dTQ0aERrOXdzeg?oc=5",
-      "source": "BusinessLine",
-      "published": "2026-11-29T07:07:06Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "5aec4c89d06dc75222c7cf",
-      "title": "India, Vietnam to lead Asia-Pacific economic growth in 2027: S&P Global",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdDRTNmZwcmFRZVMwcmttaGMxd2h5QlZfZzIzY2RqV2R2eWhNLVhKSGRlSlNWbWxCQV8tbGE2NGNxaDlXcGNrOGlMVThFSTFZdUtDb29FakF6NjFKZUs2TTNtUGJnejJoTWdWeG0zckhCaTJRUzBSWVVGbjMtN0pZRWxjaGdVR01nVWhyUHRTUS1DRFByWkROUnRKT3gwbmFvOUxub0doakY3VzlKT2pXWGVRUnVsbGhyTXlPOEJXakNsd1MwaUdnVFJ6dTQ0aERrOXdzetIB1AFBVV95cUxNdDRTNmZwcmFRZVMwcmttaGMxd2h5QlZfZzIzY2RqV2R2eWhNLVhKSGRlSlNWbWxCQV8tbGE2NGNxaDlXcGNrOGlMVThFSTFZdUtDb29FakF6NjFKZUs2TTNtUGJnejJoTWdWeG0zckhCaTJRUzBSWVVGbjMtN0pZRWxjaGdVR01nVWhyUHRTUS1DRFByWkROUnRKT3gwbmFvOUxub0doakY3VzlKT2pXWGVRUnVsbGhyTXlPOEJXakNsd1MwaUdnVFJ6dTQ0aERrOXdzeg?oc=5",
-      "source": "BusinessLine",
-      "published": "2026-11-29T07:07:06Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "e38e30f73b7cf7452da60c",
-      "title": "American Express Elevates Jessica Ling as Chief Marketing Officer",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbzJGQ2hJSVRMR19KU3BSWHZlUkxRWmVvcXRHQ0JSVVJuT2p1bmowUDh5cTNpMVlxclEyWk54Y0xyQWZ5QnA1eTZiX2pHZTVhc2Z2cHc0cGladEFXaGJjbTRBLWtmMDhsRmZtUENLQ0ZqMkZsS3h4V1lyakV1YXBhcnZxby1MbUs3Zy1zRER3?oc=5",
-      "source": "https://hrtoday.in/",
-      "published": "2026-11-29T06:48:19Z",
-      "category": "Brands",
-      "topic": "Brands & business",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "9ac67d4303a6f7cb9a2856",
-      "title": "Billionaire Funds (Tepper, Gerstner and Soros) Kept Buying Micron Technology Through the AI Selloff",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVjNwV1dMdFFqTTh2MFVlT2VISHJNbGQwU0hCVlVhOWdxYU0zMlA0RGk0RkdVT3NKaXdwYWcxQlBfUlRiNnJnUjFqS05TdFhXemlyLW1HellKUzNocnFSZTNGNUpXUjFFcjhmdF9BUnRBZERIN0oxR3hGOTBsa2p6LS13TGQwRkdVZE1XT3pvOXVLMzhNUl9OMHkxRFRvMVg1WlhOQjhsdm04d2xFb2hCbEhpOVVwWjZ3NXpoMnlKaGNldTktNlI1LQ?oc=5",
-      "source": "CEOWORLD magazine",
-      "published": "2026-11-29T06:45:57Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "69fd4607dd7a68632e3b54",
-      "title": "Publicis goes full throttle on sport with acquisition of 160over90",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWjBmejhGcFA2SXBMYWRPNy1zOTRfUVlMc3Y3ZlRhdC1Ta3FOcElkTHd0blFDTlZCMWI4eWgxeFF3VDg1SUoxY3BPTllMeGVRMlZkbjYxX3ZkV2JReFZhNEgxQlRFS2hHdFg3VkcyNGQwUDdoSnlqUmlYcDVYdERDWFdqZVVtVUM3QnVhRk5pRXZ4ZEZFdmVGSklZLVRhNzVXS3hMc25jRjNvVlFyWGc?oc=5",
-      "source": "More About Advertising",
-      "published": "2026-11-29T06:33:52Z",
-      "category": "Brands",
-      "topic": "Brands & business",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "05413a153074bf1cc32eba",
-      "title": "Lowe's Companies (LOW) Following Earnings And Guidance Faces A Fair Value Question",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcWFQRUpwY1BXSmxRcFJQMnNWWTFRZTJveWtyOFI4U0VSeklDMkhGU1NJdVRVSUxuRW1hU0NDaFpXSm9CTFRnSFZuMmZNc2VzbExFRlFySEM5SXFDRk1YY0tsWGxhclJKdmRMNHh0TUh0UlZyLWVHVElSS1NRakJMeHdQSUpsS216eGlYQk9XR0lySTR1dmsyaDRGVkJoRHVIcnBGYzZkMF9tTktJc0RYbUVuaEJydHZJbkY0UER2V3R6ZzA5enFV0gHMAUFVX3lxTE1LeTZXeWlHaW0wM29JV3NqM2ZCSkVMWHBsNjRPWEFCMFlTT19KdDBrZVVlY3E2OEYyZl9YUTFBWENsTzB3OEFBaWRoQjNiT0hVWThNalpVRlhYeDRzY3BsUTlZRFEtTm05NzJYUmpWUzNKTjNBZDI0a0NfZmRsOFlVa04yQXVIUGR4bmxrdVJvelNIMWhZdFhnNlVkemlvcHNxTGtIN184QkxEOFdZQi1fal8xZ0puQzU3RDRUVWhZWVVWdGpJVVhzMjl6WQ?oc=5",
-      "source": "Simply Wall St",
-      "published": "2026-11-29T06:09:57Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "ff5e642968b70003a3317b",
-      "title": "Jamaica-EU capital cry",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGWDFBamlrelF1US1xQ05YcnI1dTBzSW96bUduYzZNRkM2SFBhSXY5Qk0tNHVZN2Z5d0oyYkVqRGZnZkVER0FLYWRhQ1JlTGsxLWlYZEdLRjVIdEVOcmdKdTZsUHJQaEprX0s5UjFiVTh3UUVUWjRPZUVsTQ?oc=5",
-      "source": "Jamaica Gleaner",
-      "published": "2026-11-29T06:06:25Z",
-      "category": "World",
-      "topic": "Europe",
       "country": "",
       "image": ""
     }
