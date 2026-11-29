@@ -1,6 +1,42 @@
 {
-  "last_updated": "2026-11-29T06:40:24.335593Z",
+  "last_updated": "2026-11-29T07:59:32.243204Z",
   "articles": [
+    {
+      "id": "b302febeda245154b9dcdb",
+      "title": "Hundreds rally in Stockholm against Israeli attacks on Gaza",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTndKU3AxZTg0RnkwVGN4bjVXNXExWGNpenRmYXN4OUIyX1NTX3lxRFYtcDl4YUhoNVdmOWxhMVJfbHpNNEoycTQ3NFlEM2xDd0M0bDlNQlYtR1hhUnUxQUw1YTVSTmF6V2J1czg0NzBRMHROMU1zQ1JXQVd3eTkxRHZscTRBVDAwWWF0aW5LSE1aZmZtUUVVNDRrYzkyNW8?oc=5",
+      "source": "Yeni Safak English",
+      "published": "2026-11-29T07:47:37Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "b3db4424cbd388a4a0908a",
+      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+      "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-11-29T07:19:21Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
+    },
+    {
+      "id": "6ff5963a5c25c1784f4aa2",
+      "title": "India, Vietnam to lead Asia-Pacific economic growth in 2027: S&P Global",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ0EwZWFhQzYwclNITnAzWXFFYklLaGJ6UXVMMFQycUlZUG9aUHRqZUtSNzg2azhIWXB3SnI1SkNsS3RkLS1BeEd6ajY1bHBYRTBfSlJtZHlrS1hFVjM3d3Jxd01ma3BnUGNpOTFfWVYxYkVYRzg5WmY5VGxOWVE1am9FVmQyRHNMZUREcGE0eU5EOGFEVDFBQlUzTDRpRTE5bWVYYXhEQXRNZ3paOVJLRnJEeGF5X1BIN0t4dVpJRzEyVTYzLXdwbkFfSkdSQdIB1AFBVV95cUxNdDRTNmZwcmFRZVMwcmttaGMxd2h5QlZfZzIzY2RqV2R2eWhNLVhKSGRlSlNWbWxCQV8tbGE2NGNxaDlXcGNrOGlMVThFSTFZdUtDb29FakF6NjFKZUs2TTNtUGJnejJoTWdWeG0zckhCaTJRUzBSWVVGbjMtN0pZRWxjaGdVR01nVWhyUHRTUS1DRFByWkROUnRKT3gwbmFvOUxub0doakY3VzlKT2pXWGVRUnVsbGhyTXlPOEJXakNsd1MwaUdnVFJ6dTQ0aERrOXdzeg?oc=5",
+      "source": "BusinessLine",
+      "published": "2026-11-29T07:07:06Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
     {
       "id": "54d60e3c436c0c1c764d02",
       "title": "Saudi Arabia intercepts missiles as Houthi attacks escalate",
@@ -10,6 +46,18 @@
       "published": "2026-11-29T05:40:56Z",
       "category": "World",
       "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "69f64ee5fbfa37ead2b524",
+      "title": "Saudi Arabia intercepts missiles as Houthi attacks escalate",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUzY5dEJLYU9ka1A5WXBlay0xWFd3bGZwSnU5MVE4amZNSEd2QUU0b3ZIZ0FYZWoyaVl2YXBrVG5yQjZISm03ajJZWWtBeXgtejZZWVpseEY1eUc5c3hzaUNGYlpQVGd6RW5WSXNlbjM5WjVVd1FWbHItSTMtNENJRnozQ1kyUUhiOHZXMlhvR3VWOHR2cE9mV1hRdE0weGFGR2Q4elh3?oc=5",
+      "source": "Gulf Business",
+      "published": "2026-11-29T05:40:56Z",
+      "category": "Finance",
+      "topic": "Corporate results",
       "country": "",
       "image": ""
     },
@@ -26,6 +74,18 @@
       "image": ""
     },
     {
+      "id": "e3a6d8fd31730198c5ee1e",
+      "title": "UAE National Day: Dubai’s Kite Beach air show postponed",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUV9GSG14Q1RNci05eW04TzZCLXNnNDRXOHVza0NUY2hZN0JlTnVTeEU2QldpVDBWaGpjeTRFSzl6Skc1OG45ZWFQTFZoaDBHZkJNMFNIaDRkZm1CSVVVb200WGJBX1p1aGJuYzRsMFU0MW1ucHJueC1TdnBaVGxsWEE5R3VVS2hVdXNpbUYtTmZqemk2UlJJ?oc=5",
+      "source": "Gulf Business",
+      "published": "2026-11-29T05:25:52Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "fa6d250abb993e7b649375",
       "title": "South Korean stocks face uncertain 2027 as AI-driven rally unravels",
       "summary": "",
@@ -38,16 +98,16 @@
       "image": ""
     },
     {
-      "id": "b3db4424cbd388a4a0908a",
-      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-      "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
-      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-11-29T04:12:53Z",
-      "category": "World",
-      "topic": "BBC News",
+      "id": "13f7078eb8d04c27d34a14",
+      "title": "Bill Ackman's Microsoft sale hides a surprising $310 bet",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZnRZdmctVFB2YlJFbFFWRUlKNHBCT2ViQmVpVVJBcjVjVmdzMlQ1UVROa2xSM1RuZnVqN2RMNENmM1AyNzhUR3FsSzNSY3ViT1hjNnhYWkZ0VnFQRkxZM1pPZ01Va2MyN09hMTFBbTBHUGIyOHA2aWZ2OV9YY0twcG1RZjFqaWN0MFE?oc=5",
+      "source": "Yahoo Finance Singapore",
+      "published": "2026-11-29T03:03:00Z",
+      "category": "Finance",
+      "topic": "Corporate results",
       "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db77/live/eabc95a0-eb98-11f1-bdd0-e527ae0222ff.jpg"
+      "image": ""
     },
     {
       "id": "294a7fb74e78629d3e07d0",
@@ -426,7 +486,7 @@
       "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "published": "2026-11-28T21:00:00Z",
       "category": "World",
       "topic": "Americas",
@@ -674,6 +734,18 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
     },
     {
+      "id": "a18c88316c85594ea75ec4",
+      "title": "French economy sinks deeper into gloom",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yMnZyUGhuNjIzem94SFRsQUwzazA4Z0RwcGp6ZC1VOEhGRUFsalM5TUhuOTdIQmp2dDJoeUR5Z0FlZzZsLUhvWTJ1R18zazgwcXNGelBqa3FqZjRVTmJJckJxWmtYWkVPWHRlZHlHVHJ1ajFSMG9EQWhn?oc=5",
+      "source": "ing think",
+      "published": "2026-11-28T17:59:08Z",
+      "category": "Economy",
+      "topic": "Global economy",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "c4b167f7f806b55c9bd1c6",
       "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
       "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
@@ -738,6 +810,18 @@
       "title": "Saab Secures €450M Radar Deal with Ukraine Amid Rising Defense Demand",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTExkS2I3VG9SWlY0NmFaMXdyRnc5NnRPMDFFRWVweUJ4VnZMb3l0Rmk5aDVQaTNZMEM1MzQzTEFpalR3U2RCYnZoVEdodkItSlhyeDV4eHNfQ3JfcVlzdFBzd3AySXVmZ0FvUnhZclVVS0RpR2tRNFRFRTZCRi1IM1JCTE1LNkw4MjRET2x4Tnhhc21hOVE?oc=5",
+      "source": "Global Banking & Finance Review",
+      "published": "2026-11-28T16:50:20Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "507eb565e1701c057a388e",
+      "title": "Trump-backed World Liberty Crypto Token Plunges 50% Overnight",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNmJlLWhUT0piTG91ZExpLU1Cc3ZfTDBFSXVfWThLRThGY2VraFhRWVc5VnQ3SVlWUUxWa2FVeExDMV9lTXJTYVE2LTJ6UmdEMUZrOTh2WkZmN1RJcENUQXBncVdlV0VvN0hxS1MxVE5DYlVnUy1yVDEtMHFrUlh6S1lIM1ZPX1Blems3Q3lEZFlPNG1hVGVWRTRLekU?oc=5",
       "source": "Global Banking & Finance Review",
       "published": "2026-11-28T16:50:20Z",
       "category": "Finance",
@@ -1046,6 +1130,18 @@
       "image": ""
     },
     {
+      "id": "053281948d71fc6cb9f522",
+      "title": "Market in transition",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQVBWYjJXZHlwR0QtOGV3NjR6al95QTR2a3AtMjNuMnlmd2ZTQ0RCaXpJUVA3dHp3NjFPd3pLVEZxQVdPYmRCTi0za19Pd0ZlVGlrRU52WU9iS1JNa0diREFjdHA3NVJNWFU1blVveVJDb05mbFhXdnVjY3JnT2JkaG5qaFV5TGFnRm51c1d2SmxrWW1zZDdLc0x4bWozQnpDTnBEa1Z5ejhCMUpwM0E?oc=5",
+      "source": "The Globe and Mail",
+      "published": "2026-11-28T14:13:23Z",
+      "category": "Economy",
+      "topic": "Global economy",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "7479e0f80cfc2f0eb8fd8b",
       "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
       "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
@@ -1344,102 +1440,6 @@
       "topic": "BBC News",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f48/live/c26c94a0-eb21-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "id": "74286328f246d736d95c10",
-      "title": "India's Next Wave of Global Acquisitions: Navigating Regulatory and Strategic Challenges, ETLegalWorld",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOSXAtRDliRzZ0NjJib0VyWG5BczFVQVozc21CcXFWQ0I3Qk5TMzVJeENtUnJ5SURSNFZiVW54eHk2elZtV1ZISHZVQTJSNlpCUllfLTN4endGbjZEUnpTeHdaQ2pBaEJqZnRrQnVJOThwVTRlV2JXdU9MYTliYldZUk5sM0M2emV4YVhSREk4eFA5NW43SW1qNkdvX0J4Z2NHLTZJTTlNbk85T3hBb1h0YjNfcWlMQl9mbkItRFR2ZHpUYllwMC0wV29DUXQ0eHRORjJpTndLMFRmdzNndTNfQkpkcFVIR1l3UzFvTy04emhSbnJvd1pPSGZ6aXIwaGtNMmRhQzNLRlQ4N2tqTUxfZUoxNl9mdGxxWE95VnRjRlVnWkNuclNYanFmR2s?oc=5",
-      "source": "ETLegalWorld",
-      "published": "2026-11-28T10:33:35Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "ef4d59b95a82f26e587069",
-      "title": "Researchers unveil Kazakh-language AI model for journalists",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVFBGYUlOQWZtU2xqdHVHMFAyOTlUdFl6dnk5aUdmdkFvd3RBUzhUTFdITkdrYno0UDR6X1lMZWdFdTNjWEdIN21FdElMZHhCNUVna0prQlBpTHlzSFVwcFlDa2VLaVVEcUdKS25ONkhlbjY5RW1DbWptZlVkVkhwbV9hR3lJc0dSaFIydklDbmo0LXNSTVJtZNIBmAFBVV95cUxPVFBGYUlOQWZtU2xqdHVHMFAyOTlUdFl6dnk5aUdmdkFvd3RBUzhUTFdITkdrYno0UDR6X1lMZWdFdTNjWEdIN21FdElMZHhCNUVna0prQlBpTHlzSFVwcFlDa2VLaVVEcUdKS25ONkhlbjY5RW1DbWptZlVkVkhwbV9hR3lJc0dSaFIydklDbmo0LXNSTVJtZA?oc=5",
-      "source": "Qazinform",
-      "published": "2026-11-28T10:31:31Z",
-      "category": "Technology",
-      "topic": "Artificial intelligence",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "1d8b91a2aca16daf4d6480",
-      "title": "Researchers unveil Kazakh-language AI model for journalists",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYldEblBhd3kwdWUzWkVDdWNUdE1tVW9xRF9FWkpiNkFCTUY5b21MbUd3bDZGUHIzVi1yUTdEWXlhNzYzRXlJajc3NzFDek1JRFBiMjZCcDExN29rSlhqUDJJT1UwdGhwUVBFSGdaQmtSZUp4ZjlsdnZIQVdkWXFQY21DOFFCLXVNc19yWjQ0Tlhuay12djV3NtIBmAFBVV95cUxPVFBGYUlOQWZtU2xqdHVHMFAyOTlUdFl6dnk5aUdmdkFvd3RBUzhUTFdITkdrYno0UDR6X1lMZWdFdTNjWEdIN21FdElMZHhCNUVna0prQlBpTHlzSFVwcFlDa2VLaVVEcUdKS25ONkhlbjY5RW1DbWptZlVkVkhwbV9hR3lJc0dSaFIydklDbmo0LXNSTVJtZA?oc=5",
-      "source": "Qazinform",
-      "published": "2026-11-28T10:31:27Z",
-      "category": "Technology",
-      "topic": "Artificial intelligence",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "2f6d260a72322c6cc7864b",
-      "title": "Abdelatty: Egypt to Establish Investment Entity to Boost African Investments",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPalBaTnY2VzY0QkRsYmh2VUFCU2xvUGZyYURhdWxKcm1faW9UY2RDZlR4azVnUjhKQjRvQTlveU4xNlJtRURoWkg3VzQ5VzI1TFZSdERVTlhrMVN2UU1qZXdOd0NzMUJHZnJSdTZfNWhvSmNZSmc3NmszUmQ1ZU4xR29oUE90UHA5MHc4OXZIbnhpV2FBWGo4aURfTG9SMkRLTjlYWURuV240MDRVbDdR?oc=5",
-      "source": "DNE Africa",
-      "published": "2026-11-28T10:16:13Z",
-      "category": "World",
-      "topic": "Africa",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "0c1f8a31e59cc9f7f02450",
-      "title": "Woman ‘traumatised’ by Sainsbury’s shoplifting ban after staff facial recognition error",
-      "summary": "Monia Indge, 58, who has terminal cancer, escorted from supermarket after staff using FaceWatch technology misidentified her A woman with terminal cancer has been left “traumatised and violated” after being falsely accused of shoplifting and banned from Sainsbury’s by staff using facial recognition technology. Monia Indge, 58, was shopping with her husband i",
-      "url": "https://www.theguardian.com/technology/2026/nov/28/woman-traumatised-sainsburys-shoplifting-ban-after-staff-facial-recognition-error",
-      "source": "The Guardian",
-      "published": "2026-11-28T10:00:36Z",
-      "category": "Technology",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/e2362387eb25da96121d735bb135bbe8432ce713/366_0_5428_4343/master/5428.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1ee497468bef612b3afb2e55f40051ca"
-    },
-    {
-      "id": "d98c54e251131a640d92c6",
-      "title": "China’s Economic Slowdown Puts More European Industries Under Pressure",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaFVxa0djaXdiT0VBdFpabXhKLXFzblhoWUswdnBacTliQjdZa3JMbHpTYTIxRlNXdWxBemRwQTBISW9FbjlRTVVMTk14Y080SnViSkt1RTRuREgyVVFrX1FJS2J1eFMxdTFHaGJFM3FvSXpCazFJVnphb1k5T0I0VGRFNzhsb3BZalVsWUdpTzNOQXpMTE5MQkdDZExMUEtSLUVwWXNWblBzdGIzMGVhYlY1bDM?oc=5",
-      "source": "BusinessToday Malaysia",
-      "published": "2026-11-28T09:54:51Z",
-      "category": "World",
-      "topic": "Europe",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "bc2b3ede62824942b4ae87",
-      "title": "Iran's economy progressing, says Rouhani",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTldLUG9NOW9nQV93cXdEQzNyUWdLVmR5NkVtNVpIeGp3SGRDS2c2WXMzbE5qcVFUX2ZNNUJLQ0MyVVNOVTJCN29Hb0w1eTh5T0lCM2tCTHlQRnVkWWtucWxndDhuT2FjSlFBd1h3SnNfS2VZXzRUN2RfSmp2b0VMQ0o5dw?oc=5",
-      "source": "Yeni Safak English",
-      "published": "2026-11-28T09:53:24Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "da5a3256536035ec321ab6",
-      "title": "Record inflation, gas prices major travel concerns for Americans: Survey",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSVRQcUcyOVhFMUVZbGlkd3pKYzRNNWdmc1dpcF92OVF5QTVZVUJqSW44T09IdEdpQzB0NmFMV2NmTE1QQjlwTE5WdzFGdkdXelRNNXRVTlJ0VXNDdEZFejRFS19mejhLMS1EUjdHQ1RMajNEdTUtekFhVFVDbjFCcGxIYllCdjFtQVpqSG0xTnFfYlhDVVN2MktuYklVdzhVZE9MYlBzQ3pxYmp1VjZabQ?oc=5",
-      "source": "Yeni Safak English",
-      "published": "2026-11-28T09:48:14Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
     }
   ],
   "countries": [
