@@ -1,6 +1,114 @@
 {
-  "last_updated": "2026-11-30T17:34:31.701038Z",
+  "last_updated": "2026-11-30T18:33:48.684403Z",
   "articles": [
+    {
+      "id": "6e1736836ea01ebf00eef6",
+      "title": "The best Cyber Monday deals we’ve found so far",
+      "summary": "Cyber Monday is here, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals expired over the course of the last few days, though in most cases, it’s simply a case of one retailer no longer offering a deal while others still [&#8230;]",
+      "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+      "source": "The Verge",
+      "published": "2026-11-30T18:32:14Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_CYBER_MONDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "18b616802817d0407b446e",
+      "title": "East Midlands Railway to enter public ownership in May",
+      "summary": "The transfer comes as part of the government's programme to move passenger rail services into public ownership.",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published": "2026-11-30T18:28:22Z",
+      "category": "Finance",
+      "topic": "BBC Business",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98ac/live/9160add0-c3e7-11f1-bc2e-018d645d8d21.jpg"
+    },
+    {
+      "id": "c9140ea065c2ad0ab40a46",
+      "title": "DWP cyber attack likely carried out using AI, says Burnham",
+      "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-11-30T18:23:03Z",
+      "category": "Technology",
+      "topic": "BBC Technology",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68df/live/2816d9b0-ece8-11f1-bea7-dbdff43ac2cf.jpg"
+    },
+    {
+      "id": "421c8f15b3b29a11030553",
+      "title": "Man accidentally recorded himself stealing Meta glasses, Canadian police say",
+      "summary": "Police say they got a ‘clear view’ of a man who allegedly stole smart glasses after he recorded a video of his face Police in Canada say they got a “clear view” of a man whose ploy to swipe a pair of Meta smart glasses went wrong after he accidentally recorded a video of his own face. Authorities say a man walked into an eyewear store in Innisfil, Ontario, e",
+      "url": "https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada",
+      "source": "The Guardian",
+      "published": "2026-11-30T18:21:19Z",
+      "category": "World",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/14b50de35fcbd232b9a04e57dbccf3f6b3f73e59/0_34_1208_966/master/1208.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=548ba0b9d2da52c9668494ecc33d4d61"
+    },
+    {
+      "id": "561fa821639d9fd0ff9b08",
+      "title": "House Intel Committee Dropped From Jensen Huang Hearing",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX0ljQ01IQVJiWEFFQmlBa0lNaFo0aE9uUmZZUEtlYjFDaFRJS3FLQVVHX2NDUEVwQ3ZHU0ZFajQ4ZVFlYnRFaV9PbjNrT1ZwMGFfLWpRMVRoLWpZbk05NWllRmt5YVpHa0pkdEo3LUFMby00MUc4NmtlbHFRU3lTRHlpMmd5bm5JNUpXdlBwcWtlUS1tSEZBcXQ3MA?oc=5",
+      "source": "Business Insider",
+      "published": "2026-11-30T17:47:00Z",
+      "category": "World",
+      "topic": "World affairs",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "fbc012d78c8fdb7f0d3f1c",
+      "title": "LNG buildout could mean $19B annual boost to GDP: report",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOTN3UHVWbWNlS2U2dEd5TFVZZEoxSmc0N1NYNm8xVk1VZWFpRkhLUFVldHFXUzROYUh1SmxvWnNheUQ4MHFvYmtGanc1MV9FUUpqM2UtVFJJaHNRNFYxNktDYVVzY3Z6RVlPWlZFRVhabEN4NUZFYTNtT0lXRkpXb0ZlRlNCUU93Ylp1eHdSSThNams4b3NYbm43aXZoOWd4U1pBU0MtSGV1UGJPeTcycUtqMA?oc=5",
+      "source": "BNN Bloomberg",
+      "published": "2026-11-30T17:45:26Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "7dcb8dbf8981a05a5b5443",
+      "title": "Anthropic CEO Dario Amodei Calls for AI Speed Limits, Delays Next Generation of Models",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUDQ2Rmx5NW5aVjVMOGdiNy1OUjc3YmhodF9sbXhpMEdiVEs3N2x5b0x4cmNFVFVkWThSOWFxSnI5MDBMRExDRkpOVFZsdWJDaGlfeVBzb3E4N1haZ1o2VW5jeE5HRmt4VFlwM0FhaDZockJFUFMwZG5oTGMzcjlId1p6Uk05UDRyU3ZPTVdJNXVTVXZhYjlCOG5aMk9QLTJLeS1NdXFaMWQ1dUVVS25tT0l4LUdNQVZSNE10SlEwLTYwdw?oc=5",
+      "source": "citybiz",
+      "published": "2026-11-30T17:37:35Z",
+      "category": "Technology",
+      "topic": "Artificial intelligence",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "38ac5cb6d7a60a4a42e049",
+      "title": "Abdullah bin Zayed, Djibouti FM discuss economic, development cooperation",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lUFdJOWN2aEtwUkNtUk9TdThDZGNSNVh5QkpFcnNQYXpIb2pxbG5BTll2MG8xNU1vV2I2cWtKbWppWG5wRjBhU244dVlnTG45VURYRWtBTTN3UW1QT1FPLTA2Y0M1SWF4WkFPc3piT0I5MVJrSWhwbVNB?oc=5",
+      "source": "وزارة الخارجية الإماراتية",
+      "published": "2026-11-30T17:33:49Z",
+      "category": "World",
+      "topic": "World affairs",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "089c1445d56d20deb6a700",
+      "title": "Iran Warns of ‘Biggest Economic Crisis of the Century’ if US Resumes War",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSDJfSHo3NUlZc1dtRVo4Mm5fUUFMWnBlblVrbE1ZNVlteVdkY0lqUnBtMlFWNlVlaFNBaFd1Mi1xWWV3cGxGTFRSUnU1VW5DbHFTRXRUSjk5Z2E2aERVeW1GOG4td21zTWh1Qzh5STRka1IzZ2EyV3R5Z0wxdzFrcndUUQ?oc=5",
+      "source": "ColombiaOne.com",
+      "published": "2026-11-30T17:30:00Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
     {
       "id": "582ad68324cd227fbf22e4",
       "title": "UK says cyberattack on welfare department was ‘AI-enabled’",
@@ -14,6 +122,30 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/dwp-parliament-burnham.jpg?resize=1200,762"
     },
     {
+      "id": "99cc40a1e0aebf378a5e93",
+      "title": "Five Reputable Aluminum Windows and Doors Manufacturers in China 2026: Advancing Energy-Efficient Building Envelopes",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNcVJqbDVkNEQySzdUQnBxdEZUdTktWWV4aEhWS2hwQktUTlhuaU1sdjgxbVBMX0I5eTE5b0ZnVVlhS1FCQXNSS0FYbjZjUE01SDhnM2NoZUZDTzdCNGxXLWI3emMtak84RWpfOUhvd3pQT1lmaTZhZUJ2eVZmdjJOLWpKZHhGUkEwcmg0WWdrcGRlNFJvcVVlNkNFWnRoWUQ0UUhQSFhLWDVDOC1janc4ZUZiMVN4QW05VjRaZDRYc2ttMEtZQy1KODRQVjduM0dHaVdpUHYyeldBVXV2Tng2OUtMQ0R6N3FVT2NjZlhVcG5LRTBSOEpnUTlzZGRMX3EwT2s5N0FDa0g?oc=5",
+      "source": "The Des Moines Register",
+      "published": "2026-11-30T17:27:27Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "8f61e02c966fe7568dab59",
+      "title": "ECB's Lagarde urges governments to pick female central bankers",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2RPUk9CZTNUWGZzM21qQ1A0TGMxcHBzeTNHSldlRGIxRUJQVjVRTDktNl9RblFFZ1VFTEMxdnZVR2cyamFhNXVjb3l2MnV6b0NhNVJOU2RKZnQtaFhwbjU4aVZUWHp2ZGRxbXdkWEF0QUN2NmRqWEdWLUVCbTkyTUI4dWlSNG9HVlB6RGhhb3dReFNDMVdUQVFIaGpSVzJjcnIxNllaeU1yLU5UWndacDV4ekhZbkk?oc=5",
+      "source": "Reuters",
+      "published": "2026-11-30T17:26:34Z",
+      "category": "World",
+      "topic": "World affairs",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "21d96e039dd8cd234eae2b",
       "title": "The best Cyber Monday Apple deals on watches, iPads, and other gear",
       "summary": "If you missed the slew of Apple deals available over Black Friday, Cyber Monday is giving you yet another chance to pick up the latest AirPods Max or upgrade your Apple Watch at a discount. Many of the deals can help offset some of the unfortunate price hikes from earlier this year and even extend [&#8230;]",
@@ -24,18 +156,6 @@
       "topic": "The Verge",
       "country": "",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268738_Apple_Watch_Series_12_AKrales_0245.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "c9140ea065c2ad0ab40a46",
-      "title": "DWP cyber attack likely carried out using AI, says Burnham",
-      "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
-      "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "published": "2026-11-30T17:20:40Z",
-      "category": "Technology",
-      "topic": "BBC Technology",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a47/live/eb2a8410-ecd4-11f1-9bde-a990e3a760d4.jpg"
     },
     {
       "id": "79b416a5cb1f1457efbde6",
@@ -60,6 +180,18 @@
       "topic": "BBC Business",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d27/live/1a354480-eccf-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "id": "02efc19c815a0dd6324791",
+      "title": "Can a US-EU ‘digital dialogue’ succeed?",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTjZPY2owRkh4OWZsb0ZYRm9vTUZfRE91MU9EMnVrWmp0UzRvVWNWTHBoeHdXX3RSUWh0Y3pOU2k2S0h0Qk01bVg4QUd5bmRHRHNwWGdmY3c3QXZtZUl3S29vZlRhVFNtd2dwa09BdWEwdC1GZUFFam1IdkYyYkJPQ3V0WG4tV1pHSHFVekNpX1JlaHJJNWhDMzEzNDNZbmJic0draVA0NFQzODg?oc=5",
+      "source": "Atlantic Council",
+      "published": "2026-11-30T17:05:00Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
     },
     {
       "id": "53a840c169ed789de9ad75",
@@ -93,7 +225,7 @@
       "source": "Avi-Go",
       "published": "2026-11-30T16:52:30Z",
       "category": "World",
-      "topic": "Middle East",
+      "topic": "Americas",
       "country": "",
       "image": ""
     },
@@ -146,18 +278,6 @@
       "image": ""
     },
     {
-      "id": "6e1736836ea01ebf00eef6",
-      "title": "The best Cyber Monday deals we’ve found so far",
-      "summary": "Cyber Monday is here, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals expired over the course of the last few days, though in most cases, it’s simply a case of one retailer no longer offering a deal while others still [&#8230;]",
-      "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
-      "source": "The Verge",
-      "published": "2026-11-30T16:40:24Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_CYBER_MONDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "id": "29454edfc57fbebbea8f7d",
       "title": "Building The Future Summit Day 2: The Priorities Shaping Egypt’s Next Generation Of Cities",
       "summary": "",
@@ -166,6 +286,18 @@
       "published": "2026-11-30T16:33:03Z",
       "category": "World",
       "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "cf528c89a78e9950d1d760",
+      "title": "The All-Important Earnings Season Takeaways — Stellar Results, but AI Still Has Something to Prove",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMTB1NjM5dUhoWnNLcnhQT1JNenBkVnJGM29ySTFqczR2cC0tRElNamNSZXZucUo3SVY2a0lIb1doSV9yblZvVlpWZDVzM1ItQ0FSbzQzRmRWUHoxb01iLWxydHlPdFFmTnhtaklUNjBRdWNfaUVjYXNVbXN5RmNtcmxiNA?oc=5",
+      "source": "The Dark Side Of The Boom",
+      "published": "2026-11-30T16:31:01Z",
+      "category": "Finance",
+      "topic": "Corporate results",
       "country": "",
       "image": ""
     },
@@ -200,7 +332,7 @@
       "url": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates",
       "source": "The Guardian",
       "published": "2026-11-30T16:13:36Z",
-      "category": "Brands",
+      "category": "Economy",
       "topic": "The Guardian",
       "country": "",
       "image": "https://i.guim.co.uk/img/media/4560c7fd377f4761397dd5f88403814a556fd047/450_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=c5397c7afbbf4bd4d8e1f62ff1aed046"
@@ -210,6 +342,18 @@
       "title": "Is France Outlook Cut Altering The Investment Case For S&P Global Stock?",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSmg3NnUxOXg5RXNzb1lDQTZKSUFhQkl6VHc0UHI1R21vRmNSUGI4b3o3N2FYeXZOUGtwbGN3VU9GV3U2aU5JSUQzMTY2Yk8yNHVjVF9tamxuOF9MNGtjdHZuMndrQXhKd1gybV9BSUliZWJlQkowdWNpQU4zeWtwWnFNSXNEQ3IzampybGpMSExZUkNzTHJ5N1BzbkRMWjNORU1aQndSTmxSa2lhaHhOOExzV2tjVWxMdWhHZWw1N1VCNi1lbnFoRGgzalh4a19Ic1BES3VaUdIB3AFBVV95cUxQU1hjRmtxR0hQbmxKT2pnRkpJZEdCWV9tUGdKTXZySm95WUtPUUo0aDRNVC1WMnJWR2FMVU1HMlIzd1BjQTNRUFRtWFhjZ2t3alRMVC1oLVNFczBQcElEUEJkeGRvbzB3eWxsT290RHlqbk1RS19BQml4amRUc0VscHFNbE9NNTBQVzhGdmotOEZsRHlfdEVsM1ZKMzN1aXR4enZqNks1eXBRUzhGQkVpTTNZZDZQUVo4R3BuQXYxQnhZZ1cxdVVLQnl1OVZTVFoyU2hNX2E3T1ZodmND?oc=5",
+      "source": "Simply Wall St",
+      "published": "2026-11-30T16:13:10Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "3c6b4db9a7004974f63dc5",
+      "title": "Is France Outlook Cut Altering The Investment Case For S&P Global Stock?",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQU1hjRmtxR0hQbmxKT2pnRkpJZEdCWV9tUGdKTXZySm95WUtPUUo0aDRNVC1WMnJWR2FMVU1HMlIzd1BjQTNRUFRtWFhjZ2t3alRMVC1oLVNFczBQcElEUEJkeGRvbzB3eWxsT290RHlqbk1RS19BQml4amRUc0VscHFNbE9NNTBQVzhGdmotOEZsRHlfdEVsM1ZKMzN1aXR4enZqNks1eXBRUzhGQkVpTTNZZDZQUVo4R3BuQXYxQnhZZ1cxdVVLQnl1OVZTVFoyU2hNX2E3T1ZodmND0gHcAUFVX3lxTFBTWGNGa3FHSFBubEpPamdGSklkR0JZX21QZ0pNdnJKb3lZS09RSjRoNE1ULVYyclZHYUxVTUcyUjN3UGNBM1FQVG1YWGNna3dqVExULWgtU0VzMFBwSURQQmR4ZG9vMHd5bGxPb3REeWpuTVFLX0FCaXhqZFRzRWxwcU1sT001MFBXOEZ2ai04RmxEeV90RWwzVkozM3VpdHh6dmo2SzV5cFFTOEZCRWlNM1lkNlBRWjhHcG5BdjFCeFlnVzF1VUtCeXU5VlNUWjJTaE1fYTdPVmh2Y0M?oc=5",
       "source": "Simply Wall St",
       "published": "2026-11-30T16:13:10Z",
       "category": "Finance",
@@ -266,6 +410,18 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/apple-music-all-time.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
+      "id": "7aad9c1fa1c45c2a68e664",
+      "title": "California opens inquiry into private equity’s multibillion-dollar investment in youth sports",
+      "summary": "Investigation will look into if private equity investments into $40bn US market have increased costs to families California ’s new consumer agency has opened an investigation into whether private equity’s multibillion-dollar investment in youth sports is gouging families and driving out poorer kids, the state government said on Monday. Youth sports in the US",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/california-private-equity-youth-sports-investigation",
+      "source": "The Guardian",
+      "published": "2026-11-30T16:00:01Z",
+      "category": "Brands",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/dc206fb5609c150afd3a27575305b3e7a48a8f93/415_0_4153_3323/master/4153.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=649b5390c30c9c199365fa407b2cb868"
+    },
+    {
       "id": "9ca572dd04f874f061122d",
       "title": "These Cyber Monday deals make current laptop prices suck a bit less",
       "summary": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully, Cyber Monday deals can offer a [&#8230;]",
@@ -315,7 +471,7 @@
     },
     {
       "id": "df94b34a4f57cbb95a7b44",
-      "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
       "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
       "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -465,7 +621,7 @@
       "source": "Reuters",
       "published": "2026-11-30T15:23:54Z",
       "category": "World",
-      "topic": "World affairs",
+      "topic": "Europe",
       "country": "",
       "image": ""
     },
@@ -638,6 +794,18 @@
       "image": ""
     },
     {
+      "id": "e41821874618558f6f4a68",
+      "title": "How HBC’s FourthMainland Fund decides which African creative businesses deserve capital",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPTkt6cTFGX1JMZ2MxZS1HcG1PUlUyTWdoMV9OT3l2RmM3WG9VUHByVF9SNUVPbEUySXVxZWlPQnVRdUlpWEN2cW9zc21JLWx4Um5oS0cwVFM3Tlg0R0FFYlM1YlEwSG1Ec0JzZnJxTHY1OXlHaXdsWA?oc=5",
+      "source": "TechCabal",
+      "published": "2026-11-30T14:57:02Z",
+      "category": "World",
+      "topic": "Africa",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "cfb8d4c1877cd90c38d1c1",
       "title": "Recession, AI shock, a financial 'accident': Mohamed El-Erian flags 4 biggest risks for investors in 2027",
       "summary": "",
@@ -758,6 +926,18 @@
       "image": ""
     },
     {
+      "id": "862469c1276479fd4a6a3e",
+      "title": "Metech Group Inc. Reports Third Quarter 2026 Financial Results and Provides a Business Update",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNeUVBZnhCNWVDczZzbzhmSkJrbmJVOWUwZFg4ZHYxbFZ3SmcwWTRTREdUV1BHazZoQ1ptUnlPSmZJSlVIU3Y4dXJRM0tJMjJkQVN0N1VqOVlzOGNwR2ktN2poam4tdU5sMEhRcHc0RnJPUncweTAwaGNRMGFRbXZVZ2pySDBMamt6TXYxTlR0WVRTYV8yRDBCZGktQ296VzZzZ1R4YllhblRDVXh3dzJBZnR0d3djRlY0WjFuVzNmWE01T3dablZHVzZQVlZJckpiWEpFdEhXX0NNNWNoZW1haVpydVdyVHBkOWpPb1NqWVVYNE1qcEgxcndFV3VZVUxYT00wb25NLWdhRkwxZjJZ?oc=5",
+      "source": "The Globe and Mail",
+      "published": "2026-11-30T14:17:21Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "f6b63876b5d356de289c47",
       "title": "TAO Synergies Introduces AskLinus, a Self-Improving, Cost-Efficient Frontier AI System Leveraging Bittensor's Decentralized AI Network",
       "summary": "",
@@ -780,6 +960,18 @@
       "topic": "The Verge",
       "country": "",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/lego_hailmary1.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "1fdf306e59aff496f517c1",
+      "title": "US Growth Reaccelerates as Q3 GDP Surges and Markets Reprice the Rate Path",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWmxIaEFGU25aTWQ3M0lVY3prdDZfRk5PcU9lUzZOejdmWENHdjA1QVkxaVF3WWhBTjliX3hfRzR6eUhpcGFFeWJIRnRoTm9sWG01WXFRdjQ2cTVONUVDUEh3SXRNM1hSLXJBUExEX0dHdjZ5WTlOR1hCbXJ6emF2YXB3aW5INUJLN1VCd09Jemx6VzFOdEFKTkx1UVVSaXM5SnJkZFZqU0Flb1lpUzdVLWhB?oc=5",
+      "source": "kalkine.ca",
+      "published": "2026-11-30T14:13:00Z",
+      "category": "Economy",
+      "topic": "Global economy",
+      "country": "",
+      "image": ""
     },
     {
       "id": "47b335b0ec6b5a994f75cb",
@@ -816,6 +1008,18 @@
       "topic": "TechCrunch",
       "country": "",
       "image": "https://techcrunch.com/wp-content/uploads/2026/06/google-logo.jpg?resize=1200,800"
+    },
+    {
+      "id": "1e42cda5117fd1516236ae",
+      "title": "Micron vs Nvidia: Is the Memory Maker a Better Buy Than the AI Chip Giant?",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUHBja2xJYW5XaWs2QUlpTXF4MGpXMUZmb3NSeUQ0NTEyMEdZWjFRUmhzWFFyVDQzMkVONnU0SGJVaGJDNVhZb3lXcVVJOHhyS05NaWhvXzI0bkVEenZNWjFxQmNjYmNfUUF2S2c2VVVsM0x4NjlURTV3WFIxaEk2LUUyUjFuUlNYMGVRT0dDNmZBNmV4LW5HUl80TF9JdzRIbTdnbEswS0FSWHJlQ1FlZk1DLWdoOUU?oc=5",
+      "source": "24/7 Wall St.",
+      "published": "2026-11-30T14:02:00Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
     },
     {
       "id": "d4309a9250e5254278e878",
@@ -946,18 +1150,6 @@
       "published": "2026-11-30T13:33:03Z",
       "category": "Technology",
       "topic": "Technology",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "862469c1276479fd4a6a3e",
-      "title": "Metech Group Inc. Reports Third Quarter 2026 Financial Results and Provides a Business Update",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNeUVBZnhCNWVDczZzbzhmSkJrbmJVOWUwZFg4ZHYxbFZ3SmcwWTRTREdUV1BHazZoQ1ptUnlPSmZJSlVIU3Y4dXJRM0tJMjJkQVN0N1VqOVlzOGNwR2ktN2poam4tdU5sMEhRcHc0RnJPUncweTAwaGNRMGFRbXZVZ2pySDBMamt6TXYxTlR0WVRTYV8yRDBCZGktQ296VzZzZ1R4YllhblRDVXh3dzJBZnR0d3djRlY0WjFuVzNmWE01T3dablZHVzZQVlZJckpiWEpFdEhXX0NNNWNoZW1haVpydVdyVHBkOWpPb1NqWVVYNE1qcEgxcndFV3VZVUxYT00wb25NLWdhRkwxZjJZ?oc=5",
-      "source": "The Globe and Mail",
-      "published": "2026-11-30T13:30:06Z",
-      "category": "Finance",
-      "topic": "Corporate results",
       "country": "",
       "image": ""
     },
@@ -1246,198 +1438,6 @@
       "published": "2026-11-30T12:12:51Z",
       "category": "World",
       "topic": "Europe",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "dfc61d19ab89344edabcbf",
-      "title": "Warren Buffett’s $10 Billion Mistake Is a Lesson Today’s AI Investors Should Remember",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQTJvOWNTR2ZBZExraXdkbklRNW9GcVF6ZnNvMHBsa3ZKYk1jS0ptNm5halZkLV85ZTQ5Y3MtcTB1OFhsb3N1Z3duel9pX0d2SkV1dGpabkdodXJPaGdLTmZqYzVmR0YwdXhnTTZTWng4NFdULWI4akJuQmVPTjh0dzdKYk9VRlZJSnE2VndkQW1XM2t6VEJHeVVrSDJ2Znp2aE4tR1p1Yk5tUVpqbC1RMFQzZEVWTUtGNFlnZFVyeTNVQzZq?oc=5",
-      "source": "24/7 Wall St.",
-      "published": "2026-11-30T12:12:00Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "1e94150ac3bde3669c3d58",
-      "title": "Global Research Highlights | Morgan Stanley: U.S. Equity Correction Has Ended; New Bull Market Rally Underway",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU0hxVzN3Z082T2ZJS0ozcmsyZm9yVXA1WkhWcGJlX042WWhKbzl6TlpsMWlsYnVwWFJZRS1ESmhPOUxKQnIwei1CNWpBcnJYWkZKQ3lnTllJRldvc0NIWVk0XzcyNEgycC1XeklBelcyZkktd1hNRlp4ZkdIM1NGMVFWeUR4U0lqNUVsN2h5RHlnTDRpeVQyVlBMUERjV1NzVmZpSUlHcDlYeWZkVkI5LWpKaFZTSDA?oc=5",
-      "source": "Moomoo",
-      "published": "2026-11-30T12:11:09Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "a9f0fa483ab708cc2f162e",
-      "title": "How PwC Middle East and Microsoft are helping organizations scale AI",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSXRCOHMwWHhLQWg2cWg5bWo4VVE0QU9NcGpmVXR6VmQtRkNFZTVhLWs2V1FtTURYM01qdEk0UFphTzY2Y0h4cGgxcG5kQVQ2WERmRkEwUXJRTjU3VEM3WlVlZVo5VG1iVGNHZUJiVE80WDk3bUp1TGdNSUtyTFpoRFI4dnBmNFRxSjRSb3BNcHpzVnVtNkszNVZXalBua2JsaDZtdnRoRFhGSUk?oc=5",
-      "source": "Fast Company Middle East",
-      "published": "2026-11-30T12:09:21Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "f804501c545a6d2f4b0ed5",
-      "title": "Russian tourist killed in South Africa hippo attack",
-      "summary": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
-      "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-11-30T12:09:09Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e16b/live/98721330-ecb3-11f1-8c26-c73f200610dd.jpg"
-    },
-    {
-      "id": "1a651c6bfbfebd8dafd853",
-      "title": "India’s GDP growth beats forecasts as consumers keep spending",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR0JZMGFQWXRWcWV6XzMzYkJrMkxyMncwVWdkdjRFbFYxOC1RN21jWUZXM1ZxRkxwSWJiNDRIQVVBck45ZnVLdGNXa3FhRVI0azdoLWRxTENFa0Q5OXRuUHQxLW5hb241aDhZelc3R1RYRUJiYWVjQXc2SXdFN2FORmVqcjIybkJRV2UxNHp2U2h0aXNDRmZqSkNNaWxTSGh4MzNYc1ZvOA?oc=5",
-      "source": "The Business Times",
-      "published": "2026-11-30T12:09:00Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "e743f4bbdb295591920dab",
-      "title": "‘Almost impossible to escape’: how Amazon won millions of customers – then ensnared them",
-      "summary": "‘Earth’s most customer-centric company’ faces allegations of price fixing and consumer rip-offs Paul Saunders believed in Amazon . Thanks to the online shopping giant, his home goods business had transformed from a garage experiment into a multimillion-dollar venture selling mattress toppers and pads out of a warehouse in his home town of Evansville, Indiana",
-      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/amazon-dark-patterns-price-fixing-lawsuits",
-      "source": "The Guardian",
-      "published": "2026-11-30T12:00:53Z",
-      "category": "Brands",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/e553f5302dec46cb19d974c1dcb1eb9e4a99a2da/0_315_4274_3417/master/4274.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=090c8c541526ff41937724de7fe76a86"
-    },
-    {
-      "id": "8c63b9b187823d68bd0a30",
-      "title": "Burnham must change AI strategy to protect British people and jobs, says Kendall",
-      "summary": "Exclusive: Labour ex-technology secretary says government needs to invest more in UK start-ups and have AI minister in every department Andy Burnham’s government “risks falling behind” on AI with major consequences for jobs and safety, the former technology secretary Liz Kendall has said. Kendall, who led the Department for Science, Innovation and Technology",
-      "url": "https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall",
-      "source": "The Guardian",
-      "published": "2026-11-30T12:00:52Z",
-      "category": "Technology",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/985dd45175eefac2804ab6e950346532cfc34986/214_126_3781_3025/master/3781.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e9d62761f66e6bcb03dd0609141a871f"
-    },
-    {
-      "id": "39bb88bd57f4d512dcf152",
-      "title": "Made in Maine: How a small company in Hermon is gaining a global market",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUGRySU1YblNIRE5XX3F2RUstem1hbjlWU0ZCZVR3Z3REUzdKWUNWaGRMQlFDMGdJOWk0TjZleFZzd0E3Rk9TbGRRNmtIN2ctVFFEMUVBQ1IwRE1RUy1NYmtpWFQxMUlmUTVrTG9qeUpwUEdIOWJrRlIzOXI3eWxGMzZaZFVOTUoxZzB2NkRDXzdIWng5R1phRmRGX3p5eVFER3c?oc=5",
-      "source": "Mainebiz",
-      "published": "2026-11-30T12:00:47Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "08d8d10d30b4cbff9d42d9",
-      "title": "Siemens appoints Faisal Kazi to lead expanded Middle East Region, including Pakistan operations",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNak9UQnpZbmp1US13Q0JrT2RVbDRGclNMeXF6Wm5jYjNRalkwWkF0eFF6ZUdobGZRd0JyRkRvUzNTWUZCWHdjVnU4bXVNc29wOWdiWFZVel9VX25mdUowWUtCSG9CZVRRbVRvQXRYZUFGMGtnMW5VTmdiUWV0cEdWX3hNX2NBanJ1ZkRDejk1V1V5aXdGVXBXTzBMRWpJZlRMRWFUUjRxWDg1eHVYMlhyRmNUS2ctb2xDQi1XemlYbXVONGtjR0lPNjcyNlQ?oc=5",
-      "source": "Biz Today",
-      "published": "2026-11-30T12:00:00Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "223ae892bd4fbddae16b12",
-      "title": "South African broadcasting and advertising giant going up against Netflix, Prime Video, and Disney Plus",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUDhmcDduQVpub1l1Yzk4WGRUNE83M2Vkamt4ZGhfSGtaOEtISy10VGIwSzRkVnJiOFNsbGVsUFIxN1NZeS1xcHNGaVhSa2wycEpLeEYyOC1oTGJUSkxLMXh6dkdHdURRaXVfQXZYdkduUUVqSzNDLUdwaC00cGIxRi1OTGpRa2JCbEFIcVRRZmxkZ2pEQ3BILUVxTzV0c0ZKdWRYakVEUUhCdUhhbUtzRVU3UFBOc0h0VnhOWTZMblN6a3JlVTZlV01UeGVXbFZ6UHBZZ19PVkhWN2NCZkRv?oc=5",
-      "source": "Daily Investor",
-      "published": "2026-11-30T12:00:00Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "7bcff4b6f362ebfa98da3f",
-      "title": "Lindblad Expeditions Announces Agreement to be Acquired by Advance",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZWhoUlpvbl9CY3otSmk0U0QteGhSV1pUR2NNamVnUWluczZoNTE5bDRaVFAtbmw4Sk56ZlUzaWREeGg0Ti01RWpnOHB1RDUzcWhXNW5nZnNnR0U4aEdEcUZjeEh4SmpEb2ZZWHZDcWhPSUVfRFk5QlJPWmN6aFFjWmE4Ri1zaHB6RUtkc3F2bmVhYnk2VkFCRGxXaDJ3RU85LUsyQ1RYWnJnYTFQMWNaVVdJNHhDc2Z5QVJscFAwdw?oc=5",
-      "source": "PR Newswire",
-      "published": "2026-11-30T12:00:00Z",
-      "category": "Brands",
-      "topic": "Brands & business",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "dc5a7666361b90fcab5dda",
-      "title": "Defence: EU deploys its financial firepower",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaGMxbWFPckdqS1VIOGt2ckdEZnRmVUNmRWF2NDF3M1VtSzZnZmRKQXhMdVg0Y2NMWF9QbDQ0dFNFbFBSVlZKRUU1Mlo1aU1QRDJRWnVsZ2dTcWFIZ3FXXzBKc1hGWEZTbTVnV2ozeVBUTkNyc0hrOV9uTW8yZmVGMXZPNi1mRzV0dm95ZUsyMA?oc=5",
-      "source": "France 24",
-      "published": "2026-11-30T11:47:00Z",
-      "category": "World",
-      "topic": "Europe",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "346059488effeb72e06654",
-      "title": "S&P upgrade raises hopes of cheaper borrowing for South African businesses",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbDB3OWp4RzVMTHdmaFR2VGFTakRRQkkzQTZzRkVuazREYmY0QVViM3FiZmFra2RzWi1sLXJIREZ4aTd3THhCeExyVmJ6b3RTdDlvbkdkSTNLTFFYV2xKcWNtTGg3UExnYk9OSkJYS0tNaWRZUmtsMVhVNnZyTC1VMU5oa2dRSWhCYlA2bC03dVk3Y1lCekFWR3ltaHRCZzIzN2V4MG5mYTIzajBQZEJveVFIcC1wWlBxV3B4YlY4Z3hZUExSUlE?oc=5",
-      "source": "IOL",
-      "published": "2026-11-30T11:43:37Z",
-      "category": "World",
-      "topic": "Africa",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "b79527dea99e8e73b525e0",
-      "title": "Indian Startup IPO Tracker 2026",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnS183TEQzMHI1QjlKSDhLSmhWSWhMLTBYanJITEFPYU9wSEJDYTZTMXhMUDAtV1hQYnZETzBCLWJGYTV4aVhUcDUyQ2xDbU5BMnBfWVNSN0YxNVhmakQ1U0tNLXgzOUxhbkJN?oc=5",
-      "source": "Inc42",
-      "published": "2026-11-30T11:43:35Z",
-      "category": "Brands",
-      "topic": "Brands & business",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "d1d5d510e8f903f9976666",
-      "title": "Gravity Media acquires graphics company MOOV",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ3dubngxQU43cnFsRG5WczJOVWZMME01T29VeTNBV1dKR09acXhRdzhKc1ZHR1QxdU5SRzVlSy1VV2o3U202UUhfOGVnQ0l0YW1YNG5RY1lycWFvdkU3NHIwLVBQX2lyQlpoVXJUN2RTRzlHVXFneU04N2QtTUF6T2N2V0Npdw?oc=5",
-      "source": "TVBEurope",
-      "published": "2026-11-30T11:43:04Z",
-      "category": "Brands",
-      "topic": "Brands & business",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "1d81ef8b7c9638c1e86b73",
-      "title": "Brand Engagement Network's Cataneo MYDAS Platform Now Available on Oracle Cloud Marketplace",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNG1uNnlmTi1hSFpzRy1OLURHck44SUJwejAzbFMxWlpfZjIwckdGS1dFeEVqYm5BQW1vekZuM3FCcS1kTmtxUkNvMF9wS1I1RWhwNDRtX19HcmhaZWVTcUx6ck5aVWxMeFJ2a2s2dFBQTnRHaDJvLVpvNkRhcm9EaktSRDI0WGJIejI4QWQxaWtOR01CS29raDVydERfQm4xaHBkTm1BVlgwd0VfRTRoT2tDQW5uejQwOEZhZDdJZzZMYm14UlRTbWx1Nl9IYXpGSU1ZSmVyemV2Z1E3WVQ3Zmx3T2ZyOUk?oc=5",
-      "source": "TradingView",
-      "published": "2026-11-30T11:40:00Z",
-      "category": "Brands",
-      "topic": "Brands & business",
       "country": "",
       "image": ""
     }
