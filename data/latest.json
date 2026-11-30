@@ -1,17 +1,101 @@
 {
-  "last_updated": "2026-11-30T08:47:51.365981Z",
+  "last_updated": "2026-11-30T10:01:59.612074Z",
   "articles": [
+    {
+      "id": "430606413d5f2a5dffc7a5",
+      "title": "Kim Jong Un to visit China, says state media",
+      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-11-30T09:53:36Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg"
+    },
+    {
+      "id": "9491479373814c2c8e37b8",
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-11-30T09:52:04Z",
+      "category": "Technology",
+      "topic": "BBC Technology",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bac/live/df97e5f0-ea60-11f1-ad88-915444d789fa.jpg"
+    },
     {
       "id": "2515a0ac9a378df8bd021d",
       "title": "Stock markets head for worst month since March after tech stock wobble – business live",
-      "summary": "Rolling coverage of the latest economic and financial news Spain’s stock market has opened higher, as investors in Madrid digest last weekend’s election results. Spain’s conservative PP party, and the far-right Vox, are set to enter power after securing enough seats to form a government, defeating prime minister Pedro Sánchez’s left-wing Spanish Socialist Wo",
+      "summary": "Rolling coverage of the latest economic and financial news Now here’s a thing, Scottish Mortgage, the FTSE-100 listed investment trust, appears to be the victim of a false, fraudulent, statement to the stock market. The Company notes two fraudulent announcements published today, 30 November 2026, purporting to relate to its compulsory liquidation, suspension",
       "url": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-11-30T08:45:10Z",
+      "published": "2026-11-30T09:50:57Z",
       "category": "Economy",
       "topic": "The Guardian",
       "country": "",
       "image": "https://i.guim.co.uk/img/media/4560c7fd377f4761397dd5f88403814a556fd047/450_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=c5397c7afbbf4bd4d8e1f62ff1aed046"
+    },
+    {
+      "id": "9799b094fae58c59cc65bc",
+      "title": "Former Philippine President Rodrigo Duterte's ICC trial set to begin",
+      "summary": "Former Philippine President Rodrigo Duterte's trial at the International Criminal Court begins Monday. He is accused of crimes against humanity in connection with his years-long war on drugs.",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/former-philippine-president-rodrigo-dutertes-icc-trial-set-to-begin",
+      "source": "NPR",
+      "published": "2026-11-30T09:38:19Z",
+      "category": "World",
+      "topic": "NPR",
+      "country": "",
+      "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+    },
+    {
+      "id": "c97d631128103c9cc7478b",
+      "title": "PM Lawrence Wong on US Tariffs (Nov 2026)",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tMHdMRFI0YUVFeUZqb3FhU3JpQThWeFgwTEsyd09tR0EzZ2UxVUh5eUpOYlN2bUNsOVdhS1NFYUkwNWxCRkF3SS1wV0pjeWlhZUl4bzhMa3FmQ25iVVJGczRkMG50VkxhUjROR2V1aHVSalVndS1LOUY1Nk4?oc=5",
+      "source": "Prime Minister's Office Singapore",
+      "published": "2026-11-30T09:36:05Z",
+      "category": "World",
+      "topic": "World affairs",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "171888ebee3fcfe7de78da",
+      "title": "Are you paying too much tax? Here's how to check",
+      "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published": "2026-11-30T09:33:20Z",
+      "category": "Finance",
+      "topic": "BBC Business",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a274/live/2ad6c660-ea5e-11f1-89b9-f318b11567ea.jpg"
+    },
+    {
+      "id": "bdc18cf4bb158701cb5cc4",
+      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+      "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published": "2026-11-30T09:13:09Z",
+      "category": "Finance",
+      "topic": "BBC Business",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c9e/live/cd15f170-ec67-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "id": "6add5c66d106a46e07243b",
+      "title": "【Grand Process Technology FY2026 Q3 Earnings Call】Revenue Hits Record High, Growth of At Least 50% Expected Next Year, but Gross Margin Drops to 36.6% — Chairman Chang Hung-Tai: This Year's Gross Margin Is a Challenge - ",
+      "summary": "【Grand Process Technology FY2026 Q3 Earnings Call】Revenue Hits Record High, Growth of At Least 50% Expected Next Year, but Gross Margin Drops to 36.6% — Chairman Chang Hung-Tai: This Year's Gross Margin Is a Challenge &nbsp;&nbsp; finance.biggo.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ldzY0Y0hWLVJUSVhQX08zVFhJUkVmUlU3emFUaTZpeEJ6YnlFdmpMMksxMFQxOFVleUdielh5SHFQRzlSUmVEZENUNmJFckFxWkNkQTIxNW53cHZQQmg1N2VR?oc=5",
+      "source": "finance.biggo.com",
+      "published": "2026-11-30T09:04:00Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
     },
     {
       "id": "a70c0ae3cb799d61078663",
@@ -24,6 +108,42 @@
       "topic": "NPR",
       "country": "",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2965x1965+0+0/resize/2965x1965!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F64%2F6d42fb7c4798b28476ed77a257d3%2Fap26330009741123.jpg"
+    },
+    {
+      "id": "b013084a163531db29958e",
+      "title": "Israel approves trial deployment of International Stabilization Force in Gaza",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSmNsS3VLN3ZnTUJNTnJyM1hzazRNU0ROZVIwQ19uV3piamo1MzBNMmpqeGJaVUx5dy12R2k0MDdUOE5ZWjdhb0RURGV0OTFneVRUV3hBYWxhY3hQOEVHamVqSW5nQXhJb2FuT0hvMVB3LWNsYkJPdDFXa3B2bjhRYURQWndQSmNHOFhxMlVOa2djVHVBaUFYdkQ2eHJhdWh4bmdpVlJMeE5FNTZaVkZFb0lodzZMQVk?oc=5",
+      "source": "Yeni Safak English",
+      "published": "2026-11-30T08:35:06Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "07fa456ce8e64a0e5633ad",
+      "title": "How the UAE is turning AI ambition into an economic blueprint",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc291eEVtdjZGMUF3S3ZDdTlCLTNuVlRUVW5BYkRhSWxRSXJQTjc5alJEYnRFUmNnaXJ4aUJEY1BjYzF0T1RmNS1Tdll6RW44VXppMEx0bXZwOXg2UXRURFNjWFR5N3ZOcm1uNzlDbXFka3VPRloteV9lQmprdzZlYnFUQjJlOXdVR0o2WTNheHRTZU5LQnRJRGI2UmFJM2VFelE?oc=5",
+      "source": "Arabian Business",
+      "published": "2026-11-30T08:34:15Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "8a8209b819cbdc453107f5",
+      "title": "UN chief Guterres reaffirms Palestinians' right to self-determination",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ0F1NU9sY09IRXczdEhvckRJWi1DQk1fN1lkMzRXWmw5WDJXUllUTlp3ZnM4WURpM1FiQWdwV3R3SG9TQlpqSkwzVE9uWnBJYjFYOUJSd1dPdTFDeE1xdVRmV2stUVptVmRENWlCVzAyNDlYMy1oUE1hWTB6NUE2cGpqcjcwTEg1WnBoNE1TSVJqY1ZJa0FCbnRCejM3UGNpQ2JIb3F6TGNHX2M?oc=5",
+      "source": "Yeni Safak English",
+      "published": "2026-11-30T08:33:19Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
     },
     {
       "id": "86f485ff4e18010393acc4",
@@ -50,6 +170,18 @@
       "image": ""
     },
     {
+      "id": "b79527dea99e8e73b525e0",
+      "title": "Indian Startup IPO Tracker 2026",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnS183TEQzMHI1QjlKSDhLSmhWSWhMLTBYanJITEFPYU9wSEJDYTZTMXhMUDAtV1hQYnZETzBCLWJGYTV4aVhUcDUyQ2xDbU5BMnBfWVNSN0YxNVhmakQ1U0tNLXgzOUxhbkJN?oc=5",
+      "source": "Inc42",
+      "published": "2026-11-30T08:21:17Z",
+      "category": "Brands",
+      "topic": "Brands & business",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "e0894bdd9dc4f4c5ef7098",
       "title": "Q3 GDP release in focus as Canadian Dollar softens",
       "summary": "",
@@ -58,6 +190,30 @@
       "published": "2026-11-30T08:20:25Z",
       "category": "Economy",
       "topic": "Global economy",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "5899ec0db6690b56437006",
+      "title": "UAE Fintech Ziina Raises $52M In Series B Funding Round To Expand Financial Services",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa25WSjZuUW1YNDJxOGVXYW1IbDBKNkVEQk43UERMaTZwVHlodW9xaDBfdFFTank1YTN6MjUzSEJsUk8xcDcwNkVpRTVoZGJWRHozUDJVNG1GVnhsRXhOazRZbmV3ZUpHNGRjVmZzREhWNFFsaGRKZUQ0VWkxb0dwSzB2cWhCTElkYWlRTld1U3FNM2J4eWhkRkJWSUpseGMtMFhJWTk1bUxqRTdqYy1CZDQyWm9pMGRyU2xmWk1R?oc=5",
+      "source": "Forbes Middle East",
+      "published": "2026-11-30T08:18:39Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "10f160895461d3b5f1ee4a",
+      "title": "List of 103 Entities Providing Contributions to Trump Accounts for Kids",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE80cERnOFlvYlVIUHp6MFNnVTZyXzdXcjV1YzFKc0dkNGE4X1NvaGRJVWs1OUE3TFd4VzE4X0d5NzlIdVpT?oc=5",
+      "source": "Americans for Tax Reform",
+      "published": "2026-11-30T08:09:03Z",
+      "category": "World",
+      "topic": "Americas",
       "country": "",
       "image": ""
     },
@@ -110,6 +266,18 @@
       "image": ""
     },
     {
+      "id": "33e5f23ea74e74a0be7cd4",
+      "title": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
+      "summary": "Actors sign open letter seeking ‘personality rights’ to protect an individual’s voice and likeness Cate Blanchett, Kate Winslet and Ian McKellen are among actors urging the government to bring in “personality rights” to stop unauthorised AI deepfakes. Equity, the performers’ trade union, is seeking a form of copyright for an individual’s voice, mannerisms, m",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes",
+      "source": "The Guardian",
+      "published": "2026-11-30T08:00:33Z",
+      "category": "Technology",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/0d266513222ceac3ae77953bdefe16489049abb0/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4ae3ec2f5de40a0583b7b3b9b4b99819"
+    },
+    {
       "id": "828ad02b0d42df906f5e85",
       "title": "EU Imports of Financial Services from the UK and the US, 2014-2025",
       "summary": "",
@@ -134,6 +302,18 @@
       "image": ""
     },
     {
+      "id": "42597e00598eff176149d8",
+      "title": "Anthropic Denies Claude AI Chatbot Is Sabotaging Users' Work After Issue Goes Viral Online",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ1REQWZKUU9kTm1YZnB3aWFLS3RjbTd6cG5NNHQyM1cxOWNrdXZkVGwzWVVfQjNqSDl6aTJHUEhyUWlobGZfOFBFbTBMblFqSS1rekYwdG1GVVJJVUFGTV9OSHhwak1RLXNVRWVENG02UmYwNXBhUXdXREl3VWlXRXU5UVpaZXhtZ1JNUzVXTHVnamdlMTFmNlpOVXpQS2JqbWI3OFZyUTJFb1BnazkwUnBWajFJVmg1cE0wODlObFFmOEViaTNlZG5pVkl4SVB4MmZNRUFNNFU?oc=5",
+      "source": "Tech Times",
+      "published": "2026-11-30T07:41:17Z",
+      "category": "Technology",
+      "topic": "Artificial intelligence",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "8c41784632483c9b7fc679",
       "title": "【IDEC FY2026 Q3 Earnings Call】Full-Year Operating Profit Forecast of ¥9.4 Billion Called \"Conservative\"; Second-Half Slowing to ¥3.2 Billion, but AI and Semiconductor Demand Keep ¥85 Billion Revenue Plan Intact - finance",
       "summary": "【IDEC FY2026 Q3 Earnings Call】Full-Year Operating Profit Forecast of ¥9.4 Billion Called \"Conservative\"; Second-Half Slowing to ¥3.2 Billion, but AI and Semiconductor Demand Keep ¥85 Billion Revenue Plan Intact &nbsp;&nbsp; finance.biggo.com",
@@ -146,16 +326,16 @@
       "image": ""
     },
     {
-      "id": "bdc18cf4bb158701cb5cc4",
-      "title": "Chancellor to advise households to fix energy prices ahead of January increase",
-      "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "published": "2026-11-30T07:22:31Z",
-      "category": "Finance",
-      "topic": "BBC Business",
+      "id": "cd754a2cd5de9877771355",
+      "title": "Chariot-1: How India Is Building Its Own AI Models to Reduce Dependence on Foreign Technology",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWU5wcm9GLTRfTWpSaUJkSlFuRTBNX2dTenVQeUpWVk43WTM0eUdhNlczczhNeW8ycnZNWXc2M1R1U0syWFRIRjZvcjlLdUVOQ21pQjAyXzJIZjFsYkVPS0FFWlp2YnUwRWdPSU0tODhQclZBMlpRUl92LWlKTm9Fb1VxTEdlY1V2Mzk4NTdKMUQxRzFycGRabkFXX2pfNFpJd2N6REtLR2dJU1FtdGdKUkl4YlBtR3ZQbjVoTTA5RzRlOEtOMlVlR0ZBOHZaMmdPUVZiVmpwVlZHb1BMYXRKbVRqYw?oc=5",
+      "source": "Convergence Now",
+      "published": "2026-11-30T07:15:29Z",
+      "category": "Technology",
+      "topic": "Artificial intelligence",
       "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c9e/live/cd15f170-ec67-11f1-a094-5fdc692f3e33.jpg"
+      "image": ""
     },
     {
       "id": "557e40dbd4f7808d80ac3b",
@@ -278,18 +458,6 @@
       "image": ""
     },
     {
-      "id": "430606413d5f2a5dffc7a5",
-      "title": "Kim Jong Un to visit China, says state media",
-      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-11-30T06:37:43Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg"
-    },
-    {
       "id": "1ec32ad9c28feecdce3ef9",
       "title": "North Korea's Kim Jong Un to visit China, says state media",
       "summary": "",
@@ -362,18 +530,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ef7/live/e898f4a0-ec90-11f1-99a1-253766e7ad8b.png"
     },
     {
-      "id": "9491479373814c2c8e37b8",
-      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-      "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "published": "2026-11-30T06:02:15Z",
-      "category": "Technology",
-      "topic": "BBC Technology",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bac/live/df97e5f0-ea60-11f1-ad88-915444d789fa.jpg"
-    },
-    {
       "id": "5e7e435f27dc2126ee6d09",
       "title": "Tunbridge Wells businesses reflect on water disruption a year on",
       "summary": "",
@@ -382,6 +538,18 @@
       "published": "2026-11-30T06:01:47Z",
       "category": "World",
       "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "950a37765e6dafc7373b8f",
+      "title": "CIO Weekly: Extraordinary Times in Markets and Boardrooms",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOemVqd1A5ai1JOXRHMjBjNmp3Uk5fWXR3M1JBRXk1LVU5S2JsbF9Wb2psclB2UDVaZjU4aVdiRTRLV1plaGxnT3pjUklvT0xQOWRNQmc2RWM5Qmpyc2Rrako0eTBNYWUyNjE1ZTkyZUVKOFRKSmxWb0ZjQzFlcHVCTTZ5ZThEdU5yVVF2T29uNjJ3MS0zMExF?oc=5",
+      "source": "Neuberger Berman",
+      "published": "2026-11-30T06:00:00Z",
+      "category": "Finance",
+      "topic": "Global finance",
       "country": "",
       "image": ""
     },
@@ -506,18 +674,6 @@
       "image": ""
     },
     {
-      "id": "10f160895461d3b5f1ee4a",
-      "title": "List of 103 Entities Providing Contributions to Trump Accounts for Kids",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE80cERnOFlvYlVIUHp6MFNnVTZyXzdXcjV1YzFKc0dkNGE4X1NvaGRJVWs1OUE3TFd4VzE4X0d5NzlIdVpT?oc=5",
-      "source": "Americans for Tax Reform",
-      "published": "2026-11-30T05:08:11Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
       "id": "ce4a06cc735a4df988bf5b",
       "title": "Iran has a powerful card up its sleeve for a new round of war",
       "summary": "",
@@ -552,6 +708,18 @@
       "topic": "The Guardian",
       "country": "",
       "image": "https://i.guim.co.uk/img/media/15b758e981809618e91cf62f9e1d189ac6dc395f/593_0_1455_1163/master/1455.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5ba81e80e3f072ff88483c408f2a13e1"
+    },
+    {
+      "id": "f4c44558b67f4adc01ba3b",
+      "title": "PepsiCo: A 4% Dividend Yield, Discounted Valuation, And Early Signs Of Recovery",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSzFYVXdRSzJlcE9UOHZ0QVlUYk05UW5VRHFaMEwwWGdiZWUxRGlFZFAtbVd3UXRXNmIwOGV4ck5hVFNlQ2F4TnJvWXVpQTNnMkVib3hGQjItYXJaNl82cEFlOUNhU2w5aXd5SUx5U2hCdHR0SEdvaTdhUXREVmNXb2w0dWRINDVSdUtnbHBwM0VNQnYzSWdDUFpxRS1CRVFZQTcwNFJHZXBRbzZiT3JUVTNROF9FMmtUN01mYkI3X1pKbWVjbGxGNnAwMm84UzVPRjlQdTdWMF9lcEE?oc=5",
+      "source": "Seeking Alpha",
+      "published": "2026-11-30T04:59:00Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
     },
     {
       "id": "2adec93074c2416c14a42a",
@@ -638,6 +806,18 @@
       "image": ""
     },
     {
+      "id": "f7bfcfab25d778ee44d23a",
+      "title": "Tata Sons board meeting: Stand of independent directors Harish Manwani, Anita George to be in spotlight",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSUp4NkQyLUhyMmZLbzU3MU4xamlSVzc1eFNQUkhZUnlCVEFxQ1IzdE5Dd0VNYTBVUkFnR0VaUWlMVHpkZkR6ZHdiT1Z6OUFBNHA5VVFoMWxHUVM5ZWpRMFlRWmFTY1Nkc3ZPeXpoRElYaUVfR25yRlNuRG5Vc3duTnZJUXJkdW1pcVlzQXQ0aVV3RXN6RlFNTGpkb3BEUmI3V2MwdzFRZXBTb3BKX2lHbkhPUE1yc0RoRXc4R3NCWUY0V2c3OGdfQ1dreWlDLWN3eW9YOGpnclRSdXZrWXRJZWZFVlhaeXprSHFvZmt0cFNpOE3SAfMBQVVfeXFMT0lKeDZEMi1IcjJmS281NzFOMWppUlc3NXhTUFJIWVJ5QlRBcUNSM3ROQ3dFTWEwVVJBZ0dFWlFpTFR6ZGZEemR3Yk9WejlBQTRwOVVRaDFsR1FTOWVqUTBZUVphU2NTZHN2T3l6aERJWGlFX0duckZTbkRuVXN3bk52SVFyZHVtaXFZc0F0NGlVd0VzekZRTUxqZG9wRFJiN1djMHcxUWVwU29wSl9pR25IT1BNcnNEaEV3OEdzQllGNFdnNzhnX0NXa3lpQy1jd3lvWDhqZ3JUUnV2a1l0SWVmRVZYWnl6a0hxb2ZrdHBTaThN?oc=5",
+      "source": "Fortune India",
+      "published": "2026-11-30T03:42:57Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "cafe882e8024aa902422a2",
       "title": "European Council puts forward Pablo Hernández de Cos as next President of the European Central Bank",
       "summary": "",
@@ -646,6 +826,18 @@
       "published": "2026-11-30T03:40:46Z",
       "category": "World",
       "topic": "Europe",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "6139b32572eb6cdc8a605c",
+      "title": "India Can Build Startups. Can It Build Markets for Them?",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN0pVRkhiUWtBOFFyLUJlbklQTUUxeVBHdFhsTWZaZFNUQk9nNFp5YmphVkdwaUlqdzllOXljb2l5aWVSU0hBbmU0LTZrRzYtUkRDdS1vU0JRUl9mekJuTGM0TV91cUV0anNOUkVvc2M2S29Tb3lBVTltYjRKdF9iaHlicVB4dnlveDlJamxBUzg3dWZsWmd6RlBpVWt3UUZobTNsc2NHMXBDM1JlU2RMRtIBsAFBVV95cUxNN0pVRkhiUWtBOFFyLUJlbklQTUUxeVBHdFhsTWZaZFNUQk9nNFp5YmphVkdwaUlqdzllOXljb2l5aWVSU0hBbmU0LTZrRzYtUkRDdS1vU0JRUl9mekJuTGM0TV91cUV0anNOUkVvc2M2S29Tb3lBVTltYjRKdF9iaHlicVB4dnlveDlJamxBUzg3dWZsWmd6RlBpVWt3UUZobTNsc2NHMXBDM1JlU2RMRg?oc=5",
+      "source": "TICE News",
+      "published": "2026-11-30T03:36:30Z",
+      "category": "Technology",
+      "topic": "Technology",
       "country": "",
       "image": ""
     },
@@ -1034,18 +1226,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fb1/live/85706b60-ec1d-11f1-b11d-3991e70125bb.jpg"
     },
     {
-      "id": "171888ebee3fcfe7de78da",
-      "title": "What's a tax code? And why you should check yours",
-      "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
-      "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "published": "2026-11-30T00:01:31Z",
-      "category": "Finance",
-      "topic": "BBC Business",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a274/live/2ad6c660-ea5e-11f1-89b9-f318b11567ea.jpg"
-    },
-    {
       "id": "1bec5056ad3511ad259540",
       "title": "APEC sets sail towards a new miracle",
       "summary": "",
@@ -1068,6 +1248,18 @@
       "topic": "TechCrunch",
       "country": "",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/astrobase-co-founders.jpg?resize=1200,800"
+    },
+    {
+      "id": "848a72adb8f828376fc8d1",
+      "title": "State of Fashion 2027: Designing the next wave of growth",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ndVBlLTlsYy1uTjJ3eWhmWXRPcHYyckpRM0hHMnJieUR0UnF5UGNjczZOTDNuTVI2Z3lIUEZpektKamtkdXEyY204dVlJQ09wVGpkTG5kM1ZibVpzNXU4MXNZSmxRZkpFYjUxQlJsdjVhNTFoTV9QREZodWU?oc=5",
+      "source": "McKinsey & Company",
+      "published": "2026-11-30T00:00:00Z",
+      "category": "Brands",
+      "topic": "Brands & business",
+      "country": "",
+      "image": ""
     },
     {
       "id": "300da482d55b4252d8e0e2",
@@ -1107,7 +1299,7 @@
     },
     {
       "id": "0e6d842f47295d1149d23d",
-      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "title": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16bkpuWGVNdTJyVEQ2aUpCMTgyQWdsR2hFZF9KOWtNUWg2d0VaVDBNdDNDcjlSZXU5VklseEYwOUtrTTZJeTByYTFveUFPMjFDMDFRTmF6U2VMZ2s?oc=5",
       "source": "BBC",
@@ -1248,198 +1440,6 @@
       "topic": "NPR",
       "country": "",
       "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
-    },
-    {
-      "id": "ccc80fc1544719e34383fe",
-      "title": "UAE Cabinet approves Agentic AI strategy, sets March 2027 launch for government AI concierge Mira",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTTk2LXp0WElqWkZJLWVZRkRWMjhHeVNPLXZsUTVzamZxcUR5UjViOERJT3VoanJxRGZ3WXYwQzFRSEk1U2ZBdTZRWU9QRGtmUTJMRDRJRHotZ2Q5c3VwLWN4SEF4NS11ZlNsOHVvbHZqOGhSQ0h0cGNZNktBTHVHT0NVT1NidzBIemJEclhkc18tb0FzZDhsWFFadmZxZHhRM2RLaXFNNlJGaE9uenJQQ2NhdjYxSVVZamFmOV95UFZrLTAtNGJPbC1CUEhzZk0?oc=5",
-      "source": "Gulf Business",
-      "published": "2026-11-29T22:15:02Z",
-      "category": "Brands",
-      "topic": "Brands & business",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "6e268610d078343825b8ce",
-      "title": "APA NTA 27-11-2026 $3.56907",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaGZrQm9hWTNtR1M4WHQyUkNFb0FhRVRsUTZicjNoZkY5Zi1feTJQMGlxWjJ3RUktNEZSTVYxSWd0SmZiNW5neHo5LTRmeEFhRzh5VncyN18tOGVsVzd2STFaNG1nME9HWU00OXRtWFhNX1dlemlpN0h3Z2dXYzlJMnZnS251R1k?oc=5",
-      "source": "BusinessDesk",
-      "published": "2026-11-29T22:02:59Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "ae1e2b094076044ef85ede",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "source": "TechCrunch",
-      "published": "2026-11-29T21:54:57Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/2.-Dubai-future-week-2026-.jpg?resize=1200,675"
-    },
-    {
-      "id": "512e6210ed674ab4cd6294",
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will s",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "source": "The Verge",
-      "published": "2026-11-29T21:43:48Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "faf4f9314ea7eb3fe772a5",
-      "title": "Weekly economic and market update – week ending 27 November, 2026",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM0xHWmp3Z2RueWtidUFqTkRPbVRnN3FaVnl2NHFFMGw4bzgwclpNcGhxM2VrREM4Skp1aXVfczB6dC1yek9aakxsT0pWc0g2UjdIMnFyYnE2elg5ZmdiZUVmREU4M0ZWTmhfUVV3SkFud3RvV2hMNXpfbzFpYzY3SkNGWVhzaGlEWUdPZjdkZXNvY3dJTzhKTkhVRXVVZGoyNEpRUTNB?oc=5",
-      "source": "AdviserVoice",
-      "published": "2026-11-29T21:35:53Z",
-      "category": "Economy",
-      "topic": "Global economy",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "112d25bcea387f34c2a0cd",
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "source": "TechCrunch",
-      "published": "2026-11-29T21:29:31Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/02/variston-spyware-barcelona.jpg?resize=1200,675"
-    },
-    {
-      "id": "6aee9d60456b7905d1d3d9",
-      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-11-29T21:25:49Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/383d/live/c25c24c0-ec30-11f1-8af5-9744093ca9e9.jpg"
-    },
-    {
-      "id": "f2ad9cc0cd9fa973ef7b40",
-      "title": "Flying 4,800 km, parachuting in and heading straight into battle: Alaska-based U.S. airborne troops confront the ‘tyranny of distance’",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0yVzJDVk9zdDN5M2t1V2FOTkYyd0t1VW9pZF9ZUk9oOW9VeDBMU0JnN2VsaERqSGVKamwzR0NsUnBBRFpkOURYU19XX0dYYTd2RU1TQ1FTYw?oc=5",
-      "source": "https://economy.ac/",
-      "published": "2026-11-29T21:07:49Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "292ede58012b941fba3a97",
-      "title": "China's Global Clean Tech Investments: Opportunities, Tradeoffs, and Lessons for Host Countries",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYUN2UVU2MnpvT1V2MjNBdHF2WXI0dk8zUEZCQ0xfdlFydE1QVnA1YXdQd0ZNelBOQ3ZZWE5WdmtTNnVfZGVxTk9ud1pZdmhuNHo5NXhWSGtnQVA2ZUN1a1hGbWVURjNieW1zczB0aGlZaHBYcGgzWlRvNURnWlBVbG1aamZST1JUTnVJbldyQ1ZKbm42YzIxcGlzbmlSY2JtOUZJVHNDOElQSU9jMWo2MFB6YUNhd2NacVREczk5NTJjUkRXbm5YZDlaRHF3cDlk?oc=5",
-      "source": "Asia Society",
-      "published": "2026-11-29T21:01:32Z",
-      "category": "World",
-      "topic": "World affairs",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "bad05b8fa0dc6c4e6b39e3",
-      "title": "Asia-Pacific Economic Cooperation (APEC) Summit 2026",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVWlELUdwWFdyTFRNNjVib21oNlp3VXNWcG54b1F1LVZFaWYyWks4NkxkTGF1U29CVy0yVTRveDMxLVpjVENtWkhScF9pMThPbDA2Wm9OcmNpOTJ1WDB5NFY1ZFJBY01YWnIzclcycllEOTQtdWY0NjBHTDRkWUI0ay01ZUdTZjRla19hZDdlbzd1YnBlRU5GU2pvN3drSFlQNXVIempNMDVZb2h5Ynd3dkRqTHM3ZGZwWUIzN2V0eDVINUdlb2RJa19laG1za0dqMzV4UUF1RFNRcjVNUmg2VTN3?oc=5",
-      "source": "The Lufkin Daily News",
-      "published": "2026-11-29T21:01:03Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "da90e15f94155c03c1275e",
-      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
-      "summary": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore noise [&#8230;]",
-      "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
-      "source": "The Verge",
-      "published": "2026-11-29T21:01:01Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/a0908375874_10.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "47c5ecbc05f07e77559a40",
-      "title": "Harry Styles fan injured after falling from balcony at concert",
-      "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
-      "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-11-29T21:00:57Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23ae/live/c8be25b0-ec8b-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "id": "66635d3fdc4618af90c92d",
-      "title": "Forbes Middle East's Building The Future Summit – Egypt Debuts With Focus On Investment, Growth",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWG1yT3lFRkNGWVJrZ3Q5RVowRHRXQVFmdVNSSEdPMlU1RVBHazdaQzdFM2hielZCaVJfRU90Vi1CVFJoVUhOc3ktWEFlbGZuaTNtQ3hadmw1dkVyT2sySzVWcUNrZDNYMHk5S2ZURnF6TW5HaWZLYUZTekdjUUd4eUhWNm8yVjZ6QmZ2TkNkalRBZlJEdlpkeGdnU0ZYZ2pKS3h0ZlBtcnRqTUItek42ckw2SGpPaEtEV0tNd3VFc215eVVHWEh0MjJoT0Z5Tktxdy1uUDBnZlU3UQ?oc=5",
-      "source": "Forbes Middle East",
-      "published": "2026-11-29T21:00:57Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "2830649291cac92b2cfcde",
-      "title": "Nexon and NCSoft pursue efficiency as creativity concerns grow",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tWlVNME04d3BtdFRrTnNXdlp4aEsxQ09xVUhvdnYxMmJ3Ynh3TVZjeDItZjZtV2dxaHpGRUdMWGxrZmpLcmV2QWtsTEJtUjJXVEJxNWtURkhfSmNnQWpLX2h0bzh5UWo0T0J0MEJGVXdDSnE5VVl6bzh30gGOAUFVX3lxTE5HY0Y5amNnS28zaDJXeFJSTjZqVlpRQVdvZHZvd3hGYnZyaGlWa2w3YjlPa3l2UmQ5blUxQ0YzYWpVWWRheUpPdUJDWkluTWdYMk9xWVRGTGJiYV84ejl4VmNvRlR4eDJCZk9NS2pQLXctaF9sOWFDazJvYkN2Yi0wall0dmNWekVwWk1OcWc?oc=5",
-      "source": "Chosunbiz",
-      "published": "2026-11-29T21:00:00Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "08658cab222f0a8c2f4ae4",
-      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
-      "summary": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This isn&#8217;t [&#8230;]",
-      "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
-      "source": "The Verge",
-      "published": "2026-11-29T20:30:00Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B7018.jpeg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "7a2c40201f8e7eeaf409f3",
-      "title": "Is the newsletter business slowing down?",
-      "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
-      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
-      "source": "TechCrunch",
-      "published": "2026-11-29T20:20:12Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/03/mailbox-letters-Getty.jpg?resize=1200,800"
     }
   ],
   "countries": [
@@ -6601,5 +6601,5 @@
       "source": "World Bank"
     }
   ],
-  "source_count": 22
+  "source_count": 19
 }
