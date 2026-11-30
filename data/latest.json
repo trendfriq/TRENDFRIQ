@@ -1,6 +1,114 @@
 {
-  "last_updated": "2026-11-30T19:43:27.692386Z",
+  "last_updated": "2026-11-30T20:30:30.735746Z",
   "articles": [
+    {
+      "id": "13c96f845c6c31eb547040",
+      "title": "CERN: How AI-Powered Solutions Could Make Research Infrastructures More Sustainable",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc3dtdzgwVk9qLXBtUTF6UUZqaWgyeUJNeXZqUFhlZWZfSks1ekVnaXRTQmJka09TenZvbm9kVV9HQXZreHRaREV3eWNYVFluU0lMSmJyVlNUR1VQazNTZjVZa0VRUnloVU10bjhpLThsYWI2LTkzcG16VDhlaWU1UXYzYlhxQ3lyeEhwWmVDN3JEVFdmZmlQcmhKRWpRVmVLcThSUGE5TG02cWJPWUEzaGtiUUFKbE5Mb282QTRCM0JnMjA?oc=5",
+      "source": "HPCwire",
+      "published": "2026-11-30T20:21:49Z",
+      "category": "Technology",
+      "topic": "Artificial intelligence",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "0036f12a16a40866f160e9",
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T20:09:28Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/deChabot.jpg?resize=1200,780"
+    },
+    {
+      "id": "107c8a9903567f1fd9df55",
+      "title": "US issues advisory saying China is riskier for business",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQc24yR2lnU3Q5VE5Dd1RiMkFvNEtxOU15bXQybEhpNnlwNXFrd1ZMV1ZVMm5wMzU5MFhQODNnMlNFRzZhNlBYa0UtaEM0Y2VLeGVpNGVKeXE3dmhnTWNTVk55bTdseVliWUp6X0NiV19qOExhaTF1ck04VmNXZkx4dHBZYktoNkJkZGh5Xy1mZ19QaDdZZk5DTWlXTmg5ZzJybm4yVS00MWFoMlpMWHVwbS1xUXdzRGQycmlETHBPTXdWY083WDRhbE5NUFRqTlFnT193emt3UzlkWmdDZ1hXSWJPSDU4d3d4YTAw?oc=5",
+      "source": "The Lufkin Daily News",
+      "published": "2026-11-30T20:08:17Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "0afe101b8041d00ad9bd4b",
+      "title": "Trump administration issues new warning to US companies about risks in China",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOYndscmdYNWNKckw0bktBSU5JV1JQUDV2RVQ5T3NXLU83N0Zzd2J6V09hdXpBcW9WUVN6cWVSTU5oaWI2WlAwQUZpTm83ek9mdVloZXNwaE9uMkhRWlBYclNLcnJ0M1poY3RKVWpXel9JUTZoaWNQRldGRklUSjZLbDVoc28zdFVEQ3NqNUhnbjI1dkV3MmY0UTRERnc0Rk5hbE03Um81cGoyYUtoZ1BDRWxQSVBFVWg2QVFzYXNhRFVCV2JJZUttQXgxOV81eTIxaW9nVXpGdU5ZcGM0UjlBUlRiZDJySjIwa0d5YndvbzZMdy1pYWhlUTR0V1BMYndWWFQ4VmNUUVZkUQ?oc=5",
+      "source": "Bozeman Daily Chronicle",
+      "published": "2026-11-30T20:04:08Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "21c6000797e715bffbbef1",
+      "title": "US warns American firms about increasingly dangerous business environment in China despite Trump’s courtship of Xi",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNMUNmcENVVjJxYXZWRjRodzRseDdlSTMzbnhLZnVvcnNEM0dmYzRUQkE3emZhaTZ0YTdMOTk0Y3Z4QzNXNVVmVjkzRjZoRHFqMV9SWUVQYWlob1ZYTzlWMUhfcXJvMWNocFk3WFoyRUcwRmU4NnZudDJFMU1QZzgzM1MtV3A5RjFFcF9XOWVsT2VwLXdDOThKYThrVTFHT3JJdEI0b3NSSFhXWDVZZ0ZvaUlDYWVHTHloLUlkTXVIekhyMl9WYVBHSjdiVnV6YkpZUmpYWjNHdkplX1VreHhYcElPV1pwYnU0WmxQcEV1YmxJMnkwLW0zRTQyem9QQ29Xdzd2aXMtSEE2Qi13cUt4b0x2ZkxZRExvbjZpaEtuNWxzNjcxN1d0NmRHTQ?oc=5",
+      "source": "GazetteXtra",
+      "published": "2026-11-30T20:03:05Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "4dea0115d950a92198983a",
+      "title": "Machado issues ‘come home and help’ plea to Venezuela’s 8m expatriates",
+      "summary": "Opposition leader sets out blueprint for her country’s future after returning from exile Venezuela’s main opposition leader, María Corina Machado, called on millions of fellow citizens to return home as she launched her blueprint for the country’s future. Nearly 8 million people – about a quarter of the population – have abandoned Venezuela over the past dec",
+      "url": "https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates",
+      "source": "The Guardian",
+      "published": "2026-11-30T19:51:44Z",
+      "category": "World",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/a362e8ff49e5db9360c164bbd9f8e63ca5992401/377_0_3767_3013/master/3767.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1c13e28e814c207f9e15ecc2ecafd41c"
+    },
+    {
+      "id": "c463b80855f0bd5bd31351",
+      "title": "Delia Smith joins campaign against £1.2bn Norfolk datacentre",
+      "summary": "Writer and broadcaster speaks out against environmental impacts of such developments and risks of AI She may have taught the nation to boil an egg, but now Delia Smith is hoping she can turn down the heat on climate change. The veteran food writer and broadcaster has joined campaigners in a fight against a £1.2bn datacentre in Norfolk. If approved, construct",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks",
+      "source": "The Guardian",
+      "published": "2026-11-30T19:48:14Z",
+      "category": "Technology",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/eaf0c3dffa36419eab8c6988461c58201d283524/0_296_5464_4369/master/5464.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=00502473ce295286cd761b4750c06ede"
+    },
+    {
+      "id": "205b4f282966ed3939940f",
+      "title": "Manufacturing Comes to America with $125 Million Pharmaceutical Investment",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUNEUlBTX2ZUbm1NWDh2SmlWM3c4eFJlc000cUdqZHRKSWp6a2VlQWNXUXBWNjdBdDR2WDFmeXNfMDJhV0xlTWJ5MkpxYUZoY1JaQ3Yyb0JJOHNBVE5YZDlKdE1TVU5QZDV5QWdRRThzZUxqSFFyam1mQU5jc0pmaUZESGc0SFBEX1FKUE1lVVFwWDhWSUVtc1lSMGtWb0IweE4zczdwMkRmUQ?oc=5",
+      "source": "Texas Border Business",
+      "published": "2026-11-30T19:46:50Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "c581fad24e940ca978b056",
+      "title": "Burnham calls for global action on AI to avoid ‘significant harm’",
+      "summary": "PM says UK’s G20 presidency should be ‘a line in the sand’, as Anthropic delays its next model for security checks AI is reaching a tipping point where it could soon create “significant harm”, the prime minister has warned, after his own advisers predicted the technology was set to outstrip human control. Andy Burnham’s comments came as it emerged a cyber-at",
+      "url": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
+      "source": "The Guardian",
+      "published": "2026-11-30T19:44:56Z",
+      "category": "Technology",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/431a0e5a4f3b97e4d0bb1b6cc36b5bf4dea3569d/2079_605_5860_4688/master/5860.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0565c28ac05b907030d7fb4da80d11ea"
+    },
     {
       "id": "707f68e8f347778e4b421d",
       "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
@@ -50,6 +158,18 @@
       "image": ""
     },
     {
+      "id": "36f61caf103ba072248ad7",
+      "title": "My favorite Govee lamps are more than 30 percent off today",
+      "summary": "If you’re looking for a holiday gift or discounted smart lighting, Govee’s Table Lamp 2 is one of my favorite options, having received it myself once as a gift. And right now, Amazon, Target, and Govee are all selling it for $53.99 ($26 off) for Cyber Monday, which matches its best price to date. Govee’s [&#8230;]",
+      "url": "https://www.theverge.com/gadgets/1046688/govee-table-lamp-2-cyber-monday-2026-deal-sale",
+      "source": "The Verge",
+      "published": "2026-11-30T19:15:00Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/Govee-Table-Lamp-2-Lifestyle-Image-5.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
       "id": "e41beb780ceb73a3e45463",
       "title": "Automattic’s troubles continue with more layoffs, sources say",
       "summary": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
@@ -74,18 +194,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "205b4f282966ed3939940f",
-      "title": "Manufacturing Comes to America with $125 Million Pharmaceutical Investment",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUNEUlBTX2ZUbm1NWDh2SmlWM3c4eFJlc000cUdqZHRKSWp6a2VlQWNXUXBWNjdBdDR2WDFmeXNfMDJhV0xlTWJ5MkpxYUZoY1JaQ3Yyb0JJOHNBVE5YZDlKdE1TVU5QZDV5QWdRRThzZUxqSFFyam1mQU5jc0pmaUZESGc0SFBEX1FKUE1lVVFwWDhWSUVtc1lSMGtWb0IweE4zczdwMkRmUQ?oc=5",
-      "source": "Texas Border Business",
-      "published": "2026-11-30T19:09:16Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
       "id": "0e79d72565d3b36f6580dc",
       "title": "Nintendo’s Switch 2 console is $50 off for Cyber Monday",
       "summary": "If you’re hoping to save some cash on a Nintendo Switch 2, you can still do so through Saturday, December 5th, giving you a few more days to take advantage of the excellent holiday promo. For a limited time, Nintendo has knocked $50 off one of its two current console bundles, temporarily rolling back the [&#8230;]",
@@ -96,6 +204,18 @@
       "topic": "The Verge",
       "country": "",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/257769_Switch_2_AKrales_0093_fe9169.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "38ac5cb6d7a60a4a42e049",
+      "title": "Abdullah bin Zayed, Djibouti FM discuss economic, development cooperation",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lUFdJOWN2aEtwUkNtUk9TdThDZGNSNVh5QkpFcnNQYXpIb2pxbG5BTll2MG8xNU1vV2I2cWtKbWppWG5wRjBhU244dVlnTG45VURYRWtBTTN3UW1QT1FPLTA2Y0M1SWF4WkFPc3piT0I5MVJrSWhwbVNB?oc=5",
+      "source": "وزارة الخارجية الإماراتية",
+      "published": "2026-11-30T18:52:40Z",
+      "category": "World",
+      "topic": "World affairs",
+      "country": "",
+      "image": ""
     },
     {
       "id": "a80f49e4644d2e1f996d7d",
@@ -182,6 +302,18 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98ac/live/9160add0-c3e7-11f1-bc2e-018d645d8d21.jpg"
     },
     {
+      "id": "6de725099df64714b127a0",
+      "title": "APEC 2027: Chinese professor analyses trends reshaping regional value chains",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMU84cjZKdnNJaEZjUndiR0lYczlWSDB6UGNuSUJpSE5sckhKbWNXbzFpRy1TX3RWMjd1TXB4SDdobVl6b1RKTkt4ZTY5b2hXcGo0N25tR2UzNEtlLVJmTDZ1cHNQOHBVMWthT2o0bmVEMmZyTzZLa3RQVjMzemV3empfWWtCTU1FVHZyNF9PUGVlVmlvY2V3WEtnZzREY3ZBQU1scVpkVF9YQlFYejdCZklJLUlkd1k?oc=5",
+      "source": "Vietnam+ (VietnamPlus)",
+      "published": "2026-11-30T18:28:00Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "c9140ea065c2ad0ab40a46",
       "title": "DWP cyber attack likely carried out using AI, says Burnham",
       "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
@@ -230,6 +362,18 @@
       "image": ""
     },
     {
+      "id": "d0cfc2834c794ea86a2ec8",
+      "title": "Inspire Brands Announces Scott Murphy as Chief Executive Officer",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTThBSHpjU3JEOTdYX3F5OTRXSnhPdExCZFZic2d5QUhIWXJ5N0FPLUMyQU5rZUpRR0RLUzJyXzlqelQ5ZzZHUHdjejFMSDJvNURJMnlLaXdhTFhjb2dUS0JIaVNaVkpZLW1hUktONGktSHd4NWl5RGVkS3hYT1lFNTd3Tm14bEE1U0xRbk9xQlhwaTItV3c0WVVJMGFBRWduakx1WXpzZmZTR0VzUDRtdXpmU3NqX01WbDdKQnVn?oc=5",
+      "source": "Business Wire",
+      "published": "2026-11-30T17:40:00Z",
+      "category": "Brands",
+      "topic": "Brands & business",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "8b061cf8e5a716327a0650",
       "title": "Skims Appoints Julia Collier as Its First Chief Marketing Officer",
       "summary": "",
@@ -250,18 +394,6 @@
       "published": "2026-11-30T17:36:22Z",
       "category": "Technology",
       "topic": "Artificial intelligence",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "38ac5cb6d7a60a4a42e049",
-      "title": "Abdullah bin Zayed, Djibouti FM discuss economic, development cooperation",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lUFdJOWN2aEtwUkNtUk9TdThDZGNSNVh5QkpFcnNQYXpIb2pxbG5BTll2MG8xNU1vV2I2cWtKbWppWG5wRjBhU244dVlnTG45VURYRWtBTTN3UW1QT1FPLTA2Y0M1SWF4WkFPc3piT0I5MVJrSWhwbVNB?oc=5",
-      "source": "وزارة الخارجية الإماراتية",
-      "published": "2026-11-30T17:33:49Z",
-      "category": "World",
-      "topic": "World affairs",
       "country": "",
       "image": ""
     },
@@ -326,9 +458,21 @@
       "image": ""
     },
     {
+      "id": "aeab17b31bb636076adf87",
+      "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWHNJQTc1bWR2V3JwbWxFMDBkbHkzY3F3NzN3TDA3YmtIWktUWkhMbmdzYkk5NWVSSkJ1eVpQVGxETnJNYjVfS2ZaRi1USmRfQVNqTXgzQ1NPbW05YzhUY0VzVkdOZDF0V2FaTkx2N2x1U0hrVGN1TWZBcEFmTDk3QzRtWnRNRWxDRXdpNFhVcDV4elA4OTJrVGpNWHBvRUcyMXdLSXhLNk5tU1B3ZlZZdXUwYTlYVDItTkhrMVdMMWczXzlTaTJBU29oR3dNcDRmX0I2d1lUcUVnTWtkNnRrUlI2MFdMMmdmTWJXMVcxNERjMEdYdFhN0gH3AUFVX3lxTE9Yc0lBNzVtZHZXcnBtbEUwMGRseTNjcXc3M3dMMDdia0haS1RaSExuZ3NiSTk1ZVJKQnV5WlBUbEROck1iNV9LZlpGLVRKZF9BU2pNeDNDU09tbTljOFRjRXNWR05kMXRXYVpOTHY3bHVTSGtUY3VNZkFwQWZMOTdDNG1adE1FbENFd2k0WFVwNXh6UDg5MmtUak1YcG9FRzIxd0tJeEs2Tm1TUHdmVll1dTBhOVhUMi1OSGsxV0wxZzNfOVNpMkFTb2hHd01wNGZfQjZ3WVRxRWdNa2Q2dGtSUjYwV0wyZ2ZNYlcxVzE0RGMwR1h0WE0?oc=5",
+      "source": "KOMU 8",
+      "published": "2026-11-30T17:25:00Z",
+      "category": "Technology",
+      "topic": "Artificial intelligence",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "21d96e039dd8cd234eae2b",
       "title": "The best Cyber Monday Apple deals on watches, iPads, and other gear",
-      "summary": "If you missed the slew of Apple deals available over Black Friday, Cyber Monday is giving you yet another chance to pick up the latest AirPods Max or upgrade your Apple Watch at a discount. Many of the deals can help offset some of the unfortunate price hikes from earlier this year and even extend [&#8230;]",
+      "summary": "If you missed the slew of Apple deals available for Black Friday, Cyber Monday is giving you yet another chance to pick up the latest AirPods Max or upgrade your Apple Watch at a discount. Many of the deals can help offset some of the unfortunate price hikes from earlier this year and even extend [&#8230;]",
       "url": "https://www.theverge.com/gadgets/1046473/apple-cyber-monday-deals-2026",
       "source": "The Verge",
       "published": "2026-11-30T17:21:28Z",
@@ -402,6 +546,18 @@
       "title": "EU Warns Greer That Bill to Curb ASML Exports Would Hurt Economy",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM1VWNnJ4NjJBeXJHVVl2c2tfdVVrak9PaS1Va21OUmdLbmNMd0pxTVRSV2U2NEFEQUt2VmFCSnUzRmM4THVOYTY5cURFYkNSS3FneGNtN0ZaZUU0ZGFFRFVJbmo2YXBPUFFhWjNHRWNWbGRQdDEzckF0c0dwM1ViU0ltZkw3bWJPdjJwd3ZpRW9TSGVsVEV4UHlhZk5VNnpVSlNPWnByem13ckpFa0xfRmxCTlU5dw?oc=5",
+      "source": "Bloomberg",
+      "published": "2026-11-30T16:50:00Z",
+      "category": "World",
+      "topic": "Europe",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "ab8e2fe2ed9c4035d42df5",
+      "title": "EU Warns Greer That Bill to Curb ASML Exports Would Hurt Economy",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR3FEV3IwWnBwMUJRSzJMaXdSeEZnd2xZMEdnaWxKdDhtTVpoZWhFWkpQMkl3R1E4eFhLQXg2YlotM3VkQ1g2VEZVa0RFbk5LWEwyejVoNHNOeWZpc2EyS1I4S3d1QVhvS0xBbmpveDU3NlhLLVNzSkdQRVp5N0l5VXV5VlBrTEtqelFWVlJtX0drWFpmTGtuWXNGOUV5TXRvTDRDUmIxdlpRcGlBR0gxcmZ4OEk1UmZOVUF1MWZRY2hTUjJZVUdITFln?oc=5",
       "source": "Bloomberg",
       "published": "2026-11-30T16:50:00Z",
       "category": "World",
@@ -492,18 +648,6 @@
       "topic": "Brands & business",
       "country": "",
       "image": ""
-    },
-    {
-      "id": "c581fad24e940ca978b056",
-      "title": "Burnham calls for global action on AI to avoid ‘significant harm’",
-      "summary": "PM says UK’s G20 presidency should be ‘a line in the sand’, as Anthropic delays its next model for security checks UK politics live – latest updates Andy Burnham has called for renewed international action to keep a check on AI, saying its capabilities were developing so rapidly that it “could tip into a technology that creates significant harm”. The prime m",
-      "url": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
-      "source": "The Guardian",
-      "published": "2026-11-30T16:26:09Z",
-      "category": "Technology",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/431a0e5a4f3b97e4d0bb1b6cc36b5bf4dea3569d/2079_605_5860_4688/master/5860.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0565c28ac05b907030d7fb4da80d11ea"
     },
     {
       "id": "54c0abd8cb0068271153d4",
@@ -1034,6 +1178,18 @@
       "image": ""
     },
     {
+      "id": "f141a05f45cb43e005b658",
+      "title": "4 Utility Dividend Stocks That Lagged in 2026 Still Pay Dependable Passive Income",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVWhaTlBnV1RtMXhyVG1VQjhOOWlzc1NDaloxdDR6aFF5Zkdmbk91bXFiNnVRSTdoN2JjUFBfX3pRcnZmN3FpOTl0MkFCdHRST0ZBcmI2UFRCcWd1Mk9xUGctVThpTVQ3SEp1bTZvTWY5WEdudHFVNDg0MGtoM0FNaFVSNHBnbk5ObklOSlZEYnN2ZGdtTVB6UFZtbE1GRnZ5aDA2aDMtdnFKdVVYQWxRQVNyWmZETHJXVkhfYWNlUDFmdjg?oc=5",
+      "source": "24/7 Wall St.",
+      "published": "2026-11-30T14:56:00Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "cfb8d4c1877cd90c38d1c1",
       "title": "Recession, AI shock, a financial 'accident': Mohamed El-Erian flags 4 biggest risks for investors in 2027",
       "summary": "",
@@ -1060,7 +1216,7 @@
     {
       "id": "dae4dd3bd9404d46742744",
       "title": "Benefits recipients warned about fraud risk amid DWP hack",
-      "summary": "Department tells welfare claimants to remain vigilant, with online benefits systems offline for a fourth day UK politics live – latest updates Tell us: have you been affected by the DWP hack? Millions of welfare claimants have been placed on alert for fraudsters after a major hack left the government’s online benefits systems partly out of action for a fourt",
+      "summary": "Department tells welfare claimants to remain vigilant, with online benefits systems offline for a fourth day Tell us: have you been affected by the DWP hack? Millions of welfare claimants have been placed on alert for fraudsters after a major hack left the government’s online benefits systems partly out of action for a fourth day. The Department for Work and",
       "url": "https://www.theguardian.com/society/2026/nov/30/benefits-recipients-warned-about-risk-amid-dwp-hack",
       "source": "The Guardian",
       "published": "2026-11-30T14:38:01Z",
@@ -1284,162 +1440,6 @@
       "topic": "The Verge",
       "country": "",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268858_Eero_Robot_Wifi_Deployment_AKrales_0345.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "ce8de449ea5deed9f1b4ef",
-      "title": "Why North Africa is the new frontier in Gulf rivalries",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORDA5WGk0LUxXUk1mR3k4VW5tWDdZaUxtNUh2dm5Pd2RTWmI0WmN4cndtMXNDZmVJX3JlV3A3OVpXdzk5cEY4V0tyUzlyekVSa2k0Q0tKb3BHeF9sX3RERUVkWEg2RC1mMnVWTFJJMDlacnY5eUlsLXhPWXA1Q05wWm9OWWtqeWQxYTVuTm1pZDJyTVNlX1BlNHdR?oc=5",
-      "source": "The Africa Report",
-      "published": "2026-11-30T13:57:58Z",
-      "category": "World",
-      "topic": "Africa",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "1545e0e5c667f8347eefe3",
-      "title": "Ahlibank’s Said Abdullah Al Hatmi: Building The Next Chapter Of Sustainable Growth",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUzFYUlQwdjFQR3psN3NNVW15SkFoeUVoWDFNbzlud2hvSE5LQVA5UFByWk9KQjVBejJ1Qy1oaEMzNmVkWk9icndjbkRSWDdDU1VYbVNNaGt6VnRCczVBa3lZaFpya3dPcWtzZ1lqNzJBZU8wSERKdGFzRDdzYVNFRzFrMmF3SXRNMXR5V1dtTDhydUhCckViZ2ZjT3JMWW16SmE0Z3JLM3ZhVzBmM3F5Zm5zYmU3czQxalFzYVRudE9jZksxOG1JMWltalBnSlo4bVZn?oc=5",
-      "source": "Forbes Middle East",
-      "published": "2026-11-30T13:55:04Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "9459625bed5d98795a1c50",
-      "title": "Egypt eyes joint investment projects in Africa, announces embassy podcast - Foreign Affairs - Egypt",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44V0RiVEpyT1laVF9VNjktZE9rZXNaVEszYlZFczVvV0tZclVUNnNuYkxvZW9RT0tjdEtGUEItWVZtd0xfMktHVDgyLWJpMmZJR1JrTnlaMkU?oc=5",
-      "source": "Ahram Online",
-      "published": "2026-11-30T13:52:48Z",
-      "category": "World",
-      "topic": "Africa",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "18d409a05910546d138100",
-      "title": "Smart Cities Americas: Connecting Miami to the Future of Urban Innovation",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMTVTMnZkZUxGeXA0bWt2Qmk4cEFjaUkzRkRobWU4MmlicDQzVHRVVUJMOXRsd1IzdHQ1bnZfNkZsbGlfWG56M0Z0U0hKbTBRNzIxVHhOQktpTDJxNXpYN1J6ZmhrdXdMRFNETHZqekd4MGRza2xodF9sNHEtWlRROEJ0N1ppU0VIU3AtREU1TmZ2VTE4VVpHcncxZjdDMTFOQkprNUdYYkRRM3JsVFczZTJwcWVpYzFEc0ZobkNsTDB0dEU?oc=5",
-      "source": "The Columbus Dispatch",
-      "published": "2026-11-30T13:48:05Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "6855631a00d3def1ffe722",
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "summary": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed as AI-native alternatives to traditional word [&#8230;]",
-      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "source": "TechCrunch",
-      "published": "2026-11-30T13:47:50Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/AWS-QuickDocs.png?resize=1200,600"
-    },
-    {
-      "id": "e474d60699780e977e71c5",
-      "title": "Wheat Starting a New Week with Gains",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONzljYnZFVG9BRGtKWW13NFlCNHpMbW8yQ0ZqYXg1anFlTnB5cXdFUTNmQ3Bha2Z2SmhLS1E0U3g5TlQ3eTVDVUlpbUxva2xjQy1IeFZwTmJ3alJFVjJJTkxtZ0RTZ2x1U3dyVm83b2w0TjZ6Rzg5b3NQX1I3VG12STNmSVdTODQ?oc=5",
-      "source": "Barchart.com",
-      "published": "2026-11-30T13:43:14Z",
-      "category": "Brands",
-      "topic": "Brands & business",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "f3c71c7531b0ab0c9d1811",
-      "title": "GTA VI just got a gigantic update with all kinds of fixes",
-      "summary": "A little over a week after launch, Rockstar has put out a huge update for Grand Theft Auto VI that includes important fixes and smaller tweaks that cover just about every aspect of the game. Perhaps most notable is an update for a glitch that unlocked the game's frame rate on Xbox consoles; Rockstar says [&#8230;]",
-      "url": "https://www.theverge.com/entertainment/1046322/gta-6-update-november-30",
-      "source": "The Verge",
-      "published": "2026-11-30T13:40:28Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_B.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "48728e990079a9347c1f8e",
-      "title": "Smart Cities Americas: Connecting Miami to the Future of Urban Innovation",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTURBUW9sYTdmUkd1RnVRSlN3aFRzOTJfQmRINkIxUDVrRzJ5VmNTNU52SkpGaGZmR05pbmNHQmM1aDczLWtWcmF2RnRFWHNQeWZXclZpOGwyZmctX2FLSUt4Q2JIQzU1RktLanJ4a1BKMllzWEt6V3l3QUFBSDdEdVA4ajVLclQ2UU5TZXVuQmJsWGwtVV82OTJYalh5dXgzX1d4WXNCY3FWdkJrS0FUdlFEbmo3ZHBhdDk5TWdRRQ?oc=5",
-      "source": "The Journal News | lohud.com",
-      "published": "2026-11-30T13:35:14Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "8f3b86b8e9df9c44c3a4c0",
-      "title": "Does Anthropic's Claude Chatbot Sabotage Users?",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOekdDQW9PZU5paHgwM2FhWXcxN1ZIbUVab0l1SGVVb3pTVzBDSS1jR1l0c3FfX3QwNnZFVk4yTmJKaTlVSkpBaG1YQW9UeVBmdzB3X055MTFxSzBOYUlua1ZMS0dCUWV0MFNYaXZDZDhyaXdmMWN1cFdPTHIxREtaTUhha1E?oc=5",
-      "source": "Tempo.co English",
-      "published": "2026-11-30T13:35:09Z",
-      "category": "Technology",
-      "topic": "Artificial intelligence",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "cfb8a7ce6aeb737f6d0348",
-      "title": "Linus Torvalds Responds to Massive 41,000-Line AI-Generated Code Submission to Linux Kernel",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb3VUa0lsaWNlZkRGWFdRaWNZS0tYaWs5SXl1MmZNSnN6UHVsQXNBMldBTUhMNnZ2ZUk2STZzMDBzRjJENEZudWVfN2R1ZTRZM3FWenJjSzdsN2NqWDFQT1ZRYlhqcTBLb2NBcDdjY3l3QTgyUTk0dlhRRF9wT2h6SkpfQmwzQ0JGalJDWGhuTU43cXJPSGFpTV9iMzRsclB3LTJ1VVNqNW1nQUhwOEhFZTQ2WjROWFJwRFZkNC11em8xUQ?oc=5",
-      "source": "The Tech Buzz",
-      "published": "2026-11-30T13:33:03Z",
-      "category": "Technology",
-      "topic": "Technology",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "0d7e4362cf51ad419a94dc",
-      "title": "The Verge’s guide to Cyber Monday 2026",
-      "summary": "Whether you&#8217;re finally upgrading your TV or just getting a head start on holiday shopping, Black Friday and Cyber Monday still offer some of the best chances to save on the gadgets we prize most at The Verge. From wireless earbuds and smartwatches to robot vacuums and the latest gaming gear, retailers continue to offer [&#8230;]",
-      "url": "https://www.theverge.com/gadgets/1027765/black-friday-cyber-monday-guide-2026",
-      "source": "The Verge",
-      "published": "2026-11-30T13:30:00Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_Black_Friday__Cyber_Monday_Content_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "be3ee07788a090aa52727b",
-      "title": "Apple’s latest Product Red lineup includes HomePod Mini 2, AirPods, and an AirTag",
-      "summary": "Apple has taken the wraps off a new lineup of Product Red devices, including a new HomePod Mini 2 with red mesh and a matching power cable, as well as AirPods Max 2 in silver with red accents. There's also a new Watch Series 12 with a titanium case, a custom red band, and a [&#8230;]",
-      "url": "https://www.theverge.com/tech/1046299/apple-red-homepod-mini-2-airpods-max-apple-watch-airtag",
-      "source": "The Verge",
-      "published": "2026-11-30T13:27:12Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/apple.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "9136e0b1275997ce51385f",
-      "title": "A new digital powerhouse: How AI could transform telecom networks across the Middle East",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLVJEQnd4X2ExSkZCRTRWNF9lM0lNQkZRS3dsRUxLNW9QMXpJMl9DOElEOWJzZTVfS2hQaG9Mb3FmNW5nbGhYTGFSZzk0WU9wSE9lNkFVQjFDNGxfNFlicmt1SnJFMmJfUk45a2xjckdORnJlbUtoQmFmcGJ5X1pMNUoxb3JySHVJSzNOLTRyWjBvcUR5U1Y0YTNlZjFVLXdIZDhpR0ttaWNncHVKWjlEeVZaaGNZeHIwRHo4R1BSTGY4MDR4NTF4NHRn?oc=5",
-      "source": "Gulf Business",
-      "published": "2026-11-30T13:22:28Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
     }
   ],
   "countries": [
