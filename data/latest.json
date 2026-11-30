@@ -1,17 +1,65 @@
 {
-  "last_updated": "2026-11-30T03:01:57.941697Z",
+  "last_updated": "2026-11-30T04:16:59.254777Z",
   "articles": [
+    {
+      "id": "1e4cdbe50de38b8b9126ac",
+      "title": "Despite Inflation, India’s Economy May Deliver Another Near 8% Growth Quarter",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtT1dHUGR2M0ZJS3d1M1BkWlN0UzhkZ2ctV3NVOUo3X0lmQmV5UkVfVlZPRk9tbDRKeXlCQW1fc3N0NE5kTGxnMHZuNXJ0TFVxTHk4?oc=5",
+      "source": "شبكة تواصل الإخبارية",
+      "published": "2026-11-30T04:11:53Z",
+      "category": "Economy",
+      "topic": "Global economy",
+      "country": "",
+      "image": ""
+    },
     {
       "id": "430606413d5f2a5dffc7a5",
       "title": "Kim Jong Un to visit China, says state media",
       "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
       "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "published": "2026-11-30T02:41:45Z",
+      "published": "2026-11-30T03:37:32Z",
       "category": "World",
       "topic": "BBC News",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg"
+    },
+    {
+      "id": "d658c178dde7c0782a45a1",
+      "title": "Asia-Pacific confronts US trade headwinds",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vemFIV2N5RnB2elo2WDB4TXdqVWZUanJoQm9SYU41LUI2WjViT3AtY3JEMDZOcVJaTmNhVXEzSmlCcnY5QUFrRXBQeWlsdk5LYzdsWjg2VG9LWVVxdVlCakN0SzdlYzhIVnp2cEpGN1E5WXFRLS0wazdFMWZPZw?oc=5",
+      "source": "China Daily",
+      "published": "2026-11-30T03:01:47Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "02d45acd4e7b65f056c4d4",
+      "title": "Trump helped bring Nvidia’s CEO back. But Washington is making its business more complicated",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcjJBM2cxYTg0bWwzdThlX0J0RzNCVkNVQUhIaC03RHZDR2thcDRxeGs5NlAtLTlfVkliM2VtcXNoR2VLb0M1ZDh4QTZlejAxMTFfRUZPZENLbC1qMVBQWUpfRGpjMnlrbGRxUW11Vm1JMkFfOTdhUEp6SGttV1dZenVXam1mLVM1NExFOHd3MVpZUHBibnBNd3hHT0xrRGdlRUVXd0dWY29ZcGhIc2V0SmtjUEVrejhmeW5ZeUNYN1U?oc=5",
+      "source": "investingLive",
+      "published": "2026-11-30T03:00:23Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "fba106527cd78343eb6b12",
+      "title": "Beyond COP31: Turning Climate Investment into Economic Growth in Nigeria",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOal9jQnkxT0R1WTIxVVpKQ1UzQ3lNU2pLUDFFa2RVRk5ZR2J3YUkyZ0pyOWZpWkl2b2J6SGdfN1JQTjBLZHlYeFFNdnBUVnd2OFdJSHRtMkhNZmZ0dzg3dFo2aWFKenNlVkRUbmZKRENLaWhoLU5qWFZQMVlkUXdiUG4waXV4a2RfRUhET3NzcjZMVGlsOG8wbzV3OERyRm5tR05WVklxT3VXOVFj?oc=5",
+      "source": "Cross River State News",
+      "published": "2026-11-30T02:46:25Z",
+      "category": "World",
+      "topic": "Africa",
+      "country": "",
+      "image": ""
     },
     {
       "id": "5d6e617afcb92e06d762ae",
@@ -24,6 +72,18 @@
       "topic": "Global finance",
       "country": "",
       "image": ""
+    },
+    {
+      "id": "b34a3319dd875a0cf0e106",
+      "title": "Watch: Questions remain as People's Party claims victory in Spain's election",
+      "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+      "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-11-30T02:40:09Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9287/live/879a8670-ec61-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "id": "135cf4bb76af7fb0c4025e",
@@ -50,6 +110,18 @@
       "image": ""
     },
     {
+      "id": "f19a88c6ebe268c21b34e5",
+      "title": "Theracion Biomedical Targets $30 Trillion Market, Wins Prime Minister’s Award for Innovation",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvRlY4R0dVSWp3YVhNWGJSUmttQ29pVEljZXc1X3BOMzlJRGh2SDlFQzllM3NoTE5VVjZodGJOaEtRMU5YZUZINjhoblAxU3lTaXhIYw?oc=5",
+      "source": "코리아스타트업포스트",
+      "published": "2026-11-30T02:22:40Z",
+      "category": "Technology",
+      "topic": "Technology",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "de17b345f55ac2a07666af",
       "title": "Presidential Office Vows All-Out Response to Drug Crime, Bid for Interpol Asia-Pacific Bureau",
       "summary": "",
@@ -58,6 +130,18 @@
       "published": "2026-11-30T02:11:38Z",
       "category": "World",
       "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "70fa4888b5cfb471ee2c96",
+      "title": "Gazprom sets record high gas exports to Turkey in 2017",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGJjNG9uaGgzUlJ3aVktV3ZZS2pLTEVQOWoxYWhMb2JGaEUyOEVjZENxNVhhTkVTY2VRQ3kzWXhJX2QwMm9aSkFqVFI5UUxLWVZkLV9RTkZHVGxnRHlDNVlBcXMzY1dJalpialNMc0V3ZVFwVXlla2FyYmNkdUZlM2tnZHRUd3Q1b2ZYX3FIc3BkRlVrSG91cVg5SQ?oc=5",
+      "source": "Yeni Safak English",
+      "published": "2026-11-30T02:08:55Z",
+      "category": "World",
+      "topic": "Europe",
       "country": "",
       "image": ""
     },
@@ -142,6 +226,18 @@
       "published": "2026-11-30T01:00:00Z",
       "category": "World",
       "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "f1d9a887d40b6f2873681e",
+      "title": "CIO Weekly: Extraordinary Times in Markets and Boardrooms",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWtXZ0ExSlltWUNVRWR3bURqV2I2RzhLNGF1czlBOHBJanMzY0lhc1pzNEV2X1BTMW5xNFJEeHMyYkNsdDBCX2pnd1NKQzRqQzYtOWdCU2g5RVl0elAxM0M4VlpWbmdKOFBxaDBBSE9pSC1YSG5SNnpDd0d3dE9vUnY4V2M4Szc4d3BOTlg3SjlySWFrNnlWTVQtYw?oc=5",
+      "source": "Neuberger Berman",
+      "published": "2026-11-30T00:44:09Z",
+      "category": "Finance",
+      "topic": "Global finance",
       "country": "",
       "image": ""
     },
@@ -347,7 +443,7 @@
       "category": "World",
       "topic": "NPR",
       "country": "",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F98%2Fad%2Fb423c7314e2e826beeb2c6849b05%2Fap26333778215758.jpg"
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1a%2F6f%2F4186ed6c4ba9ac891921939f236a%2Fgettyimages-2307436429.jpg"
     },
     {
       "id": "f1d35f122b1b73fb605f1c",
@@ -507,11 +603,11 @@
     },
     {
       "id": "66635d3fdc4618af90c92d",
-      "title": "Forbes Middle East's Building The Future Summit – Egypt Kicks Off At GEM",
+      "title": "Forbes Middle East's Building The Future Summit – Egypt Debuts With Focus On Investment, Growth",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWG1yT3lFRkNGWVJrZ3Q5RVowRHRXQVFmdVNSSEdPMlU1RVBHazdaQzdFM2hielZCaVJfRU90Vi1CVFJoVUhOc3ktWEFlbGZuaTNtQ3hadmw1dkVyT2sySzVWcUNrZDNYMHk5S2ZURnF6TW5HaWZLYUZTekdjUUd4eUhWNm8yVjZ6QmZ2TkNkalRBZlJEdlpkeGdnU0ZYZ2pKS3h0ZlBtcnRqTUItek42ckw2SGpPaEtEV0tNd3VFc215eVVHWEh0MjJoT0Z5Tktxdy1uUDBnZlU3UQ?oc=5",
       "source": "Forbes Middle East",
-      "published": "2026-11-29T21:00:00Z",
+      "published": "2026-11-29T21:00:57Z",
       "category": "World",
       "topic": "Middle East",
       "country": "",
@@ -643,7 +739,7 @@
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZWwxMF9qRmZxbTA2SEk1TVBCeGxOQnJzWEM2RDNodEIwQ21qRjZlTkg5bU1tQjFleW1nd3c4d3I4c0c2NW9GbUJ1V2RBb2g4dkRWNTd3T3BSTWNTOVlMSWFsOVA4bTB4MXRCSHJjaUtIZ0ZTeEthcm1LNkxqZVhBZGtieGF5OEhMVnF1VUM0aUM4SUlOdGlSLWJlWXdhRTN5Y3lGQU8zY25QaU83UUxKQmFlNU9KZXFnZl9KdzIxblgyRzA?oc=5",
       "source": "The Morning Context",
-      "published": "2026-11-29T19:10:00Z",
+      "published": "2026-11-29T19:18:24Z",
       "category": "World",
       "topic": "World affairs",
       "country": "",
@@ -794,6 +890,18 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268675_HP_HyperX_Omen_15_gaming_laptop_ADiBenedetto_0011.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
+      "id": "d9f981f4f26ed45084be26",
+      "title": "What is holding back Cambodia’s rise as a cashew leader?",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXlMS3QwRG1WWTllZG1DdUZwR19MUHBpWm9lTGlKbWdaTjJicHZENEZaZE5EQ25hSENodVVyeWZKeDhZTlI2U0g2WWlZN202SFlVMXFtUGREc282Ti03RFhES1lUc05ibEs2SmNmZDJRQWlhSlNxRGR2aGNMOEg2UVlhZjJQZEFVVFVWWlk0bEhhcWcycmdQZmNR?oc=5",
+      "source": "Khmer Times",
+      "published": "2026-11-29T17:15:38Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "9c39590849f5a818dae01e",
       "title": "How GoPro built a better action camera at the exact right time",
       "summary": "The early days of GoPro are a prototypical Silicon Valley tale. One guy - Nick Woodman - gets obsessed with a new technology, and with a combination of smart ideas and sheer force of will builds a generational company. GoPro came along right as the internet became a mainstream phenomenon, and as social media caused [&#8230;]",
@@ -860,8 +968,8 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
       "source": "Bloomberg.com",
       "published": "2026-11-29T16:54:14Z",
-      "category": "World",
-      "topic": "Americas",
+      "category": "Economy",
+      "topic": "Global economy",
       "country": "",
       "image": ""
     },
@@ -1202,6 +1310,18 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/OutIn-Fino-Portable-Electric-Coffee-Grinder-Lifestyle-Image.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
+      "id": "89b223102fc86a231f604a",
+      "title": "Deere's Earnings Disappointed, But Its Biggest Business May Be Turning a Corner",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaXRfSjFrT3RrWkFVWlY2c3ozS2FPNEZydHlOWWFQM1JWcHB6dUVxNllvSXJYeER3Nl9rdWJmenZ1OXZ0MDF1anBpTmhIemo1eVlPdnplaWN3cTVHeHVnU3NwWWZDM1JUN2RRRVI5bS1GTjhJSy1ONnBPMlRWNC1laW5raXFUWHFVUTN5WjBvOUo1Tk15Y3lmQUlGM2ZhcWpydVkwVzdiZl9CX0xxSGxlZHl6OS1YQjA1cEM5UG44RVg4bjQ2WXYxUXVKejJfR09mRnpsNndB?oc=5",
+      "source": "TradingView",
+      "published": "2026-11-29T14:15:00Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "280d002e42020d82f3f777",
       "title": "Switzerland votes to ease strict arms export rules",
       "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
@@ -1234,6 +1354,18 @@
       "published": "2026-11-29T13:59:12Z",
       "category": "Finance",
       "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "fea80229a6310756c8ef5e",
+      "title": "Platinum Equity closes take-private acquisition of Cision for $2.7 bln",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdFJRREtOdGNZTWZEYjNMRlpidjh0Z0t3UHVrT1RNaGdET3ZpLTRjTFUwVWw0NUs0NTJ2NGRrSndzeDVMZzExa19UNEhMOGZlMHJJRFBybC1WeEdMbU9JUkVDaXI4bldUSFgzOXI0aEF1QVZaNGlzLWdPclZDT3VmZE9wTTcxbHQ5RkRISFJwMGpaaF81VXZVTEg0UDZaU0hHd1ZjR1ZDMUpJSWVfalRZRGwyZw?oc=5",
+      "source": "PEI Private Equity",
+      "published": "2026-11-29T13:43:05Z",
+      "category": "Brands",
+      "topic": "Brands & business",
       "country": "",
       "image": ""
     },
@@ -1308,138 +1440,6 @@
       "topic": "Middle East",
       "country": "",
       "image": ""
-    },
-    {
-      "id": "0f8f671f78eb3475dc65fe",
-      "title": "UAE eases rules for financial free zones to do business on mainland",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVTFsNGdXaVNZZ0FmYjFuQ3Fra1duM19wWXJFdE1lQkVTbldjak1GNEs5ZU12OUlyR215RDcyNlJyZWYtXzN3LS1qZzNCdlJxc3ZoR25NSmFKRVNXOTE5TjduWE0yM0VoM3dORElvNGFUcTZ3VFlHNkRZNXNTT1JzSUFnMnl6OEJYXzBLa20wd2pwN3NWOGcw?oc=5",
-      "source": "Gulf Business",
-      "published": "2026-11-29T12:51:08Z",
-      "category": "World",
-      "topic": "Africa",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "207bcba3b32b5d1cecce8e",
-      "title": "US defense chief warns of al-Qaeda comeback in Afghanistan",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRWVKc25yOG8tZ0tiM3VqZ0ZCWS12YkVEVUU3cDdzRl81RWprb1YtdHlBRUoxQWpvUHNTNWlYODBSYkY0VHJCMndfV1g0d3Rjc1ExTHpOYzI0Vi1JSzdQSUdlQVU1eW1OaUhxXzF2VjQ2dkszZzRkUVdhMTR2T0oya2hHYmNEQTN4LW95RU5oYUwyNTRmMjgzVkxOMjAwZw?oc=5",
-      "source": "Yeni Safak English",
-      "published": "2026-11-29T12:49:37Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "b12b0b308a7a246522e436",
-      "title": "Opinion | Dynamic US vs ossified Europe? Not so fast",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbVU5TEZMMWFoTEZscnV5VlFyWUthZGZMdUUyQ1NmcFlPWF93RTB0cFEwV1BBSFRrLVdTbXp4RlVNQVNXSG9pS3ZsTWFmQlJOUmVJdlpuWDh0OGtVOHhhMlNjLXhrLUJiWTY1QVl5UXhNOTVON0FYOV9nTFV3Z0ZscWxEaElqXzZ1U3dJM3RvOUZxbnhKUm1DRHRWek55S3l0OGfSAaIBQVVfeXFMTld3SFN2ak9nU0o1RG1RZDZLYkxGU0pNdzRoVGQ5QTdnMjBuNDh2a2Jld1JuZm9KM3RobDVPWFF5Ym1NcGVUaFlQWmx1RW9hdzVta1hGTVhpLTBHcWhIc3M2NkQ2YXJhaDFEaGFmTkpDM1lFV0ZWd0JLSnZ3cWVVM2tWRGZHNjlHTnZzLXNQT0d5VXNrUWFlUWJOdXlOU0ItaWhB?oc=5",
-      "source": "South China Morning Post",
-      "published": "2026-11-29T12:30:09Z",
-      "category": "World",
-      "topic": "Europe",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "4dfffedb3c3692ad524c0b",
-      "title": "“To take Indian beauty knowledge global without watering it down”: Diipa Büller-Khosla on indē wild’s ambitions as Nikhil Kamath invests",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPeV96ejlaa1pwc0tvLWxBYTlQWTl4QVphSXA2SzNtdmRmazBvXzB6WE92eWJSV1pKRFFValFJcU1CcE1mdXFVR1FWODJtMGp0N1ZhQkRRMmw1MERZUlpZZ0tYSTBNYnU4bUJWcWdCUTVTekJXSzF5M1NkUnhQWXlhRnBLcGZEY2pMOXZURzhxLWZQUkltZm5NeTdzZHFrenJZMF9CSllBZ2p5WTBqblFiTDhsOTJyWXlCaFltYmlqbGNYUUF6NjB0TFJJdm5hWS1ZNWswNXJQcXVNbEZnUjFPTTNNU2JGSXYxcVdIWklHRGh6Y3JGNWhiaXZJU3BkQXZxWlJacncyejhfMFBaR05UM3dSWmRXcTDSAZwCQVVfeXFMUEc1a1RqU09YeExacXVIUXB1Z2U4dzBZN1AtWlM3R055LW1EYU1KUjUwdGh5ekIyWjdQUnNuQ2dYd09HWFh1RkNleXE0d1ZwczJtWDR4WFBmdXdQTWdwcW1DMkpuSFBJS1pyNnQtMXJTdWZfc2FkcTZUNVM2cXpKNk81SmpITzhTb1ZCT3RDdjMxMlRiRC1ReFdSWjh3Q1oyNFB4OHRTVk92UkJUNjVRREpveWRhX3JWZS1ULUd1cjlHQXBkLS1LUkZGMDI5WXhsXzRtcFNmNkVWdTVyNnVCRmw4ek9xQUNrYWw0TmtjZHh3OFV6UXF3NVBwYXdHaU0zMHREaFUwQjdxdGhyN0FtSjVjWW1sMHp3SjNXLXU?oc=5",
-      "source": "Storyboard18",
-      "published": "2026-11-29T12:16:01Z",
-      "category": "Brands",
-      "topic": "Brands & business",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "10856e8281697d5d4f136e",
-      "title": "KKR (KKR) Weighs Full Ichibanya Acquisition In $1.25 Billion Japan Deal",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSkVoSG9MeWtOVnlJek9JMW5zNGpHNUtRM0NGMGxJZGdCOEVrZVlNcmFxZXBydTkzR1FKM1hpemJWOUJCNGgydWdlbTVVTnZqR1lHZ3dWNGFzX2hPakhaVUkyU0hDcjJJZ2xGMUJCSV9PZmI2YXRkNGNCbjQzeUZtYzdQSzIzRE1EaXQ1Z1FRZi01dUxtSDkydUk3TDNpWVNjRG9oMERLOXpfZFZjU1IzUVM0bS0yemNuY2ZnQnJ4dVZaczhPaUdTelJ0V0hCQdIB0wFBVV95cUxOanZ0bkRzTFZCSnZTN2lkVmhYQXFmR1JpcWpyTGdOZXB5NnVKTDBlRjNITWJpRnE1VG4tT0taQlVSTEdpaHdXQ1JHMmJraDhhMGhvZTN5WWttYnpLcDhraHRqaTJHOXVuZGpKdV9rQUJsYWlDcWVTSE54d0tmbnRvejlmbHNYZ0d6Vnd3Q0xld1V4Si1LbUZCR3lvV2Y2SF8yMlN2eXpNalozaE5tN1p2VnJHLXc2X2FWQXUtdDJFMlEtVFlfbUFzZ0prT1BLNUFkdjg0?oc=5",
-      "source": "Simply Wall St",
-      "published": "2026-11-29T12:11:50Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "c81d6dd4bc5ed36f0a57bd",
-      "title": "Turkish economy faces busy year-end with budget, wage talks, key data | Daily Sabah",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcng1aURGNVcxUHgxZUhNQzRVSm8xbFBveVl0WEJRYjFmTjF2U0k2UzltejRfVi1TWDVOTnIxZi1xVzNnNXh3aG1ESl9HWU5aUV9qak5CR1V6ajRuTkZuRFJ6d0Y5MnFMaVRUTERhMDhyNi12cWszZktkQWt0MFRKcDBwOFRrdnplVUdZMS1nenVzSl9zM1FteXVJYkk4X2h1bF9qWFZTTi1BRXd5bm9IdHRNWXRaQdIBtgFBVV95cUxOcng1aURGNVcxUHgxZUhNQzRVSm8xbFBveVl0WEJRYjFmTjF2U0k2UzltejRfVi1TWDVOTnIxZi1xVzNnNXh3aG1ESl9HWU5aUV9qak5CR1V6ajRuTkZuRFJ6d0Y5MnFMaVRUTERhMDhyNi12cWszZktkQWt0MFRKcDBwOFRrdnplVUdZMS1nenVzSl9zM1FteXVJYkk4X2h1bF9qWFZTTi1BRXd5bm9IdHRNWXRaQQ?oc=5",
-      "source": "Daily Sabah",
-      "published": "2026-11-29T12:09:35Z",
-      "category": "Economy",
-      "topic": "Global economy",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "22e17befafd82034db33f7",
-      "title": "The Week Ahead: Jensen Huang Attends Congressional Hearing, Nvidia GTC Washington and AWS Kick Off, US November Nonfarm Payrolls Take Center Stage",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdVZiS3VQdVJxWnIxZ3NMQmU4eXAyWGtjWThSa0VJRVhlYUNDSnUyWEFIRG5sS1JWYlZoSF9uNnhFQkZxVEtpbUs5X0pGSzEycG5oblprREdjU3p0d1dTVWFkdThMOEpKcHRPNGMyZWlHWVVEeVBaU0t3M2RzVzZUNHFuZmFXRVZ6Z1c2OUE3bmxITlZBelZnaXE0TUZHMG5HM20wb09ueTMxZ3hXckhUdWUwenRZUUJrRDhveHBpTzhudUFEUWt5ZnV1N1c?oc=5",
-      "source": "TradingKey",
-      "published": "2026-11-29T12:04:35Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "b3233cc1a8b6ac13997179",
-      "title": "Israel closes Ibrahimi Mosque in Hebron for Jewish holidays",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ3VPbTBxQmtXd3R5cWhVRVNXOGVVanBDdEthbm11TXUtMGwwUkpfUFhscWd6Z2tUdzVJcHNvcUE0Y1lhR19GVGt6dXpmS3B5WHNLTzZvSUdZYkZ0T25QRlNCUnhZT3BhZG1OaDJwMjBvdnZLRW5mSGlJU0FHS1prRVZUeDJ0Yk9nWnhfWEdUVnpXOC1BLXk0Qi1HYURRWEE?oc=5",
-      "source": "Yeni Safak English",
-      "published": "2026-11-29T11:47:17Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "3f0e4c168c677c080af926",
-      "title": "Lebanon's president, premier-designate sign decree to form gov't",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQczFoTmhxM1NUYmg1U3V4NVJYZUJjWG5kMUplNWFoLTA2Tld2QUExTnVNVGxXQ2lDY0dkb1UxMU9hTHRtVlUxMTdjenMxSzVnQ0xtZVFXdTZ5M1FueWlSSG1sT1c3NUxMczRhWVVxdFptbk1xVVpxUy11dEVoY2Z2X0Y3T3ZVUldGREZMS0MxUjJMdkpJa3MwWWF5UzRnQVRXVXc?oc=5",
-      "source": "Yeni Safak English",
-      "published": "2026-11-29T11:47:16Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "4871c2bd7ee8e4a6bee460",
-      "title": "Afghanistan’s biggest currency exchange market reopens after Taliban takeover",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTDR3dHlILVdSbkZXdk45aDRsUk1GdGQ2dHYxLTBSdzMzTGVrUHZzSE5kSU5FNnh2WTk5cm5Yb2tVcUY2SUtQeGtsSEdhV09UU0N0YkZBeVpiSExGZnNqcUtFR1lCUGU3akxmbXZuN19lUE5LTkRSaklwOVp6aW9xVW1CZTR3VmJoSndtMzBJQXhpemR5NG5NQ1ZXYXI0YXlSRHNZYmRYMnVhd3Z5OGo4WG1vajktdw?oc=5",
-      "source": "Yeni Safak English",
-      "published": "2026-11-29T11:47:15Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "d0a72d694aee94d47154cf",
-      "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
-      "summary": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences between them.\"",
-      "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
-      "source": "NPR",
-      "published": "2026-11-29T11:46:08Z",
-      "category": "World",
-      "topic": "NPR",
-      "country": "",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe2%2F3d%2F77f490a148a6b4f305f449794ccc%2Fap26321816304261.jpg"
     }
   ],
   "countries": [
@@ -6601,5 +6601,5 @@
       "source": "World Bank"
     }
   ],
-  "source_count": 22
+  "source_count": 21
 }
