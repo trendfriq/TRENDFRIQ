@@ -1,6 +1,66 @@
 {
-  "last_updated": "2026-11-30T00:23:11.937092Z",
+  "last_updated": "2026-11-30T01:59:49.439818Z",
   "articles": [
+    {
+      "id": "426eb92cf3be030757c9a6",
+      "title": "Innovation redraws biz map across Asia-Pacific",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ncXhRNmxTSjFGaURjYlRuVU1icVl0b2FuOEZUcEcyWDFFeUpPS3lheVRCdWZHaV94aXJoSU5KLUdxa01YRlJtVHZQVzZVa1g0LXdSVXdaWG90bENDRk04bElPRy1SYVJ2Uko3aHE5MXhTUGY1YXB4VzExMTNaQQ?oc=5",
+      "source": "China Daily",
+      "published": "2026-11-30T01:22:01Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "aa65ab2ccc80fdc082bcae",
+      "title": "China's economic evolution creating fresh opportunities",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa0VJaTJ2cUh2RWFRUUxxODFKMzZoeWdQOE5YZ3lLV01WOEVxM0d6TVJMNnZuTzdVMU82TDVSSFp1UjlmaXpGekRVamoyLWM1WnhaRUt6ckduNUtkTmYzRHZmWW5kX1NWcmN3YksySzlpZE95WFRVQm1SanVLaUdjZw?oc=5",
+      "source": "China Daily Global Edition",
+      "published": "2026-11-30T01:09:36Z",
+      "category": "World",
+      "topic": "World affairs",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "a42f69012fc77fd6e01d3c",
+      "title": "Columbia Flexible Capital Income Fund Q3 2026 Commentary (CFXRX)",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOUZxcEVtY3VubUt2WlkydHlqTElaenRoLUdvcl82UUxyWTliTkVyVXZSR1dPVFlUT0JIU1laQVJDMExyOVBvTVZDMDU5Wm9QTkZtN1ZCUy0zRW5ZX0xKRmF3QjV4WTdSYUFKSVNJTDJOZ05PczRJNzhjZFVuWmRVa2p6Sk11TUN2a24zdnFmRER2eUFIc2NJbEVHNjZUQQ?oc=5",
+      "source": "Seeking Alpha",
+      "published": "2026-11-30T00:35:00Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "7e165354ffe0579be5cbd6",
+      "title": "3 Australian Dividend Stocks With Yield Up To 3%",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM09SdjktYmtTcjVjcnZyXzNiSTJocFp5MlNONjVrSEJLT2w3MjF1SUpCMU5fTmE0NmxmTFFIbWJERlBJSVV3OENIUnlIYlBSUjMxRWhzSmZsMnVkZHdtM3JhcmYzcUE2al9meWxUYkpwTlNJbHFqV3RhQTJNOEVUOHZjbGM0cHZhRjJwd0RZUnZsTzJFR2tHVTJkLXZRRjBs?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-11-30T00:13:00Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "7b03b4ce3eb864f61ddb30",
+      "title": "Ireland takes centre stage as Europe prepares to take quantum leap",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96VTJqTVNXaFoxUDI1YmpSLXZ4UE8xRUo0dzViRVhEbzF0UVQtRjEzenF0U2h6RWlqX0VfZ3pYeURZQldFdkRGYWFvQ2kwTTVhR2xTN1hfQ1d2STlNTWg4SXJ0aHVRTkZFc0pTWnVrQmdNM0U?oc=5",
+      "source": "Irish Examiner",
+      "published": "2026-11-30T00:10:00Z",
+      "category": "World",
+      "topic": "Europe",
+      "country": "",
+      "image": ""
+    },
     {
       "id": "4eb533d5e5267c01b79c40",
       "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
@@ -24,6 +84,18 @@
       "topic": "BBC Business",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a274/live/2ad6c660-ea5e-11f1-89b9-f318b11567ea.jpg"
+    },
+    {
+      "id": "1bec5056ad3511ad259540",
+      "title": "APEC sets sail towards a new miracle",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT1hGamw1TGc5d3B0dmoyNEFURTM1THNwYi15UHAyTHdCMDRmajNUcmFhV1ZqOHJJaVVvMlZCRDgxbHpva2gxOTF0anEwMzlQMmF2Sjh5dnhqbU5mSEowWUNPODdsdUticEU2dWZCN3F4Z2JFT09ScjF0VV95bTI2clJ3?oc=5",
+      "source": "Khmer Times",
+      "published": "2026-11-30T00:00:19Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
     },
     {
       "id": "d562d4f2254fd843429f18",
@@ -50,6 +122,18 @@
       "image": ""
     },
     {
+      "id": "60a7291fbaf6877d6039ed",
+      "title": "Tourism: Gulf Investors Strengthen Their Presence in Africa",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ0wtOFhvNlBEVWx0VEhnSnFLMW8zUklnZVYzLW5qTHpYZGtvTUZFa1VwQ25SMm5GTUYzeWUyd2RmQnNHVFJ4RE84eEJvRGdBYmhRejVHOUE5RUdKUnpHNkQ1cmsyWU1PV3k2aFItbVdfT0tFYThUNW9kcnFlem1MNlYzOG5OUXNWRElFUGZTN2lFS053?oc=5",
+      "source": "Africa News Agency",
+      "published": "2026-11-29T23:31:30Z",
+      "category": "World",
+      "topic": "Africa",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "0e6d842f47295d1149d23d",
       "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
       "summary": "",
@@ -60,6 +144,18 @@
       "topic": "Americas",
       "country": "",
       "image": ""
+    },
+    {
+      "id": "d18a41808fa5bbed038aae",
+      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-11-29T23:19:35Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg"
     },
     {
       "id": "c37aa08b1cf81e5eaef691",
@@ -108,6 +204,18 @@
       "topic": "NPR",
       "country": "",
       "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+    },
+    {
+      "id": "da97bde87c75fe97e42c7d",
+      "title": "Spain's conservative party wins, but will need far-right to govern",
+      "summary": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
+      "source": "NPR",
+      "published": "2026-11-29T22:23:49Z",
+      "category": "World",
+      "topic": "NPR",
+      "country": "",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F98%2Fad%2Fb423c7314e2e826beeb2c6849b05%2Fap26333778215758.jpg"
     },
     {
       "id": "f1d35f122b1b73fb605f1c",
@@ -394,6 +502,18 @@
       "published": "2026-11-29T19:10:00Z",
       "category": "World",
       "topic": "World affairs",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "b21900b18dc70f2984ae46",
+      "title": "Forbes Middle East Launches Inaugural Building The Future Summit At The Grand Egyptian Museum",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbUdhN1pKNGhHQ0htM3ZYVkhvclJyQnAtVDRIT2M0RWNqZ0RFSzV6al9pb25aUTNpSEs5NThVcFlJbWF0RGt6bWpleFpqYm9jbWM3TDJ2QjVvandRZjUzd09ScElZN0lPTmRJVFJ6VU80WDQtNExPUmFMa0tGT0Zxd0Ewd2hjSnR1MHE5cGhRenlJZVFoM1hJX1VvVTJxelEyLUhjYkVveEdWb3ZCUEpXejRIWko3TlBxNjlIdHVMNXNCNHlwRnRqU3pVeWs1Q0MwZjAw?oc=5",
+      "source": "Forbes Middle East",
+      "published": "2026-11-29T18:52:14Z",
+      "category": "World",
+      "topic": "Middle East",
       "country": "",
       "image": ""
     },
@@ -873,7 +993,7 @@
       "source": "Al Jazeera",
       "published": "2026-11-29T14:50:21Z",
       "category": "World",
-      "topic": "Middle East",
+      "topic": "Europe",
       "country": "",
       "image": ""
     },
@@ -1053,7 +1173,7 @@
       "source": "Gulf Business",
       "published": "2026-11-29T12:51:08Z",
       "category": "World",
-      "topic": "Middle East",
+      "topic": "Africa",
       "country": "",
       "image": ""
     },
@@ -1318,126 +1438,6 @@
       "published": "2026-11-29T10:00:00Z",
       "category": "World",
       "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "70f9fcb0c39b22b7362dde",
-      "title": "4 OpenAI engineers and a product leader reveal how to get hired in the new era of AI coding",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdFBldmtnb21TTF9OWUgzUnZGZHRuTFdiR1FOQkV5VGlLZ3BzS0lVcTIxT1c2cGFlMV9Na0xxakZ0cXI0QzhXZHhha1JLZVA5Wm1iWnZYSzNOYkJnUkdYcjY0ZjhmVndxWnFRcnZveGNOUG5tS2RBTjRubFRmUjZkNDFUa0J3V0g2M2RCMDVn?oc=5",
-      "source": "Business Insider",
-      "published": "2026-11-29T10:00:00Z",
-      "category": "Technology",
-      "topic": "Technology",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "4e4b65e6cba5d6b5f4df16",
-      "title": "Billionaire Robert Citrone's Discovery Capital Raised Its Amazon Stake 159 Percent to $114 Million",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeGY1cHVVUUJJSmRFNnBGSzY5RGpZNmdtV3RMbU82UzMtcXFXbzRUWDJqcGVUcFlkQ09PX1pqNTNVNko0VmJEUG5qZlVSejFERHdXUlNGX0p1OEZnTElRTDJ1dWRWNWJVV2k5emdBM0p4bk4ydHpzZnVQVVd0XzZ4Nng5WGpReUppYVB0ZWtFYVNNY1lUdFRHeGpudjJ5VktENC1sQmRRVXZzaTktZW9VdlVEN0dPUUFDVDRPVG5yc2tTQ0hBYjJWYw?oc=5",
-      "source": "CEOWORLD magazine",
-      "published": "2026-11-29T09:51:49Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "01f5b35646bf963ed2a3fc",
-      "title": "Chinese and Japanese think tanks resume talks after row over Takaichi remarks",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLUw3TTVXbkZHYlZONFByMEp2RTZNSmEtWDJQQi1HcnRJQS1HejhXTWtONVl3S0dCSjF6bld0UE5iWV9KWm5kUW0xZnlwck92My1YMmFzREFubnNHVzJ4Q3Y0eVdQdzMxRlZIME5KN1YxQ2pBM2JCenNmNEFoUHBEYWtzQ1h5Y1RNaUpSZUk4ei02M3lkNWIxMG81QUxoR2JEeGZySVFTYV8ydnRyN1lDZXUta3BZNzhqR0tNeTN1aDZUZzh2T1BvZnJFRHNYZ2hW0gHQAUFVX3lxTE9JWXpQYjhOSHotVUVhc01QQjRuVXVrZm5salBLZlVLWjJRaHV1VGNKc1J1UDV3Y1lsSnluUTJIWm92OVlPbE01dldVNWJjY3NIMENIVWxwSmNJN1NBa3I5NDJ6Smt0ajFCTVB3OVZGdHF3bGw4dzg5ZGk5LUFhNUdGQjRLYWFXemdkdEc1b2dRelZwdkRLQzljZnVKT1FDYlZwc1FKTzFMQjJYVHNJc25sR29ETTRWaUVrOUsyd255SzdjeGdma3dUY2IwRUhseUo?oc=5",
-      "source": "South China Morning Post",
-      "published": "2026-11-29T09:44:19Z",
-      "category": "World",
-      "topic": "World affairs",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "d2a4a96babe1595af9afff",
-      "title": "Israeli occupiers shoot 3 Palestinians, seize 3 homes across West Bank",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdW1raURjWWdpMnpxRzU4ODd5TVJ6NXFVX1g0M2t0Sy1oTllWVzdMQk1aZ21zOVRGOFNRWXFfS2pjenNRNFBPdnZlSG9xQkZUOWxaRklUNjdOem9Kd2FiVjRNQ0l1ZDdwLWgwTHoxZXV6a2wtd3ROZE9DZm03ZmVOWUNCSjhNZGsyemJHOVZWcEVudW5VeC1CbXlmT3lQM041STdwT2NHM3RGRGI1?oc=5",
-      "source": "Yeni Safak English",
-      "published": "2026-11-29T09:40:58Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "49d91d154c9a4b670e68c6",
-      "title": "Spaniards vote in contentious election that could see far-right gains",
-      "summary": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.",
-      "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
-      "source": "NPR",
-      "published": "2026-11-29T09:38:16Z",
-      "category": "World",
-      "topic": "NPR",
-      "country": "",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4756x3171+0+0/resize/4756x3171!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F52%2Fe5%2Fea5e4cc141889c2aa69e0a55f084%2Fap26333312366438.jpg"
-    },
-    {
-      "id": "a5f3535c817d1436d33a8a",
-      "title": "Week Ahead: Spanish Election Results; Cyber Monday; RBI Meeting; U.S. and Canada Jobs Reports; Eurozone and SK CPIs; China PMIs; NVDA Hearing; OECD Economic Outlook",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQZVVRNldvWjRVMXBpa3Nwam5UWnMzUHR4eldzLUl4cDlkOVJzQUF5X0RQcFBTN1A3QWxXa3prZkNtazFDeGZkUTNfMDFjS3FMeVlDSXNFalc1cUh4NzJDTm5YTmpKbHpSLXFUdnVEZExueTJrUlBndkhnY2lTSDJfRFN4QjJiRGhQc3pPUkYzZld2eG03Vm1vSFY2WTFIU1RMSUhDdkNhcWRzakZtbVhWT0ZJYmlkUFpIdlhMLXJ1VjFxdWpfT1JmOE5qaHFCOTJQUWh1UHV5MlN6TENKVjdCbVhHVVBlb3pNclNjcEFBQUFzRy1xWnFiQUU5Qm94SVFrMU1tWV9fY3lBcDBadlYyeVUyUU5QUzFGQnlv?oc=5",
-      "source": "www.christophe-barraud.com",
-      "published": "2026-11-29T09:20:50Z",
-      "category": "Economy",
-      "topic": "Global economy",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "0effec4d75d99b588ddc54",
-      "title": "The race to turn technological capability into operational advantage",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ1JVc2toWXpEV1hISHR3OUJ3Q0xob3FNWEQ5RDdCQ3YxTDc2WlhyZEdGZjRnSU9ldzMtbzl4OE5qdUd4aVJVZ0ZFR2xuOE9Wb19kTWxUN3BuZHZQcjc4REpranR3SlkwQTk2S2l6SEVGU252SEZzcXYxOXBIR1RJeU5SWlZkUy1YWExwdE9TN3hqLThpaTdWOVJLQ3dhQQ?oc=5",
-      "source": "Tomorrow's Affairs",
-      "published": "2026-11-29T09:16:17Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "e650ec519844ce80bee613",
-      "title": "UAE Eases Financial Free Zone Restrictions Under New Law: Here’s What We Know",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRURxX1VTTXVsdWFrQWZkc2pKbk9hN1dvcEpnR0hwdlgyWjU5UXJNdlhSS05DRlF5UTMxUUdjbzJ0aENwX0JjX285SVhkUzNtZTFNRkRva1dPTFlvd2prb3ZHemxqYlhzbWJSM3ZkTDJUUURYNGFiZzlNX2Y0UWNSZjgzZ1dwWWVCNk5RcDJSZl9VNDRrVmdQYmdVWDNVVTRuZktiOXNfeGh0RGNqMWlsQlB4Y1B5em00bWE2YUtmT3Z2LTNwcGxR?oc=5",
-      "source": "Forbes Middle East",
-      "published": "2026-11-29T09:08:57Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "c25df519a7eb980158cb7d",
-      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-      "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "published": "2026-11-29T08:54:20Z",
-      "category": "Finance",
-      "topic": "BBC Business",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg"
-    },
-    {
-      "id": "8f1864dd02f8e6be6a0ee7",
-      "title": "Kouchouk at Al-Ahram Hebdo African Economic Forum: Egypt Seeks Stronger Economic and Investment Integration with Africa",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkSENBT254c1JiUm5RbFR1TUVWUnJpb1RxSWFFQ0kwVzF2Ym04aHdIcXp2UzdzcmdNTUNVVW9RR21jdkFwZjVzZlQ2Z20yV09fTDBKN09pVmRWUWFJM2Jz?oc=5",
-      "source": "mof.gov.eg",
-      "published": "2026-11-29T08:44:12Z",
-      "category": "World",
-      "topic": "Africa",
       "country": "",
       "image": ""
     }
