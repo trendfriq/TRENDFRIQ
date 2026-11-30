@@ -1,6 +1,150 @@
 {
-  "last_updated": "2026-11-30T18:33:48.684403Z",
+  "last_updated": "2026-11-30T19:43:27.692386Z",
   "articles": [
+    {
+      "id": "707f68e8f347778e4b421d",
+      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+      "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-11-30T19:37:09Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f58/live/1f2919a0-ece1-11f1-bea7-dbdff43ac2cf.jpg"
+    },
+    {
+      "id": "ae80c08255615a0f18c936",
+      "title": "Takeaways from the 2026 Manila Strategy Forum: Alliance Modernization and Diversification",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZHF4Sk9YUHQ4Tk5DRFg2eWxEaGZOa1Yxc25YbUloZmVHSW93WVJJcEtZLUE4OUJ6RXotSHF1YTY0TFpCbF9ZMnk2b3hYWHBWWDE3Mjd1NHVIQktHX3NNN0J6VGJMdXprYnRsTzdWVGtuYkFxcTJlNGNtTWJ2eUNUaXVMNXh3RjZiVWdCMkFSZ19BUVBBbkR0dW5NalMyNWdUdnlwbU4xZFdDc29XX0E?oc=5",
+      "source": "CSIS | Center for Strategic and International Studies",
+      "published": "2026-11-30T19:29:30Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "4fc12a77f8d14e1bbd2fa3",
+      "title": "What Spain's election means for Europe",
+      "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-11-30T19:23:04Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg"
+    },
+    {
+      "id": "93e43503fb745830919eab",
+      "title": "Audioboom Announces Acquisition of Sonoro Global Media Corp., the Leading Spanish-Language Podcast Network",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQU3pzM2VWUHZKWTVLU1kyRnRzUVFCbHpPX2tRWHE5UnpUQWV5N01nTWd1UlJndTFvckpiZUJnTDlPWTczM1pQbU5Jc1BfYXRaNzVOZWJxZGd0QVc3cTB2aVJncFVGQV9LeTZZSlRDSUhQa0tJdTBwaWFvT2JmV0dFUlphRDByWGJVdklSWlJfN2JIeWN4WUNULVkzRUZPRWlHR2NzekoydmxHSUxucWRXbUE2bnRkVV9GTjFUb2x6c3I0bV9VT3VCV0dqSWhMUE93MXhzRGdMdjBOQXo1UUY5YnNjYU0yQldxQVQ0VHRnR1NXMTNjVGZJYQ?oc=5",
+      "source": "TradingView",
+      "published": "2026-11-30T19:20:00Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "e41beb780ceb73a3e45463",
+      "title": "Automattic’s troubles continue with more layoffs, sources say",
+      "summary": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
+      "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T19:14:57Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/11/wordpress-automattic-v2.jpg?resize=1200,800"
+    },
+    {
+      "id": "a16376fdc2dab780459a21",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coerci",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "source": "The Verge",
+      "published": "2026-11-30T19:14:07Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "205b4f282966ed3939940f",
+      "title": "Manufacturing Comes to America with $125 Million Pharmaceutical Investment",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUNEUlBTX2ZUbm1NWDh2SmlWM3c4eFJlc000cUdqZHRKSWp6a2VlQWNXUXBWNjdBdDR2WDFmeXNfMDJhV0xlTWJ5MkpxYUZoY1JaQ3Yyb0JJOHNBVE5YZDlKdE1TVU5QZDV5QWdRRThzZUxqSFFyam1mQU5jc0pmaUZESGc0SFBEX1FKUE1lVVFwWDhWSUVtc1lSMGtWb0IweE4zczdwMkRmUQ?oc=5",
+      "source": "Texas Border Business",
+      "published": "2026-11-30T19:09:16Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "0e79d72565d3b36f6580dc",
+      "title": "Nintendo’s Switch 2 console is $50 off for Cyber Monday",
+      "summary": "If you’re hoping to save some cash on a Nintendo Switch 2, you can still do so through Saturday, December 5th, giving you a few more days to take advantage of the excellent holiday promo. For a limited time, Nintendo has knocked $50 off one of its two current console bundles, temporarily rolling back the [&#8230;]",
+      "url": "https://www.theverge.com/gadgets/1038181/nintendo-switch-2-black-friday-deal-mario-kart-world-bundle-2026-sale",
+      "source": "The Verge",
+      "published": "2026-11-30T19:00:00Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/257769_Switch_2_AKrales_0093_fe9169.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "a80f49e4644d2e1f996d7d",
+      "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
+      "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time [&#8230;]",
+      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
+      "source": "The Verge",
+      "published": "2026-11-30T18:50:02Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258218_Sony_Bravia_8_II_TV_JHiggins_0015.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "7643c67b0895d7ce97d005",
+      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+      "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-11-30T18:41:40Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d3e/live/87c0ff20-ecee-11f1-9371-396fb86471bd.jpg"
+    },
+    {
+      "id": "90af51f5a65f98b116c302",
+      "title": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
+      "summary": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published": "2026-11-30T18:40:42Z",
+      "category": "Finance",
+      "topic": "BBC Business",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d27/live/1a354480-eccf-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "id": "5ff1cd5a114d200e829cf2",
+      "title": "The Rise Of Zaid Bux, The 24-Year-Old Building Britain’s ADHD Technology Empire",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rdkQ2OTRGTFBZYlRFNHBQamxRcU8zQVR0SjE2VzFhNFhFUmlteDlDT3ZKdFFPbWtiY2pHNk42YzV5bm5KaE45MVV1dmttYVY5VmM1ZE9NaGRwNVVH?oc=5",
+      "source": "TechRound",
+      "published": "2026-11-30T18:37:22Z",
+      "category": "Technology",
+      "topic": "Technology",
+      "country": "",
+      "image": ""
+    },
     {
       "id": "6e1736836ea01ebf00eef6",
       "title": "The best Cyber Monday deals we’ve found so far",
@@ -12,6 +156,18 @@
       "topic": "The Verge",
       "country": "",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_CYBER_MONDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "b1ad2761f9964938161c25",
+      "title": "Anthropic to announce it has cracked advanced data protection encryption",
+      "summary": "AI fears grow as maker of Claude chatbot also delays next model to reduce safety threat What is Anthropic’s encryption breakthrough and how will it affect data security? Anthropic will announce it has discovered a way to break a powerful form of encryption designed to be secure against future quantum computers, the Guardian understands. The revelation came a",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "source": "The Guardian",
+      "published": "2026-11-30T18:30:45Z",
+      "category": "Technology",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/3486cb82d2c381d9c49126061ec15341b15336de/21_0_3606_2885/master/3606.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3ea3e8daeabc960488189d4ddd0913a0"
     },
     {
       "id": "18b616802817d0407b446e",
@@ -39,7 +195,7 @@
     },
     {
       "id": "421c8f15b3b29a11030553",
-      "title": "Man accidentally recorded himself stealing Meta glasses, Canadian police say",
+      "title": "Man who stole Meta glasses accidentally recorded himself with them, Canadian police say",
       "summary": "Police say they got a ‘clear view’ of a man who allegedly stole smart glasses after he recorded a video of his face Police in Canada say they got a “clear view” of a man whose ploy to swipe a pair of Meta smart glasses went wrong after he accidentally recorded a video of his own face. Authorities say a man walked into an eyewear store in Innisfil, Ontario, e",
       "url": "https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada",
       "source": "The Guardian",
@@ -74,12 +230,24 @@
       "image": ""
     },
     {
+      "id": "8b061cf8e5a716327a0650",
+      "title": "Skims Appoints Julia Collier as Its First Chief Marketing Officer",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRnB5bDNEMWwxeGRnUG8yTHE1NEh0cDVCTEtaUWsydHgtNVJzd0w4aWoycUx4elhscFVuMFp1QUotTmJGcUkxUkZUSnNSOHVpZV9wMEllYTNia3dXb2ljajg4Zk5NS21sb2NmY01td1BQX0h4QlJNSVhSczJUdXIxazF2VkxBMW5rYW52aXc4cTRhM01QODln?oc=5",
+      "source": "The Impression",
+      "published": "2026-11-30T17:39:18Z",
+      "category": "Brands",
+      "topic": "Brands & business",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "7dcb8dbf8981a05a5b5443",
       "title": "Anthropic CEO Dario Amodei Calls for AI Speed Limits, Delays Next Generation of Models",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUDQ2Rmx5NW5aVjVMOGdiNy1OUjc3YmhodF9sbXhpMEdiVEs3N2x5b0x4cmNFVFVkWThSOWFxSnI5MDBMRExDRkpOVFZsdWJDaGlfeVBzb3E4N1haZ1o2VW5jeE5HRmt4VFlwM0FhaDZockJFUFMwZG5oTGMzcjlId1p6Uk05UDRyU3ZPTVdJNXVTVXZhYjlCOG5aMk9QLTJLeS1NdXFaMWQ1dUVVS25tT0l4LUdNQVZSNE10SlEwLTYwdw?oc=5",
       "source": "citybiz",
-      "published": "2026-11-30T17:37:35Z",
+      "published": "2026-11-30T17:36:22Z",
       "category": "Technology",
       "topic": "Artificial intelligence",
       "country": "",
@@ -98,6 +266,18 @@
       "image": ""
     },
     {
+      "id": "f2ca379f73237b0d92ad22",
+      "title": "Circle vs. SoFi: Which Fintech Stock Is a Better Investment Right Now?",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbDBHQ2w3c0RORjBxWVJBanFGQS03bVc4OEJUVDlNXzBTYnFDc09lVmhJd09BNV9PUTJXbWNDOTRKQUJ2emxaNTdvS0k0WjdGbXlUSW1kRFFPdmJNdTVpYWdFbHVCa25GNExDVkZzQkdJVDllN3RBR000Tkt5RVExMnUyMTJjVm12cWdaaGFNTWZ2X1lCb1NROQ?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-11-30T17:32:00Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "089c1445d56d20deb6a700",
       "title": "Iran Warns of ‘Biggest Economic Crisis of the Century’ if US Resumes War",
       "summary": "",
@@ -111,7 +291,7 @@
     },
     {
       "id": "582ad68324cd227fbf22e4",
-      "title": "UK says cyberattack on welfare department was ‘AI-enabled’",
+      "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
       "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
       "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
       "source": "TechCrunch",
@@ -170,18 +350,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/KIT-FF-000541-copy.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "90af51f5a65f98b116c302",
-      "title": "Flights resume at Edinburgh Airport after EasyJet plane incident",
-      "summary": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
-      "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "published": "2026-11-30T17:16:09Z",
-      "category": "Finance",
-      "topic": "BBC Business",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d27/live/1a354480-eccf-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
       "id": "02efc19c815a0dd6324791",
       "title": "Can a US-EU ‘digital dialogue’ succeed?",
       "summary": "",
@@ -225,7 +393,7 @@
       "source": "Avi-Go",
       "published": "2026-11-30T16:52:30Z",
       "category": "World",
-      "topic": "Americas",
+      "topic": "Middle East",
       "country": "",
       "image": ""
     },
@@ -278,6 +446,18 @@
       "image": ""
     },
     {
+      "id": "b148dc3ceff0f3b42474cb",
+      "title": "Corporate Governance, Transparency Key To Capital Market Growth – Stakeholders",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNenRLMmlhTG0yYWZpaV9yX1A1ajI3NDg4Ym00ME12QmFmbVFpSHlPa2VvdGRFWUttWXMyYVN3aVBONEFjMWpTODRRM081Ry1TWlNoaE04QkxXVDY5bXpHRTVOZmVCZVZyUTAwZ2Y3cENSWGdXdkFLYnBScHp0eGZJQWdWMWNQdzlUOTBjMGxBUkhIOFRLeXlLMS1Mdw?oc=5",
+      "source": "News Agency of Nigeria",
+      "published": "2026-11-30T16:38:07Z",
+      "category": "World",
+      "topic": "Africa",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "29454edfc57fbebbea8f7d",
       "title": "Building The Future Summit Day 2: The Priorities Shaping Egypt’s Next Generation Of Cities",
       "summary": "",
@@ -298,6 +478,18 @@
       "published": "2026-11-30T16:31:01Z",
       "category": "Finance",
       "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "203cd27e750315eb9d8900",
+      "title": "REG - Audioboom Group PLC - Acquisition of Sonoro Global Media Corp.",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaXRBUGNHdGxselRNSlBHLU5IV282b0puYzdfM2dYWTd6X2pVUTAxOVBDZ3dKWVNCRWxuRkZ2UVliRENjZlFsY25zVlZWc2VpVXo1U0ZUX24ySHMweXVJWjdOUlJSUDhhX1VWX3lqMGFaWDhJS0hTWHlWdnZKdllCTnlyWkZoNUVxWDRWQ1BHZDBKek9qMzBYWF9jWjlONUxhZWZuanltQWZEUlU1NjIwRGJfMHNMSGVhRERySnR3Z2UxX3FCSXJvbndjc3NGbUEybU10MlpB?oc=5",
+      "source": "TradingView",
+      "published": "2026-11-30T16:31:00Z",
+      "category": "Brands",
+      "topic": "Brands & business",
       "country": "",
       "image": ""
     },
@@ -398,6 +590,18 @@
       "image": ""
     },
     {
+      "id": "1ed0c32d425fa80a534676",
+      "title": "Delphi Digital makes all its research free and widens its lens beyond crypto",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85czI1SjFhNFk0Mm1jdzh1MFh3TXpxNnVDVklPVDhfNFF3dzA1NkpQSGYyYTZNTDJOakRmOVhkcF95LUZkYWlJSi1qaDY4SXdEQUpPRy1HR1Y0bGFjOU90VThYWDBiM21Jd3Y1RmkxQ20yZXRUR3NPVQ?oc=5",
+      "source": "Crypto Briefing",
+      "published": "2026-11-30T16:03:02Z",
+      "category": "Technology",
+      "topic": "Artificial intelligence",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "5d03f7a68386af4ccf13e3",
       "title": "Apple Music Replay 2026 arrives with a look at your entire listening history",
       "summary": "Apple Music is back with its recap of all the songs you've listened to this year. This time, Apple Music Replay is launching with a new \"All Time\" dashboard that looks back at your entire listening history, including your first stream. The dashboard will remain available year-round, and also shows your total time spent listening, [&#8230;]",
@@ -484,7 +688,7 @@
     {
       "id": "35339d6b4eed98a71e0c7e",
       "title": "DWP hack was enabled by AI, Andy Burnham tells MPs",
-      "summary": "PM’s disclosure to liaison committee comes as benefits claimants are warned to remain vigilant to risk of fraud UK politics live – latest updates A hack that has crippled parts of the Department for Work and Pensions’ IT systems was enabled by AI, the prime minister has revealed, as he said it was time to draw a line in the sand to ensure humans stay in cont",
+      "summary": "PM’s disclosure to liaison committee comes as benefits claimants are warned to remain vigilant to risk of fraud A hack that has crippled parts of the Department for Work and Pensions’ IT systems was enabled by AI, the prime minister has revealed, as he said it was time to draw a line in the sand to ensure humans stay in control of the fast-advancing technolo",
       "url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
       "source": "The Guardian",
       "published": "2026-11-30T15:45:27Z",
@@ -626,6 +830,18 @@
       "image": ""
     },
     {
+      "id": "60a7291fbaf6877d6039ed",
+      "title": "Tourism: Gulf Investors Strengthen Their Presence in Africa",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ0wtOFhvNlBEVWx0VEhnSnFLMW8zUklnZVYzLW5qTHpYZGtvTUZFa1VwQ25SMm5GTUYzeWUyd2RmQnNHVFJ4RE84eEJvRGdBYmhRejVHOUE5RUdKUnpHNkQ1cmsyWU1PV3k2aFItbVdfT0tFYThUNW9kcnFlem1MNlYzOG5OUXNWRElFUGZTN2lFS053?oc=5",
+      "source": "Africa News Agency",
+      "published": "2026-11-30T15:20:54Z",
+      "category": "World",
+      "topic": "Africa",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "ce940b789c3a0bfd3d1011",
       "title": "Banking on the Cold: The snow economy goes far beyond the slopes",
       "summary": "",
@@ -708,6 +924,18 @@
       "topic": "The Verge",
       "country": "",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STK202_DARIO_AMODEI_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "12bc9167a229c4babbe917",
+      "title": "Copa América Heads North Again. Who Gets the Home Advantage?",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRlg0UE5zaThHUWJNNzY5YzdSaXZjRmdwSmZCSkpOZHJjcEh5N0IzZVoyd24tUkZwTlpTVVpXVHdWcUctbGZtcDhIdUd0UzVkYmZ4RUhxdk94cUFUYUQ3R3gzQmROdXBENjFObnVxMW9qR0FTWTdXak43OXJBdFpNNlB4ZHV5LVRsaFp5S0o0Y0oyYnR0TUcwYmRlWWI?oc=5",
+      "source": "LatinAmerican Post",
+      "published": "2026-11-30T15:09:36Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
     },
     {
       "id": "fa8f94516a7e5965c471a6",
@@ -854,6 +1082,18 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_02.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
+      "id": "e54d0f820cc449645702cc",
+      "title": "Earnings call transcript: Zoomd falls on Q3 2026 revenue drop and weak outlook",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRlM0WWt2d01NaFhrUklhQWtaalB3TllDZU4tZkFmX2lPaTVqNW5uMFpqX3g2Y0hRZ0RTUG9ySm1Cd0hHaGZyZFpfLXZmNUhQSnVaU0Q2VVR4Zkc1ZC13Q094d0lPLTl6QlN1UlQwUk1NbW9BVEswUGZZUnR1OFdXTGlsMWRTbDJ6Rmx6aDY4dGgzb3ZhaEpwajJtOHZHVVpaekVXWXU0UjQ4R24yc0p6NE5nRnByYVEzNzZFYURySXh2ZktHYXlaZ29UUDhibkUxbDA3dQ?oc=5",
+      "source": "Investing.com UK",
+      "published": "2026-11-30T14:36:00Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "a383d71dfaf532b6b8c35c",
       "title": "Kos: EU integration of the Western Balkans is a strategic priority",
       "summary": "",
@@ -886,6 +1126,18 @@
       "published": "2026-11-30T14:31:10Z",
       "category": "Finance",
       "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "fbebccf4e6519c36741efc",
+      "title": "Anthropic delays training next AI model by at least 6 weeks over safety",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTk5FZHJoRWgwUEh0bTRacUozRTlqck5kYUx6TXRSbEJ2cDA5RjJvWkxsckdoX0JJQUxvRFpSUEwyOXRIT29MN3RSVHlwRWtEUzlOYlc3RlFUYTlVVHNNbXpCa3dRMUlfd0twQk52bzVWTlRkM1dZQThLb1I4dVg3R25Jb0NvdDFPNzFfcTlwS3RETjJsRTcyUHh4YTVLMU9ZWG5OT0ZvUjIzdm1kYmpMLUs5TlVCMWkySjRjT1J3bDE?oc=5",
+      "source": "Anadolu Ajansı",
+      "published": "2026-11-30T14:30:07Z",
+      "category": "Technology",
+      "topic": "Artificial intelligence",
       "country": "",
       "image": ""
     },
@@ -1186,258 +1438,6 @@
       "published": "2026-11-30T13:22:28Z",
       "category": "World",
       "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "307fa707647e5f3bd8c77a",
-      "title": "Economy to sustain growth momentum in Dec quarter, but near-term inflation risks persist: finance ministry review",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSkpHOFJRT0Y1S0RUWmROWE1acVN1SzRvXzZrS1F4TURUV3dmdW1pR0UzLVpobERmWFdNNzNjQW5hVUoteFZqNTVvRkw2U2RmRXFvcXc1V2xQYnhWY3FXcm01VmFPQ0toLThpYlZRaW8zcy1KcmFnLUZKaUdib1djb29OUWZGcWstMVlGQ0czc0l3UXNUMFAxLXhhcUhuZkxzUTFiNi1fanpjSHVJdDhaNU44Q1dvTWItNEd0TFBBcEpOZkVfUWdVSkd4UmF3a3FN?oc=5",
-      "source": "A2Z Taxcorp LLP",
-      "published": "2026-11-30T13:21:50Z",
-      "category": "Economy",
-      "topic": "Global economy",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "93e4835a21d0a222d1207b",
-      "title": "The OLED gaming monitor deals are plentiful during Cyber Monday",
-      "summary": "Even as prices for GPUs, SSDs, RAM (and consoles, for crying out loud) remain unreasonably high as we enter the holiday gifting period, there’s one type of cutting-edge tech that’s getting cheaper all the time: OLED monitors. No matter the size you’re looking for, and whether it’s curved or flat, glossy or matte, you can [&#8230;]",
-      "url": "https://www.theverge.com/gadgets/1045263/oled-gaming-monitor-deal-sale-cyber-monday",
-      "source": "The Verge",
-      "published": "2026-11-30T13:15:00Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/msie2OLED.webp?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "12c68e4d836c6689e4bd5e",
-      "title": "Guotai Junan International Holdings (SEHK:1788) Stock Looks Fully Priced On Current Earnings",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbEFXYlFfWV9FVjBTcHZpeTM3dzNJOWt4WExYcUJJNHpJVGdiWkpFQmZQcDV3dkRFYkQtU3k5R0pSNkFUZHV1TnJmeUJqNllyTVdXRUNYOG5SclBNdTJLUEVIWDRDVy1SOGh1RUtUUHJWYzlfUWNFOVRWbmEtdDhrQ2YtTy1Ic1cybjA5U0VkWFJYVTJYRUxuTTI1NU81SExyMURUaHhXVm4?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-11-30T13:14:35Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "137e9670a5492dbfd88e8d",
-      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, [&#8230;]",
-      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-      "source": "The Verge",
-      "published": "2026-11-30T13:14:30Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STKB371_AMAZON_WEB_SERVICES_A.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "e2c91d1908cb2fcb21ef48",
-      "title": "US cities hold top spots in Kearney's 2026 Global Cities Index, despite US withdrawal from major international organizations and tightened immigration policies",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOSVBCS1ZEWTQ4QzltcGRtWDd5LTlEZzIwNWV5dV8zVndfSHotbTRjVDdMZmlJb2wtMkowT19UczU5V2QxM19kekl1MUV4VXZGaGRqV0k4UmxsQXNJVTYtd05EYjlzNDN5Q28xY0lGdlo2TGJJWVNKZFV3TjFxODZxdEtVa2JqNFQ1OWtLajh0Tmx1bFBaY1REdDU4aHNZZTM1NkNxQWZ3dU82VTIxSUpTUDBUWU8xX25ydkdjNXpPUzJ4Vk5oQ2s0X0tQN2NVdmVfQlVDX3RZNGFCRVZlSTZpZHhmbGduVWczZWo2SHdSaVdDYWVrRVEzeWhvQ1BYUU9sSnc2ZHJUSW5SQjRWM1Q1MHJTQWg2WFJ6S1lfS19VNEN3eGJWRUNsZzB4TVktS2tfaldEdFB3S3c?oc=5",
-      "source": "PR Newswire",
-      "published": "2026-11-30T13:11:00Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "5c768d2f9cab0523f2aa99",
-      "title": "Revenue fell 55%, but Zoomd still reported $0.1 million in net income.",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWC0yTzN0R2FtckZNMmxyZFVzT3E1cUJKMDJHZW1kZzNsLWhaZ1hLQmxZUjY3elNzcnZWTXpQVnh3dXVBNGxkamhKM1dyY0FzWnNiLUllZjJYSF95RkVHUERlVGxhamlSYW4xeTNtR0hvSFFXY0tTWU1neDVWRmVaUGdEcVp4X1piY2E4a1czVlVnM1JpYXlHLUNoNnhManRXbU55MHFjVjAwVlRpZjJ3NQ?oc=5",
-      "source": "Stock Titan",
-      "published": "2026-11-30T13:00:00Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "cfe871ae5911e3b52a261f",
-      "title": "Who pays for the AI revolution?",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa3FYYjJGZXY2T2cwak5rTE1uY0ZrbFJKWGcxcnVPS3FwcWR6MDA5X1pVbVJWSkxldm9VeF9HZ05RUTBTdUR6YVk1UG1Eck1yZUJJcUh0aWFRSGxWN3VlTFUta1lrRllSTTdhb0VPX1l1OXZkUUg5VTQ4cHNWRWZYSVptTjB4SHB5UkVxRnd3UThRUEFXNFlPaEZTbDFYZmx2ZnZz?oc=5",
-      "source": "Fortune",
-      "published": "2026-11-30T13:00:00Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "89c8a313f8b9d89a1c9d41",
-      "title": "India’s GDP growth beats forecasts as consumers keep spending",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeDZ0TkZCMVVzMjcydzgwZnlfazNzZU5xYnBSTm5QZk5ZRjFITWxvdk4wR09RUXlraGJ2WTRPMWVyNzl3UHF3ZTZOXzB4eEtHTmd3c2ZXQTJCQ0h5YnJURk9Ea1BORzhCTWpZazlKQ3M4cUtYdkhRcnJhSDlCNGFnQUMzb0xTaGN0SEZNX3dmYnkyeTRyb0pVU2p5UHFUNExrWGVhUzd1NnRWQQ?oc=5",
-      "source": "The Straits Times",
-      "published": "2026-11-30T12:50:00Z",
-      "category": "Economy",
-      "topic": "Global economy",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "5b567ec0bfe858ade96bfd",
-      "title": "Record Dangote Refinery IPO Offers Blueprint for Africa Listings",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdXltdzlPU01ER29QbVJ0VzBzZFF3SnM5LXVKa3lhV3hKTFhHWFdKSC15WjRuN20zVlFneFBndUpTQThQV182c1RjNG1vVmFqM1QwT2VDR1g3Rm9Xc1pIc25EX09XODhNc282dkY1emkxWEZsVE1jZ1BCTDJDMVZ4aE5DZ3BlRmo3S29DUG9jMWFUWDhJNy1aTDIzSXltR25kbnVRbzkyZVl0T1dsMVV6ajBGWmNTQQ?oc=5",
-      "source": "Bloomberg",
-      "published": "2026-11-30T12:48:55Z",
-      "category": "World",
-      "topic": "Africa",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "d29aacec0547218e263a57",
-      "title": "Businesses will benefit from trade rules alignment",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTmoydjJ5RF9sbjQ3ZkRZaVItUjdIeGU0aVFLbEdEeG1Zb3kyNFBqanZVSjIyOEdiYlNfUjl2elljQUptVXp2MHFQRHg5VkpGSk5kdXJ2c3VBX0FWQXNNT3hIckluMnlEak9abzNxWHZLR2tNc0lNbkFLX2dYU3hFN1Fn?oc=5",
-      "source": "China Daily Global Edition",
-      "published": "2026-11-30T12:45:25Z",
-      "category": "World",
-      "topic": "World affairs",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "19ae9714de6e80f5bbd2dd",
-      "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
-      "summary": "The move follows days of disruption to digital payments through banks and payment platforms.",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-11-30T12:45:13Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57ce/live/85a76860-ecb6-11f1-a8c7-b773761fc200.jpg"
-    },
-    {
-      "id": "fbb5f25a3f4d9161670b7e",
-      "title": "Day 2 Of Building The Future Summit – Egypt Explores Regional Competitiveness And Sustainable Development",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWTRBa0d2SktjR1ZzUk9jV2tMckdmdG5lN2RvZF9VekhDdUJGRldWQkxhSDh6RWhTb1NpUXJXTXI5d0t6V2s1c01nYXFiZzVEd1I3ZlF4MHhGekdFNlRSd1V1M01iRkJ3d2RuNkZ3ampiM2F6M0xCMzFLelFjZEpRb3BHUTRpWUhLVVlySmxHbE1VRUJ4UjBqQzhRdWJyUHozSmxMdjk2YWllS3RNMHpBMXUzbkdySGtISkF6TnZHZmdIek9KRzdOcVd1X2RRTVdIOC1mVU0wcjREaXFIZzRPd2FvajJDSnQ4?oc=5",
-      "source": "Forbes Middle East",
-      "published": "2026-11-30T12:45:00Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "88456f2c90d77f64b3ad1b",
-      "title": "Beyond the Chip: Building India’s Next Industrial Advantage",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSXhMekV5NFhKUUFVSV9MZnJYX0JzeHR5clJaeEFSaXRXQ2RYR0RBc0UzTVI3NlU4M1dhUkF5cE5vMW52TUtxelJEUFIwUjhIalpfZHZXS1hXODEwd2hoN0lPUEVWT3NvZnh0T3o4UTNrZFlQUGxqMlR4WXZ5VjdOUXhWcjFQUGI2X2N6TV82Zw?oc=5",
-      "source": "Bisinfotech",
-      "published": "2026-11-30T12:38:34Z",
-      "category": "Technology",
-      "topic": "Technology",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "40120aded2d66ebe8972d4",
-      "title": "HKPC Hosted Flagship GBA International Artificial Intelligence and Robotics Summit 2026",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZmVoTk1LQmF5eWpEUHhWV0tjRlNjWG93TE9fYmxsNUk0MDVXSy12NnRKS0t2ZlpEZ1VmUngtWkZqZnJpR1FmUFQ0V0VPeG1zbVB1WEVmLTh5VmdtbDZOT3k1d19saFZXak9NSmluci1MV2lGdWZIQWkwZExEYjhneElZei1iZElDSVhJUHJZVXZvVHQxUXNVSWM2Wl9uUFltbTNaV3dEQ1A5VHA2b1lwd3NUbXpER2RpamM4dWw4VXoxQUZrOTdKMjlaSnFSMngyVV9ZTUhEQzdlLXAteGk2UXlIbHE4ZEtfUHM1dDZCc2hSQzFrWGFUTlZuUTFIZ1ZKd18xNjdn0gGGAkFVX3lxTFBmZWhOTUtCYXl5akRQeFZXS2NGU2NYb3dMT19ibGw1STQwNVdLLXY2dEpLS3ZmWkRnVWZSeC1aRmpmcmlHUWZQVDRXRU94bXNtUHVYRWYtOHlWZ21sNk5PeTV3X2xoVldqT01KaW5yLUxXaUZ1ZkhBaTBkTERiOGd4SVl6LWJkSUNJWElQcllVdm9UdDFRc1VJYzZaX25QWW1tM1pXd0RDUDlUcDZvWXB3c1RtekRHZGlqYzh1bDhVejFBRms5N0oyOVpKcVIyeDJVX1lNSERDN2UtcC14aTZReUhscThkS19QczV0NkJzaFJDMWtYYVROVm5RMUhnVkp3XzE2N2c?oc=5",
-      "source": "The Manila Times",
-      "published": "2026-11-30T12:32:49Z",
-      "category": "Technology",
-      "topic": "Artificial intelligence",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "11f52f7904768ddd021ed6",
-      "title": "Dubais Startup Ecosystem in 2027: Innovation, Entrepreneurship and the Rise of Business Media",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMXV1VW92dUhJbjZ5a1hfcXUwSS04MFU4RE12RkN4d0d1Z09DV0NKbnRvRXk4MThoUUhTcFVVbmNpM1dLOXVDc3VoUzFCOFd2LWJhamFnb2dvRTFLZW9tRUJoR3VoT3RnLXZWazFMUXE0M2FDRUFnM1MyS1VCb1JIQjljcHZpWWNwQUdaUEhWcTE5RWJHYUt6R1kwNlR1UGlGLTlBMFpLY3czUUJvdnI0S3gtVDF0SzI3T3JHLXdyU3VlVWti0gHEAUFVX3lxTE8xdXVVb3Z1SEluNnlrWF9xdTBJLTgwVThETXZGQ3h3R3VnT0NXQ0pudG9FeTgxOGhRSFNwVVVuY2kzV0s5dUNzdWhTMUI4V3YtYmFqYWdvZ29FMUtlb21FQmhHdWhPdGctdlZrMUxRcTQzYUNFQWczUzJLVUJvUkhCOWNwdmlZY3BBR1pQSFZxMTlFYkdhS3pHWTA2VHVQaUYtOUEwWktjdzNRQm92cjRLeC1UMXRLMjdPckctd3JTdWVVa2I?oc=5",
-      "source": "Daily Excelsior",
-      "published": "2026-11-30T12:26:54Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "da45e1d98ce857d33a86fa",
-      "title": "4 Top-Ranked Liquid Stocks to Add to Portfolio for Solid Returns",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM0NqeER0aVVOclhVSWJ1emNCamRSeGJ3U0RXc1otLXFQNXM0dzg4SWoxNmtJUHk2c3BKeDQxVWZKN2ZRcUh3XzJXcGdIb2M2NW40VmJPejVIa3l0OHlVX2k2NTJEbTBxSmZhc0lOZ1VZQTNBeTFlUmRMeGRYTVctekQ4cXNSY0owNjFFVW1RU3Zkd3p2QXc?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-11-30T12:22:00Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "4a96884e9773998bc15cca",
-      "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
-      "summary": "Spain's current prime minister conceded shortly after polls closed and called Alberto Núñez Feijóo to congratulate him. And, Congress returns with less than two weeks to avoid a government shutdown.",
-      "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
-      "source": "NPR",
-      "published": "2026-11-30T12:20:11Z",
-      "category": "World",
-      "topic": "NPR",
-      "country": "",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2250+0+209/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8d%2F8e%2F9e7932be4728982a1104ef8960f5%2Fgettyimages-2242507117.jpg"
-    },
-    {
-      "id": "40f44c984d683e77371da1",
-      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
-      "summary": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-11-30T12:15:33Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a82/live/12edd180-ecb4-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "id": "1050c6bfb4bacbc03b3069",
-      "title": "The very fun Nex Playground is 30 percent off during Cyber Monday",
-      "summary": "The Nex Playground motion-controlled game console made for kids is on sale for $209 during Cyber Monday at Amazon, Best Buy, and Target, a $90 discount from its usual price, and the lowest we’ve seen since the price went up from $250 in April. For $60 more, you can pick up a price-reduced bundle from [&#8230;]",
-      "url": "https://www.theverge.com/gadgets/1045983/nex-playground-console-bundle-cyber-monday-deal-2026",
-      "source": "The Verge",
-      "published": "2026-11-30T12:15:00Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/sean-hollister-verge-nex-playground-331A1465.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "9747d0452e9efd22c873d6",
-      "title": "India's GDP growth beats forecasts as consumers keep spending",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdzRKS0pya2w3TGFwRXViR3dCUHhDaU1wd1UzUGRyNFVqQU5ET0pvamM2ODU5SnlmNDdLV3d2ZHZVdERvRlAzZnpidXlXengxaWc2N1FMd3dOeHozd21iQVBaS0lBYlk0TXFveU5hTnQ0UENOVHpEa0JnbmVjNlQ0d25BZVNMdFRRdVE?oc=5",
-      "source": "Reuters",
-      "published": "2026-11-30T12:14:19Z",
-      "category": "Economy",
-      "topic": "Global economy",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "a6a371d25a4eec51353fee",
-      "title": "Economic confidence falls in the European Union in November, while Romania records a recovery",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOFV2OTAzRDFCWmgzYU5wdEFpaEZ5REthNHljeTE3U20yM2pLby13RnNBbXFxQ3FybDkxaWhDYktkT1VYU0lmZ3J6ZzFtZHhJTVJxNlk5cEtlTldmWlhyQ3dDOXk4MWhleV9Xc2JqSXNhOGM5dzJTVlVNVWE0MWNYTGdFSnJaOWhlbnY2MmVR?oc=5",
-      "source": "Informat.ro",
-      "published": "2026-11-30T12:12:51Z",
-      "category": "World",
-      "topic": "Europe",
       "country": "",
       "image": ""
     }
