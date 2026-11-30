@@ -1,6 +1,54 @@
 {
-  "last_updated": "2026-11-29T23:26:03.553425Z",
+  "last_updated": "2026-11-30T00:23:11.937092Z",
   "articles": [
+    {
+      "id": "4eb533d5e5267c01b79c40",
+      "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+      "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+      "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published": "2026-11-30T00:02:13Z",
+      "category": "Finance",
+      "topic": "BBC Business",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fb1/live/85706b60-ec1d-11f1-b11d-3991e70125bb.jpg"
+    },
+    {
+      "id": "171888ebee3fcfe7de78da",
+      "title": "What's a tax code? And why you should check yours",
+      "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published": "2026-11-30T00:01:31Z",
+      "category": "Finance",
+      "topic": "BBC Business",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a274/live/2ad6c660-ea5e-11f1-89b9-f318b11567ea.jpg"
+    },
+    {
+      "id": "d562d4f2254fd843429f18",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T00:00:00Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/astrobase-co-founders.jpg?resize=1200,800"
+    },
+    {
+      "id": "300da482d55b4252d8e0e2",
+      "title": "Morgan Stanley's Nick Savone: Give Thanks to the Trump Put — But Who's Brave Enough to Chase the Rally?",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd25nR29JRl9PMXVnSUFyZk9ad2NsMUJoVDM2Wm45LTdlTDJMV25Ca1VPUW1sSWhxaTV2N0xoVTNIRHhaQm93Sjg0bVRmcWdhMjhiM3VoclhiVWh1NkpDLWhxRzRoTEZCMW4zbGZQRU9CUVZ3cGZDSFlDZnFEdU9Nc0tn?oc=5",
+      "source": "The Dark Side Of The Boom",
+      "published": "2026-11-29T23:56:52Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
     {
       "id": "0e6d842f47295d1149d23d",
       "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
@@ -26,8 +74,32 @@
       "image": ""
     },
     {
+      "id": "77b674185439976c266977",
+      "title": "Philippine Peso Support From Rate Hikes Is Fading, Analysts Say",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTTJodUtsdURaOEJOdEhfYnppMDJIRW5xbGFvNXlKcnlod2labFhTc3VPODZ1Y3BVWDVBMVpTR2pXcVo3aG9CSmhadjBUSG0zZnB5NGQ4SFVQS0VPeVVSa0hUT0xnZ2J6bjFUemY5X3p2amtBdXc3ZWFBOC04bzFObUVUdnBIWjlUQzQwb1U3empCQVhSTHhxMTBoUzFqQnZxb0VjVG92X2NvdjBHRkVVWUpwQQ?oc=5",
+      "source": "Bloomberg.com",
+      "published": "2026-11-29T23:00:00Z",
+      "category": "Economy",
+      "topic": "Global economy",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "739143146317ebde2a44c4",
+      "title": "Economics of the World Cup | Ticket Prices, Revenue, Costs, & Social Impact",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HNmJ3clJKQTExMFBrYTBIeWM5SkZFd1BiZlJicjhuOEZSa2wwMjlUbU0zX3RfT3hzSDl1QUJSUnBabGRaTHlVaFBBREZnWHkySDJNdVZaS1hRS20zcU9OdDVQVlA0c3A1c0ZNS2g0TkFqdw?oc=5",
+      "source": "Britannica",
+      "published": "2026-11-29T22:59:37Z",
+      "category": "World",
+      "topic": "World affairs",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "fb54908b79d7862d10bf26",
-      "title": "SPAIN ELECTIONS",
+      "title": "Voters in Spain cast ballots in hotly contested elections",
       "summary": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
       "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections",
       "source": "NPR",
@@ -108,6 +180,18 @@
       "topic": "The Verge",
       "country": "",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "faf4f9314ea7eb3fe772a5",
+      "title": "Weekly economic and market update – week ending 27 November, 2026",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM0xHWmp3Z2RueWtidUFqTkRPbVRnN3FaVnl2NHFFMGw4bzgwclpNcGhxM2VrREM4Skp1aXVfczB6dC1yek9aakxsT0pWc0g2UjdIMnFyYnE2elg5ZmdiZUVmREU4M0ZWTmhfUVV3SkFud3RvV2hMNXpfbzFpYzY3SkNGWVhzaGlEWUdPZjdkZXNvY3dJTzhKTkhVRXVVZGoyNEpRUTNB?oc=5",
+      "source": "AdviserVoice",
+      "published": "2026-11-29T21:35:53Z",
+      "category": "Economy",
+      "topic": "Global economy",
+      "country": "",
+      "image": ""
     },
     {
       "id": "112d25bcea387f34c2a0cd",
@@ -274,6 +358,18 @@
       "published": "2026-11-29T19:42:55Z",
       "category": "Brands",
       "topic": "Brands & business",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "e50a203b18f79c7ade351e",
+      "title": "Best Toy Stocks Worth Watching - November 29th",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeUpLVUNOalR0VnNzdWpLVllCU1E5U2RkUE5HZVJwbDB3QlVkcUU5YXBxcEJhNkpyMlBpTkh1WEJpcGJaUjl6RHNyakE0azFQOW5keC1WTC1tRjJiN3JyM2puNHNUajFXN1RHTmJLb1dTTXRaVFA1cmxTVXZSMHlqXzktYVdwMk95UkQ4MTlrUkxiQTc3ZC1hdFktTjAyZkFCUTk2cHZR?oc=5",
+      "source": "MarketBeat",
+      "published": "2026-11-29T19:22:12Z",
+      "category": "World",
+      "topic": "Americas",
       "country": "",
       "image": ""
     },
@@ -777,7 +873,7 @@
       "source": "Al Jazeera",
       "published": "2026-11-29T14:50:21Z",
       "category": "World",
-      "topic": "Europe",
+      "topic": "Middle East",
       "country": "",
       "image": ""
     },
@@ -1030,18 +1126,6 @@
       "published": "2026-11-29T12:04:35Z",
       "category": "Finance",
       "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "7867d939e3ab9d1212d5c6",
-      "title": "The ALPS International Visitor Program Celebrates Its 10th Anniversary",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVTVlWGVpdXpUdUNnVlVTUXVRY0RTMFMtRDdURXdtR2FGSTJlSDBJdTFqMjZDUTBfcHE0N3hzZzlRSG0xdFZ2NlZCaV9VNjFQNFU0ckV6TUNHUXNMV2J6U1dhdjRnd3R5cVVVX053b0VaSWwxcjhHa2FCMXMtVW91M1RVRzJSQnJGSUh1bTVZSkRaOTBQZURHLXdVRHlFUmNqc3lzdExlOA?oc=5",
-      "source": "Vindobona.org",
-      "published": "2026-11-29T12:00:45Z",
-      "category": "World",
-      "topic": "World affairs",
       "country": "",
       "image": ""
     },
@@ -1354,90 +1438,6 @@
       "published": "2026-11-29T08:44:12Z",
       "category": "World",
       "topic": "Africa",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "a2b7211f3e6e29f01f6819",
-      "title": "What To Expect In Markets This Week: MRVL, OKTA, MDB, CRM, AI Earnings, Jobs Report And More",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWnNfS1dsa01vdUU5SUUtWVN6OXgyYWFkVnYxNThmZmdTMU5fN0hyT2hPeXItTW9TRHRGNlFlTlI4MHo3Sm44aXJXTEthZTdWdjFHQzJtV3lXbi1fLVRmaHlsY2V4dVpGX0FaMDVLM0J6LXNGVTRnZWZWSmo2TDlfTzNraDdtZGhYWUI2WGlYeGpDME9LVHlrTTZR?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-11-29T08:41:35Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "41a28344619617545006ae",
-      "title": "My Top 2 Dividend Stocks to Hold Through Any Market Downturn",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWnl4MFQ1ZUpjRk5EZkE1Ym5GNFQwNFhqTVIzRlJtZjRQdU5pRVU1a084Y2NHNDhWakxNOWUzYlN4bUN5YzVLVTI5RUV5OUdudU15UUdJNk9oMGJHanBhZnBuSnNQdXFwM1ktZmk2LU8yVG9SQ2lOUWxKSFFSQWdFMzF2Z2N5cF8xM1RGaFBpcEdBX3phRXdYVjhyOU52bW1ITXNwUWZnQ0JRM05HN1A5blVsWm9uYlQxdHhLaUJtUV9vS3BLRzlVQ1VVUHY4d3cxVGxqSFhRTW5taFpnNEF0VA?oc=5",
-      "source": "The Globe and Mail",
-      "published": "2026-11-29T08:23:59Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "85cf443d9036a570d5060c",
-      "title": "Ballistic missile fired by Houthis at Riyadh destroyed, Saudi-led coalition says",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR0lvYmJyM3dldG9HRDQwbGRyc1pLWUNCTHdjUmZqaEdhRk45OWRMSmJzc3FwbmJOaWxMQXZDc3VFUWRHdHJ0LXdHZ01EMU82M3hmUmdGdV84Ykk5LVlvNGRYNDNlZ1ZXRFdVWXBaeG9WTlZhdDRuQVhnOHM1TXJYNzdvUXBwOWJhYjBRUDFBeW9mbmxOVGdlZjFSdDJmNlk1WnUyd0dGSlFuLWpSVmRtb0pJR1dxNWcyVWc?oc=5",
-      "source": "Yeni Safak English",
-      "published": "2026-11-29T08:15:33Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "c7446d4293ccdb75e3f9d6",
-      "title": "UAE at 55: A $614bn economy, $1tn in trade and $1.58tn in bank assets",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hLWZ2cWhEQzI1Z255SGhpM3Y3OTg1SWl2RF9zVE9VVV84X3JXbDVWR2JTSUdObmdaOFk5YXJLMkR5czFITnF6clkyNE1tRDRoczhKdjBySVhYVV9zZGd4WHZxbTlmU1pOVUhzMElacnRlZFdsOVFXMUJ3TQ?oc=5",
-      "source": "Arabian Business",
-      "published": "2026-11-29T08:05:06Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "74fa12b82a96aadd641e1d",
-      "title": "Spaniards vote in general election with PM Sanchez in tight race",
-      "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
-      "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-11-29T08:04:28Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23db/live/6b57bb80-ebd1-11f1-b921-a7cc20e8a9fa.jpg"
-    },
-    {
-      "id": "d50c20da0fe7bd8a0e356b",
-      "title": "Latin America has emerged as a growth base and strategic target area for K-food. It has recorded the..",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HeG5jY3pvdk05TUNfemJnSzl1RkxpLXlVQTBhUndweEoxbDRSdUJMcGtfYldIa3I3SlktaVZTY09VOVRTbm5qd0tDVDVONFJfYkdR?oc=5",
-      "source": "매일경제",
-      "published": "2026-11-29T07:55:06Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "b302febeda245154b9dcdb",
-      "title": "Hundreds rally in Stockholm against Israeli attacks on Gaza",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTndKU3AxZTg0RnkwVGN4bjVXNXExWGNpenRmYXN4OUIyX1NTX3lxRFYtcDl4YUhoNVdmOWxhMVJfbHpNNEoycTQ3NFlEM2xDd0M0bDlNQlYtR1hhUnUxQUw1YTVSTmF6V2J1czg0NzBRMHROMU1zQ1JXQVd3eTkxRHZscTRBVDAwWWF0aW5LSE1aZmZtUUVVNDRrYzkyNW8?oc=5",
-      "source": "Yeni Safak English",
-      "published": "2026-11-29T07:47:37Z",
-      "category": "World",
-      "topic": "Middle East",
       "country": "",
       "image": ""
     }
