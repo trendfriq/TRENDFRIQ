@@ -1,5 +1,221 @@
 [
   {
+    "id": "0ca25331429cb07329c128",
+    "title": "There’s a lot of open-source robotics data all of a sudden",
+    "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+    "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+    "source": "TechCrunch",
+    "published": "2026-12-01T20:50:04Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/11/IMG_1827-rotated.jpg?resize=900,1200"
+  },
+  {
+    "id": "a27946baa3e4cb89a206f4",
+    "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+    "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search [&#8230;]",
+    "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+    "source": "The Verge",
+    "published": "2026-12-01T20:45:10Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK093_Google_05.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "c60c69f046acbf78747976",
+    "title": "Meta is launching a new app to help you find local events",
+    "summary": "Meta is working on a new app called IRL that's designed to help you find local events you might be interested in and ones that are popular with your friends, as spotted by Matt Navarra. It will be available on iOS and on Android, and it already has an App Store listing that includes an [&#8230;]",
+    "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
+    "source": "The Verge",
+    "published": "2026-12-01T20:18:03Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-01-at-12.10.10-PM.png?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "df997dde80897a4114f284",
+    "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+    "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+    "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+    "source": "TechCrunch",
+    "published": "2026-12-01T20:16:23Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2151031610.jpeg?resize=1200,900"
+  },
+  {
+    "id": "022203cdec8bf44297e21a",
+    "title": "55 years, 55 firsts: The decisions, institutions and missions that shaped the UAE",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORkFKbFNLLXdieXhLWm9tdmJkY29ZZXNhRzlDckxqYmRvekNmZmhuVS1wYzFQb0dtOWZKSDZkNXNjOFlWUDR2bDV5aklkZ1Y4dnZtZmlCVS1WRWVQeVlKejVBR2N1NUlOS0tGbVFwUGxRSlpyQXpidlBDVjdZMWtONlM1VS1wWXIzNnhITHdINlI5UF90eS1DdHhSYlR2ak9WVjNYay0xNGU?oc=5",
+    "source": "Fast Company Middle East",
+    "published": "2026-12-01T20:15:32Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "dadeae11be2c4e138b13f8",
+    "title": "Meta’s Muse Charm is officially on sale",
+    "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+    "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+    "source": "TechCrunch",
+    "published": "2026-12-01T20:11:18Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/09/meta-muse-charm.png?resize=1200,667"
+  },
+  {
+    "id": "af5b55e5cb45bca6d9f4c1",
+    "title": "Wall Street Journal Tech Qatar highlights Qatar's global role in technology, business: GCO director",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWUlQbHlqQ3c5UTRGTDZEM1hrWngzMk9zdlpfRElvbVk3VFpFZ1RLZ0wzNHphWV9rbjctcTk3VDZGZkpCdy00OGgxNG5pZG1Ud3BYR05WS2JZd0lYdXJpbXBUSDIwWjhtVElybDZONVZ6N0pfZmxBWDB2a0dWQjQ1VGlhbGpjcHRZLS1xOU9BR1hpNGpGam53MzFtUEotdzByMXpzaEVUQVNUMl9jdFJJcGhZLTk3VjlZZGt5eWRldUNXaFNoLUdRMHA5YW9GdlJWRC00VEdaS3hBX1JlaFlqVXhOc05xdjFu?oc=5",
+    "source": "Qatar Tribune",
+    "published": "2026-12-01T19:41:56Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "07f12cb937b11a775b5678",
+    "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+    "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and you were lucky enough find one available at full price, if at all. However, [&#8230;]",
+    "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+    "source": "The Verge",
+    "published": "2026-12-01T19:39:34Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/ss_39f75ae27f9b1a9c8d2d6ed93c672e88dac75943.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "e6d1531b4070463b3cd249",
+    "title": "AI data startup Eon raises $250M at $7B valuation",
+    "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+    "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+    "source": "TechCrunch",
+    "published": "2026-12-01T19:38:52Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Eon-Founders.jpeg?resize=1200,803"
+  },
+  {
+    "id": "3ea35c85e945833fda61d6",
+    "title": "Gray Swan Launches AI Hazard Tracker With Agent Cheating Results",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUFVsUTZFc1VVenc4MS1ia1NkUWZDa3Y0N1RtOHRMSm9hNm0xTndwcWk2eHdvWVhQbDMxaEQ0ZVZrOFRvdjRxNUtZNDZsU3pBNC1sVnI3M0w5ZkRjYlpjREJtblphbUFYSnM4aDRqQU5ldm5PTjRtMHBHdGFUVjZZVWtNcWlDbmhwOGx0aXVNOA?oc=5",
+    "source": "Unite.AI",
+    "published": "2026-12-01T19:25:02Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "007fb0382ac1889c9b073b",
+    "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
+    "summary": "The International Organization for Migration says the move comes after Cameroon refused to improve the conditions of migrants deported there.",
+    "url": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-01T19:24:34Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a64/live/e9eb9860-edb9-11f1-841d-a532edfc37e5.jpg"
+  },
+  {
+    "id": "e4ca4d443567513ed1c29f",
+    "title": "Wrapped 2026: the annual app recaps are back again",
+    "summary": "It&#8217;s that time of year again: a flood of apps and services are releasing year-end roundups, highlighting how much data they’ve been tracking about your activity on their platforms throughout 2026. Though Spotify blew up the trend with its annual Wrapped recap, many other apps have joined in with shareable yearly summaries of their own. [&#8230;]",
+    "url": "https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps",
+    "source": "The Verge",
+    "published": "2026-12-01T19:17:51Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/apple-music-replay.png?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "9107ff6c60a27c2ca0f050",
+    "title": "BofA sees similar GDP growth to 2026 with AI capex as downside risk",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR3dCQjZFY0dFeVBOYml6TVdIX3NhUUQ2OUR0eEVXZ2hUSTZKbE9oWUpGQWUzWVF6VHdSY29sUkRBYWQ4RFl4NXlfbldtM24zUzZWazhzVlBxcGkwNE1nSU41S0RfSDY5UFF2MDNSVmJ5YnVqWlVCcThFTHN4c3k1NkludWlNcTN4SEo4Q3JIbFVTdWRIYkh5QUdxS0diVzVYMkNRSlZxcUtRWkMyejV0WURFUkxCNl9ocjVPZ2VIbnFoT2drREE3a1Nn?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-01T19:17:23Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "c1b5fb3ef1e55a824c05d4",
+    "title": "Anago Cleaning Systems Launches Inaugural National Unit Franchisee Awards",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUk11TzNGbTdOR2M5V3hVYnJfUDJyS0pnaFZGdG43MDh2M3R1am1WMmtrSkRJX0RGMFdYTkNQYXRaaEdueWpjWV9BN2d6cDJ6elRFUENNbE43LWdDX3FtZU5qNzd0YWQzNFhtS0FhRXZQRENMMVhIQ0FyX202MFJoWHpjMERZcGxiRDlEVzBrTmp5SUFYNW15RldKMlE2c1RIdjRMVFZ5U05qakVFbG10cmQ0b0xlRFZmYnRJV1ZROUJzcjZyZW1UaVhjRWxMN0pJ?oc=5",
+    "source": "The Des Moines Register",
+    "published": "2026-12-01T19:01:37Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "80e5e3209534584fcdb2f2",
+    "title": "Android’s December update can tap to share Google Photos and turn ASL into text",
+    "summary": "When Google announced the Pixel 11 series in August, it also introduced a new accessibility feature called sign-to-text that uses the phone's camera to translate American Sign Language into text in real time as an alternative to typing or dictation. The feature has been exclusive to the Pixel 11 lineup, but through an update to [&#8230;]",
+    "url": "https://www.theverge.com/tech/1048174/google-android-17-december-update-drop-sign-to-text-asl",
+    "source": "The Verge",
+    "published": "2026-12-01T19:00:00Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/android1.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "0c3d488698036a3dddc4e4",
+    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+    "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+    "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+    "source": "TechCrunch",
+    "published": "2026-12-01T18:59:25Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686"
+  },
+  {
+    "id": "6ba36c29aec955b8ca91fb",
+    "title": "On the eve of a lockout, MLB is running influencer-driven pro-salary cap ads",
+    "summary": "The collective bargaining agreement between Major League Baseball and the union representing the players is set to expire at 11:59PM ET tonight. In the hours leading up to the contract's end, MLB is peppering the web with ads in support of its position, at times using influencers in its messaging. MLB has proposed capping player [&#8230;]",
+    "url": "https://www.theverge.com/report/1048298/mlb-union-negotiations-salary-cap-influencers-ads",
+    "source": "The Verge",
+    "published": "2026-12-01T18:54:58Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2302470713.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "bcfd130c4b72c517c4d65d",
+    "title": "Franklin Global Equity Fund Q3 2026 Commentary",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1dzSm54TTBYb0FZdTNlbHJLNHNmSVBPOWx1YzlodG1yYUdrVlJoQ3VpY1hUVWJyZDNySXpuRXNqZkFjM0NBV3A5ZGRxVmxwMFZCTzZYSnQtVHdLQVFITDBQdDdFZXd2aU1jTGVnak12OHg4aklxWUctUm1BTjcwTHRaQVByM01HS0hRMGM5MUkyaE4wcVpNdmRrSmNDWGVCXzdFRHR3WWMwUQ?oc=5",
+    "source": "Seeking Alpha",
+    "published": "2026-12-01T18:49:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "e76776d6f58c4fa37cace5",
     "title": "Quarterly Earnings Review: Mixed Results Mark Sep-2026 with Large Caps Leading Profit Growth",
     "summary": "",
@@ -8,6 +224,18 @@
     "published": "2026-12-01T18:35:35Z",
     "category": "Finance",
     "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "2a98711a3f52004ba52759",
+    "title": "IQVIA launches AI model to ‘identify and mitigate risk’ for speedier clinical trial outcomes",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSERPN3hKVGFrMGlQb0NLY3R1d3Q1bHgtRF9GWVZrWEwwMU1LM2trZnJYd0VZbVpoUWJ0aTgwZnprUFBNTWttYWExbDJXNF9NSURqZXVMYmg5blNNRFdpeVFhSm9ZdEowNVZKVktCSlQ4UXBTSk84TUFzN3dJVHlQSFpfbDhJaWlRcjNwVVpJWTVVZ0ZKQ1NtRExzUlJiaC1abW1SYjZIaE9iUHR5NHlPc2thZVAxcHVj?oc=5",
+    "source": "Fierce Biotech",
+    "published": "2026-12-01T18:35:04Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
     "country": "",
     "image": ""
   },
@@ -60,6 +288,18 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e1e/live/9ff28f20-eda0-11f1-a094-5fdc692f3e33.jpg"
   },
   {
+    "id": "19883915e0566b76a0c24a",
+    "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pN2ptQnZQdDNNQklieUxyTE1CV3c3NG5mQXdhTUhwSUtzeU1PamRXTkk0M2RlSDR0MzQwa3R0dnA5ZGUzNXJuUUJrSE5sdGdf?oc=5",
+    "source": "About Amazon",
+    "published": "2026-12-01T17:45:05Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "6065a881a06355cd91a961",
     "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
     "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
@@ -84,6 +324,30 @@
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0,0,100,100"
   },
   {
+    "id": "e36a9bc8bfc44f1b5bac04",
+    "title": "Robinhood Markets vs. S&P Global: Which Financial Stock Is a Better Buy for 2027?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaW1vSXJwMXNZZ1Qyd0tpS2Fpd0k4QnducDJWcGc0dUNvRjVYMDNIbWU3YXNiVVd1RkFGM0lhRkRhZEtyZGR5dFI4NkNUOHVNS1BDc1ZkTGd4OFUxLWYwTlU0U0NrcENsb21BNTlGVGNrM1FfeHFJWEd3eXpYWUQ1MFBFNWI4aUZLaGJvYlN0LUFGeGFIVXctQ0l5QkNSbjV0UkQ3aGhEQVUtUi01eE9rZGFEb0xIQWFnakkxYXNvWGxqVHFQLW9EU1Jac1c3WWZTeG9HalFHa3lMV2o1SVpKYU9ESldyajNYUmRaZlc2UU0zOVRi?oc=5",
+    "source": "The Globe and Mail",
+    "published": "2026-12-01T17:31:02Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "580bffcd41f311b2394f81",
+    "title": "No \"blank cheque\": Irish Supreme Court clarifies businesses’ obligations to European Works Councils",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNC1GS0lvcVlyRW91RlFTYmVrMmdFVC1JSlc0Qm1sR1ZDdWpZWjZVa3JYZklpS3Q5YTFGUThXM2Z3TC1KaHVfYUdNYThYNXRoSGhSVGIwQVlteS1pUHMtRWVjVWZFdlVod1dGdUJlVWdNU1lLS1J0bkNJVk9ONTV3M2pZcnZKQWsxcUxKa2FHS0FvbW1VM3dFZ0NSelpldXBmSnRBQ09Cejd2dVJSWXBDaFpHd2FfMkRYLU4xb0tieGtwWGE3UXlZSWxydUZZTkFKRTBLYkVsUU9BUWs?oc=5",
+    "source": "Lewis Silkin",
+    "published": "2026-12-01T17:28:30Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "22181036db6c210a97b9aa",
     "title": "Grupo Vinte Opens New Access Channel for U.S. Investors Through ADR Program",
     "summary": "",
@@ -94,6 +358,18 @@
     "topic": "Americas",
     "country": "",
     "image": ""
+  },
+  {
+    "id": "4471d5cd4ef2e0c7b83175",
+    "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+    "summary": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands.",
+    "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-01T17:24:49Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2513/live/d73a67d0-eda2-11f1-99b6-a35a62fa4264.jpg"
   },
   {
     "id": "587130d356cb5c308d6670",
@@ -224,6 +500,18 @@
     "published": "2026-12-01T16:50:02Z",
     "category": "Finance",
     "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "e1c21b590e3bcb6c4e4b8a",
+    "title": "Eligible tariff refunds of $132M helped lift quarterly profit at TJX Companies (TJX).",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOODgtTXhDTlZaZU9DNTdsVFVYcElNSVBIUnhFSnFZLWczem5mTEdISjBkYVE0THlIQjQ4SURxcHhLMkhfRXM0SnlTOUJxTXMtcVNySFphZXJTcHZaOEx3LTNVWjVBVjRSaHp2WGVVRlN2c29lQS1CSVIyZmVzNzUtOVotSHpIaC1tdTFjNXA2b1lrQW1yTXZJWk9Xa1R2NklCd1JoOU0yNzNFMlZ5WmQyVFlR?oc=5",
+    "source": "Stock Titan",
+    "published": "2026-12-01T16:38:00Z",
+    "category": "Finance",
+    "topic": "Corporate results",
     "country": "",
     "image": ""
   },
@@ -384,6 +672,18 @@
     "image": ""
   },
   {
+    "id": "415edae02e6cf1e6f26daa",
+    "title": "Earnings call transcript: TRX Gold misses Q4 2026 profit view as shares fall",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOHg5TEM0NXZPQm01ZHRHc0R6Z0hWRVAyZ0NjdC1HQlhGaFFXTElVVWhGZ2FmNVFXZlhSalk0dHRGczFUWWVUTmJhQzczQXlHVVdWbU5vblRJZlpoUGVieF9vYUNheksxbjh6UnVKVzVpY0ptUjdzX0xNbkhHdjZBYjIxSVJjWEJjalJoTzRMMUFDUnRCamFXQWRFZzNwN3d6VVJLUWpKZnk5T25XV2dBalNBUEFDa3hGU3hsOFp4eUk0bVNYdWpRUFBkUldHSGVXQkE?oc=5",
+    "source": "Investing.com UK",
+    "published": "2026-12-01T15:32:00Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "0c8c19eb6f18471345a00a",
     "title": "Emerson at UBS industrials conference: orders, margins and software By Investing.com",
     "summary": "",
@@ -464,6 +764,18 @@
     "published": "2026-12-01T15:11:04Z",
     "category": "World",
     "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "fcb2caef416df7626902b0",
+    "title": "NVIDIA Falls 19% YTD: Why Investors Should Hold NVDA Stock for Now",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQUJ3STBjcFF0T2JiWTFxdG40ZFVMYnBZaVJhWGRsbmJxei1wR1lrcUVvbURQS1JtaUczaVNiWHl0UFRqSEo2YVJXemVKa0pUblV3Y3dOdGItamVsUlJGSjV2SXNWeW1jV05vM2FXeF93OG5OZ1dUdjlHNmtIWGhnUTl4U1ZlVTBWQ1g5NU8yNVZVckpfUFV6WGljWEdOMG91cmVvbHphOW1SNjdQSzBPVjhuRGlBdGNZRVk5NUZNUk9RMUFwU3F3WGpvaVRJNEhxQ1FJOWQ4bkNxZ0dZUkhOYXBR?oc=5",
+    "source": "The Globe and Mail",
+    "published": "2026-12-01T15:10:39Z",
+    "category": "Finance",
+    "topic": "Corporate results",
     "country": "",
     "image": ""
   },
@@ -576,6 +888,18 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc9f/live/72c2ae60-ed94-11f1-99b6-a35a62fa4264.jpg"
   },
   {
+    "id": "43c7f11b36d8ec0d6eb01d",
+    "title": "AMTD Digital's subsidiary TGE Adds UK and Taiwan as Newest Editions for L'Officiel",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaEJLelUyYzdRaVJleDRkUHNiLXlDU2pzcDIwbXc2YjFCeDJlUkF1d21QV3VOblptMWtwTnU0S2liSEpQa2pyaFdOZVM5aWF0SU9zQnk5bXBET0VMTTg4SGVxREpuVjk5eWlHVVFXZTF0S1VoNldiZzNubDdLNVpDVFRCVmt1NDN4eng5NzZXRWlZY3F1X2FjOC1DNUJfMktZYV9RSW5VNWNmd2NhYXlHdEx4N0xpR2s5SGNwREE3OU5QUDM0eWZ2aFZqOS02cWc0dW1LeGVZQXhJSlk?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-01T14:36:00Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "456dbd9cc414094864d895",
     "title": "Inside Michael D. and Lauren Ratner’s Expanding OBB Media Empire",
     "summary": "",
@@ -598,6 +922,18 @@
     "topic": "BBC Business",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e83/live/06286bc0-ed8d-11f1-97fd-45a1fb62e199.jpg"
+  },
+  {
+    "id": "e781ed2e6694e64200266f",
+    "title": "Retirees: 4 High-Yield Financial Stocks Built to Keep Paying Through Any Market Downturn",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQV29PVlNGbTVVU0pyYkxNRC02cHNLbU1Hek9RZFNERVA0RXVGUi1OVzdmQVhvMjlTVFlHZzFYVTV0ajY4ems1UHhYSWNOV28xSmFaN2hJdVFXck1PLUpqNXhqMjRfeEU5UTMwZDFOQXVkVkNhT2xXVFdZclhUTDZxZk1nYWU1bmFIdXNuUEM1M0E5a2xSRmQ5ckdUNUt1aGdnSUdYZlphU2R5OVJ4Q185bzBoUk0zX2JjS3lPZ2hUamk0N2U0VVpRSUNSQQ?oc=5",
+    "source": "24/7 Wall St.",
+    "published": "2026-12-01T14:32:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
   },
   {
     "id": "fe31cdcbca9f5b4015d5fa",
@@ -1380,6 +1716,18 @@
     "image": ""
   },
   {
+    "id": "697e2df609d6a7e4330eb7",
+    "title": "Medicube owner APR to acquire viral K-beauty brand Dr. Melaxin",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14aHJnMGdSbEFpcVI5TGdTeDdYeXYxOW1SRTRnaFU2R1RTX2Y0YnZraVBjRl91UjRlZXJDNVVNMmxYdzNORmYzbmNkalBBaUU0SmdvUkdyODdWUE9MeUNuV0ZycVhreEVBa25CUEVSOG5JN2lDLWxiUnBn?oc=5",
+    "source": "Cosmetics Business",
+    "published": "2026-12-01T11:16:54Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "297660f1f811dc252e2ba4",
     "title": "French mother sentenced to 16 years for role as IS propagandist",
     "summary": "Émilie König admitted joining the armed group in Syria and her role in radicalising others at a trial in Paris.",
@@ -1400,6 +1748,18 @@
     "published": "2026-12-01T11:16:15Z",
     "category": "World",
     "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "4b760eca9eb15a707bdd24",
+    "title": "Rubrik Shares Fall 20.1% in Pre-Market Trading as Fourth-Quarter Revenue Guidance Points to Sequential Decline",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN2pDNzZSTHlpU1FVUTZvSkVWYld5NXdmNmNyUDhIeDdtbEJzU3pOM0tURUJqZ3BWMG9yTzlxZkhkUFJ1TUMzcjNDWDd4cFZKLURJcDBqZmVyNHRoYUdIdE9DZ3d4ZXJEMjJrWmZDTlBwNG5Kei1CZDBBYTVYeTRrcWJFMjRaM1hxNDVlcmtFSmhaUQ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-01T11:13:49Z",
+    "category": "Finance",
+    "topic": "Corporate results",
     "country": "",
     "image": ""
   },
@@ -1616,6 +1976,18 @@
     "published": "2026-12-01T10:15:21Z",
     "category": "Technology",
     "topic": "Technology",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "8d0c98ce74bb0e1bf9b134",
+    "title": "Quarterly deliveries at NIO rose 25.4% year over year, to 109,178 vehicles.",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWjRjZTlpWTc5VnF5UlU5d3k0VnR2M0llQkZkQUkzOUd2a0NsLVR4NDZFWV91NXZNVEdiOGQySzNfMHBRVHJCRnJhREFxX0g4QmtPbS1CUzJqSnBZVDZqREFsR3VRTVRpSFVrTnBMV3c2dnlZczFXcktVR3BCVWY1b2pRNUJBRFpzOV9lN1V0Y2tPSWVKaUcwcmVXTEVJSlk5TUprcTJUbEM4VlNL?oc=5",
+    "source": "Stock Titan",
+    "published": "2026-12-01T10:15:00Z",
+    "category": "Finance",
+    "topic": "Corporate results",
     "country": "",
     "image": ""
   },
@@ -2592,6 +2964,18 @@
     "image": "https://techcrunch.com/wp-content/uploads/2026/11/Loftyinc-Capital.jpg?resize=1200,857"
   },
   {
+    "id": "1d41a785c47282ecd2dd15",
+    "title": "Audioboom acquires Sonoro",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FOFU4VUZBSXVvNl96a0pvWmUyNkZZS3ZQNENBRjluaDl3enNDTFg3UTlOUXJ3MUZya1NFeFlhUGFsN093SWlFa0ZSR2pTejlqZkVUOU55S1dBOWtWd1pR?oc=5",
+    "source": "Podnews",
+    "published": "2026-12-01T05:43:41Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "a65992d9883b79b5e169a9",
     "title": "[Memory Supercycle] “The Bill for the AI Investment Frenzy”: Big Tech’s Funding Pressures Heighten Financial Risks, Shaking Expectations of a Prolonged Memory Chip Boom",
     "summary": "",
@@ -3322,6 +3706,18 @@
     "topic": "TechCrunch",
     "country": "",
     "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2200759894.jpeg?resize=1200,794"
+  },
+  {
+    "id": "f60d49aa7d7580ad50656c",
+    "title": "Microsoft Corporation (MSFT) Stock Price, News, Quote & History",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02aDBpUWN4ZVp0ajliNXhvdWpuVWc1Z1B4eEVyUUFmN2RoazgzbUlUaU9kR1JTU2Q0bVR6ck45M2szN28wUWVmcmRoZlRnQQ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-11-30T22:28:46Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
   },
   {
     "id": "2fc9c3f3e7ac8a839a8379",
@@ -4180,6 +4576,18 @@
     "title": "The Rise Of Zaid Bux, The 24-Year-Old Building Britain’s ADHD Technology Empire",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rdkQ2OTRGTFBZYlRFNHBQamxRcU8zQVR0SjE2VzFhNFhFUmlteDlDT3ZKdFFPbWtiY2pHNk42YzV5bm5KaE45MVV1dmttYVY5VmM1ZE9NaGRwNVVH?oc=5",
+    "source": "TechRound",
+    "published": "2026-11-30T18:37:22Z",
+    "category": "Technology",
+    "topic": "Technology",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "6e4d65e8ff187b6ec47c1c",
+    "title": "The Rise Of Zaid Bux, The 24-Year-Old Building Britain’s ADHD Technology Empire",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZXRxbGpYeS1UcUlTZlRuTUZvUkFVSUxIeS0yZG1JamhqOGRmdks3T0lScnlyalFzdmd5b1NXd0xzTkVmc0NPVU01c2NEeDlxbE1JSEg4SVFDRVJrSjNxbkVaWlNLT3E3RGtGY2NHWE5MRldMRVlwbEh4anh0UEpyLTRKb2M4RndpTVJLYzJUcXd3Z19yS3U0bmV4SlE1SXJQY3c?oc=5",
     "source": "TechRound",
     "published": "2026-11-30T18:37:22Z",
     "category": "Technology",
