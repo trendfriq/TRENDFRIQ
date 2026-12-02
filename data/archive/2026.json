@@ -1,5 +1,281 @@
 [
   {
+    "id": "b2e297b851d6969d2b018c",
+    "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+    "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+    "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "source": "TechCrunch",
+    "published": "2026-12-02T14:35:00Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Family-scheduling.jpeg?resize=1200,675"
+  },
+  {
+    "id": "c4aabb23e8d6bac74ff82b",
+    "title": "Tributes pour in for famed investor Warren Buffett, the ‘Oracle of Omaha’ who dies aged 96 – business live",
+    "summary": "Politicians, business titans and philanthropists express deep respect for Buffett, described as a ‘voice of calm’ when other investors were panicking After graduating from the Wharton School of Business and Columbia School of Business, Warren Buffett set up the Buffett Partnership, which morphed into Berkshire Hathaway . Charlie Munger joined as the vice-cha",
+    "url": "https://www.theguardian.com/business/live/2026/dec/02/tributes-warren-buffett-death-oil-prices-climb-berkeley-housebuilders-live-updates",
+    "source": "The Guardian",
+    "published": "2026-12-02T14:33:23Z",
+    "category": "Brands",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/fe055a42694514d6064348dbea81583f1ed37748/138_0_3399_2719/master/3399.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=6475a175f93157a1d8a4de8d9ce5b6ec"
+  },
+  {
+    "id": "5fe98f1be08c2523e9929b",
+    "title": "ARMONIA Acquires Global Event Staffing Agency Elevate Global",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqU2FaT3MxT1pLUkUzQnF6a1RtNTlmNDJ1ZG1BbVZobTM3Vm1rekhEQ1hMUFJDRDh0cDFSRlBYU2tPY20tZHdQZjRUN1R1Tkg5ZmJaRExDUTJwNkx5LXlrUGJyaE81UEpJ?oc=5",
+    "source": "Exhibitor Online",
+    "published": "2026-12-02T14:33:13Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "2d17e623a30563cba82ce3",
+    "title": "Did Anthropic just break encryption? – podcast",
+    "summary": "For days, rumours circulated that leading AI companies were sitting on a ‘bombshell’ revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. On Monday, details finally emerged around a startling breakthrough in mathematics, and thus cryptography, by the company Anthropic . To find out what the breakthrough ",
+    "url": "https://www.theguardian.com/science/audio/2026/dec/02/did-anthropic-just-break-encryption-podcast",
+    "source": "The Guardian",
+    "published": "2026-12-02T14:18:23Z",
+    "category": "Technology",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/9ba8cf463235bf00f881b27eb3f012d114c664bc/333_0_3333_2667/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5a7b87fd2323ddd1bae5345b96266bdd"
+  },
+  {
+    "id": "23a9d62779316c1897aa75",
+    "title": "Standard Chartered at Rothschild & Co Redburn CEO Conference: growth holds",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUDc1R2lRTThSNllRTGtVR0E2YWoxWXlubVZ5cjlKNmNnYnM4QTVMZlBBVW0xdFN1NUc2OG5vRDR2X3BzcTk1eV95MmYzd0VmRXU0ZUk4YlNBRkhfMS02MlQxOEtrYURQUGdNV2Q4RllPZzVsajZMM0IxOS0yczNRTWctLS16TlBVdF8xUkt1TlAtdzBITEVBdHdpbHI2SW9ZaE1zRDdtZmw0b0V2bzZDRmRTZU5Fdjc1UGphazB0a2lpbm5DMUZv?oc=5",
+    "source": "Investing.com",
+    "published": "2026-12-02T14:15:46Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "7abc84fc41816376f60089",
+    "title": "CNBC and Nasdaq Renew Partnership Across Programming and Events",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVzk1MmNlUDBsM2w0N3Bndk8zSGVoSlhYYTBsN1gwdXR5X3F1eHduMXBxNG5IcVhaSXBVcWJ4akIzeG95dnE1OWNvN2FpNFdvcGpITTBhcnpERDBHX3k3dVljT3VJN1htOERYSWdKb0hhRVJZUmhGOXVBNFQwM0N3eTdzYk1ubnlid3pYLXV3akVJdE93N3hmZW9ucFlZNjVqMXRr0gGoAUFVX3lxTE8tMVVIVXl6Ym1yZ1MzbEdPZVlGZnZrNDhpcFlsU0FoZENKN1dlbncwNFl1UXRLV0xGTDgzSjk0QUFMaHRBb1M2Zl91WkltRmc4VG8xSjlxRWo1VkhzQk9RX1R5bDRfOFFHaVdkUTF2QnhnQW9OSVpET2hITmQ4dV9iMFA2Zm1JX1FEdUt2cmdiaDkyYnFMbDFPNWJhNjZQbk9oUTh1RDlacw?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-02T14:11:09Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "20f33281689d9f1c4e41e2",
+    "title": "Australia is not in a recession, but there truly is no reason to wish for things to be any worse | Greg Jericho",
+    "summary": "A slower economy with higher unemployment will only lead to more pain for no gain Get our breaking news email , free app or daily news podcast The September quarter GDP figures released on Wednesday showed the Australian economy barely grew as households cut back on non-essential spending. And yet at the end of September the Reserve Bank caused more pain and",
+    "url": "https://www.theguardian.com/business/grogonomics/2026/dec/03/australia-is-not-in-a-recession-but-there-truly-is-no-reason-to-wish-for-things-to-be-any-worse",
+    "source": "The Guardian",
+    "published": "2026-12-02T14:00:36Z",
+    "category": "Economy",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/b63d5e8928d819d832f94ca718d35651f3f98492/227_0_6732_5389/master/6732.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=faf4cefbd1cda63b3c110a686ffb536f"
+  },
+  {
+    "id": "a42ee117d780e2dffadbda",
+    "title": "Turning plastic pollution into economic opportunity",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeGpMSU5yRG5zYkVWeHU0NEJzRXpVdVI5bVBPUjlMTEFCQWZnYWYwel9pcy02VThBbEJWZGVXVjlzQk5WNnMzVllMbnZoZWswV2hJcnNBN0FTX3NYNUt6QWtQZENrV2FHWk9KMG5EWTIwcTdtdHZuVlRObm9acmxNcndoeUdyLUYySXY0b2RBVzlyXzhFZnRfM2d4VzY?oc=5",
+    "source": "Bizcommunity",
+    "published": "2026-12-02T14:00:01Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "48e73841b742e24868596e",
+    "title": "AWS is making Anthropic Claude available on-premises for the first time",
+    "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+    "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+    "source": "TechCrunch",
+    "published": "2026-12-02T14:00:00Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024"
+  },
+  {
+    "id": "5c4671c5bbeb539cfc0c8a",
+    "title": "The Kindle Scribe will clean up your handwriting with a new update",
+    "summary": "Amazon announced a major update for the 11-inch Kindle Scribe devices the company introduced last year that includes new ways to navigate features and documents, notetaking upgrades that will appeal to those with sloppy handwriting, and new annotation tools. The over the air update will start rolling out today. The Scribe's redesigned navigation experience a",
+    "url": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation",
+    "source": "The Verge",
+    "published": "2026-12-02T14:00:00Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindlescribe1.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "7e95694e01373d6d8252be",
+    "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+    "summary": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
+    "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-02T13:50:57Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f12e/live/0e0882c0-ee4c-11f1-99a1-253766e7ad8b.jpg"
+  },
+  {
+    "id": "866c0e108fe17e9235fef7",
+    "title": "Where will Warren Buffett's billions go?",
+    "summary": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
+    "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-02T13:11:25Z",
+    "category": "Finance",
+    "topic": "BBC Business",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18c9/live/73300530-ee4f-11f1-b874-cd6f22e3a956.jpg"
+  },
+  {
+    "id": "eb890834b9db8071e77c42",
+    "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+    "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+    "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+    "source": "TechCrunch",
+    "published": "2026-12-02T13:01:50Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/accenture-ceo-julie-sweet-jio-platforms-md-akash-ambani.jpg?resize=1200,800"
+  },
+  {
+    "id": "155d82526fe9c0d3458940",
+    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+    "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+    "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+    "source": "TechCrunch",
+    "published": "2026-12-02T13:00:00Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/ora-co-founders.jpg?resize=1200,800"
+  },
+  {
+    "id": "c102e7e68313a8c657f5ce",
+    "title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
+    "summary": "This year's Wrapped adds artist trading cards, musical matchmaking, a look back at your listening history, and more ways to compare tastes.",
+    "url": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
+    "source": "TechCrunch",
+    "published": "2026-12-02T13:00:00Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/4.Echo-R.jpg?resize=1200,675"
+  },
+  {
+    "id": "50927a770eb83096052002",
+    "title": "Motional goes driverless in Las Vegas",
+    "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+    "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+    "source": "TechCrunch",
+    "published": "2026-12-02T13:00:00Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/motional-las-vegas.jpg?resize=1200,800"
+  },
+  {
+    "id": "a9378ddb05f35164422a2d",
+    "title": "Spotify Wrapped 2026 ships you with your favorite artists",
+    "summary": "Spotify has gone all in on AI with Wrapped, turned it into a competition, and this year decided to get really weird. For Wrapped 2026, Spotify is launching nine new features, plus refreshing a number of classics, as it tries to prove it's still the queen of annual media-consumption recaps. Some of the new additions [&#8230;]",
+    "url": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026",
+    "source": "The Verge",
+    "published": "2026-12-02T13:00:00Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Spotify_26W_PR_Summary_Share.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "9adf392868bed61b744d63",
+    "title": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+    "summary": "The expansion could further shift political influence toward populous northern states, raising concerns about unequal representation.",
+    "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
+    "source": "NPR",
+    "published": "2026-12-02T12:59:13Z",
+    "category": "World",
+    "topic": "NPR",
+    "country": "",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1532x1023+0+0/resize/1532x1023!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffc%2Fd9%2F55328a42423992731dcb5f326af2%2Fap26334177195920.jpg"
+  },
+  {
+    "id": "16d13efd125c48c7f4664d",
+    "title": "UiPath Q3FY26 Results: Consensus revenue $443.02 million; analysts cut targets",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZWFvT05HZ2FjZVdCaUpUeThMS0c3WjJDR2V4dHgxcEVmTlBnQlVkTVNwdHFRNTRIOTE2ZURTTGM3U3A0VG9lVm53UktlVkgtSnZ2aW5vaWQyVnRVSi1pMmNXMDlhVGZLd2diRnVVLUlPa0MzUWZYRVRoM0xUMlNMNGdvdXQteF94emhWUGJtRElZU0V2VGxHWWtEX0tNS2xYMnJMMVhoMXdKYW4yc0ZiZUpSbjRhNDMwaV9aVlkwSDl4dw?oc=5",
+    "source": "scanx.trade",
+    "published": "2026-12-02T12:46:29Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "a5fa209b849453edeba47a",
+    "title": "Lego will soon let you buy a single Smart Brick for $30",
+    "summary": "Lego is fixing a longstanding complaint about its Smart Play sets by announcing it will soon be possible to buy a single Smart Brick by itself. It's also announced a new All-in-One Activator set, the first in the range that isn't part of its Star Wars and Pok&#233;mon partnerships. Spare Smart Bricks will cost $29.99 [&#8230;]",
+    "url": "https://www.theverge.com/gadgets/1048578/lego-smart-brick-standalone-all-in-one-activator",
+    "source": "The Verge",
+    "published": "2026-12-02T12:44:16Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/lego-smart-brick-sean-hollister-verge-331A1596.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "d06cc29ac7dd3b1ded8b52",
+    "title": "Pinera: Valley evolving from physical border crossing into critical digital gateway",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORkl1MXQwSW9HY1JQNFhFaTdlQ09SRGxvRHF6X1VWalBZVlYxNjE2Vm94NEhiRXZ0ZkZUQTdsTDU5aXkxMng0SnF6UmcxbGV1ci1qenNwTElsaGMwbzBsSUZLc1lOQ2gzZEwtTTk2WDA2U2NaUW9CTU1BNTdGb3QycXJ2aEhKUUdYQWw0S1FHYXpiTllQRDQ0RmxpTThLSFBFSl80X2F5dmdhZUd4Und6NHFraWFzMDg4WUhnTGlPYjNJVkE?oc=5",
+    "source": "Rio Grande Guardian",
+    "published": "2026-12-02T12:40:41Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "731707b9a398e77ef103b8",
+    "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+    "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search [&#8230;]",
+    "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+    "source": "The Verge",
+    "published": "2026-12-02T12:27:57Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Google-Search-Favorites.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "ea4a246af98530d4f393bd",
+    "title": "Awin acquires majority stake in Upfluence creator platform",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWkJDMC1CcDF0aFRpbl9WdGpYUVVMTkpBUlJKbjQ4d2dCbzI3X0l3V3N6ZGdab2xSb0k2Vjg5RVZweXJJdzdTUFotckxGXzFuVVRQYVZzcTV0b3ItREs0SWIxWVhEOVJtemFQZlJHUlI0cm5BUVN4dm43NUpVellqbGp6N2k2dXZmZXBqYlg5ZHdjMGVrSXdoOU8tV0l0RmZFNDFTa29pY09fenZKalhQZlpiT29TaWVTY1ZmVTJ0TzBxNEh5ZW9rekpB?oc=5",
+    "source": "Australia",
+    "published": "2026-12-02T12:21:05Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "71df8e4117f593a7bbfa8a",
     "title": "Universal Credit back online six days after cyber attack hit DWP",
     "summary": "Millions of people lost access to online services following the cyber attack on 26 November.",
@@ -36,6 +312,18 @@
     "image": ""
   },
   {
+    "id": "f0daf641a879aedfe24ba9",
+    "title": "Bari Weiss radically overhauled 60 Minutes. So far, it hasn’t moved the needle with viewers",
+    "summary": "The first 10 episodes of the show were down 15% in total average viewership from last season, but executive producer Nick Bilton says he’s not worried When Nick Bilton, a journalist best known for writing about technology, surprised the media industry by taking over as executive producer of 60 Minutes in May, he told staffers in a memo that he had a “noteboo",
+    "url": "https://www.theguardian.com/media/2026/dec/02/bari-weiss-60-minutes-viewership",
+    "source": "The Guardian",
+    "published": "2026-12-02T12:00:30Z",
+    "category": "Brands",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/79e619dbbc8ce2d36af522eb582ae8c2985dd676/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4a209aeb7feb1fa2244de8e7aa5cb2b9"
+  },
+  {
     "id": "0834003b9a9c3910ead5b3",
     "title": "Will Congress hunt Jensen Huang for sport?",
     "summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of [&#8230;]",
@@ -46,6 +334,54 @@
     "topic": "The Verge",
     "country": "",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "a0518c1cd4331aa4cb8718",
+    "title": "BMO beats profit estimates with boost from Canadian, U.S. banking; hikes dividend",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVkxWUEFfTG1RRUNaUkVkREdoQkdWWk5lc3ZXVFdzWDd5cV9aMHk1SkxHMHVjeXRvckZhU1RsdG9DNUoxMUZJWkdid0pxNUR5YVY0U0VzcEljSEVhM2VrOHJZdWo5a0Y5RFczTXdVbzFSS29aT2xvcGNIcHYzWDI5eVdJZGVRNkZNRS14YVdkLXJudGx2YUlNOEY4SmltMl9X?oc=5",
+    "source": "The Globe and Mail",
+    "published": "2026-12-02T11:57:42Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "2d4d8c7d93bdce21db8796",
+    "title": "Indian startups weigh the promise and price of expanding beyond the US",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQ1BIbC1qbWx4OVI4dWpRbWExd29YOHZrbVVUWHRRcGVXQ2N3V0Z1QjJrYUUzZ0tDSklEcHFRdnFqVDNaTkdDQUwzZ0s1eE5BYm9kTGMtV2ZXZkhWS0QyV2ZZckpuMGNzS3lsdXJHSTR6aWFteUtZMEFwRTRJMzNfb3h3alYydXExcHMtc2ZLY1RBS2d5WjAtRGtINkxtTzY1R0xVNHZrRFhNUlcxcEVYMjdXSWlMeXlkdEtmX3RfdHRFam9iQ19GWExhY0I1dXR1Q0RTbjRxS2VobDJvdXZj0gHkAUFVX3lxTFBaTFgtMTV5R2FWNEFnOGlTMURyQ09VbVNOZ21ueXZRWnpKY3VjUW1HRHBrN0lMYi1YOWFNSmtBMnBuTzJySVhFU3dVZEJvTEo5ZC1vRU0zZU1rZW5aeXpiNTluejZsSUo2RGp3OFN1Qm1wanptN1Y1Z2RmZkxXaXBrQ3FvY2ZLclZJSTVKUnRUNTRVUlBleVh6RDc5R3ducDVxOXdRbk9LRkdMaWNkeUJvbUpOUG1Edko2Skt3aHhuOXB4UVUtY0FrOG1wN3Z6bWpPaU9zc0lBemZrc1lYR25FSFhxTA?oc=5",
+    "source": "ET Entrepreneur",
+    "published": "2026-12-02T11:49:49Z",
+    "category": "Technology",
+    "topic": "Technology",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "d20ad64abbf729f21f62eb",
+    "title": "Scotiabank’s quarterly profit rises on Canadian banking strength",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMmVmNmpFaHdLZV82ZVItcjk1eFJzdWtPTmRmTmRfVU0wcnNLdmswRFhMUkc3dkNUWlBnaUdpOHFnS3ZZTDlCWGFCZ3Z2NHBRRzFoenZpV09tT1BRX2p6bjJiRkFjSzVrTWVrcTNoZDJsNi12bUFQUG5FQk5JclBhWGwtX0ZLeEZXQ3dfd0I5eFFjV29fT1d3XzZLbXl6MmxxWk8xb2Fsa21xUQ?oc=5",
+    "source": "The Globe and Mail",
+    "published": "2026-12-02T11:37:13Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "adabb1e9583e1685775bef",
+    "title": "Europe’s Banks Are More Profitable Than They Have Been in Years—Can They Stay That Way?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObERXSUI2N3RCS2haSDg3bFNKSm5yZUVCUmJ0QkRRWkpJZWxOSzJqN0lpSFdhbXJ4ZTRIaGNyeGExdENpUk0yeU13V1g4VkJuWnVRaTNYWWtsOFVFdFNkbTBfS2szWG9ZS1hfZDNna2tyM29yM0U5aExxbVV3VGNuVU1jYzNaZjE3T2h6N1RubDJFc3ZDS0VoVHV1d2dzS3NXd3UtTExkMy01emhXNlVRaUltSWd5RzcyLWdKM2hSVmRHZFJ0?oc=5",
+    "source": "International Banker",
+    "published": "2026-12-02T11:32:58Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
   },
   {
     "id": "41a0aef11e273ac7f8801e",
@@ -120,6 +456,18 @@
     "image": ""
   },
   {
+    "id": "6f9d94d66181b25485ab92",
+    "title": "Why Nissan’s CEO says restructuring is done and growth plan is next",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR3d4QWt0OUM3VXRidE0yNjRaOWs2YTY1cGNRbjVZYXU1ZEphN1N1SXlRUDVPb3habXFLQndDdTg4c1JWNG5jZlhSbk5BWDIwQTEzVE1EU0trVEhNNGpzanJTRE9BTEhCRE1zM1hXVUU2clpYS2N6WmJMNzV5cE90bURreTFuQQ?oc=5",
+    "source": "Automotive News",
+    "published": "2026-12-02T11:00:00Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "569253c33424f9fdf0fb22",
     "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
     "summary": "China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijing and Pyongyang draw closer.",
@@ -156,6 +504,30 @@
     "image": ""
   },
   {
+    "id": "7c3477fc1b87e14032cee9",
+    "title": "Greek students solve housing problems by becoming ‘refugees’",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVnY2Z1hRMHVSQnNIelZVR3RZRXpBX2k2UzdoZTBHbnJFTldwQ1F2NHh0UV9PWFpOM0htbjEwek13cWJ5RXR1SnBVYldvWk80NF9UNVVaMWpWc2VzbkZVOUNEOTRsc2JpZjdGaXAxYXJzY291d3pNMVFaVnFVT0cxQ9IBhgFBVV95cUxNOV9VQkdGTl9YbUJYQ3A1ZGhEV21FQWtfcTBtMTNjdm5BTXAzQ2lFYUI5QjdMeUdBckgwNC1iM09tbXpLVTJ2bVdoMjZRVVpGVUpQUWgwTnBjbW1FemlxY3hHTjc4a3FLLUFabTkwZjgzdVl4UGtMT05mQnRsSllfcWFQSjRZZw?oc=5",
+    "source": "Al Jazeera",
+    "published": "2026-12-02T10:08:43Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "754b364fd410172da883a7",
+    "title": "Warren Buffett: the end of an investment era",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORmlYVC1fYXJ0cUt5LTFjUERRdXc0RWJMcXBFdlF5VkI0OXIxWnlSUjNWd2pDTHFfMVlYR0RMWlZ2NGtDRFBLekZ5TEViZ3BxQTdKTXZBVFMzS1pKTUxMT21iU0RvTW1YbXBndnF6MHBJVkhsejhid0lpM05SLTY1d2liZGZscTg?oc=5",
+    "source": "World Finance",
+    "published": "2026-12-02T10:01:34Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "a6669dd73f611a83134540",
     "title": "503 million people have donated to 3.89 million patients through Waterdrop",
     "summary": "",
@@ -178,6 +550,18 @@
     "topic": "The Verge",
     "country": "",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/fujifilm1.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "03a336430c3845777ef445",
+    "title": "Here are the 2027 stock market predictions from all of Wall Street's top banks",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjVsbVhreVNIRDByWWsySWNaRlQtUGZsT3doMTM1MU9mUXBCOUZibnB4N3M0cGJJVURQYlA0ZkJad3V5SGJ1eHRiY2hQSlctNXF2U1NXOEFzNWxyQkstRUIxR19NWTB1Y0ZVYmZiNzBzV1N2LU1XMEJucERaWmdTZGhHMmwxUU92dlA2MFZSNDQ?oc=5",
+    "source": "Business Insider",
+    "published": "2026-12-02T10:00:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
   },
   {
     "id": "c53fc5c8f5abaa6b463e87",
@@ -344,6 +728,30 @@
     "published": "2026-12-02T07:51:00Z",
     "category": "Finance",
     "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "a6cf1562ba2acb80d23b91",
+    "title": "Pomolabs Welcomes Hospitality Technology Leader Gregg Hopkins to Its Advisory Board",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaVlMRUpCU1VjRDZYMzR5bFVnOE9zRzRIbURtd2lWeXpMeGhWTFJ5UGlQUEhJTV9PeEdjZUxBMlliZ3Q4cHdEOF8zMlF4VEl0M2ZhQ0pIa0dva3FxZjNFTUdSRi1WcEYwSXZYTEVJTzk0aF92V3BDTVMyT21jOV9ZUUtIdUFHbXVMaWQwMDdfMS1WMjd1REQyU01TWlM0MWtLR2R3NEt0RFdoMkVEdEc5UzZTSk12YVFaT1VqMUdzZFBmd0JkRE5Sa2RoNV9wQno4UnNxeDV3?oc=5",
+    "source": "The Detroit News",
+    "published": "2026-12-02T07:42:48Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "b7b2d488f635bcd5b50fda",
+    "title": "White House says Lutnick will testify before Congress on Nvidia after GOP chair threatens subpoena",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRUJiRWxaOEg5MkNiQzhRUHFiTmU2TDIxei1DRy13Zl9PY0FRNVRDQlpjdHdqRy1NSmM4Z2VxVWF0S19VN2psTTBtc19GdW9BUDNPbUhJMUFVWmhvMlYyQm1nYWxLaENlY29QOWZBWWlPVkZ0dV8wNTNCblJsaVFGS2M3LS1mZnItcFk0QlRMMWJBNUpIeFVMbVk3anVrZGphN0hPR3Y5UXZWMUh5WUNXRXAwSjh1dGxIX2hHMWhQQ3l0QUFOSmxCb0FCTGdEbWRM?oc=5",
+    "source": "WRAL",
+    "published": "2026-12-02T07:30:00Z",
+    "category": "World",
+    "topic": "Asia Pacific",
     "country": "",
     "image": ""
   },
@@ -622,6 +1030,18 @@
     "topic": "BBC News",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg"
+  },
+  {
+    "id": "4d8dfed1b686fd4cb7e917",
+    "title": "AI debt selloff exposes growing divide in financing its growth",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR3FzcWtTSmFjUzRQV2tLQ0ViU1RnSmNESnpWbndYUkd0VEhIeEtKMVJreG96WkNidFRYQndMQ3g4Y0xwcUIwSk5ncU1KX1VaMFUzbGdpZ0ppN043Y2lnWE1VcnJ0ZTZaWWRWemxYYTVxLTlDR2s3N0FPYzNCTjBlVU1qWkZ6YUItUmQ3WUhPTV9oa0ctT0JvSWEtRm40TTNlNkVqclM3dWFTU1V6ZHIxUXpydlpiUQ?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-02T05:03:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
   },
   {
     "id": "2d136229a57b7b67f12c27",
@@ -972,6 +1392,18 @@
     "image": ""
   },
   {
+    "id": "d4c6ec0da9c07812d1c9fd",
+    "title": "Technology experts weigh in on self-replicating AI running on devices",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JMFNwMlBObEhNWGVKN091QkZiT1ljanRxOHozZTZ5RHNEd2lvbG00MEFpMTR5RHRGaUlySDNqdVQ1ZkI0UzgtdTJ3aU1pZExDY1lUQ0pmZ2k3anhoZmlYLWJNbUtJRGtIbkxueUN5Sll2SmFURU1QQlB4ekc?oc=5",
+    "source": "Northeastern Global News",
+    "published": "2026-12-02T01:17:34Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "10a36919241548240c8b57",
     "title": "India wants a bigger parliament – but who wins, who loses?",
     "summary": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
@@ -1242,6 +1674,18 @@
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZW1qSnV6aUF5OWZhRmxodnJBby1yUV81U0JHVmFXX1ZwWFFrY3BiSlUzblJRaUlzaDRBNFlWUnc5Mm9jSVotaEhUNkZONGhDVHAwMHV4QkFqdlQ2ZTg5b0p6ZWppc2x3Y1BXaHk0ZTFoQS1Ja2pBeGZybm9SVFk0WWtyVTVDbVpvVjdoM0FDVnQzNEk?oc=5",
     "source": "Global Banking & Finance Review",
     "published": "2026-12-01T23:15:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "ceaf7a2dcff1e57eac9ab1",
+    "title": "Tributes pour in for Warren Buffett after legendary investor dies",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUm5NWmJHNmVJMUFyTjZDTGx2MjBManBsUTB0UG4zQkdrbVY1VklvYURLVGtwTEEyeUota3R6d0l3d2JDNHBDVnFuZVR6anQzdURMbTc0NzBsNGhMZ3FMUlI1aGdrX2FfdHo3eEdTeFJSQmxYcGxUWjZUdmgyaUliVlpZQ0VOUVk5bkVQejh1QUlaaUxvNURka2U4QW5BOTRUeS1tMU1FZDhmYUtLN3JqYzJRTjFLdw?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-01T23:05:00Z",
     "category": "Finance",
     "topic": "Global finance",
     "country": "",
@@ -1966,6 +2410,18 @@
     "topic": "The Guardian",
     "country": "",
     "image": "https://i.guim.co.uk/img/media/c7c7de55f0bcead7dde301d5c19330ea16bf1760/335_0_3335_2668/master/3335.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5e42346e4261aacfff33ba29ef0e5bb1"
+  },
+  {
+    "id": "a55697747e136e7d324569",
+    "title": "Africa risks losing investment opportunities without stronger systems, stakeholders warn",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQ0JzYnhQSVNRXzJVcTk0bHIyUUMwNlZnMWJJVzNTbi1LN0JVRk8wTHBvWmdBc0hidkJ6bWJLNGYwTVlqOEVnOVBTYXowbzJmUDl0eGQ0dEFydnVHSFB2S2F5Q0JlQUp0ZENHZlZpV3ZBZnJuYVF2ejZrdVBmWXlwOUhveWdURVE0eUlubFdmSnYzWlUza1VjZlduV21rRHVoNmZSaUVJX292VnhnWmNkZU5Pb1I4NE1tNnRPYTJ5ZU5mMXFzaEgzZnNRWGVNWnc?oc=5",
+    "source": "The Eastleigh Voice",
+    "published": "2026-12-01T18:00:58Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
   },
   {
     "id": "d4632d636aa37cd6795a1b",
@@ -5192,6 +5648,18 @@
     "published": "2026-12-01T02:52:59Z",
     "category": "Brands",
     "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "866bf3be567f8d04055ad4",
+    "title": "APEC 2027 reflects Vietnam’s commitment to Asia-Pacific economic cooperation: Chinese researcher",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaXE3aU5zSFZSR012WDVISkJFVk9jWHliMDZvVU1KeWZlbkVxX3hjMmJEbjN0d1dOaGFXNnRBcFV1U0lPc2J0WjE2WFZqbFlKaHJhc1Iza3FzNURmMExTdnd5N2pEQmFobDNJVW9kcEgxTV9pZVZOVEU3QkpMaTFfdmhMci1NSEZVSEM3cFpiZVlySVJ2NmJBWHl6eWdObTROY0EybnNrN1czS0lkUk1GRExZS0ZWNVBYTVhwWHcxOGM5c0F3aEtHOWNselF3cUNJ?oc=5",
+    "source": "Vietnam+ (VietnamPlus)",
+    "published": "2026-12-01T02:47:37Z",
+    "category": "World",
+    "topic": "Asia Pacific",
     "country": "",
     "image": ""
   },
@@ -9704,6 +10172,18 @@
     "published": "2026-11-30T08:00:00Z",
     "category": "Technology",
     "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "4e7ea59ddea2d5538eaa4d",
+    "title": "UN Women Visits the GIGA: Gender Equality in Global Supply Chains",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb2llenB0TjhmZUxDQnJhYTNZcE15aWt0WWc5THhoXzlzdGtlVHo3c3RNaG1qbmlLaE9FU2stRkd3S3RscDRKbWdfaXRrN1d3cFBHOXhxR042c2U4U1RyV0I0Z3ZwU1JjXzg0MEU2b1JxeFpTbGEtSE9PVXpHbzF4Sm9lR3hiT203Tkt6eG1zWTdkbUVrdzVTZGFSdThQM0VoTG9Z?oc=5",
+    "source": "GIGA Institute",
+    "published": "2026-11-30T08:00:00Z",
+    "category": "World",
+    "topic": "World affairs",
     "country": "",
     "image": ""
   },
