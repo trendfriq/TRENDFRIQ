@@ -1,5 +1,161 @@
 [
   {
+    "id": "e3dc8018b805f07f2cd5a5",
+    "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+    "summary": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
+    "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Technology",
+    "published": "2026-12-02T07:15:18Z",
+    "category": "Technology",
+    "topic": "BBC Technology",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fde7/live/8ba6c290-eda3-11f1-b42b-bf3e2a1d8570.jpg"
+  },
+  {
+    "id": "3d9edaffafbb48638fd3bc",
+    "title": "Milan’s La Scala to drop blackface from Otello for first time in its history",
+    "summary": "Decision to abandon practice in new production of Verdi’s opera reignites debate in Italy Milan’s prestigious La Scala will break with tradition by abandoning blackface in Otello when the Giuseppe Verdi opera opens the season next week. It is the first time La Scala has dispensed with blackface in the title role of the opera since it debuted at the theatre i",
+    "url": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
+    "source": "The Guardian",
+    "published": "2026-12-02T07:00:25Z",
+    "category": "World",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/2e98eb287bff2d9e2bb0d1138c2d594217548495/230_1012_4439_3549/master/4439.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=414db5d9edae0b313832c73a73c3f9ec"
+  },
+  {
+    "id": "fcc00a11c35fc8352c145c",
+    "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+    "summary": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.",
+    "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+    "source": "TechCrunch",
+    "published": "2026-12-02T07:00:00Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Planet-A.jpeg?resize=1200,927"
+  },
+  {
+    "id": "808f7d7b242a342e4b677c",
+    "title": "Christodoulides at the Council on Foreign Relations: Cyprus is a bridge between Europe, the Middle East, the Gulf and India",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNmZHQzVEZ0RQSkZfdDBoMHdGYV84RXE5YXpGUUZOZkE1S0dFc3lvQWQ1S3BQVHFqUXpIOUItSm5HMmllemd3dVkxQU5EWXoxTC0tN2djcGpBUlozY1FJZkxubjNKbnVRMl9LZElPR0l5c0ZLMmJkQjloc0lEQlItRkhGbVlCcGZTS0wyeS1RaHlxTEIwTG5velU4YlZIMmNtMEtLZzZZYkdXMm5BVDNETENlVzJxY0V0cm52ZEE1Sk1OY2Z4WVdVQVh2UjBFWjNtUG9PNmhWWENvYzZYaFVDaUhKUFRGZThJcWRnZGsyMA?oc=5",
+    "source": "CBN.com.cy",
+    "published": "2026-12-02T06:07:02Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "d04456a6f4c5278d77ff46",
+    "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
+    "summary": "World-first technology that detects hidden signs of inflammation in coronary arteries could help prevent thousands of deaths Thousands of patients in England are to be offered a world-first AI test that can predict the risk of heart attacks a decade in advance. Guidance published on Wednesday by the National Institute for Health and Care Excellence (Nice) re",
+    "url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
+    "source": "The Guardian",
+    "published": "2026-12-02T06:00:25Z",
+    "category": "Technology",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/c06b060516c0fdcc85726fec881e0dedec4c66f8/907_0_6139_4912/master/6139.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=efb2d56511ffe4b2b5ee062ba9e1e1d6"
+  },
+  {
+    "id": "a975f3181f51d1fa0d59d9",
+    "title": "Wall Street’s Trillion-Dollar Bet",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUUJwNUQwOHR0bWZoSFlSYjVoRVlnSVQzaDgyNGFJdHg3bkhrcVAwQjIwRXpqdHFXNU4zOENVTHR5Wi1KQXJGcU9VOXBHME5zZlZTanZuc2dzUF91SHMwQjZ3bEZNVjNqb3RJMjRWbUxyT2laMWNzN0MtbnIxVGMwZldud3REc2NkdnFJdzV3?oc=5",
+    "source": "Global Finance Magazine",
+    "published": "2026-12-02T06:00:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "db3697e558d0c712a54869",
+    "title": "Legendary investor Warren Buffett dead at 96",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeGhpWDlLX0pwVEZPdE1uOS1ralBWaUU5WktqbkIxU093TG1ZX05iaVZBNDctZVVIUXdvSldRUDRMZExHRGNZRk44WmpvYWp4c1NOUTJnYUJEMTBvRUhWSUFXbHZDU2txUnZRTDhrQzhuVXBwSERTTGI2emVMRzRKdzliWdIBgwFBVV95cUxNd2pYMUF0OEhDUS01SEJhR29ULUJ6dVBnMkpBb0V6SXFVTm90R1M3ZW1Fb2w4VXFVVVdWVVduNzkzajhjdkRKbnJwRkVnd2dVMXlTeHA5TFVOejdGX2JtQ0FBc0c0eUFiZnMtNVItU2V3aUk5eGtycElWbE9sdHlJZUJQZw?oc=5",
+    "source": "DW.com",
+    "published": "2026-12-02T05:55:17Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "cbbde7d0dba5ad2565041e",
+    "title": "Morning Bid: In memory of the Oracle",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSVXA0NHhOSHNvM01UXzZrQkRYYTAwOXptd3NCd29xaHljd1NsUUQ5OU9JbDlqaEhXXzEwTjZsaWdXV0xFa3BIVWxiVGNPdWZfbFBpcHRUNndxdTZHSF9BS3hhYWJsMC1oUk1Uc3plYTZrNm01?oc=5",
+    "source": "Global Banking & Finance Review",
+    "published": "2026-12-02T05:40:26Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "de8a8105ef92331f331c0e",
+    "title": "The EU budget: What’s in it for Malta?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV01CMThYR3FCRnBVWEtVWEk0d1VQTFZrNTQyNzRaeXZvMjhKLUlJdEY2WGdKSGpMdHpGdDB2a0I5RmQxbGFSTFJjcjVLRldONjZfVHFRZWZ2RjNLMkt5NWVZalhvMFRhY0pGYUFZUC1EcDFjOEJzbnUzNnA0V1FWWmR6RFRybUxEWFNWbXBRMUQ4bFU?oc=5",
+    "source": "MaltaToday",
+    "published": "2026-12-02T05:30:00Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "4cf58b2d984dee6f6d8c5c",
+    "title": "How AI-Driven Tech Surge Drives US Dollar Resilience and Risks",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbVN6X3ZnVXJHamhBb0lNakZ1Q2ZkM0lBMC1jWXo2TmY5eXZMSFBlWXZ6VzRXck5JanJscGVmeGhhemxmbVE3NzAwTDdxME5qYldDckc0RzNwVjZ1S3pnZVhVM1FJM2lGbUN3NXpHb1hFYmw5dkRzWDl0dkFuaXhSZTVVNUxkakY1czRUcFNR?oc=5",
+    "source": "Global Banking & Finance Review",
+    "published": "2026-12-02T05:07:28Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "9d689cc9b2c552e6bcf490",
+    "title": "OpenAI models beat UK’s toughest-ever cybersecurity test",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdWdWWGhRd2l2R0VlSUI1YmJiWTFobXNQdkRMSHBfc3NMTzdJRlR3RkQ5QWY0cTJoVlIzelV6bjF2WXF2OV92RGtvMHI4Y2wxMERVM3Z3bWpWbjg5SS00YVltbVNCcmF2dk56Ny15Q2xBSnZ6ak9tSTFfN0I3T1FDYWU1VExkRFM2YWItWVl2ZExmc3dlUV93czlEXzFzclFK0gGmAUFVX3lxTE5GYVd2R1Rrb3ZkbVYtRlFDUU5pcXdXbmFfZ2NXRDZlSnh3Ymp4a3ZoaXAyTExNRGVhY1FLeHdtakpEWlV3aFptQ08zS3JEVV9Zd0E3V25SajNGWk5lWXRJamplV1JOdnRUSVBNaDByVmJkUzRpVGQ3Yi1xRHhEcnEwX1NNVmJ2VzRRUVRlMXJzSkNfMWRYczBSQ3pOSFA2TUxzTnRBVUE?oc=5",
+    "source": "Al Jazeera",
+    "published": "2026-12-02T05:06:33Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "3b311de6ce7ad0152fc6a4",
+    "title": "Kim Jong Un: Pyongyang wants 'most special' ties with Beijing",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90VUZzZUY3TGctc0ZLb2hJdWZweHJuazRJY2YxcjVyNEZkb3RtaVd5Y0I0VWRIa0Y1NGJpMGVmRnZieTB3Q0dUaW9EcmxVVjEyM1RyTHB2em9JWE0?oc=5",
+    "source": "BBC",
+    "published": "2026-12-02T05:04:02Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "c601ecbf7dc5212ca00717",
+    "title": "North Korea and China pledged closer ties in Kim's first state visit",
+    "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+    "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-02T05:04:02Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg"
+  },
+  {
     "id": "2d136229a57b7b67f12c27",
     "title": "DW News. . South Korea is the new defense player to watch, with more than half of its major arms exports going to Europe. What can South Korea deliver that other players can't? DW spends a day inside one of the country's",
     "summary": "",
@@ -8,6 +164,18 @@
     "published": "2026-12-02T05:00:26Z",
     "category": "World",
     "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "6baf4a725ba3270795f90d",
+    "title": "A US$4 billion market with a few stocks is Asia’s second-best performer",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQmRWbXN3SzNta3BpR3VjMDM4ZXpyb1d5NjhHekdUcW05cDBEdHBsOHh2d3d2VTA3dXFxY1R6cUowX0U5c1VOcS1GZkJ5SENxMDB6N25URXktdHlLTXJ2QXdjRXFsdUZpTXZLb184dWE5TVhGTHc5b2MxVjdrZVk1QmtfLXRPZ2NvcVo3NXQyVUtrNk1PT2VvLTNURHVSRFBsN2d5ZTdZdDd2MU9U?oc=5",
+    "source": "The Business Times",
+    "published": "2026-12-02T04:50:00Z",
+    "category": "World",
+    "topic": "Asia Pacific",
     "country": "",
     "image": ""
   },
@@ -48,6 +216,30 @@
     "image": ""
   },
   {
+    "id": "75a1d81f91e63b62f43e50",
+    "title": "Trip.com’s third-quarter revenue rises 5% as net income tumbles",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMzVwMmFMYjlxbnFwRnEwelhKWjQ4RDlxa1ViSjVjRHpLRVFHOXY1aEp5X09IZzBaUDlRaWxVS29fd2FtUDF2RVZPemItbGprWDBPMk9NT0xMRF92dnVuZVJmdGoyWG9MeWotanU4d2pRNk8tVUR2RGxPaUJFV3liN1RYQVZBdm4zVjMyQS1oTzZoOWM?oc=5",
+    "source": "Bamboo Works",
+    "published": "2026-12-02T04:18:25Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "a07a4c4afbcd7f51660944",
+    "title": "China tested a new space-based weapon, Pentagon says",
+    "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
+    "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-02T04:17:13Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg"
+  },
+  {
     "id": "1df8015b687b6c4ce8974f",
     "title": "Water risk in Latin America",
     "summary": "",
@@ -78,6 +270,18 @@
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQ3JSQ3JnMVNVeERlYXVOUGQycko4d1hUY2hqVUNKYnZlZ1puQ3JxR2lYbVpGYmFrZkYzVXVCNUhKdjZsNFVWVXFob3BUZlFLaEFCUno0Mm9ESC1YeWRQelgwOXFIUWROZVFJbXQ0TWQtX2hfaXJ6cFZqQzZETEgyQ2JadU9zekF0N0NFWUVkS3o2djRrY0kwSS1BQl9MSUhKMVYtY3lfYzBsQ3FUa2hBMjhZZ0x3c01SSUdWVXpTNDRwaDJMaVU1dzZmeDdERnR1dmFsYWV6aGY?oc=5",
     "source": "KSAT",
     "published": "2026-12-02T03:53:46Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "2baf7bfddd6e499d72f7f6",
+    "title": "White House says Lutnick will testify before Congress on Nvidia after GOP chair threatens subpoena",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQTFhZE12bGd6cGRvNkgyYTkwb250UlRSSGdET0pJbmF2NTRlRWxLLWhUVy1NM0Jra0JhTm9neE5mWG5XNE5aemdXWGNGTHZBMUxxMTBJYWdhQWh4OTZDTTFpbExtRkpWNjB1aDdwOWNDVVVWYk5uODNfRFBlUE1FRE1tR3VBVVlsb2djM0xvOEJoWWxWd0dnWWUyVXRHY1Nyd2pTUDFIN0VjOHJacU1xeHlYN2dhWkZKRkNCOWdwZ0ZHdWFScTd5cGtzanVqbDRDVUVCWVd3V0VMMXVyNlliN3h5VldsZw?oc=5",
+    "source": "ClickOnDetroit | WDIV Local 4",
+    "published": "2026-12-02T03:22:30Z",
     "category": "World",
     "topic": "Asia Pacific",
     "country": "",
@@ -130,6 +334,18 @@
     "topic": "World affairs",
     "country": "",
     "image": ""
+  },
+  {
+    "id": "cdf50ff4149580d9e0f32f",
+    "title": "California officials vote to strip John Wayne's name from airport",
+    "summary": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
+    "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-02T02:40:16Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f27/live/db61ec70-edd9-11f1-88eb-472c1e180078.jpg"
   },
   {
     "id": "f6dabbebb55791ea7286b4",
@@ -264,6 +480,18 @@
     "image": ""
   },
   {
+    "id": "10a36919241548240c8b57",
+    "title": "India wants a bigger parliament – but who wins, who loses?",
+    "summary": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
+    "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-02T01:15:13Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f59b/live/7b1275d0-ed50-11f1-9331-5f10f19f68d9.jpg"
+  },
+  {
     "id": "53f7f347fe7c5f8adac14d",
     "title": "CJ ENM Sets Sights on Mainstream North America as It Expands FAST Channels and Tving Hubs Abroad (EXCLUSIVE)",
     "summary": "",
@@ -322,6 +550,18 @@
     "topic": "Americas",
     "country": "",
     "image": ""
+  },
+  {
+    "id": "c5a9678e0f1ddcf071712b",
+    "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+    "summary": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
+    "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-02T00:23:36Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c4b/live/0c58a390-e8e0-11f1-a3b9-79c60ec9ab33.jpg"
   },
   {
     "id": "4e3fd4f38278b1c800d2d7",
@@ -2016,6 +2256,18 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e83f/live/809daa20-ed7c-11f1-a094-5fdc692f3e33.jpg"
   },
   {
+    "id": "e0f3d4d39be4665edac491",
+    "title": "Paul Brown helped start Inspire Brands in one environment. He leaves in another",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWGxFQnNjU044VE1Id1NVZXlGNEhmNjdZdDI2djNvdmZiZjZmX2Vua0NBRk5pcm91UlJobGQ5OEpfbVFfNzRoYjBKTGJ2dHNVYUNLOFN2dU1nZjVRNUxDZXRsdXJmbkZzczVLNndETjY0TlU5QjNGb2dCa080N3pGZU0yZXJQU09UYXlFOU1NbnpGZjFKdjJUV29vNTFKQ0JSTElsMW13VzFfLVE2QnV1S3BCNi1LRkNpYUFz?oc=5",
+    "source": "Restaurant Business",
+    "published": "2026-12-01T14:05:02Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "f68613b96cb517705a9fd2",
     "title": "Guidance Is the Big Risk for Kroger. Is the Stock a Buy, Sell or Hold Before Earnings?",
     "summary": "",
@@ -2624,6 +2876,18 @@
     "published": "2026-12-01T12:06:00Z",
     "category": "World",
     "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "f4429c54d80d286898a595",
+    "title": "Commission launches Pan-European Investment Platform for Affordable and Sustainable Housing",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNlluVEVjbnRCUzZ3OV93RzFiWFJIVUZabE5xcDctMC1YQzQ4VVlRN0h5Qll6VWZ0d3JjdkJlN29oU2Izc0d2LV93cXZReFFyY3J0VU95Z3RxRWpwSHdMNE0tSjZ0bTdEOW5XQ3JiaHBaOGJ6NVNRMmtCdTBrMEkwZVRzRVVZYlpoWXM1VHNjVHNUZ0s3X2hrdEs4ZmZuOHluVHNyVUJMZVpNWEVEcnlvUnNHQ0QxcmNmX1ZvZGE5NkRYSUFob0ItSQ?oc=5",
+    "source": "The European Sting",
+    "published": "2026-12-01T12:04:12Z",
+    "category": "World",
+    "topic": "Europe",
     "country": "",
     "image": ""
   },
@@ -4914,6 +5178,18 @@
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUC0tU2Rud09JekY5UkQyRi13R2hFUGNLbkN5NTBaNFo4dDBaelF5Z2FldUwwdHU4ZXlqalZPbHVDbUdWMVUzTzFaUHM5eUZwc3YzNWx0aTFhNjZITWNYT2RSYUozcXMtQkN6MXJTZDFOT3ZjLWk0eUxISWZBZFRxOFJ5YmhBbkIwNDNPZERDVE4xejRDV0Z0ZkZmdFVmUzRWTm9lQkIyRDJ6ZFFvUmdFa3JoSno?oc=5",
     "source": "CryptoRank",
     "published": "2026-11-30T21:57:06Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "f659d7e36b6543fc0b16e3",
+    "title": "Macro outlook 2027: growth, AI and a world of risk",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRnB6d2FpQ2lnanpPWTVOemp5bmNvRDlsc05FN2lFbl91WGdlQXRDUk14UC13bVRySk1wZFhzVVZJYVhjblZKbllIMm9ENm9MbVJrWllJMjI5OTBkY291OEVZbGtqaVVucmUxQjN3X0lOQjlIcC1UdEVTVVBYc0RLR3ZZQ0RlbnFGN2w5bjZ1Vy1nTFZXaEh4Rw?oc=5",
+    "source": "flow – Deutsche Bank",
+    "published": "2026-11-30T21:50:08Z",
     "category": "Economy",
     "topic": "Global economy",
     "country": "",
@@ -11996,6 +12272,18 @@
     "published": "2026-11-29T08:00:00Z",
     "category": "Finance",
     "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "ce2dfb04953a17fe64e505",
+    "title": "HYBE Corp.",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tcnNGSU5VR0hLVTVvMDNFQVF5TVpVLW5ZbGtFVDRRMkZxOGFHYUZKU0RGNV8wbWxsTktaclRpaVNXM3NqTndCNk1EQTFDc3d5ZmIxYw?oc=5",
+    "source": "Britannica",
+    "published": "2026-11-29T08:00:00Z",
+    "category": "Brands",
+    "topic": "Brands & business",
     "country": "",
     "image": ""
   },
