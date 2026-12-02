@@ -1,5 +1,245 @@
 [
   {
+    "id": "1fc9d902cc71bf03503c4a",
+    "title": "Decision on Rosebank oil field likely to be pushed into next year",
+    "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
+    "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-02T16:36:45Z",
+    "category": "Finance",
+    "topic": "BBC Business",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60a5/live/584f1ed0-cfb0-11f1-9012-0172b9f73a72.jpg"
+  },
+  {
+    "id": "121a051ec507e3e1c28b93",
+    "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
+    "summary": "Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say.",
+    "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-02T16:31:39Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+    "id": "cfddc00e86d9fad3a15cef",
+    "title": "Two children and police officer killed by man in New Jersey",
+    "summary": "The suspect, Landy Acevedo-Rodriguez, was later killed after he fired at police, the authorities say.",
+    "url": "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-02T16:11:27Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64d1/live/b3d49d50-ee61-11f1-b48a-a788ca38e8ae.jpg"
+  },
+  {
+    "id": "cc755601990bba4c706c64",
+    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+    "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+    "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+    "source": "TechCrunch",
+    "published": "2026-12-02T16:00:00Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/05/instagram-header.jpg?resize=1200,800"
+  },
+  {
+    "id": "8f76750868ed567a29485f",
+    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+    "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image la",
+    "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+    "source": "The Verge",
+    "published": "2026-12-02T16:00:00Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Instagram-AI-content-recommendations.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "f36985743e23704005b2ab",
+    "title": "Glilot Capital Launches Glilot AI, Combining Human Investment Judgment With AI-Powered Research",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdGc0ZEJFTkhyeUdXcWlEMmNQYXg2ZG5HQkRZNmdabUZFR3pIcUhicjJ3aWplQjNIZ2lrM0otVUI4WVhyRzhTUEk5TmdrdTNOc0VpdDc3RlZWMHdURWd4MHl5NHhpZEhPUWNwMjBuWjZ0TUo4amFpbTlQSGpyNW9TLS1FZFFwN3FFZEZGeEh0V3hVZksxN3BQcFJTeHdtRzlMa2JB?oc=5",
+    "source": "Fortune",
+    "published": "2026-12-02T15:56:00Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "06a301303b3f522d5e664c",
+    "title": "The latest iPads deals have erased their price increases",
+    "summary": "Cyber Monday is a thing of the past, but some very good deals have stuck around. The latest 13-inch iPad Pro, the 11-inch iPad Air, and even the new eight-inch iPad Mini are selling at either their lowest prices yet, or the lowest we’ve seen them in months, following Apple’s late June price increases. Amazon [&#8230;]",
+    "url": "https://www.theverge.com/gadgets/1048676/ipad-pro-air-mini-deal-sale-apple",
+    "source": "The Verge",
+    "published": "2026-12-02T15:55:28Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268386_iPad_Air_M4_AKrales_0020.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "4f8aab370052911a72572d",
+    "title": "Discovery Loop Raises $1.2B Seed to Automate Science and Engineering",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ3l6MktGUVF3eTZFRVBISF9DOXduLS1ZZ05SM0gxdHJJV21vRTRTRFRXeHFHaDE0ZHhqbEpJelJvd3U3Ul9QVFFnLVpCaG9nUXZJeTZzaktxTXp1ZFMxM2Y0aFpyNUtldi15UVNoamlVZW14UDRXR0Z5eXExUjhCMUcwY1RIVDQ5ZGtJem9oTVlybFU?oc=5",
+    "source": "Unite.AI",
+    "published": "2026-12-02T15:50:07Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "9eb7396f448f455ef9906c",
+    "title": "Algoriddim djay Pro’s TrackSense takes the guesswork out of DJing",
+    "summary": "Algoriddim's djay Pro 6 adds a host of new AI-powered features that can do everything, even basically DJ for you. TrackSense analyzes all your songs, whether they're stored locally or streamed from Apple Music or Spotify, and can identify individual musical phrases, verses, choruses, drops, and more. All of this analysis runs locally, not in [&#8230;]",
+    "url": "https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai",
+    "source": "The Verge",
+    "published": "2026-12-02T15:40:16Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "3b355d446a3a1bc5ca42f7",
+    "title": "Rubio warns Ukraine war risks spreading into other countries",
+    "summary": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+    "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-02T15:39:51Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f88b/live/f0f79ee0-ee6a-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+    "id": "40c41f84d9813518e89256",
+    "title": "Epic Games brings Fortnite to Linux, but not SteamOS",
+    "summary": "After releasing a preview of its new Epic Games Launcher in October, the company announced today that the Windows version of Fortnite can now be installed and played on Linux using Valve's Proton compatibility later. Epic says that any Linux distro meeting the requirements it previously laid out will be compatible with Fortnite on Linux [&#8230;]",
+    "url": "https://www.theverge.com/tech/1048679/epic-games-fortnite-linux-proton-anti-cheat",
+    "source": "The Verge",
+    "published": "2026-12-02T15:38:48Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/fortnite-anti-cheat-update.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "d54b2f4e046e389dbcd45f",
+    "title": "The tech that defined 2026, according to Verge Staff",
+    "summary": "The end of year has arrived, and when we look back at 2026, there's plenty to remember. As The Verge's Hayden Field says in our video, this was the year of \"actually doing something real.\" Between RAMageddon, agentic coding, self-driving cars, and possible AI chip espionage, the biggest news of the year has been hard [&#8230;]",
+    "url": "https://www.theverge.com/video/1048541/the-tech-that-defined-2026-according-to-verge-staff",
+    "source": "The Verge",
+    "published": "2026-12-02T15:30:00Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VRG_TEC_ranking_defining_tech.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "b195cec71942d206e69cbb",
+    "title": "ECB Highlights How Household Savings and Financial Literacy Can Power Europe’s Economy",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ2dyaDU5MlRoRW8tYWVKb2pVaEVLcHRxSmREYzZNYnlKZmpGVWJZN2MyRExWR19WUm9WdEQwN3c3YmY4YV90X2F6REw1djhkR3RzQUhzc1EteklwdlhBVEVOYnQ0WktHX1Y4R1ozQ0o2M29fTTRULVZhWXlwMElrZ3oyU21fSjlfb1Nj?oc=5",
+    "source": "FF News",
+    "published": "2026-12-02T15:29:41Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "f4bdf1af49d878185d01f7",
+    "title": "NDTV partners with IAEF for India-Africa Forum 2027",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUkpUN2dXc0ZwR3gwaHJPemF3dHRtejZYMTNZa09KRXdYclNQM3VXUVlKazNhY2ZjNE1HSFo1cjZrcGRxSTYzR1dNWEJfdnNPczFRdTlPOXp2cTV2MjM4MGYtRGd4ZllnZXdmUWxKQ2tCdGxUMHNOMGdQSkZkbHJuSg?oc=5",
+    "source": "MediaBrief",
+    "published": "2026-12-02T15:29:37Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "9dbeedcbf257c03492fef5",
+    "title": "Britons should open two bank accounts in case of AI cyber-attacks, says minister",
+    "summary": "Kanishka Narayan urge public to protect themselves after government warnings to stock up on food and water Britons should consider having two bank accounts to protect themselves against the risk of cyber-attacks and AI-related disruption, a minister has said. Hard on the heels of government warnings to stock up on food and water in case of a disaster, offici",
+    "url": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks",
+    "source": "The Guardian",
+    "published": "2026-12-02T15:27:49Z",
+    "category": "Technology",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/2857783368fb56cbb989ce72f7bf56cd26e8f922/593_0_2700_2160/master/2700.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e36a60ae5f35b7ffeabd9e0ecd8ee25c"
+  },
+  {
+    "id": "140b49210fd9ddc70e1439",
+    "title": "Paraguay's ex-first lady arrested in wake of bank collapse",
+    "summary": "Leticia Ocampos, wife of jailed former President Santiago Peña, is suspected of money laundering, which she denies.",
+    "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-02T15:24:09Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b31e/live/c76c66b0-ee5f-11f1-b48a-a788ca38e8ae.jpg"
+  },
+  {
+    "id": "c5f2036637bf722afd6e4b",
+    "title": "Anthropic announced its AI had cracked encryption. Here’s why not to panic",
+    "summary": "One of the company’s artificial intelligence models broke the process that protects sensitive online data Anthropic announced this week that one of the company’s artificial intelligence models had cracked an advanced form of encryption , the process that protects sensitive online data and provides the foundation for a secure internet. The AI firm stated on M",
+    "url": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai",
+    "source": "The Guardian",
+    "published": "2026-12-02T15:00:34Z",
+    "category": "Technology",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/8a0d769431cb7ce2879e4546962f114adb300b30/616_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2f5c6989274eb807612ab58613b619b0"
+  },
+  {
+    "id": "b9bf5204c36cd0ea25335f",
+    "title": "Unlocking the economic benefits of health investment in Latin America and the Caribbean",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQY280YV9mTUtGVmpOWEJUUDNLZmdJYy1qQWt1VG1yeEo2eGM0Y0Z0X1ktdVV6TDlWanliV00xX2NpRDR6dXdHMHVGTGMzaE1RakhhMmhUVWNfU0ppNGw3MGRpeWt3ZVRwVFdVTlI0WjI2Vk9ZNkVuUXQ1MkR4ckRVaXM3b240dnptcDdtV0J5aVNiVlBNdWhYZXpwdnl1NHloRERIWW8xS283QUF4NUlxa1IwQ2h2Z2dpZm5MN2NQVXJ0ZWZidDVSM2hIMDJxZWRsUzB0b2R5ZEVLQWtEZTlSbkJzNHhKbzNU?oc=5",
+    "source": "Atlantic Council",
+    "published": "2026-12-02T15:00:00Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "c6b7270b3c34250ba824da",
+    "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+    "summary": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
+    "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-02T14:53:53Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff63/live/46050140-ee55-11f1-b874-cd6f22e3a956.jpg"
+  },
+  {
+    "id": "01fa994207fd541adadc61",
+    "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+    "summary": "Bolt, the Estonian transportation company, is taking over some of Bird's permits in several U.S. cities, while numerous others are shutting down.",
+    "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+    "source": "TechCrunch",
+    "published": "2026-12-02T14:50:26Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/bird-scooters-getty.jpg?resize=1200,800"
+  },
+  {
     "id": "b2e297b851d6969d2b018c",
     "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
     "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
@@ -24,6 +264,18 @@
     "image": "https://i.guim.co.uk/img/media/fe055a42694514d6064348dbea81583f1ed37748/138_0_3399_2719/master/3399.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=6475a175f93157a1d8a4de8d9ce5b6ec"
   },
   {
+    "id": "a6af0d6c996580ccd54f5c",
+    "title": "“We want to acquire global brands; sometimes they are hidden gems lying dormant,” says Ushopal and Payot's Lu Guo",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUWJEaG1yLTVhak1zUGVxSWZ5NXd1S2dCSkhscGNSbXc5N1RpUmloNjljazlKZ1RRNC1DQ0Y2UG96cTRNSlN4bWNqN3VpdlJsZklraUdtYWpYcFE5aDY2T0ZWVFZlZ2xHdUtoNm1sVUpmUWVLcHZhbTJkZDJQREhGOGktdW9kMjBnVUZsTXQyRXlObmZXZjVyXzZLTXJjZXFsVjhSQzJlTTNJLWstU1lOZ1NJNkVBOTFNZjU2TWphMHBHN1JXbVhuY3BkSmNGSGt2U2RRZTNvUENfejQyQkttaFFvU2pobnlGamt6aFhENA?oc=5",
+    "source": "FashionNetwork - The World's Fashion Business News",
+    "published": "2026-12-02T14:33:18Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "5fe98f1be08c2523e9929b",
     "title": "ARMONIA Acquires Global Event Staffing Agency Elevate Global",
     "summary": "",
@@ -32,6 +284,54 @@
     "published": "2026-12-02T14:33:13Z",
     "category": "Brands",
     "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "056fa1be8b007179adb80b",
+    "title": "OpenAI just dropped the cost of Dots by $80 a month",
+    "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the [&#8230;]",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+    "source": "The Verge",
+    "published": "2026-12-02T14:30:00Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Activity-view-coming-soon.png?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "e130e244650c22e2d05015",
+    "title": "PIF To Take 25% Stake In Red Sea Aluminium Industrial In Yanbu",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbU5YbnhZV2tBUFV0UV9KSUxKSFNubnhYV0RQMVB6OWVUSWtBb0NVbFZueG9iOHBqc3NIX0ZRWUczM2U3R1dmamF3YlZsNTk5TDc2MkpMX1kzdy0yUU01VGIyWFlWQ3dxd2lWZ18tUkFTNFBQaWtvejllX1ZydXNJMFVPNnBnaFlabFBsZDhJRVpiOUl5MXdIbzcycFhmMUk0NjJ2dUZnYzg3UHZQTkd1S2gxNENwTGJG?oc=5",
+    "source": "Forbes Middle East",
+    "published": "2026-12-02T14:29:23Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "e5105e392363d25c228809",
+    "title": "China seeks to expand regional influence through foreign investment in Syria, Jordan - analysis",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqRUFFU05SWURqMGpvUTRRODg0Tm1sOWk4blpjWTBqVGdyOThvTE1pcHhQZGNCM2M3MGh4aXd1ZkpwT1FkRGp6dzJzN2RNQUhyMTc4SnpVSkRxWnlO?oc=5",
+    "source": "The Jerusalem Post",
+    "published": "2026-12-02T14:27:29Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "dcba74985f11b612337879",
+    "title": "CL: Premium innovation and omnichannel execution anchor growth, as North America’s recovery takes time",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNbHpiY3pqS3ZKeVVIbTVPYVczYjZnVFNid1BLUlNMM2l3UVgyVkdmVk5ibXNSeTE5NXlWMWJvbTA3Vkc4R2R1M05HdnEwOEs2Nzk5QmVDUXN5cDl5U1ZobUdHWFctQlBhVFN5akVPcldxdFQ3bFZ2a2ZfZkdhQ2JwNTZhZl84WWZ5bWZJUmpwbzlYTko0bjYzZzEzWjJQYVNhMEJsc21Kakl1QWxoa1dyVDlUdlhiUHF4VXdaTjA5WmtZM0Z5b2pYSkl0Zmp3Mjltc0FRbU1qQ1ZMeWhlNTR3Z0hOTlNheVpqY2dhUkR6QS1GbWVuWXFqNHhjbDJ2NFVtdFNSakI5QkkxR0tsck5oOEVWVW5xUQ?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-02T14:21:07Z",
+    "category": "World",
+    "topic": "Americas",
     "country": "",
     "image": ""
   },
@@ -46,6 +346,18 @@
     "topic": "The Guardian",
     "country": "",
     "image": "https://i.guim.co.uk/img/media/9ba8cf463235bf00f881b27eb3f012d114c664bc/333_0_3333_2667/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5a7b87fd2323ddd1bae5345b96266bdd"
+  },
+  {
+    "id": "9fa291178e158e9a05f38d",
+    "title": "EU budget talks: Ireland vows to oppose 'self-defeating' digital tax",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbW1GY0dRMG5kYzNuREI1Q1A0WGNBcVZSMWQ0ZjZtanR5R19Tc1FSS29JNEY2dFlqd2oyUVJsMmxuN2NRaWVUblRVWUZxT2FCMXI2SkJvQm44SkZyYlduMlNOalNuUUVfWENiaWJUTzQyVlVLMnduVGtLMngxZzdKSFdNT1RFRUdNQ3ROSDFJY0xjMzhMX3NwSTIxbkUxeG9fRVNn?oc=5",
+    "source": "Euronews.com",
+    "published": "2026-12-02T14:18:14Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
   },
   {
     "id": "23a9d62779316c1897aa75",
@@ -132,6 +444,42 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f12e/live/0e0882c0-ee4c-11f1-99a1-253766e7ad8b.jpg"
   },
   {
+    "id": "10198b5203ae546fd1069b",
+    "title": "UAE businesses credit reform and innovation for economic growth",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRjJQb2ctbDN1QktuR1EyUG9tYWxBWmV6bHp0eDBOZ0I2TDJIaE1HVEJ1R09ienBGV1FmLTVVWVRoakNSR0xyM0ZjTDRfN3g4bTVnMHBscDhyODVxbnpmSV9ROEU1a0c5TXBiMEFVbF9fRUphYTdiU0t6azA5bmdPS3pOSE1iRWtyVXNfU0JBYjcwSFY2Ql9oOFc5OXhIXzJPS0Z2Xzc2SXZXSWPSAasBQVVfeXFMUEYyUG9nLWwzdUJLbkdRMlBvbWFsQVplemx6dHgwTmdCNkwySGhNR1RCdUdPYnpwRldRZi01VVlUaGpDUkdMcjNGY0w0Xzd4OG01ZzBwbHA4cjg1cW56ZklfUThFNWtHOU1wYjBBVWxfX0VKYWE3YlNLemswOW5nT0t6TkhNYkVrclVzX1NCQWI3MEhWNkJfaDhXOTl4SF8yT0tGdl83Nkl2V0lj?oc=5",
+    "source": "Khaleej Times",
+    "published": "2026-12-02T13:32:01Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "e8135dcfa5b8c0a7d2f9eb",
+    "title": "Hire Dedicated Software Developers in 2027: Why Businesses Should Consider Hyperlink InfoSystem",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQeDZTd0hCZW96NUF2RFVKZDk1RGtuYXZKTFpDeERKb1BPTk5hSzRsSFNBaHctX0U1VmttQWZ5NE9hRTNEbmhpNVJaWnRpdWZ2RmplYWNuc0xndDNZZXpiNG1rWk5URFJFN2lUVnFCaUZ0cEMybkxXMk1PeUJOVXY3bUFGUGhVYjJ1NVBnUzlfWnZKOHp4aWoxMGZNbmJpMTBocXU1V1ZWcFNZOTJkQk9DdTNfQkR4c0hlMUt1ZmxzbFlsM3RRcEx4V05LSFhXQXRTSFhXTUsxWDgwMjZ0TGlaN3c4R3I2dm8?oc=5",
+    "source": "PR Newswire UK",
+    "published": "2026-12-02T13:30:00Z",
+    "category": "Technology",
+    "topic": "Technology",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "70d7f8325a1b7ba759e6e5",
+    "title": "EGA’s Al Taweelah smelter restoration reaches 75% following Iranian attack in March",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdzMtdUlDUmRvcXpJOG15QUJhVUlSSFVVODJWVTRHdVNZWklSY2FTdGtJcXdKTDVwakRjYmdvUmV3cDFkaUhWT3FfVGp5U1BfX2x1bGphbTlwZlJqZURYc3BBRmJtS1NzVkF4QThjWDNGdkRuT0NZaFhLamNSMWdJcW92Y3R2ZHg2MGZhUnBvVEp1OW95d1FINW1HRkRONEJWaVdfYUJFLXFfbWtwNXdUckJQNUIxY2ZTam9LUw?oc=5",
+    "source": "Gulf Business",
+    "published": "2026-12-02T13:17:33Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "866c0e108fe17e9235fef7",
     "title": "Where will Warren Buffett's billions go?",
     "summary": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
@@ -142,6 +490,18 @@
     "topic": "BBC Business",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18c9/live/73300530-ee4f-11f1-b874-cd6f22e3a956.jpg"
+  },
+  {
+    "id": "f99eb1d01c19c8e30dbc88",
+    "title": "Europe’s Hidden Geography of Economic Risk",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aOFktWDdjRDI1N0R1MFF1eGdldVZaVkJ2c2l5eXcyeHNiRTJ3NEp4Q2VKLU0wX3pzZnhhS211ZzhZLXRtMVdiLXlqSnRGSE9aZG5qSTdRUTBwTWlXNHlzcHV0alcyVjI3VFY1T0QxZEM?oc=5",
+    "source": "Impakter",
+    "published": "2026-12-02T13:04:51Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
   },
   {
     "id": "eb890834b9db8071e77c42",
@@ -262,6 +622,18 @@
     "topic": "The Verge",
     "country": "",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Google-Search-Favorites.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "501e3ad7c2d860a83a0095",
+    "title": "We finally got inside a datacentre. Here’s what’s happening – video",
+    "summary": "John Harris and John Domokos go even deeper into the political war over datacentres. They spend time with the pressure group that wants to call time on the&nbsp;ever-growing number in Slough, Britain's&nbsp;datacentre capital – and manage to actually get inside one, among the gleaming modernity of Docklands, in east London. They then return to Scotland, for ",
+    "url": "https://www.theguardian.com/commentisfree/video/2026/dec/02/we-finally-got-inside-a-datacentre-heres-whats-happening-video",
+    "source": "The Guardian",
+    "published": "2026-12-02T12:22:57Z",
+    "category": "Technology",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/8cc9f765881969fa7ebb7d9251e2167b8e7d62ca/427_0_1349_1080/master/1349.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7f3f8feb3c10f687eb596f5b58564a46"
   },
   {
     "id": "ea4a246af98530d4f393bd",
@@ -464,6 +836,30 @@
     "published": "2026-12-02T11:00:00Z",
     "category": "World",
     "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "8905e07fa4bb48cf25c1ab",
+    "title": "Putin holds talks with Saida Mirziyoyeva in Moscow",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdDlQZGl4cWkxQjFZaU03MXhwNS1TV1ppQ3R5WldCWk9KVHlqeWMwOW41cG1XVGZMLXlZNUd6RnpEaG5YeTAzaWROclB2bjRIcUJTdThSWnExUHFlRnNOVE1fZ0tQR2pqUG1QamJEOV83LVFpNm5MNWpSQUhGUWY2OHNscUR2UGNWQUV4R2pEd2I?oc=5",
+    "source": "Азия-Плюс",
+    "published": "2026-12-02T10:48:50Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "aa3ad49869de1b8086728e",
+    "title": "Muslim world needs 'strategic agency' to reshape development, Islamic finance: Scholar",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMW1DcEFDUFNnbTJsSTd4VDJ6cEFwd2FjSVRvU0ZOOHJtRGFYb3drb0l2Z01GcUozTTJsSV9uTnJudG8wS1p0cFFDTWtWU0tRUnJVVnRhUXdjLXdqRjlGMGQ1SmI1MG9ySmNSQXVVUWcwM0ZQdzNiSzJXOU9uQndtVjhSV1M4S0xlbHVoSFpIS1lvS1pocE1BVlA4anlDLS03VHFPby1DRWdVaFA2UHkyMkU0cDZOdjlHNnF3cEJkbkk?oc=5",
+    "source": "Anadolu Ajansı",
+    "published": "2026-12-02T10:24:17Z",
+    "category": "World",
+    "topic": "World affairs",
     "country": "",
     "image": ""
   },
@@ -672,6 +1068,18 @@
     "image": ""
   },
   {
+    "id": "788ac6890655d3d35bda3c",
+    "title": "BNY Mellon Global Real Return Fund Q3 2026 Commentary (DRRIX)",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSGtTcm5rZTZMTzlNcjFWUGpUZlNRYkpJNFN2VDkycmpWU0w2d0lod1pzSVRfTDFjZ01XZDhMSXJaYVBzNXBuRlFvbU1KdkJRU2tKaE5VTExrR2R1UjY5S3ZXak5meUU0ZXFKcW1DZmVuREItRFlaSnNYQ3g4QnBmVko2eFJWSFZyRUdzanNfUjEtNlRvVjQ1UHBn?oc=5",
+    "source": "Seeking Alpha",
+    "published": "2026-12-02T08:25:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "31ae7a34a40fae12194b72",
     "title": "Chinese cuisine gains Unesco cultural heritage status",
     "summary": "Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission.",
@@ -682,6 +1090,18 @@
     "topic": "BBC News",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e62/live/0e5e6df0-ee2b-11f1-91b4-2768c76e3792.jpg"
+  },
+  {
+    "id": "91d5b70ac1d8ecee05fcce",
+    "title": "US lawmakers hit out at Jensen Huang over alleged spy links",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV3Q5UTgtS3diekRDRl9zWm80bWRlUHN3UXd5T0RFbjRDX0trNFZQdGsxZGhuNjBxUzZ2WGl2WkJsUXVqNHpqbzZmOUw2cEFaSWdtazlWSVhUMUpmM1ZJLVN0M1E2bDFIeUgyenFBN1NDSlIxWkl1SndsekxqbkJ5Y3ZLRHg0RWIzMWctLTBaZUVqd240dXc1dE5fUmlpN1YyUFHSAacBQVVfeXFMTnJpQWNBeUV5NDYtcnZIdk1maTlJUzZodF9JMEVudTBDMFMwcnVhRjRLQ3VTMmFJODhoZGk5MzNTcE44RlJMZkxvZFdDcURBOTNpX2VvNUVfdk1JaUc2R3NVQTdUMnQ0OUxzek90ZGNxdUF4ZXpyQWNIcEhFLXozaDd6VndjY3F6WHhPQVVxMFFUVlJUYWhhQ3lBUEJUdDM0SzRBMy0yX1U?oc=5",
+    "source": "Al Jazeera",
+    "published": "2026-12-02T08:20:14Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
   },
   {
     "id": "1f1f0709f34b9e87067547",
@@ -826,6 +1246,18 @@
     "topic": "The Guardian",
     "country": "",
     "image": "https://i.guim.co.uk/img/media/5eba8de4d46e0e484df4f53e785dad6cbb5ed629/690_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4af32fd7824bdb3d485a0d387503394e"
+  },
+  {
+    "id": "38a53405ea4fc2e82b9745",
+    "title": "IMF forecasts 8% growth for Uzbekistan in 2026",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONUUwaFZsakQ1bEN3WHBuS21weVROY2NqVW9Gd2lyNlVVQ0JBSEM1NzJXRk9FYVNUVk5VYWxESkg0S0RPN2Q4M04yTjU5eFZScHN2TkpwVHJ5cnpjb3pEcnRpQURxbTN0ZU9WbDZUejNmNzdOTkhQa29WbWlwRTlVTE5mbw?oc=5",
+    "source": "Daryo",
+    "published": "2026-12-02T07:00:17Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
   },
   {
     "id": "fcc00a11c35fc8352c145c",
@@ -1436,6 +1868,18 @@
     "published": "2026-12-02T00:56:19Z",
     "category": "Finance",
     "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "129a902f218f7517aa26be",
+    "title": "Nvidia chief faces marathon grilling over China spy affair",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYWVvcEpyaHFCQ01YLUl5MldBSXNxT2hrdlh5WU1zSlZFYk84RGQ4U2RELUJOOVFlbzBRVmItdTJTcWpWNzlPcFpTNTAyLXVmYnZmd1ZVZm11TVZKYk9oYjNoMFV5NWM2RGVVMWhhZE51T29mNGMzN2c4aHhNcFRleGpUSW52UEl0?oc=5",
+    "source": "AFP.com",
+    "published": "2026-12-02T00:56:15Z",
+    "category": "World",
+    "topic": "World affairs",
     "country": "",
     "image": ""
   },
@@ -2516,6 +2960,18 @@
     "published": "2026-12-01T17:33:00Z",
     "category": "World",
     "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "3fd780870e246122fa78f2",
+    "title": "GOAL OF THE MONTH – Goal 6: Clean Water and Sanitation",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51Z0NZc3FjejRzWXBObDFRNlNpRnRVR04zSFJya3NGZWtYR013OFd1aUdweXRqYWx1RThaMTc4OElBRHhJTW9YSjVPdnhRSUQzZlRIWUVJNVlZaTQxSHUtWWVIZmJBUWdvTWlBWQ?oc=5",
+    "source": "Welcome to the United Nations",
+    "published": "2026-12-01T17:31:51Z",
+    "category": "World",
+    "topic": "World affairs",
     "country": "",
     "image": ""
   },
@@ -10184,6 +10640,42 @@
     "published": "2026-11-30T08:00:00Z",
     "category": "World",
     "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "6832f7d5ee6e02a61987b6",
+    "title": "Weekly Market Recap",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU3ZoeEdUZjU4MXNTc191QXRpUGVZVjNiazB3blFvUkVCUU9XWW5VV2J5UkRvZEFqLTZsM3Bwb2s4VXhodVlrVW94R2ZjS1dBOVF2UmZLOWN6ZFNlcjBrV1ZYMHE1NUloQjlSWTNIeDQxUUJKZjNLOU1sdlR2TzBKcjRPNWlSay00bDhVQ0hZQVVOWGRl?oc=5",
+    "source": "T. Rowe Price",
+    "published": "2026-11-30T08:00:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "21c7f023c7cde11b0fe9f2",
+    "title": "Citizens & Northern (Nasdaq:CZNC) - Stock Analysis",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00YWFLc3Q4X2tWVVFGR1lhWXNvb2JVcEkzb1FIanZTVWliSzl4SFhnWWxTblZnU0o4aDdlcnhiUjBoLTdfTHF5Tk1YaVZXa3czTjZoeGE4U3l0VVBfdHROZWxuZDZLRVc5a1EzbzJqOHUxaEV1bGc?oc=5",
+    "source": "Simply Wall St",
+    "published": "2026-11-30T08:00:00Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "1ca2883fb4ba24f0d3a54a",
+    "title": "16 Business Trends for 2027: How to Stay Ahead",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYTFk3dUtOWTB1Z2ZUeWF1dTBNNjlOMElaNFRGV0VxaVdmVF9lMExsQmY5ZV8yNG4wRjlKUzgyVE9mdkYzSEYxQS01U1YzckNHei02MEVzNExVYjVGbUE?oc=5",
+    "source": "Coursera",
+    "published": "2026-11-30T08:00:00Z",
+    "category": "Brands",
+    "topic": "Brands & business",
     "country": "",
     "image": ""
   },
