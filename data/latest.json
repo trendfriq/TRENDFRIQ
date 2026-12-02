@@ -1,6 +1,174 @@
 {
-  "last_updated": "2026-12-01T22:43:49.112527Z",
+  "last_updated": "2026-12-02T00:23:10.895492Z",
   "articles": [
+    {
+      "id": "b48336157f61a73c4aa22a",
+      "title": "Warren Buffett, 'Oracle of Omaha', dies at 96 after building $1.2 tn Berkshire Hathaway empire",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QSUUwM2lfWkx1cS1rN3NnNEloQ1BUZ1NPNTMyTGI3a2tCc1dXX1FmeC05eXRqOXJGdjFiVy1lUnlQVWdKa0NPRFIwYWFkTGVKOGZuUzJBNW40dFpNWVJZM0JB?oc=5",
+      "source": "Beinsure",
+      "published": "2026-12-02T00:11:06Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "8ac3b16bb14fcfbf27d452",
+      "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+      "summary": "The US billionaire and philanthropist nicknamed the \"the Sage of Omaha\" has died at the age of 96.",
+      "url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published": "2026-12-02T00:09:36Z",
+      "category": "Finance",
+      "topic": "BBC Business",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46c5/live/4c633d70-1dd0-11ef-baa7-25d483663b8e.jpg"
+    },
+    {
+      "id": "6d249d9ca1147dc78bb8b6",
+      "title": "Keeping a car on the road in Gaza has become an extraordinary challenge",
+      "summary": "After more than three years of war, keeping a car on the road in Gaza has become an extraordinary challenge and cost, with drivers turning to cooking oil for fuel and hay to keep their tires inflated.",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6057132/keeping-a-car-on-the-road-in-gaza-has-become-an-extraordinary-challenge",
+      "source": "NPR",
+      "published": "2026-12-02T00:01:48Z",
+      "category": "World",
+      "topic": "NPR",
+      "country": "",
+      "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+    },
+    {
+      "id": "019b4423fc9b0bdff1bbaf",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "summary": "Jensen Huang has resigned from Nvidia following an affair, which could have ramifications for national security as the U.S. and China race to develop the most advanced AI infrastructure.",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source": "TechCrunch",
+      "published": "2026-12-01T23:45:58Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024"
+    },
+    {
+      "id": "3216268cd2c670751b5366",
+      "title": "Nvidia VP: Open Models Spark 'Fundamental Shift' in Code",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdDJMQlpFdUhGenZWNVFCWnZRR0ZWb08xemc1M3A4SmpkMl90ME9QVHVCdFpBdzh6VVdmZ2JwSDNHY3M3VjhpdjM0dTRaT3ZHM21QVnI5dC1IdzhNMllMZ1hJOWxmYW1sLUhmNWpzd2tVVGVwYlNWZjc4QktzT1I4N3ZTMjBCZ3pYTXhpclJmYw?oc=5",
+      "source": "The Tech Buzz",
+      "published": "2026-12-01T23:37:29Z",
+      "category": "Technology",
+      "topic": "Technology",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "3ac1f01064f508927ca0d4",
+      "title": "Warren Buffett Dies at 96: Berkshire Hathaway Legacy & Impact",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObEtPLUZTTFVmQ2V6ZFJlcGJZNWxzcU9lVE11eFZ3VFE4dXJYSVFsMWg3cGpiUGVFU0RXYm5PWGtTOFpJU1d0TDhrZ0NoeGZQak43UUpkWkZQV2VKVnQ2dmt5QXR4VE1RYXU4SUZZX2xDd2V2T216bVZiUUJMUzh2ZVV0Zm9idDBEbE8ycGFsX0pSX0VYYWFRQllPaW9Td3Q3?oc=5",
+      "source": "Global Banking & Finance Review",
+      "published": "2026-12-01T23:30:21Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "0f0a03a9cc046df39c5990",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "source": "TechCrunch",
+      "published": "2026-12-01T23:25:16Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
+    },
+    {
+      "id": "9523a3719fb618ae29b4bb",
+      "title": "Warren Buffett Passes Away at 96, Berkshire Hathaway Confirms",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZW1qSnV6aUF5OWZhRmxodnJBby1yUV81U0JHVmFXX1ZwWFFrY3BiSlUzblJRaUlzaDRBNFlWUnc5Mm9jSVotaEhUNkZONGhDVHAwMHV4QkFqdlQ2ZTg5b0p6ZWppc2x3Y1BXaHk0ZTFoQS1Ja2pBeGZybm9SVFk0WWtyVTVDbVpvVjdoM0FDVnQzNEk?oc=5",
+      "source": "Global Banking & Finance Review",
+      "published": "2026-12-01T23:15:00Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "5fe33add2881e0f25e5e00",
+      "title": "Outlook for the Asia-Pacific after the US midterms",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQem9zLWhvNno0MnlSa3NXZ2lrRXMyLUhDQWg1ZjQxU3M4V0ZzZ3JoOG0wdTRaYnZrS3JGYUkxdGFwQlpOQkhZYWl1b0ZOYjFMZURXcE1Ed29jRHAzaEFFYjVkQzUtTElkRnN0Z1JPT3M2NmdRMVRxRVg5NFNnOWJkbjE4SjFmWTFCaW5PTHJXYUF2LUJiVWtTUVJPNA?oc=5",
+      "source": "The Business Times",
+      "published": "2026-12-01T23:00:00Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "ebb6ea0e4017383b3a33c5",
+      "title": "Tariffs and taxes push battery prices up, but maybe not for long",
+      "summary": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
+      "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
+      "source": "TechCrunch",
+      "published": "2026-12-01T23:00:00Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/06/GettyImages-1570041390.jpeg?resize=1200,675"
+    },
+    {
+      "id": "952e6773a27e9434cf0942",
+      "title": "Congress passed a giant infrastructure bill",
+      "summary": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is designed to fast-track power projects - including those for energy-hungry AI data centers - and curb rising utility bills, but [&#8230;]",
+      "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+      "source": "The Verge",
+      "published": "2026-12-01T22:59:01Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307117838.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "09276baa83f388ae9bbee9",
+      "title": "Okta Beats Q3 Estimates but Light Q4 Profit Guide Drags Shares Down 10%",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pUWtId3pqX0JRX2IwWTNtZlFFMUNrTHRhZjk4NzJLRlNNcE15M29JbnkyYW1kNjJKSUpPWVJlM255TXVnOVJTTmlKSkhuQ3FOWmM3cGdvRnhCUDlpRFFYWHA0ZlBBeDBXd3NQd2pYNE4tRzlUWGc?oc=5",
+      "source": "BigGo Finance",
+      "published": "2026-12-01T22:55:00Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "63780c262b3d1cd9357486",
+      "title": "Jensen Huang’s congressional gauntlet is just getting started",
+      "summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with AI chip export controls and national security concerns connected to his [&#8230;]",
+      "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+      "source": "The Verge",
+      "published": "2026-12-01T22:53:54Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194825.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "443221e7ec349326fcace4",
+      "title": "APA NTA 01-12-2026 $3.75096",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTlA5U0RhYWwzdWlXczJmNWZuMHdjbkY3bGd0WUtTeWoxZF83b0ZDSlZvQ1JSQ2p1VEtLSGZUc1pPR1VaU2V1eVFOZ2FCV2M4Rndremg2TTlvMmNDYnQ2RUpPdUViTVlVb1h2YWltVlJGRlZSTUlIRGJBQkN3bUtxOFlvYTg5ckZ0?oc=5",
+      "source": "BusinessDesk",
+      "published": "2026-12-01T22:52:02Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
     {
       "id": "49c364bb0c867223133174",
       "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
@@ -74,6 +242,18 @@
       "image": ""
     },
     {
+      "id": "62b1a63734adccd35e15b9",
+      "title": "StoneX Acquires MST Financial, Establishing a Full-Service Capital Markets Platform in Australia",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOc3VpUEVXTUdLS3FYQjc2VENrQTBkZU9YYkNObHpLRGRVOTJRQ20wNXhjaXowVS05TEd4R3dsaU9zR1lnaVNablJVc3JIR1VxbkRURVV4MHczMGxFRDEwbV9ETmw1Vl83OTN5dTRwX0ItQXpVNGx1M1VHOEx6bERPeDFLM0NZaGoxV3JYNDlTdXh6cUJwRHJRRUNfaEtiQm1RUGR5eVE5OHN3MVM4M0t4LUdGdGZ6OUs3VVZ2Mjc1U2kzT0FmYU5nM2FwRUdSbUFGTjNUeDdKSWY5Y1NZelIxSDhPa1IyUQ?oc=5",
+      "source": "StoneX",
+      "published": "2026-12-01T22:00:00Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "ba4a427945dedc6456f470",
       "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
       "summary": "Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities.",
@@ -122,6 +302,30 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/06/elon-nasdaq-spacex-ipo.jpg?resize=1200,801"
     },
     {
+      "id": "f7a08e128f1e8d95f3ab5c",
+      "title": "Marvell stock tumbles as Q3 results narrowly top estimates",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRThCSU5sM2JBNnRSZmZyTlk2WTZLWjBDYnhlZGRDanhiUHdyc2Z5WmhBUG9lekpRdFZvQTREZlB1SmtlM3FIZ0pSTnI3VldHMEpJZG81OTZPZGdYbkhoNGZPWHM2TFFUcXRoUnd3eGNGUGVfbXo1NUEyYjlfNGxKcUNYWVJwOEk5LTZ5dFlQU0FUeU9uanVGbWIzN1JQcEFBTjBSWTNrdWlObEVhZlEyTzdwbHRRT3F5Q0dhbjJWVQ?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-01T21:24:17Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "b2455f2e568cb9742ecdc7",
+      "title": "Middle East's largest oil producer targets Africa's largest oil reserve holder as Libya opens its $21.9 billion oil sector to the Gulf's richest economy",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd2ZNNlJPRE9CSHhZd2swdFc5Q1RXUnhFazlteWEwVC1YTEo1bFVhV19MaWFWX3ZqMHlrMnV2eGE1YldlSHpBZWZ0RmRiRk9EYTIxQmVfNUxIQ19iczZrbEhPZjQyUElfR3Nzc0RjRXZ6cU5SanI2NmJaVTFkMDZNNnZtcW9kclE2WUk4NFpQNksyWkhfeXc0dGdQOHNYMl9tY2pEYkZRdFdDQThydk4zcUVjUDU4a01MX001Z3RkRmQ5NC1seFhqNUJqLVBWX3Y3aE1FX0JsYWxoQQ?oc=5",
+      "source": "Business Insider Africa",
+      "published": "2026-12-01T21:23:16Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "8608788bddf028dd0a5b6e",
       "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
       "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
@@ -144,6 +348,18 @@
       "topic": "BBC Technology",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png"
+    },
+    {
+      "id": "a23065b0df201144928205",
+      "title": "Okta (OKTA) Q3 Earnings and Revenues Top Estimates",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVWg1T29YdDNIVlJHYUxpQWtTWmlpV1IwZU5VRjc2SF9QZGJLbWZzQ1lJeDdzcHBvSnlOb2prRm84Y3NNb0N6UVFNcVIwN3piTE0yeDNCZmpTRGkxMXpXTHBiNXBDQjN0UmJ6Y0EzUl9sRHBwdzVPMGd3eExtMXJHTXlLRGR0SEw0a0h6dzByUUwtOXd5YVNZMVdYZw?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-01T21:10:02Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
     },
     {
       "id": "6a3f0023eee3b790bd7118",
@@ -178,6 +394,18 @@
       "published": "2026-12-01T21:03:19Z",
       "category": "World",
       "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "c8b773b662da92870a2f6e",
+      "title": "MarketBeat November 2026 market recap",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRUjBrdW9COUpOeHZPdjJQU0ttNWxRWmU5MG51RkhpTVZQTkpZVHRyWWdUcDNCSWhDbjBHR0lMRzZ2NnUxYlU2SXR6eTN0VGQxU0FaaTZNRFdNTnVoX2p1SVJHcWFNbHFubjgxVXJxcFBDZ19m?oc=5",
+      "source": "SiouxFalls.Business",
+      "published": "2026-12-01T20:57:34Z",
+      "category": "Finance",
+      "topic": "Corporate results",
       "country": "",
       "image": ""
     },
@@ -230,6 +458,18 @@
       "image": ""
     },
     {
+      "id": "022203cdec8bf44297e21a",
+      "title": "55 years, 55 firsts: The decisions, institutions and missions that shaped the UAE",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORkFKbFNLLXdieXhLWm9tdmJkY29ZZXNhRzlDckxqYmRvekNmZmhuVS1wYzFQb0dtOWZKSDZkNXNjOFlWUDR2bDV5aklkZ1Y4dnZtZmlCVS1WRWVQeVlKejVBR2N1NUlOS0tGbVFwUGxRSlpyQXpidlBDVjdZMWtONlM1VS1wWXIzNnhITHdINlI5UF90eS1DdHhSYlR2ak9WVjNYay0xNGU?oc=5",
+      "source": "Fast Company Middle East",
+      "published": "2026-12-01T20:19:31Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "c60c69f046acbf78747976",
       "title": "Meta is launching a new app to help you find local events",
       "summary": "Meta is working on a new app called IRL that's designed to help you find local events you might be interested in and ones that are popular with your friends, as spotted by Matt Navarra. It will be available on iOS and on Android, and it already has an App Store listing that includes an [&#8230;]",
@@ -252,18 +492,6 @@
       "topic": "TechCrunch",
       "country": "",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2151031610.jpeg?resize=1200,900"
-    },
-    {
-      "id": "022203cdec8bf44297e21a",
-      "title": "55 years, 55 firsts: The decisions, institutions and missions that shaped the UAE",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORkFKbFNLLXdieXhLWm9tdmJkY29ZZXNhRzlDckxqYmRvekNmZmhuVS1wYzFQb0dtOWZKSDZkNXNjOFlWUDR2bDV5aklkZ1Y4dnZtZmlCVS1WRWVQeVlKejVBR2N1NUlOS0tGbVFwUGxRSlpyQXpidlBDVjdZMWtONlM1VS1wWXIzNnhITHdINlI5UF90eS1DdHhSYlR2ak9WVjNYay0xNGU?oc=5",
-      "source": "Fast Company Middle East",
-      "published": "2026-12-01T20:15:32Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
     },
     {
       "id": "dadeae11be2c4e138b13f8",
@@ -410,18 +638,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a64/live/e9eb9860-edb9-11f1-841d-a532edfc37e5.jpg"
     },
     {
-      "id": "5ddf37775b1242810387a0",
-      "title": "Geopolitics and Business: Building Resilience in an Era of Global Fragmentation",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRmdIcDZYcHlBS2FHVWdyM0dSZE94TGFjUnZ1c04xRExDQm42MHRuMVAzRHBLc2dMVHB2ejB4VVIwWUtINWw3S01BUnNmZDFZaG5qcXNLNUhfRlhNT0lyWHhkVmUzMUFuY19DWElsM1RBVm53eVR4NTFZbldxSEM2dkJydjc3dUpLX0Ywd1h1R01lcGEyT3RkbUFaMFJBeGRadm9NZFlPNVMzTlpIV0pR?oc=5",
-      "source": "orfonline.org",
-      "published": "2026-12-01T19:18:43Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
       "id": "e4ca4d443567513ed1c29f",
       "title": "Wrapped 2026: the annual app recaps are back again",
       "summary": "It&#8217;s that time of year again: a flood of apps and services are releasing year-end roundups, highlighting how much data they’ve been tracking about your activity on their platforms throughout 2026. Though Spotify blew up the trend with its annual Wrapped recap, many other apps have joined in with shareable yearly summaries of their own. [&#8230;]",
@@ -442,6 +658,42 @@
       "published": "2026-12-01T19:17:23Z",
       "category": "Economy",
       "topic": "Global economy",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "5ddf37775b1242810387a0",
+      "title": "Geopolitics and Business: Building Resilience in an Era of Global Fragmentation",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRmdIcDZYcHlBS2FHVWdyM0dSZE94TGFjUnZ1c04xRExDQm42MHRuMVAzRHBLc2dMVHB2ejB4VVIwWUtINWw3S01BUnNmZDFZaG5qcXNLNUhfRlhNT0lyWHhkVmUzMUFuY19DWElsM1RBVm53eVR4NTFZbldxSEM2dkJydjc3dUpLX0Ywd1h1R01lcGEyT3RkbUFaMFJBeGRadm9NZFlPNVMzTlpIV0pR?oc=5",
+      "source": "orfonline.org",
+      "published": "2026-12-01T19:14:51Z",
+      "category": "World",
+      "topic": "World affairs",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "041a94a3a780ff84798461",
+      "title": "Russia and Pakistan seek to expand economic cooperation",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOV9MaDdxTUg1eXpFeUxkaGx2WWJGVFBvVnk4T2xlZm9iZXBDS3hCcnhQSzU0QVFjaFVUSDYwOVo2X0VKTGdsR3pQRzNfeG0wVkpNSktiMUlGUWN3ZHV6a0xpb1lvTnQ0UEw0MEtqU3NxZ2NHZlcwSVNZWUt0RVBIRkpNTXNJNW52VkxUM2NmSzgtalBBaEVua2hzeXczaTlhMEE5TVgwRnpkM1FUMDlHNjA2c3ZSaUpU0gG-AUFVX3lxTE1ieFBoSnAtWTJZZl9Wb3JwVnlYTUtoTzA1N0ZpOERYajk4dUg5UEszS1lTeVFTRnBjcUw3d05Fc3NhdkEzRlhFVDlBNVk5UUhPTVBKUmtCM3pSTGFyRHEyQWcyWnZjNTVFdWxZajBKc3dhWk44OF9TSlFKX1Z5SENHX0pVTDJrTDRLX3NZWGpnMjNYMkxVOUIzZ3I5Y0N6WUtjREdHRUtFZlUteE5xSUFDZzVHMXB2bXhHR05XVGc?oc=5",
+      "source": "Al Jazeera",
+      "published": "2026-12-01T19:09:55Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "e8656d9f5841a1ccbe6870",
+      "title": "Anago Cleaning Systems Launches Inaugural National Unit Franchisee Awards",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFluUEJvS3UwVFVaVUYzazV0R20tRWk1Rmx5Wkw5MUZocjJoalNTUi13MkdBYlFMUkNmV1hDR3RqLXQ4ZHRxNnJDMUppTVlpenI4cERvT2Nkb09OcTRXWlZyVmxWY3RSVWlZUlA5cVZjOGJNdVFsQ1ZDdl95Wl81blU5OFhfc3k0d0xkdXVucE41UzhzbF92T2J4NWhoMUZzTzBlc240d1ZVUEhwYzZDM1BYS1hkWGFKTk9CdGlfa3hsd2UxdzdPWA?oc=5",
+      "source": "The Detroit News",
+      "published": "2026-12-01T19:09:09Z",
+      "category": "World",
+      "topic": "Americas",
       "country": "",
       "image": ""
     },
@@ -638,6 +890,18 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-exhaust.png?resize=1200,600"
     },
     {
+      "id": "e36a9bc8bfc44f1b5bac04",
+      "title": "Robinhood Markets vs. S&P Global: Which Financial Stock Is a Better Buy for 2027?",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaW1vSXJwMXNZZ1Qyd0tpS2Fpd0k4QnducDJWcGc0dUNvRjVYMDNIbWU3YXNiVVd1RkFGM0lhRkRhZEtyZGR5dFI4NkNUOHVNS1BDc1ZkTGd4OFUxLWYwTlU0U0NrcENsb21BNTlGVGNrM1FfeHFJWEd3eXpYWUQ1MFBFNWI4aUZLaGJvYlN0LUFGeGFIVXctQ0l5QkNSbjV0UkQ3aGhEQVUtUi01eE9rZGFEb0xIQWFnakkxYXNvWGxqVHFQLW9EU1Jac1c3WWZTeG9HalFHa3lMV2o1SVpKYU9ESldyajNYUmRaZlc2UU0zOVRi?oc=5",
+      "source": "The Globe and Mail",
+      "published": "2026-12-01T17:39:54Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "c187802d395a215b9c9d65",
       "title": "Muse Charm launches this week, and it’s going on sale today",
       "summary": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea [&#8230;]",
@@ -658,18 +922,6 @@
       "published": "2026-12-01T17:33:00Z",
       "category": "World",
       "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "e36a9bc8bfc44f1b5bac04",
-      "title": "Robinhood Markets vs. S&P Global: Which Financial Stock Is a Better Buy for 2027?",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaW1vSXJwMXNZZ1Qyd0tpS2Fpd0k4QnducDJWcGc0dUNvRjVYMDNIbWU3YXNiVVd1RkFGM0lhRkRhZEtyZGR5dFI4NkNUOHVNS1BDc1ZkTGd4OFUxLWYwTlU0U0NrcENsb21BNTlGVGNrM1FfeHFJWEd3eXpYWUQ1MFBFNWI4aUZLaGJvYlN0LUFGeGFIVXctQ0l5QkNSbjV0UkQ3aGhEQVUtUi01eE9rZGFEb0xIQWFnakkxYXNvWGxqVHFQLW9EU1Jac1c3WWZTeG9HalFHa3lMV2o1SVpKYU9ESldyajNYUmRaZlc2UU0zOVRi?oc=5",
-      "source": "The Globe and Mail",
-      "published": "2026-12-01T17:31:02Z",
-      "category": "Finance",
-      "topic": "Global finance",
       "country": "",
       "image": ""
     },
@@ -768,6 +1020,18 @@
       "topic": "TechCrunch",
       "country": "",
       "image": "https://techcrunch.com/wp-content/uploads/2023/05/Venmo-Teen-Account-Group.jpg?resize=1200,800"
+    },
+    {
+      "id": "53e74160e98e7d4dd2c8cf",
+      "title": "March Capital Co-founder Jamie Montgomery Breaks Down AI Investing Strategy",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaGNpOHFOSENWMVV3Nm5lNVlNWncyODJLaElFb1BkTnY4djJ2cWtXSjVtaXZxQ2M4eXVwSG9CSUdXOV82TmxHRlVabnVSMy1fQl9pcTNQVUF3RHA2NVFhTVZBbDZaYmJ6cGFuX2Q2TGlUZDAyMVJjT3RSSEdMZEQ2bzVlTQ?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-01T17:07:07Z",
+      "category": "Technology",
+      "topic": "Technology",
+      "country": "",
+      "image": ""
     },
     {
       "id": "e84e9f4f55a1515d3ec78a",
@@ -898,6 +1162,18 @@
       "published": "2026-12-01T16:34:54Z",
       "category": "Technology",
       "topic": "Technology",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "6a88f7bbe842102100cfb0",
+      "title": "Welltend Q3 Earnings: Sales Fall 8.31%, EPS -NT$0.33",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQW9wWWx1b1Fqclg4b285N3p3ZllRNUNPUHJIZmVaQy1rR21vWTNKM1d0cnRzYTFPdmNMT0FoR3M5M3Q1MEhKdWE1TFVGVEFQbml4TWIwTVAxRnBCVGFfQnhUQjB0S0ttRWdoTU1UZFp3WFI3YnYyZFFaM3BNVmI2UmZfUi02ak0xYXdwSzdReWNaTndEQTBsd0NQOGR5OXBkR0lyeGhtaGt2bGhFb3c?oc=5",
+      "source": "shattered.io",
+      "published": "2026-12-01T16:15:46Z",
+      "category": "Finance",
+      "topic": "Corporate results",
       "country": "",
       "image": ""
     },
@@ -1164,282 +1440,6 @@
       "topic": "The Verge",
       "country": "",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/257769_Switch_2_AKrales_0093_fe9169.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "0e99428e1eff21049ad068",
-      "title": "US job openings rose to 7.7 million in October, more evidence of a steady American labor market",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSGY5OVBIM3RNay1Pa2t5ck5Dcm5vQ3NwUUloNmRTc3YyZUVPeFRmZ2gwb1FPWXpLblFCZjFjSWJmYk83S3h0dGViTWUtZ1JfY2dmWW1ISnM2dURDVXV4bktJLUthQW5hU3NZX3JGczFMdWxuM0JsWVlrM2Q4ZTA4YkFhdGwtMTdZUXF4RHk2UDBNNmVTS2Z4cGpHT2RiTDlZdnhkSU56dlZ1ekZ0Zk5ka1BocE4?oc=5",
-      "source": "Audacy",
-      "published": "2026-12-01T15:13:00Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "2655ddc44af18e0e5ccbee",
-      "title": "Middle East’s largest Arab economy announces $136 billion in energy, industry and mining deals to boost manufacturing and exports",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWGs0UXFXSHJoR1hqTVFQQm9qU2c5TmlMalpSTXJkT1l4Nng1R0p0a1lZYUNic296YzQwOWdUbG1iNWdMOFpLd0h5X1dTaXlESExuREdVcW52eG5ZQlhKV2M4R0VTdGx1RDVQMF9JanlBNGVQMGo5R3l3ZFEydEljYmZHUlUxZm9hUEJXUkxnRmpsSzZPVE5heWx1QjBVRHc4MklCd3pEQ0JodXV2VEphNGNDd1hJemtUdGNKTENyLXVHOFNSZXhxbkM1cTJ6UmdpS2VlLWVLZHM?oc=5",
-      "source": "Business Insider Africa",
-      "published": "2026-12-01T15:11:04Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "fcb2caef416df7626902b0",
-      "title": "NVIDIA Falls 19% YTD: Why Investors Should Hold NVDA Stock for Now",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQUJ3STBjcFF0T2JiWTFxdG40ZFVMYnBZaVJhWGRsbmJxei1wR1lrcUVvbURQS1JtaUczaVNiWHl0UFRqSEo2YVJXemVKa0pUblV3Y3dOdGItamVsUlJGSjV2SXNWeW1jV05vM2FXeF93OG5OZ1dUdjlHNmtIWGhnUTl4U1ZlVTBWQ1g5NU8yNVZVckpfUFV6WGljWEdOMG91cmVvbHphOW1SNjdQSzBPVjhuRGlBdGNZRVk5NUZNUk9RMUFwU3F3WGpvaVRJNEhxQ1FJOWQ4bkNxZ0dZUkhOYXBR?oc=5",
-      "source": "The Globe and Mail",
-      "published": "2026-12-01T15:10:39Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "284377c1a768d3a0c3d91a",
-      "title": "Huang defends China chip strategy, denies national security violations",
-      "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
-      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-      "source": "TechCrunch",
-      "published": "2026-12-01T15:10:22Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024"
-    },
-    {
-      "id": "21f212e5fe7dfee1bfff8f",
-      "title": "Insta360’s new 8K action cam has autofocus, swappable lenses, and a variable aperture",
-      "summary": "Insta360 announced its new Ace Pro 3 action camera in China today with some major upgrades over the Ace Pro 2 that launched two years ago. The Ace Pro 3 carries forward features like an 8K sensor and a 2.5-inch hinged touchscreen on the back, but adds new functionality including swappable lenses, autofocus, and a [&#8230;]",
-      "url": "https://www.theverge.com/tech/1047893/insta360-ace-pro-3-action-camera-autofocus-lens-mods-variable-aperture",
-      "source": "The Verge",
-      "published": "2026-12-01T15:07:39Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/acepro1.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "56945c31c5e139939e95c3",
-      "title": "Threads now lets users propose and vote on new communities, adds recommendations",
-      "summary": "Threads' latest update around communities gives users another way to shape their algorithm, rather than relying solely on Meta to determine their interests.",
-      "url": "https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/",
-      "source": "TechCrunch",
-      "published": "2026-12-01T15:00:00Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/Hero-·-GTM.png?resize=1200,834"
-    },
-    {
-      "id": "77194bfffe80257a5525c5",
-      "title": "The Business of Hailey Bieber: Building rhode Beyond the Billion-Dollar Deal",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40eTltV3NmM3c3WmkwSUw2R2Jxc3RjdUVkV0pIZ004MlJNdk1HU28xek9fX0xidmlZYm1vd0I5S1hfS1NTUEJrdXJoQy0tLVdnRnIxa2Jud3ptRGRpVDNuUkpMOFF4R3NpZnBKMWhSZmttZw?oc=5",
-      "source": "boardroom.tv",
-      "published": "2026-12-01T14:59:29Z",
-      "category": "Brands",
-      "topic": "Brands & business",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "58d79fdcd5b3f4de78718a",
-      "title": "Skims hires familiar face for first CMO as brand scales globally",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdjZPV3NRLTZiSXdFZGN1M2hhTVJuVmRCcXJVcUZidWc4bk5BQXJxQzU3bUFWZWdQdFBja0RaQTcySlhUWTRUUXotaVJwbmh2Z3JEakVVUjh6U3lDLTMwX3VKVmx4Y1VfeWVoLWQ2ekY1Q3FkYzNTQWFyemdkenBnREY3TFRheDRPcHl3T0pDZE0zLUFnWjhoMEpISmRINGYxVmZUVGsxUkoyUUE?oc=5",
-      "source": "Marketing Dive",
-      "published": "2026-12-01T14:58:26Z",
-      "category": "Brands",
-      "topic": "Brands & business",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "1c8a7979f7d76820afc09d",
-      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
-      "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, [&#8230;]",
-      "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-      "source": "The Verge",
-      "published": "2026-12-01T14:55:32Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK083_NVIDIA_2_A.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "5202c7d6c17beb483a940e",
-      "title": "Improving the business environment should keep pace with European integration",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVWd4T0VBemJraWkwS2I3NzVUc0lKR1U4bk5hSHkyTzNzYlJ3Vms2N1oxOVdEVFZYaGd6TVltWEg1c0w0cGt0LXF6aE5LSUVGbTNqVk8tVmVPcmVZVG0xRVJTN2Z1eUpsajVEVTFKRkpYRzdwSVAtR0FDUlVGUjF3TUk4RDJfZGI2TkhzVUd6Z0kwTl9mRTFsbzBhNXpXclNLZk8wWGVvdFU5MkJ2WDZyY3BUMUZlZGR0ekEwMUtSN07SAa8BQVVfeXFMTXJDaEpHd1VmSkJkVHpzenNiRUlwZTNJVDc2OUoydjlKLVhTYjJLU012UmdPM3dsVkl6aHVoOHVleklpTl9IeW1nQVhGc0hqNWtDdzRIbzhYbThJNnNIZHhkMl8xblJlUlVBTHpBZHllMGFadThfX1htMVRmeUpOdXhDbDhGZHdZT3NBREcwQ2tjVnp5U3VzS1lxVTE1YnpEV3VhX1RIdW51UGVmLVVBdw?oc=5",
-      "source": "vijesti.me",
-      "published": "2026-12-01T14:54:19Z",
-      "category": "World",
-      "topic": "Europe",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "18505c59af11b20755a725",
-      "title": "IndiaAI Mission-supported Chariot-1 Foundation Models Launched to Boost Indigenous AI Capabilities",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTVJMV2ZubVJFekN0MXZfY3laM21jdVEzc01zcDZTU0dVS3RidVJhZzJXdzNKWTJrbkVwenYtR0xKT251dEFXdHYxTzc3S21DZ1UwNXN1U0Y0b0RfRkNlXy05UDJ5SldiRjRRb2ZHbmlISTJsMGJSRFJkVHd1M3VoSWJnVmRYVGdwVnJMeEp2QWFBRk5Ka3pDXzhuMmRua1k0dFRDVW5OVWU0dUdkU2tlak1SNldnT2lNTDdsLU40TDdCZw?oc=5",
-      "source": "DD News",
-      "published": "2026-12-01T14:50:47Z",
-      "category": "Technology",
-      "topic": "Artificial intelligence",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "7038fe8a259b1e3700f9e6",
-      "title": "SocGen announces Americas hires targeting US expansion",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeDhZR2RmbzNfMnZqNW5zdmNETHB6eVVrXzIxY2xzdXBUX0wzNHpEaGFZNlF3bDZNTnB1ZWJTbGdOT2ZMaldEMUlzZ1B3Y0Zwam1TMjJ3bzV4MVJHVFlSVU9MVDN2SmMtRmthdUZ6aVh0MVRCS1duNUVjUjJJRmEzZlREU1hDbGVOTTF4dUpkeUd5MF8tQlFOY25Pdw?oc=5",
-      "source": "Global Banking & Finance Review",
-      "published": "2026-12-01T14:44:58Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "43c7f11b36d8ec0d6eb01d",
-      "title": "AMTD Digital's subsidiary TGE Adds UK and Taiwan as Newest Editions for L'Officiel",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaEJLelUyYzdRaVJleDRkUHNiLXlDU2pzcDIwbXc2YjFCeDJlUkF1d21QV3VOblptMWtwTnU0S2liSEpQa2pyaFdOZVM5aWF0SU9zQnk5bXBET0VMTTg4SGVxREpuVjk5eWlHVVFXZTF0S1VoNldiZzNubDdLNVpDVFRCVmt1NDN4eng5NzZXRWlZY3F1X2FjOC1DNUJfMktZYV9RSW5VNWNmd2NhYXlHdEx4N0xpR2s5SGNwREE3OU5QUDM0eWZ2aFZqOS02cWc0dW1LeGVZQXhJSlk?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-01T14:36:00Z",
-      "category": "Brands",
-      "topic": "Brands & business",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "456dbd9cc414094864d895",
-      "title": "Inside Michael D. and Lauren Ratner’s Expanding Empire",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rWVByVG14ZGhRc240NkM3cEwxVzZVUUNQZUxfa0YyS3RZdTRUeDJLWWdUQ0lLdnhDUFcwSDJSWkc0ekxpSFNfR1NURW90VDdtTHU3U0RpRWJwalJtY2lDMXBlZWVtWWlFMjVDSUtVODJuYjk3dUhOdjZ2Q0ZOcTg?oc=5",
-      "source": "boardroom.tv",
-      "published": "2026-12-01T14:35:25Z",
-      "category": "Brands",
-      "topic": "Brands & business",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "e781ed2e6694e64200266f",
-      "title": "Retirees: 4 High-Yield Financial Stocks Built to Keep Paying Through Any Market Downturn",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQV29PVlNGbTVVU0pyYkxNRC02cHNLbU1Hek9RZFNERVA0RXVGUi1OVzdmQVhvMjlTVFlHZzFYVTV0ajY4ems1UHhYSWNOV28xSmFaN2hJdVFXck1PLUpqNXhqMjRfeEU5UTMwZDFOQXVkVkNhT2xXVFdZclhUTDZxZk1nYWU1bmFIdXNuUEM1M0E5a2xSRmQ5ckdUNUt1aGdnSUdYZlphU2R5OVJ4Q185bzBoUk0zX2JjS3lPZ2hUamk0N2U0VVpRSUNSQQ?oc=5",
-      "source": "24/7 Wall St.",
-      "published": "2026-12-01T14:32:00Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "fe31cdcbca9f5b4015d5fa",
-      "title": "Pure raises $13 million to build a modern market for precious metals",
-      "summary": "Pure aims to be an online marketplace for precious metals, similar to what already exists for stocks and prediction markets.",
-      "url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
-      "source": "TechCrunch",
-      "published": "2026-12-01T14:21:59Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/gold-bars-doj.jpg?resize=1200,908"
-    },
-    {
-      "id": "9c2cfa9b806c65b8a2d3a3",
-      "title": "Khosla Ventures files to raise more than $6B across three new funds",
-      "summary": "Khosla Ventures is raising three new venture funds, according to SEC filings.",
-      "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
-      "source": "TechCrunch",
-      "published": "2026-12-01T14:20:50Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/10/2243821602.jpg?resize=1200,800"
-    },
-    {
-      "id": "2f63cf6646c7ac05dce2ec",
-      "title": "Trump admin warns companies of 'heightened risks' of business endeavors tied to US rival",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUUhwclRxNFZUUkhvLWxlbTB4cXUzc0t1dzVFUHhBUlJMOG5ETEVrTU10UjBpRW5UYW0xdTRLRF9rQXNDWG5nOEduVWhaUi1YNHpZWl9qZkl5b2oxRXFsUzQwZllVMlZNdlRxMkJvUWc5RW1sMXJnVVRqNHE4TFp4QU5xRWlwQ1ZPWURBSkRwcjRISG03M0FOOVBJZnhheUk5MlB6cmVJalFlNk9seUhmdDBXYlTSAboBQVVfeXFMUGlnODdLQkVLUFpERzYxU2FMajBFbG5GX2xod2Y4QVRZT1RGQmlEQ1JHME4xSkRLaFNfcTNLLVpiXzkwV2owbzhLLXl3aU0tdW9VcmFhbzlwanozRVpMVVk3T3FKSGRZS3gwYTJmaktnS2s0ZC12QU4yQWh5aHdkWTVOUHZXWEJNV0x4X1JseVBTancxR2xDeTdoS0NYaGszX3gzYzZCRUxiNjJNemxjdFF0UGZVbUpMYXdn?oc=5",
-      "source": "Fox Business",
-      "published": "2026-12-01T14:19:00Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "48031e3ae2d06f7613f61f",
-      "title": "Pan Am Revival Group Applies for DOT Authority to Launch Domestic Charter Flights",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lRXcxMmxGdUdVd3JNelZJV0J1Vl9oRnhOZHNWZFY1QlpCNWN6V3ZxNkRWN1U2dFdfM2RwUGQ0Z29sbW4wdnI1X01WajlHRE1Fd0VxZ2VjelJnczFTLVdTWU5wbHBzYmg0WV9fZ0ZsMld4OG8?oc=5",
-      "source": "Avi-Go",
-      "published": "2026-12-01T14:16:22Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "27c21e53754881f02e2c23",
-      "title": "GTA VI is so big that I keep discovering new things even after beating it",
-      "summary": "Over the weekend, I watched an Instagram video of a player robbing a jewelry store in Grand Theft Auto VI armed only with a six-pack of beer. Because it wasn't technically a weapon, the booze didn't immediately alert the guards, and the player was able to use this lax security to pounce, tossing bottles at [&#8230;]",
-      "url": "https://www.theverge.com/entertainment/1047215/gta-6-size-secrets",
-      "source": "The Verge",
-      "published": "2026-12-01T14:15:00Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/1a21eff6bfc31-screenshotUrl.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "3746fc6b59945417722474",
-      "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
-      "summary": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor.",
-      "url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-01T14:11:21Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea0a/live/8520bf40-ed92-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "id": "ca28151ab52ac23b082f05",
-      "title": "Reddy, Kganyago highlight investment confidence and benefits of lower inflation",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNFBUQzN2ME5iV21lUlFZUmU4QWtiQzFaTGhFUUZEQmVwWl80WG1aX1VFYlF0cnRoVVVjekNCWmZ0Z1FqbE5oT3ZpUGI4RzZqTUc3NHpiV0FrTVJncm94RG5tbXp4X2otaTI4TnhaRkRCeXRkZXc1TTg1YkpQYnVIczJ3aTNPZjNQMFc1VU5yZVlmb3M?oc=5",
-      "source": "Jacaranda FM",
-      "published": "2026-12-01T14:02:00Z",
-      "category": "World",
-      "topic": "Africa",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "5b3a24e402f9e7084149a8",
-      "title": "Barbie smartwatch with calorie counter sparks eating disorder fears",
-      "summary": "Health experts say children should never be tracking calories and smart devices can lead to obsessive behaviour Get our breaking news email , free app or daily news podcast Lauren’s six-year-old daughter had one gift at the top of her Christmas list this year: a smartwatch, ideally one emblazoned with her favourite toy: Barbie. So Lauren googled “Barbie smar",
-      "url": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
-      "source": "The Guardian",
-      "published": "2026-12-01T14:00:03Z",
-      "category": "Technology",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/ee94b853cf11df5dfdc80a482f8fd5d90916161c/674_0_5200_4160/master/5200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=68fcfb2ba3fd94080f9514506ca48c4e"
     }
   ],
   "countries": [
