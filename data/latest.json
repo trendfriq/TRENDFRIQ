@@ -1,6 +1,222 @@
 {
-  "last_updated": "2026-12-02T10:05:14.491363Z",
+  "last_updated": "2026-12-02T12:15:13.020684Z",
   "articles": [
+    {
+      "id": "71df8e4117f593a7bbfa8a",
+      "title": "Universal Credit back online six days after cyber attack hit DWP",
+      "summary": "Millions of people lost access to online services following the cyber attack on 26 November.",
+      "url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-02T12:07:00Z",
+      "category": "Technology",
+      "topic": "BBC Technology",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43d2/live/29920480-ee47-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "id": "0baf309d52d2e1e9746b98",
+      "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+      "summary": "Lawmakers questioning Nvidia's Jensen Huang said the testimony left them with more questions than it answered. And, Warren Buffett died at the age of 96 after decades of running Berkshire Hathaway.",
+      "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
+      "source": "NPR",
+      "published": "2026-12-02T12:06:30Z",
+      "category": "World",
+      "topic": "NPR",
+      "country": "",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4760x2678+0+248/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F38%2Fba%2F8097b5bd4eb5b9295c014b534640%2Fgettyimages-2307680458.jpg"
+    },
+    {
+      "id": "8e956c9cca360940eefece",
+      "title": "Innovation Week promotes the digital economy, connecting technology with capital and markets.",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbG8yWi1ZYlZJWDQ0MnluS2N0Q1d4XzlsNGRFc28zYmw2ZkYyMDZTSENyeVNBTHVDb2dQUVN0V3R4dVRwczlTM2J4REdkU092S1NlTHhhVFVJNWlROVUwVWladVBBVmNleUhaQUwxUWs1TU9wb3plbFdUVy1Vd3ZzM2dvVEhVNFNlVHJ6azd1REdDdGJTM0Fja2NGVHFBWTdpUzBHcUZrNUZlaGR5WElN?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-02T12:02:39Z",
+      "category": "Technology",
+      "topic": "Technology",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "0834003b9a9c3910ead5b3",
+      "title": "Will Congress hunt Jensen Huang for sport?",
+      "summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of [&#8230;]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+      "source": "The Verge",
+      "published": "2026-12-02T12:00:00Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "41a0aef11e273ac7f8801e",
+      "title": "Beyond Success: A Legacy for North American Manufacturing",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaHpETEQxa0t0SmxJZmtQcG5KVXRkYm5wNzI5bzlJWHRFcnE0QkxaNi1PRXg2Ym93U2t2QW1uVElBdmMxQ3UwWVA5Zk1ERHl0bWpaNjBMN0lyS294dGotZTRHT3VWeTBQdHpCWTFpSEhJaU9nQWtZcE9lTWhpaUlpN0w2YlZXRjBsX05lNEJSemk3empoNW54SGVR?oc=5",
+      "source": "Mexico Business News",
+      "published": "2026-12-02T11:30:00Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "f705f29ffb18245429f7c1",
+      "title": "Australia’s economy slows in Q3 under weight of higher interest rates",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORFhnaE1DNEJ5V3FSQ0ExMWlGYXU3NlVya3NQLUVIeTdodlFXZW5uLVBjVWUtU0lRUmdzcndhakd3aWh1ekwwUm9fX0FKTVVNNmU5TXV6dk5pbllfM0JPYWtfdlY1VHVNTHJabkxCa3Q0bGlFRmRBaUc5NUEyVkRQcW5YWTZ5UlpacXdzdXlUbFlOa1ViUGlhcXFTZVRBaWJGUmpTdWx1RldnV0o5R2c?oc=5",
+      "source": "The Business Times",
+      "published": "2026-12-02T11:28:00Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "92e15fd78c9c1ce610e26e",
+      "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
+      "summary": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
+      "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-02T11:26:40Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3663/live/e4d5da90-ee2f-11f1-9d3a-1beaa81e5006.jpg"
+    },
+    {
+      "id": "8cf02b1adfb037648f2477",
+      "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
+      "summary": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
+      "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-02T11:20:30Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f57a/live/6be5a010-e1bf-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "id": "a07a4c4afbcd7f51660944",
+      "title": "China tested a new space-based weapon, Pentagon says",
+      "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
+      "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-02T11:10:28Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg"
+    },
+    {
+      "id": "d6d69638532da7b2ae07fe",
+      "title": "Pierrakakis: Greece Is a Model of Economic Transformation",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX2wzNzFwdVpIMEkzM2s3WGhuZ3Y4RjVBNjdhUDRfczc4Wk5ZVmQ0MHZweVZOVjNQUWxFdDE5ajZrakRaT2k5MWVtYVVhWjN6NUo0dzZlbDl2RTNZbkl5WE9EZnpOMGtib0l0SHc2bDhJbGhsSnYxN1JQWjRJbUgxWTNFM1pKdEZGcjlSemJXejgxSGs?oc=5",
+      "source": "tovima.com",
+      "published": "2026-12-02T11:07:11Z",
+      "category": "World",
+      "topic": "Europe",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "ff20ed013a3487346847c0",
+      "title": "'From Technology Adoption to Technology Creation': Unicorn India Ventures' Anil Joshi on Deep Tech, Fintech and the India to Gulf Corridor",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdTJUbkJqVEg0WmxvWTg0TXM4Tk1mYTc5RGw2UkpzNFpIblhWYjgtVFAtQVNaX0VpbFhhZTlTbnBOczJMdS1PT0V1T0J1V0VGUzlwVnFKWjRBWTVSTVZSeDJxOEtqZVR2WFp3aVp4UG5OUDlJODlZd1BSakFxdjV4Q3NkazNxNENabklpVXFzNExRODBTRjZPLVJKWlVsRmNYdlJJQkV1YW84WnRBNEFpNVBQcTJsSmxpR0JvQWFoOTNGUTVTUWJyTFJ2V1R5Q3dybGhJM3dobkxVWDJRM1E0WG91ZmhqOWY2ZC1HQ0VsU2RVT1Ri?oc=5",
+      "source": "The Fintech Times",
+      "published": "2026-12-02T11:03:02Z",
+      "category": "Technology",
+      "topic": "Technology",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "38241f8adddb75a617ffd7",
+      "title": "Open second bank account in case of cyber shutdown, Britons told",
+      "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published": "2026-12-02T10:56:34Z",
+      "category": "Finance",
+      "topic": "BBC Business",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4563/live/6eaec1a0-ee35-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "id": "cf112c87a4ddb74f244c7f",
+      "title": "Experian plc (EXPGY) Stock Price, News, Quote & History",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mZUFqem5WWkZnMGhLeGxHRDc0bmlPZTc5Sm5GWVVKUzdHdWZKYVFkNG1EX1RkaG1OVEYxSExxT2M5Q3hKS055ekFHY2pzSTBjOGl3?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "published": "2026-12-02T10:55:14Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "3e405e1fa12376f45d73d7",
+      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+      "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his temporary exit from the company.",
+      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-02T10:51:48Z",
+      "category": "Technology",
+      "topic": "BBC Technology",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg"
+    },
+    {
+      "id": "569253c33424f9fdf0fb22",
+      "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+      "summary": "China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijing and Pyongyang draw closer.",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+      "source": "NPR",
+      "published": "2026-12-02T10:22:26Z",
+      "category": "World",
+      "topic": "NPR",
+      "country": "",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5421x3614+0+0/resize/5421x3614!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2Fe8%2Fd3232d7244698a7cc1095c6ceab0%2Fap26336047005358.jpg"
+    },
+    {
+      "id": "d9a45e1bbe361f80504455",
+      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+      "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-02T10:18:44Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3373/live/f6406320-edbe-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "id": "1e8c5af187322f38931eaa",
+      "title": "Orange Egypt Wins Forbes Middle East’s Building the Future Award",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd0dHRDNETU1ja0RJMERnQW9DQnltSjZKZm1zNy1BcTRSWkRHUmhGS3liaVZfZ2V3a2ItblNfN1VYUTdkZkwwVU1qRTlKQ2NlYUoxVDdpbHBTeGZuRWhxWjFJOTYxVzlhS3VBZ0RnbTlCeXpiWDdrSE9uYWNQU3E1RWZiaWNMMXNRZ1l0eGVFV0ljWFM1?oc=5",
+      "source": "أراجيك - Arageek",
+      "published": "2026-12-02T10:16:47Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "1df8015b687b6c4ce8974f",
+      "title": "Water risk in Latin America",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tajlzV2VnX1lCWmdKbUJNZ1JoVVA5cEtEb1ZTbC1JcmZWM3NmT2dlMUhhejYyQ1pEOXhieEdiNEc0R3AzamlBOG1FNzRZbDd6YjRoNTB1RTlRZnBxMVAzaTNIMDFkaER2U2pEb3NpR0VMdUcwWU5rdkVxdw?oc=5",
+      "source": "White & Case LLP",
+      "published": "2026-12-02T10:07:52Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
     {
       "id": "a6669dd73f611a83134540",
       "title": "503 million people have donated to 3.89 million patients through Waterdrop",
@@ -38,6 +254,18 @@
       "image": ""
     },
     {
+      "id": "1d425358df637b17654371",
+      "title": "BlackRock | Assets Under Management, History, & Influence",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jZlFtQzNhR2xleWw2Q2wySEJDc3ZabzUwMDR6cVE3QUVfTmp3SHpZNHdMZlVKcU5CYTBJZG5VYUFTbUswSkNVZVd1ZjdURkFGVjlucV9hN0N6UQ?oc=5",
+      "source": "Britannica",
+      "published": "2026-12-02T09:52:45Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "edf8707a8df73bcecab983",
       "title": "European imports of Russian LNG soar ahead of January ban",
       "summary": "",
@@ -59,7 +287,19 @@
       "category": "Finance",
       "topic": "BBC Business",
       "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/481d/live/735a1ab0-ee08-11f1-99b6-a35a62fa4264.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9846/live/40ef9b60-ee38-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "id": "9523a3719fb618ae29b4bb",
+      "title": "Tributes Pour In After Warren Buffett, Legendary Investor, Dies at 96",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZW1qSnV6aUF5OWZhRmxodnJBby1yUV81U0JHVmFXX1ZwWFFrY3BiSlUzblJRaUlzaDRBNFlWUnc5Mm9jSVotaEhUNkZONGhDVHAwMHV4QkFqdlQ2ZTg5b0p6ZWppc2x3Y1BXaHk0ZTFoQS1Ja2pBeGZybm9SVFk0WWtyVTVDbVpvVjdoM0FDVnQzNEk?oc=5",
+      "source": "Global Banking & Finance Review",
+      "published": "2026-12-02T09:36:22Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
     },
     {
       "id": "4cbecb657d7b63d77c44aa",
@@ -72,18 +312,6 @@
       "topic": "BBC News",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2ed/live/368bd160-ee16-11f1-83d7-ad6ae28802fd.jpg"
-    },
-    {
-      "id": "38241f8adddb75a617ffd7",
-      "title": "Britons advised to open second bank account in case of cyber attack",
-      "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
-      "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "published": "2026-12-02T09:16:10Z",
-      "category": "Finance",
-      "topic": "BBC Business",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4563/live/6eaec1a0-ee35-11f1-a094-5fdc692f3e33.jpg"
     },
     {
       "id": "79b79f71497ecb0d9938c6",
@@ -139,9 +367,21 @@
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNalhsTEhZSkNMdmE1Z0VlWklNeVlDcng4cHoyUVNxdlhXeE13U0JadWJXeXZLa1VLUHZEM3h1QWdvYkFVZmJKbFBQUkZjVGJ1T3dzczJUOW0xNW5EYkJhY1c4ZmdIUERKY19XcEl4TVVvMkdta3NnZFVyaEZOTVFZbTBaTE9KZlBnclE?oc=5",
       "source": "European Central Bank",
-      "published": "2026-12-02T08:40:22Z",
+      "published": "2026-12-02T08:41:36Z",
       "category": "World",
       "topic": "Europe",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "94782615941f7124a50cfc",
+      "title": "Global growth to be marginally higher in 2026 supported by tech-related investments: RBI Governor",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaFJ2QVFNZUJVa1Rvb0NlWmhiYmNhNWNRMlVlYUNHSGY0c3UwcWlrYlVpRmR2RFI5dmdEUmprQ1NkUGlYUUpkdUtISTFYLWJPVVdXT1Y4bUt0ck5HN3NueF9QQUxobWhPMG92ZnpfdGVPUVNvYUpPXy04b05OS3B1X3preFlkbVMzWnY3LU4yU3VicmpKOUw2UV93UEZNZ05oOUlGaHQ4UUd2Y2c1cW1PTHlkVlF5WGE0WS13TmJNbw?oc=5",
+      "source": "DD News",
+      "published": "2026-12-02T08:28:38Z",
+      "category": "Economy",
+      "topic": "Global economy",
       "country": "",
       "image": ""
     },
@@ -156,6 +396,18 @@
       "topic": "BBC News",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e62/live/0e5e6df0-ee2b-11f1-91b4-2768c76e3792.jpg"
+    },
+    {
+      "id": "083bb22a383971dee9d05a",
+      "title": "Women in Finance: Accelerators of Invention",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSVhiOG01c1lsTDRiWDF5UE9vTmIyMGJobmdaRU1sNGY1TXBXNXEyYnBDaVZ0YTFtVVFlRU96d1BTWDBXVkJ4RXpNOXc2SG1XNDE2RmFYdXA0Q2hTRjBqNE8tUGdTTlUyd0o3cW9SQlIwb1JCU01PRTl1MHpremlOUnczZHJxMFF6?oc=5",
+      "source": "Atlantic Council",
+      "published": "2026-12-02T08:20:56Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
     },
     {
       "id": "1f1f0709f34b9e87067547",
@@ -190,6 +442,42 @@
       "published": "2026-12-02T08:03:35Z",
       "category": "Technology",
       "topic": "Artificial intelligence",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "4e3fd4f38278b1c800d2d7",
+      "title": "Warren Buffett's Legacy: Global Investor Reactions and Tributes",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQckotMkxaOGVwR2FTSUxHM3AxZ2oxUE43VTdOejFiNkpjWm1QM0NDbjlJZTY4aDhodGtHbzhvaEI2NUx2aVhLNnNxSGtjOWtkcFFzaHJySU4tT1JLUndaaWw5QlFWTWZKSGpic0Q2cGx2ckp3S3dJQU1hQ3Zlck5PSU9xSkpMUHpzSEk5aW1OTFRFVnVlb2xYTUdtaHU?oc=5",
+      "source": "Global Banking & Finance Review",
+      "published": "2026-12-02T07:51:00Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "011653898cc9efbc299f8e",
+      "title": "Stocks Mixed as Dollar Strengthens on Hawkish Fed Rate Bets",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZnA1WnNIb3RacEdYZEozcHowczZma21EaW5NRGlqMHQ3c0ZZTE9SYVF0d0JDc1prdFozVEFxMV9pMXFUcUxkZ2ZzaXRfUTg4enpPazdiR1U2dEhSSGpSUlRub3VnWE90aEtITzJMdlhkWXZEZFhfc2dNbEw1cW9QVkdta3FxRk5mNm1uUmlwUU1tOFlPelBNM1BIRC1FZw?oc=5",
+      "source": "Global Banking & Finance Review",
+      "published": "2026-12-02T07:51:00Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "3719dc773a4b53b0513cd5",
+      "title": "Oil Prices Climb As Attacks Disrupt Shipping in Strait of Hormuz",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWWtsLWtURWphSXQ1Sm1YS2syU096b1RFcVRmMmhZZzJHMkVuYm00VGNjUnNPUlp4dHRpeXBubHYydW1fNkR1Y1hoUXJrZjFkSG14aHl5M0ZMWDFhNUVvcmRzY2tuVlBWRU9Kb1FLbGVodGNURzdHV3V2RFMwQlZwc1FiWmFpZExLeml4MElFd2w2d2VNR2hBNXFFVQ?oc=5",
+      "source": "Global Banking & Finance Review",
+      "published": "2026-12-02T07:51:00Z",
+      "category": "Finance",
+      "topic": "Global finance",
       "country": "",
       "image": ""
     },
@@ -302,6 +590,30 @@
       "image": ""
     },
     {
+      "id": "afe5eb05d3a09ecf4b3545",
+      "title": "Warren Buffett dies at 96, Berkshire Hathaway says | Business News",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYmtxalg3Rjg1S3V5WF9RaGJTV0hzSHU1NHItTnNzY203bUVQWDZxVFhNQnM2WThqU29UOVN4b0llOWgzRkJfbWhvcjI0b1hQVlY0WF9Tb1hRUUNhbUZLX1lYcV9WNnl5OXhEQTl1eVoteXFuMzB2eGJ5b2Qza0RheG1BeFBpMllHOG9NbWllb1Zwd0Jw?oc=5",
+      "source": "Yeni Şafak English",
+      "published": "2026-12-02T06:34:04Z",
+      "category": "World",
+      "topic": "Europe",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "df1f9c64793181ade07abe",
+      "title": "Acquisition of Capsugel Closes, Driving Next Phase of Growth",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ3NBSnZJZ0JNRFVjclpCU3JmelQ5RGJ4NVdWSnBlcWVVcFp0WVVxSzN6TG1GaG1kREh4RGw1QkMyY3NYZmhxRTE5OC1yVFR2bW0tSUQzS2VUS1FYOVJfXzI1WXJrTGJQbW4wMmxlZHVZNmItakFRb3YwWmZIOWphZnhBV1RGSFJhWUVfOVdTRldqdm5yQ1pFcWhaTTI2SHBaQjVMNFFwVzRyeWg2dUNxT3pLdkFLWGRaQ1dOTTk5MVdsdkJ0Nk9J?oc=5",
+      "source": "STT Info",
+      "published": "2026-12-02T06:15:00Z",
+      "category": "Brands",
+      "topic": "Brands & business",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "312127aefdb2b1c6e6ee41",
       "title": "Okta, Inc. Q3 FY2027 Earnings: Revenue Hits $834 Million, Beats Estimates",
       "summary": "",
@@ -356,18 +668,6 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUUJwNUQwOHR0bWZoSFlSYjVoRVlnSVQzaDgyNGFJdHg3bkhrcVAwQjIwRXpqdHFXNU4zOENVTHR5Wi1KQXJGcU9VOXBHME5zZlZTanZuc2dzUF91SHMwQjZ3bEZNVjNqb3RJMjRWbUxyT2laMWNzN0MtbnIxVGMwZldud3REc2NkdnFJdzV3?oc=5",
       "source": "Global Finance Magazine",
       "published": "2026-12-02T06:00:00Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "4e3fd4f38278b1c800d2d7",
-      "title": "Investors React to Warren Buffett’s Legacy After His Passing at 96",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQckotMkxaOGVwR2FTSUxHM3AxZ2oxUE43VTdOejFiNkpjWm1QM0NDbjlJZTY4aDhodGtHbzhvaEI2NUx2aVhLNnNxSGtjOWtkcFFzaHJySU4tT1JLUndaaWw5QlFWTWZKSGpic0Q2cGx2ckp3S3dJQU1hQ3Zlck5PSU9xSkpMUHpzSEk5aW1OTFRFVnVlb2xYTUdtaHU?oc=5",
-      "source": "Global Banking & Finance Review",
-      "published": "2026-12-02T05:56:37Z",
       "category": "Finance",
       "topic": "Global finance",
       "country": "",
@@ -458,18 +758,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg"
     },
     {
-      "id": "9523a3719fb618ae29b4bb",
-      "title": "Tributes Pour in After Warren Buffett, Legendary Investor, Dies at 96",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZW1qSnV6aUF5OWZhRmxodnJBby1yUV81U0JHVmFXX1ZwWFFrY3BiSlUzblJRaUlzaDRBNFlWUnc5Mm9jSVotaEhUNkZONGhDVHAwMHV4QkFqdlQ2ZTg5b0p6ZWppc2x3Y1BXaHk0ZTFoQS1Ja2pBeGZybm9SVFk0WWtyVTVDbVpvVjdoM0FDVnQzNEk?oc=5",
-      "source": "Global Banking & Finance Review",
-      "published": "2026-12-02T05:03:45Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
       "id": "2d136229a57b7b67f12c27",
       "title": "DW News. . South Korea is the new defense player to watch, with more than half of its major arms exports going to Europe. What can South Korea deliver that other players can't? DW spends a day inside one of the country's",
       "summary": "",
@@ -478,6 +766,18 @@
       "published": "2026-12-02T05:00:26Z",
       "category": "World",
       "topic": "Europe",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "cf881c93c7a9366ae3d34a",
+      "title": "ADRO’s California Showroom Courts Hardware Buyers as Its AI Software Takes a Separate Route to Market",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaWd3Z1hRY3hZd2Vlckw3enlFMHYxRTh6OVlCb0pvbU9rUlliSGdVaS1NWlZ5SDVyTDlHOWxGSWFWaUtRUlZVaDRUdnp2TnFULXFxNFJmZ0F6czQ0dTNBZG01NDQtdERwWnZQTzVSb3ZfU2psb3V0OFRNdnVGVzBNdUM1OWg5NEw5eHNFT1ZweGJmLWhaMkY4?oc=5",
+      "source": "KoreaTechDesk",
+      "published": "2026-12-02T04:50:17Z",
+      "category": "Technology",
+      "topic": "Technology",
       "country": "",
       "image": ""
     },
@@ -492,18 +792,6 @@
       "topic": "Asia Pacific",
       "country": "",
       "image": ""
-    },
-    {
-      "id": "3e405e1fa12376f45d73d7",
-      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
-      "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
-      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "published": "2026-12-02T04:45:43Z",
-      "category": "Technology",
-      "topic": "BBC Technology",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg"
     },
     {
       "id": "ad347817a1433584deb9f7",
@@ -542,18 +830,6 @@
       "image": ""
     },
     {
-      "id": "a07a4c4afbcd7f51660944",
-      "title": "China tested a new space-based weapon, Pentagon says",
-      "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
-      "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-02T04:17:13Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg"
-    },
-    {
       "id": "12b921d59225ce40c8796b",
       "title": "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
       "summary": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chips A top Republican lawmaker accused Nvidia chief Jensen Huang of “wilful blindness” to national security concerns, after the CEO of Nvidia appeared before two congressional committees in closed-door sessions on Tuesday in a marathon questioning that last",
@@ -574,18 +850,6 @@
       "published": "2026-12-02T04:10:21Z",
       "category": "Finance",
       "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "1df8015b687b6c4ce8974f",
-      "title": "Water risk in Latin America",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tajlzV2VnX1lCWmdKbUJNZ1JoVVA5cEtEb1ZTbC1JcmZWM3NmT2dlMUhhejYyQ1pEOXhieEdiNEc0R3AzamlBOG1FNzRZbDd6YjRoNTB1RTlRZnBxMVAzaTNIMDFkaER2U2pEb3NpR0VMdUcwWU5rdkVxdw?oc=5",
-      "source": "White & Case LLP",
-      "published": "2026-12-02T04:07:52Z",
-      "category": "World",
-      "topic": "Americas",
       "country": "",
       "image": ""
     },
@@ -650,18 +914,6 @@
       "image": ""
     },
     {
-      "id": "083bb22a383971dee9d05a",
-      "title": "Women in Finance: Accelerators of Invention",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSVhiOG01c1lsTDRiWDF5UE9vTmIyMGJobmdaRU1sNGY1TXBXNXEyYnBDaVZ0YTFtVVFlRU96d1BTWDBXVkJ4RXpNOXc2SG1XNDE2RmFYdXA0Q2hTRjBqNE8tUGdTTlUyd0o3cW9SQlIwb1JCU01PRTl1MHpremlOUnczZHJxMFF6?oc=5",
-      "source": "Atlantic Council",
-      "published": "2026-12-02T03:19:09Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
       "id": "3e12b6d2522c57c5420a12",
       "title": "The Trade Brief: Welcome to Trade City",
       "summary": "",
@@ -694,18 +946,6 @@
       "published": "2026-12-02T03:11:15Z",
       "category": "World",
       "topic": "Europe",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "cf881c93c7a9366ae3d34a",
-      "title": "ADRO’s California Showroom Courts Hardware Buyers as Its AI Software Takes a Separate Route to Market",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaWd3Z1hRY3hZd2Vlckw3enlFMHYxRTh6OVlCb0pvbU9rUlliSGdVaS1NWlZ5SDVyTDlHOWxGSWFWaUtRUlZVaDRUdnp2TnFULXFxNFJmZ0F6czQ0dTNBZG01NDQtdERwWnZQTzVSb3ZfU2psb3V0OFRNdnVGVzBNdUM1OWg5NEw5eHNFT1ZweGJmLWhaMkY4?oc=5",
-      "source": "KoreaTechDesk",
-      "published": "2026-12-02T02:50:34Z",
-      "category": "Technology",
-      "topic": "Technology",
       "country": "",
       "image": ""
     },
@@ -826,6 +1066,18 @@
       "published": "2026-12-02T01:52:14Z",
       "category": "World",
       "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "afc313690668b357ad285d",
+      "title": "Trip.com Q3 Revenue Beats Estimates, Adjusted EBITDA Holds Steady, But Net Profit Falls 75.7% Year-on-Year",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WbFhDUjBBcmxnU3BQRV9WVjFCakN6Mm1aNGRGdWx1MXVHejQ5clVkaHdtX2M3WU5zWWxEUEQ0R1pDa1lkQnBhMDlHRC1MNk84VHc2dGVnbmVBU2ZBalJYaVBfVVNINEstZTdsczUxbmM4eklsSGc?oc=5",
+      "source": "BigGo Finance",
+      "published": "2026-12-02T01:35:00Z",
+      "category": "Finance",
+      "topic": "Corporate results",
       "country": "",
       "image": ""
     },
@@ -1000,7 +1252,7 @@
     {
       "id": "1c75602da9e4bc27df2ca0",
       "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
-      "summary": "‘Oracle of Omaha’, who led Berkshire Hathaway investment firm for more than 50 years, died ‘peacefully’, son Howard says Paying cash and ‘swimming naked’: Warren Buffett’s words of wisdom Business live – latest updates Warren Buffett, the famed investor and philanthropist, died on Tuesday aged 96, Berkshire Hathaway announced in a statement. He died “peacefu",
+      "summary": "‘Oracle of Omaha’, who led Berkshire Hathaway investment firm for more than 50 years, died ‘peacefully’ Paying cash and ‘swimming naked’: Warren Buffett’s words of wisdom Business live – latest updates Warren Buffett, the famed billionaire investor and philanthropist whose stock-picking record earned him the moniker the “oracle of Omaha”, died on Tuesday age",
       "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
       "source": "The Guardian",
       "published": "2026-12-02T00:06:02Z",
@@ -1042,6 +1294,18 @@
       "published": "2026-12-01T23:36:42Z",
       "category": "Technology",
       "topic": "Technology",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "282af2abef768ec417fd4a",
+      "title": "Tracksuit CMO Goes On Global Hiring Spree to Capitalise on Brand-Building “Renaissance” — LBB",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOHI0ajVCOU5qeWpoZFU4a2U1eEtPdy1KbUtPRjhlQkh0TzV1TDMwQ1lHSm1mZUw0amZ3LVpKcHZBNF83Q0E5LUNzM05uTDNOVUsyOHZaaTMteG1hTmdMaXp4TTdlelVKMVRlaWlsMkdLb2lhYTZqcFdBdW1jZmx3VzN2QmJXWWxMelVWZWNDdVYtT3p4Yld4OUR4NC1iNXc?oc=5",
+      "source": "LBB - Little Black Book",
+      "published": "2026-12-01T23:30:44Z",
+      "category": "Brands",
+      "topic": "Brands & business",
       "country": "",
       "image": ""
     },
@@ -1106,6 +1370,18 @@
       "image": ""
     },
     {
+      "id": "bb542ca61c653cf02fa9c1",
+      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9SQ0l5S3lRSnY4T1MtRUpkcG9sNnh2V0FTcmE5UG1EUlh6bndGWHItZHFlTnUtOEtYeW4yaGszMXBiZ0ZSeG9RN3Y1Sy14d2RnbTRPNGlvTUZybHBHa1NQV2t2TWNPQmZ6MUpoR1pROS1mWjcy0gF6QVVfeXFMUEQwWDQ4RnByWHQycE1rT3RoeTFvNzV1R1VrZTBpTVB2Q1dPdWtSUENQNjFlVTRaMGJzZ1ZQQ2dscDMtN3EwSVBZdkhZRWhmRmpua3NFdWhwR1ZJNjViaDY3LW1uS2lmTFd0OFRpRzlpZ3BaNjMzdXNrVFE?oc=5",
+      "source": "CNBC",
+      "published": "2026-12-01T23:01:10Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "5fe33add2881e0f25e5e00",
       "title": "Outlook for the Asia-Pacific after the US midterms",
       "summary": "",
@@ -1164,282 +1440,6 @@
       "topic": "The Verge",
       "country": "",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194825.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "443221e7ec349326fcace4",
-      "title": "APA NTA 01-12-2026 $3.75096",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTlA5U0RhYWwzdWlXczJmNWZuMHdjbkY3bGd0WUtTeWoxZF83b0ZDSlZvQ1JSQ2p1VEtLSGZUc1pPR1VaU2V1eVFOZ2FCV2M4Rndremg2TTlvMmNDYnQ2RUpPdUViTVlVb1h2YWltVlJGRlZSTUlIRGJBQkN3bUtxOFlvYTg5ckZ0?oc=5",
-      "source": "BusinessDesk",
-      "published": "2026-12-01T22:52:02Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "49c364bb0c867223133174",
-      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
-      "summary": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-01T22:32:29Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d63c/live/9012aec0-edd0-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "id": "45a15169ea7de86da36e80",
-      "title": "Itch.io announces indie game festival after Steam cancellation",
-      "summary": "Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. Steam Next Fest events are often a major marketing vehicle for publishers and indie developers and a way for players to get [&#8230;]",
-      "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
-      "source": "The Verge",
-      "published": "2026-12-01T22:30:58Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STKB361_ITCH_IO__A.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "cdd6a07ed6955c51350292",
-      "title": "USMCA and Mining Reform: Mexico’s Critical Minerals Strategy",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUExaWFIteFRXYjc2TFdzZkxwTGo1RmxTUm9yclltd3pkVDJsUWZYWVJvRzNmLVhUYmVtWUFKek5hWHpJRXNMTWcwZEItME5sS1VuYk9oV19Jejk1Q2g0QzJOYzNTNHhiT1E3aS1sWVpXVWZhVnZFZEN1RFd4bXZWWGFHRGxoZS03eWlZUG4wZV8yalRPVXpjaTVVc3p3OWZXY1pjWHI0MHU0YzFBRDd5NTdB?oc=5",
-      "source": "Mexico Business News",
-      "published": "2026-12-01T22:27:05Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "5e246c9f10a09020c5d643",
-      "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
-      "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
-      "url": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "published": "2026-12-01T22:23:25Z",
-      "category": "Finance",
-      "topic": "BBC Business",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e83/live/06286bc0-ed8d-11f1-97fd-45a1fb62e199.jpg"
-    },
-    {
-      "id": "80c3911f8cf7f9f5492818",
-      "title": "StoneX Acquires MST Financial, Establishing a Full-Service Capital Markets Platform in Australia",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00bmZjd1EtdzR6YVIyVnBfN3BLakxlckJuMzVEN2NVNTY4azJaUkpuUTAyU1kzZ0tiZVJoUjMwaTU4VVB6NkMxZC1jUFl5a2FOdUNuWU44RV9DSjNo?oc=5",
-      "source": "ACROFAN USA",
-      "published": "2026-12-01T22:21:13Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "168bf55a76147ee123638f",
-      "title": "Google will allow you to opt out of AI training without losing your search history",
-      "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI [&#8230;]",
-      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-      "source": "The Verge",
-      "published": "2026-12-01T22:15:33Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "f2392429e0cb91ec938c06",
-      "title": "Mike Wilson: Slower Earnings Growth \"Is Not a Contraction\"",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOclQ2ejNRSlVVdUtkckRjRnA1amd0R0VGZ0IzRWFTV19VanJwUVZuaGE2Z0kwQWI0TWFkbmNxYlJkVjQ1WWZ6Ty1odDRHSGt6b3kwTUVEOUZxUXVYSnpzMGVHSF82VDREQnd0UHJuMjBWcjZmVFBsZEJXUHFBUlNLSXFnY1MtMm9SOHcySDRRN3NqMkZBeHNLTk0yd3lIck4t?oc=5",
-      "source": "24/7 Wall St.",
-      "published": "2026-12-01T22:07:00Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "62b1a63734adccd35e15b9",
-      "title": "StoneX Acquires MST Financial, Establishing a Full-Service Capital Markets Platform in Australia",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOc3VpUEVXTUdLS3FYQjc2VENrQTBkZU9YYkNObHpLRGRVOTJRQ20wNXhjaXowVS05TEd4R3dsaU9zR1lnaVNablJVc3JIR1VxbkRURVV4MHczMGxFRDEwbV9ETmw1Vl83OTN5dTRwX0ItQXpVNGx1M1VHOEx6bERPeDFLM0NZaGoxV3JYNDlTdXh6cUJwRHJRRUNfaEtiQm1RUGR5eVE5OHN3MVM4M0t4LUdGdGZ6OUs3VVZ2Mjc1U2kzT0FmYU5nM2FwRUdSbUFGTjNUeDdKSWY5Y1NZelIxSDhPa1IyUQ?oc=5",
-      "source": "StoneX",
-      "published": "2026-12-01T22:00:00Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "ba4a427945dedc6456f470",
-      "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
-      "summary": "Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities.",
-      "url": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
-      "source": "TechCrunch",
-      "published": "2026-12-01T21:34:28Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/bird-scooters-getty.jpg?resize=1200,800"
-    },
-    {
-      "id": "c264aee86b098523cdccb4",
-      "title": "Best Buy is selling physical movies in stores again",
-      "summary": "After dropping physical movies from its stores in 2024, Best Buy is selling them from its retail locations once again, as reported by Media Play News. In November, Ars Technica reported that Best Buy had started selling Blu-ray films like The Odyssey on its website and in its stores, and Best Buy CEO Jason Bonfig [&#8230;]",
-      "url": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
-      "source": "The Verge",
-      "published": "2026-12-01T21:33:49Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306556584.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "9146aee70a7ab7b48243d3",
-      "title": "A new chapter in Canada-Indonesia trade",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaGRLM3lFaG94azVMRFBPUDhqMS1lSW1aaGtwRXVTdksycXZoc0xVNWRyangxdUJnSTN6RnpMRV8xemIzZW1GRS04T3Jabmo3OUlwWjA0ZXJJRGxoS1hMSU52YWpkbEVHQ2c0elpyejhhci15UVY1YnZKQU5TX01mdkZ6b2NQMk1Yckd5VzB0bw?oc=5",
-      "source": "Business Council of Canada",
-      "published": "2026-12-01T21:31:14Z",
-      "category": "World",
-      "topic": "World affairs",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "a6ccc727bec6311a06ac38",
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-      "source": "TechCrunch",
-      "published": "2026-12-01T21:31:12Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/06/elon-nasdaq-spacex-ipo.jpg?resize=1200,801"
-    },
-    {
-      "id": "f7a08e128f1e8d95f3ab5c",
-      "title": "Marvell stock tumbles as Q3 results narrowly top estimates",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRThCSU5sM2JBNnRSZmZyTlk2WTZLWjBDYnhlZGRDanhiUHdyc2Z5WmhBUG9lekpRdFZvQTREZlB1SmtlM3FIZ0pSTnI3VldHMEpJZG81OTZPZGdYbkhoNGZPWHM2TFFUcXRoUnd3eGNGUGVfbXo1NUEyYjlfNGxKcUNYWVJwOEk5LTZ5dFlQU0FUeU9uanVGbWIzN1JQcEFBTjBSWTNrdWlObEVhZlEyTzdwbHRRT3F5Q0dhbjJWVQ?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-12-01T21:24:17Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "b2455f2e568cb9742ecdc7",
-      "title": "Middle East's largest oil producer targets Africa's largest oil reserve holder as Libya opens its $21.9 billion oil sector to the Gulf's richest economy",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd2ZNNlJPRE9CSHhZd2swdFc5Q1RXUnhFazlteWEwVC1YTEo1bFVhV19MaWFWX3ZqMHlrMnV2eGE1YldlSHpBZWZ0RmRiRk9EYTIxQmVfNUxIQ19iczZrbEhPZjQyUElfR3Nzc0RjRXZ6cU5SanI2NmJaVTFkMDZNNnZtcW9kclE2WUk4NFpQNksyWkhfeXc0dGdQOHNYMl9tY2pEYkZRdFdDQThydk4zcUVjUDU4a01MX001Z3RkRmQ5NC1seFhqNUJqLVBWX3Y3aE1FX0JsYWxoQQ?oc=5",
-      "source": "Business Insider Africa",
-      "published": "2026-12-01T21:23:16Z",
-      "category": "World",
-      "topic": "Africa",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "8608788bddf028dd0a5b6e",
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-      "source": "TechCrunch",
-      "published": "2026-12-01T21:21:29Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/04/Screenshot-2025-04-22-at-1.24.23PM.png?resize=1200,672"
-    },
-    {
-      "id": "a23065b0df201144928205",
-      "title": "Okta (OKTA) Q3 Earnings and Revenues Top Estimates",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVWg1T29YdDNIVlJHYUxpQWtTWmlpV1IwZU5VRjc2SF9QZGJLbWZzQ1lJeDdzcHBvSnlOb2prRm84Y3NNb0N6UVFNcVIwN3piTE0yeDNCZmpTRGkxMXpXTHBiNXBDQjN0UmJ6Y0EzUl9sRHBwdzVPMGd3eExtMXJHTXlLRGR0SEw0a0h6dzByUUwtOXd5YVNZMVdYZw?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-12-01T21:10:02Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "6a3f0023eee3b790bd7118",
-      "title": "'Record High' in Sight? Big Four Financial Groups Near KRW 20 Trillion in Net Profit This Year",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yRGRlVWFETzFGdDduQVBuVzg3T0VHSnVkSjB5MF9JZmhMZHRyZGdabno1TEFzS1BZaG1BdnktY2tNaTdhM09ZUlVPWmVTa2pXRXBvbGpUdFNVYUxxYlVPS2t1NnU?oc=5",
-      "source": "아시아경제",
-      "published": "2026-12-01T21:10:00Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "2611e724b328a815709b1a",
-      "title": "Anthropic seemed poised to end privacy — then its research dropped",
-      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the [",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-      "source": "The Verge",
-      "published": "2026-12-01T21:07:43Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "c8b773b662da92870a2f6e",
-      "title": "MarketBeat November 2026 market recap",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRUjBrdW9COUpOeHZPdjJQU0ttNWxRWmU5MG51RkhpTVZQTkpZVHRyWWdUcDNCSWhDbjBHR0lMRzZ2NnUxYlU2SXR6eTN0VGQxU0FaaTZNRFdNTnVoX2p1SVJHcWFNbHFubjgxVXJxcFBDZ19m?oc=5",
-      "source": "SiouxFalls.Business",
-      "published": "2026-12-01T20:57:34Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "0ca25331429cb07329c128",
-      "title": "There’s a lot of open-source robotics data all of a sudden",
-      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-      "source": "TechCrunch",
-      "published": "2026-12-01T20:50:04Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/IMG_1827-rotated.jpg?resize=900,1200"
-    },
-    {
-      "id": "84c99b915426b62efef366",
-      "title": "OpenAI and AWS deepen partnership with planned simultaneous cyber model launches",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SMkVXWkRkODlfQ0tYLWhETXpCY2RrbGFGWHF4amFOQkVTUjJ4SWdIYUVKZDR1ZU1DM1NWeVFPdWxBZkhSOTA5RjZSYmpPeml3WURHZlF1YUI5VGRPS3Jvam1tWGFtWElRWE15UTNraDRseUZtWGdqRlBB0gGOAUFVX3lxTE1zUmx3RDhmSUx0em0zV0tCb3F3cThNZXAtamc3cC1rX1JMWDR6TGl4eUd0amZCM0lDT3FEelVmZzBUdlFtekRnUTdCYjBtSndFYi02ZTh2WW5TVW1ZdzE3M1FMLUZBMmxVYzJTb0dTUG9KdWpfMXFub1MzMERrTUdvWFJrTHZUVmpQcWlRLWc?oc=5",
-      "source": "Chosunbiz",
-      "published": "2026-12-01T20:49:00Z",
-      "category": "Technology",
-      "topic": "Artificial intelligence",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "85b8b06a68912acb1d7477",
-      "title": "Philippines bucks Asia-Pacific resilience as Hormuz crisis compounds economic slowdown—UNESCAP",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX0dDYnBnWVNVa3k4ZElaemh6aldUMXlzUzlKSXhud1R2VGpXSDdlRHl0UlZRbEtxTk9hNXU1MFFOZ0M5MVBUZktJaG5ybXJoWV9hUEJvVjlSY21ZaTdwcFhVRGhxV3N1cS1xOWlBeTF1WXFVYjI1UktZLWFCWG5kM0wwdFMzdHhBRm9kNTZ6ZWgwLUNxT21Uc3N5ZkY3NlU5RnRYei1QRWVFYnFnN0VQbkVLSDIzc3FZNDNmaU0wQQ?oc=5",
-      "source": "Manila Bulletin",
-      "published": "2026-12-01T20:45:25Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
     }
   ],
   "countries": [
