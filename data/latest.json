@@ -1,6 +1,186 @@
 {
-  "last_updated": "2026-12-03T00:32:14.738102Z",
+  "last_updated": "2026-12-03T03:09:22.953341Z",
   "articles": [
+    {
+      "id": "f6d39816f00b6aa33b8c5b",
+      "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+      "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security - including about Huang's relationship with a customer whose executive was reportedl",
+      "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+      "source": "The Verge",
+      "published": "2026-12-03T02:27:25Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307294439.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "98225834297b63c08789bc",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "source": "TechCrunch",
+      "published": "2026-12-03T02:10:36Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2188228027_e26224.jpg?resize=1200,917"
+    },
+    {
+      "id": "b0011d9f684296240aa1ae",
+      "title": "I Spent $1 Million on a Domain — But Not Every Premium Domain Is a Smart Business Investment. Here's How to Tell.",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLVhfRWdOUXJJWXFDODk3RGQ0SWhicy05OXhHekNhX2plTjNIdzQ2NTJFcWk4NExtTEFtUEpnM3U0Rm8wQk54MVhLZElMQXNJTmZRN2czRXVUQlJiTjdXU2c0MDBqdk1NbzVoV19JYTgyZWo1ODRLcEJBTzg1NDlqMHp3NVdra3RRY01yN3hHT1huRDNCZURIRnZfSFRVZzlQLTZYNjU3N0Y2OXZsbFU5Zi1ubXV3aktCRDR4eFo1X0V5UWtkN1JIVXNkSGFqaU9wMmh3cFdkUWxNbXhhbC1rUnUya0F4cXBtZ1FUbA?oc=5",
+      "source": "Entrepreneur",
+      "published": "2026-12-03T02:00:00Z",
+      "category": "Brands",
+      "topic": "Brands & business",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "a603f2103b3b829a1375ba",
+      "title": "Planning next step of closer APEC cooperation",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcmVueWxNSzNwenBrVEhJQ2o4NGl3ZWJHems1bU5lcmxxV1NMT0p4Ti14Tkp4WENtbmtzMENOUjU4UjlEMmFoc2tJWjkxemEwUHBtZ2l3cF92RkxJY0FvbjhsUnRzTE9obk04amJDY3VSZmdKZWZzQVotMnRDM3VNTDd3?oc=5",
+      "source": "China Daily Global Edition",
+      "published": "2026-12-03T01:45:28Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "f8fba594668bc85bee9706",
+      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+      "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
+      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+      "source": "TechCrunch",
+      "published": "2026-12-03T01:44:59Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/09/GettyImages-1474442258.jpg?resize=1200,675"
+    },
+    {
+      "id": "482ba5973853006486a0b7",
+      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+      "summary": "The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-03T01:39:46Z",
+      "category": "Technology",
+      "topic": "BBC Technology",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg"
+    },
+    {
+      "id": "25c4f29428db5f9ccca171",
+      "title": "Science Ministry Budget Set at 29.729 Trillion Won... \"Launch Development of World-Leading AI Model\"",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52STBrdVJyY3F0MDVadFVFWktLdlFud0t6d2FlbWpsZkFpeDg2MC1sTE83SDMyLWJhbUd1ZWppLWZxby1WSUktLUp4S2o4bDhvMHhnbTcxOXhfUWp3ZEEwNTV4ZDJwbmM1SGxqSFQ4cw?oc=5",
+      "source": "아시아경제",
+      "published": "2026-12-03T01:14:00Z",
+      "category": "Technology",
+      "topic": "Artificial intelligence",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "21fe0ac6a98c61f0cac5fe",
+      "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd3h6S3ZSVmtuVjdqX2YxeGNOVVdMc3VuQlN4d2NWaFBJVUxvQzBjajNGeGdQRXlhXzlsczhmNDlSOXZLenpBN2gxMWVuN09ZX1EyaGg4alBUanBKNFBGbkdaTWt5aXlueWtGLURjV0NrbjNSNVJXYmh5VFozc2ZWWDlIOWtyeE5oclZPbXhzcFZrUVVfWXNHOHN1MzBDUDZMelN3N2JoX1FJYTU4ZEhObm5pdVM?oc=5",
+      "source": "MarketWatch",
+      "published": "2026-12-03T01:06:00Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "b6aa6406f6560e59ee4d7c",
+      "title": "‘Decade of the Pacific’: Delta returns to Singapore amid broader Asia-Pacific push",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR2k0TncyYzFUZWJDYUplRy01dWV5YnBjanhFQjdydWM2Z2dVRVFXVlhZUWE3dFhQd09zN0FrOVFRTGlyR0JhZEFYU1NOc0ZTSHpiT3hBYXR5NlZQZklacll4Yk83TWVvZEpvUE5sS0lqUXc0eVJScjZvNjhyaDRqQlYwVzV1cFB5ZEJmaEpvMmllRlVLb295bTRsb3V4NkFiTVBNMTFXRlhKZXNKNmFMZElWUmdTQ25selgxSWhQOTZyUjNa?oc=5",
+      "source": "FlightGlobal",
+      "published": "2026-12-03T01:04:11Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "78e9afc1324a3205f90d9b",
+      "title": "UAE tech spending to hold firm in 2027 as businesses move beyond AI hype, says TCS's new regional chief",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcXFMbUZZb3pTR3FGNXVIeUZyRmJxbFMtVDhKdklGSnZ3cmNLbDNWNUZHMEkxLUVhX2dxSEdISFRpZGR0VkpXcFZxQk5fTHNFZE9WZDdteS1ucmpEVkFHWDNjeXNOeEVaWXA3Q1VFU3RUSWpJenp3S0VRU21rVEdQZDRRaFZtOGdiUjJNdU91M1pQWGptX25uVUxCZnJMM3hvLUJqTGpvc21PSk10UDJLb0tuMEp3c2VRckVSRmpGOEpCVFVYa3FzTDlvUjA2MlltdnpGZXBRTXF6ZHFZaFhINVg1UFhnQnZXZjBPbUtiMURHMmtJZVhrStIB-AFBVV95cUxOcXFMbUZZb3pTR3FGNXVIeUZyRmJxbFMtVDhKdklGSnZ3cmNLbDNWNUZHMEkxLUVhX2dxSEdISFRpZGR0VkpXcFZxQk5fTHNFZE9WZDdteS1ucmpEVkFHWDNjeXNOeEVaWXA3Q1VFU3RUSWpJenp3S0VRU21rVEdQZDRRaFZtOGdiUjJNdU91M1pQWGptX25uVUxCZnJMM3hvLUJqTGpvc21PSk10UDJLb0tuMEp3c2VRckVSRmpGOEpCVFVYa3FzTDlvUjA2MlltdnpGZXBRTXF6ZHFZaFhINVg1UFhnQnZXZjBPbUtiMURHMmtJZVhrSg?oc=5",
+      "source": "Gulf News",
+      "published": "2026-12-03T01:00:00Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "07b45413380ff5bf05d9f0",
+      "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+      "summary": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+      "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-03T00:52:38Z",
+      "category": "Technology",
+      "topic": "BBC Technology",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d91/live/cd79a270-ee6e-11f1-b90e-97940d1d4fba.jpg"
+    },
+    {
+      "id": "ad439c3a91ad766dc07542",
+      "title": "US Dollar Hits 21-Month High Amid Interest Rate Hike Expectations",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWoxSGxlQnZvOHNiZXQ3TDNqQW9nT0FLeDFqMGc5Q2RRWHBKVHRiYWJwT3REdVI2LWFfOUxkZnFnanpkVjd2MjJ6T1BfdEk0SFJDWXdPUGVNY0xwa1VBamY0YUlrWnFpcVBuUVZtSDloUFJYc3JBU1pYRm1FTzRscVhtTm1Eb0VFUjJFMjFQaHRWemdVN1prd2JVMkU?oc=5",
+      "source": "Global Banking & Finance Review",
+      "published": "2026-12-03T00:45:42Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "127af9950fc7227abb1202",
+      "title": "Tesla scraps AI4.5 chip over memory bandwidth issues, The Informa",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS2N6Y3VTU1FpVms4eFExdU5ibUxvdzFrSDdHck11LW1NZ3RHOEc1RXBKekNjc2JfZUJ6R2NIR2c5cG1xa3JyQWZJa1hCR0p4M3FDRlFaeTlJNUZualFIU3ozRjhvUW1zQ3BiZXNRVUNzTjhuc0J3T0RCalBGTU8xRGlCSC1Dc2lTYmpvcER2bjVDc2t3LU5mRQ?oc=5",
+      "source": "Global Banking & Finance Review",
+      "published": "2026-12-03T00:45:35Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "85dda9e7383496d392d30a",
+      "title": "AI Cyberattacks Raise Questions on Who Should Shoulder Financial Costs",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaUh4eUJjSG5NWjRGdGJMUkF2Znk2bWFraGNnOFhvYjh0cnAyTExQSkZ5M1pzWHpEWEZ4RU0xam9OY1VfbDRoMHEyQ1dqMmdGcmVYMmhpTGRqS2w5V2xqUDhBZWd6VkdyXzB1X0E2dm02ODZleFhLY19DS0IySDhVd2NNdkd6Q3NkUjRMNTRFd0RWRl9qOU0xYnozdzM5Zw?oc=5",
+      "source": "Global Banking & Finance Review",
+      "published": "2026-12-03T00:35:01Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "227ec9fb5c460b48165e60",
+      "title": "LG Innotek to Supply Gold-Free Card Substrates to Europe",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObXJkVXY0UVhQdEItTFVRbVVveEVfYU12LU11SGdMRlNuX3dRT1BNYklkRUJ1WmtyVjhQTUthWHV5YnlrcHY3eS1GRDBjX2Iwc1FYU080Z243X1Q5amlYdEpJZzVqTWtsMHQ0Y1NkR3pFSDJoZ0tjSEJzQzRIRE15TVlRNGFtbEZpdzdmSjdZS1NDN3RDWWVETkhhNjJuQkMy?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-03T00:32:14Z",
+      "category": "World",
+      "topic": "Europe",
+      "country": "",
+      "image": ""
+    },
     {
       "id": "cd47c0b504039c9d6b2244",
       "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
@@ -24,18 +204,6 @@
       "topic": "BBC News",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "id": "482ba5973853006486a0b7",
-      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-      "summary": "The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "published": "2026-12-03T00:10:18Z",
-      "category": "Technology",
-      "topic": "BBC Technology",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg"
     },
     {
       "id": "e8e679ef89a883b3247444",
@@ -127,7 +295,7 @@
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaW1xVnZWejF0b3NkNXhxaEpwMjdnbDBnNGlIRjZsS3JfTlRNcnNLU2FZMXpEQ0U0WmdaTVg4MkhBelFKVXRzSElPcUZpOVE3Vkp0RHRQYWdETlVnVmlVY3lPV2hELXd1cl9TUnh0MEl5d1lfZkVZQXVBdExuc1ptVkxnazJpSjkwblJ4UXhPczFCdlZxMU1hZzdfYWlsM3RqSEVOUWlabw?oc=5",
       "source": "Ticker News",
-      "published": "2026-12-02T23:04:05Z",
+      "published": "2026-12-02T23:02:55Z",
       "category": "World",
       "topic": "Asia Pacific",
       "country": "",
@@ -144,6 +312,30 @@
       "topic": "BBC News",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb6d/live/f2740e40-ee81-11f1-a647-5d854ff6b6ff.jpg"
+    },
+    {
+      "id": "34fb8de55ab20ce4a472e6",
+      "title": "Unpacking Warren Buffett’s remarkable record",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaHlPSEkxZ2YzN1pncnFteWRyQ1dfUV8wVWVBOE5FOUVlZ3pRaEV6T2ZjVHFBMDBJeXlWRXlQZWZ6UjVjSjdQOERiTDZVQlhjMnluaFhzb2JBOVhBLVV5MWtkZkV5Rl9feEM1LXRYNUdydUFQZ1RTYUJ1S1JnNmFmVm1hcXRfZTAxcUdWTXlZUlR0WGZPV2FESnhyOFU0YmhKYmZ6NQ?oc=5",
+      "source": "The Economist",
+      "published": "2026-12-02T22:49:25Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "04395708f3b01e7010f32e",
+      "title": "'I'm on a low income. This economy's like a bin fire'",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uZ3RuSnFZR0Q3OGRGbHBWX3dGbWF4dDJyVXk0bDNpbnRtV0lWQnN5dnBqOFd6c3NYZDN5Y0pwX3lYOF8ybHp6b1JHWUxiLXc0anZtZHRDa0U4YmM?oc=5",
+      "source": "BBC",
+      "published": "2026-12-02T22:48:25Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
     },
     {
       "id": "3275127dbcf969ab1552d9",
@@ -182,6 +374,30 @@
       "image": "https://i.guim.co.uk/img/media/b0f3ab1381a627d55ca6537846a1b841901a685f/444_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=534572eae951c23f0aca199483348982"
     },
     {
+      "id": "31ddff10530b2e60c48521",
+      "title": "Quarterly Earnings Review: Mixed Results Across 4,319 Stocks in Sep-2026 Quarter",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQellJVl8xbldFMnJUUHRwSzZ3X2FzcXJreldCejQ2bExBODlaWGJOS1ZzNDVCeE1JeXJlUDhkWmFTY0otcmNOVkxmTGVVWkFQaFBRSlZ5VzdRVDl3YVQ0V1VNNjJHbHZweHp6RVJQek8wZDBRRWZJTGxMeW5fVmlSZnVSQlFBbVh1YzY5RGw3dVF0bFB4ajlpRzNCU2FsV0tGZ0xzSVlmbHM4WG8xWFYzTlgtaWhoRzJsRXhKMnU5dUc5VlpBQ3JfelZKcjF4RktYNGlR?oc=5",
+      "source": "MarketsMojo",
+      "published": "2026-12-02T22:25:48Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "c6b9bddcb0f563848b6ad0",
+      "title": "Flock lays off hundreds after nationwide backlash to AI-powered surveillance cameras",
+      "summary": "Company said public pushback hadn’t hurt it, despite outrage over privacy infringement from advocacy groups A year’s worth of intense public backlash against Flock Safety, a major US maker of surveillance cameras and automated license plate readers, has taken a significant toll on its business. Flock is laying off 350 people after a year that its chief execu",
+      "url": "https://www.theguardian.com/technology/2026/dec/02/flock-job-cuts-surveillance-backlash",
+      "source": "The Guardian",
+      "published": "2026-12-02T22:24:38Z",
+      "category": "Brands",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/ca0460f5d763f5a70b3ae4473c03cf05686812fa/639_0_6393_5117/master/6393.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c29301f9a8779af0b5e25dd8d62a1dfb"
+    },
+    {
       "id": "d32385dedfd25a49df962e",
       "title": "Ottawa, African leaders explore investment and economic partnerships ahead of 2028 Francophonie Summit",
       "summary": "",
@@ -216,18 +432,6 @@
       "topic": "BBC Business",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4aed/live/607cc510-ee75-11f1-b90e-97940d1d4fba.png"
-    },
-    {
-      "id": "21fe0ac6a98c61f0cac5fe",
-      "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd3h6S3ZSVmtuVjdqX2YxeGNOVVdMc3VuQlN4d2NWaFBJVUxvQzBjajNGeGdQRXlhXzlsczhmNDlSOXZLenpBN2gxMWVuN09ZX1EyaGg4alBUanBKNFBGbkdaTWt5aXlueWtGLURjV0NrbjNSNVJXYmh5VFozc2ZWWDlIOWtyeE5oclZPbXhzcFZrUVVfWXNHOHN1MzBDUDZMelN3N2JoX1FJYTU4ZEhObm5pdVM?oc=5",
-      "source": "MarketWatch",
-      "published": "2026-12-02T21:53:00Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
     },
     {
       "id": "ae02c2092a05cca4509d47",
@@ -290,6 +494,18 @@
       "image": ""
     },
     {
+      "id": "64ad98fce7661929c71228",
+      "title": "'Better safer than sorry': Bernie Sanders declares AI a ‘national emergency’ – video",
+      "summary": "Independent senator from Vermont declares AI to be a 'national emergency' on the US Senate floor on Wednesday amid mounting fears over the potential effect of the technology’s rapid development Continue reading...",
+      "url": "https://www.theguardian.com/us-news/video/2026/dec/02/better-safer-than-sorry-bernie-sanders-declares-ai-a-national-emergency-video",
+      "source": "The Guardian",
+      "published": "2026-12-02T21:12:38Z",
+      "category": "Technology",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/23fbda119465df1cf0bc4fe606cba4f62caf7dd7/456_0_4560_3648/master/4560.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6debabd05a9ca015d8ecb857d5716cf7"
+    },
+    {
       "id": "7e95bc8e43d76f0fba61f0",
       "title": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
       "summary": "Some of the most thoughtful holiday gifts are the ones that let you make stuff yourself. The Cricut Joy 2 is a small cutting machine that makes it easy to create personalized tote bags, stickers, water bottles, bookmarks, cards, and other presents, even if you don’t consider yourself particularly creative. Right now, you can buy [&#8230;]",
@@ -324,6 +540,18 @@
       "topic": "TechCrunch",
       "country": "",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/wonder-twins-1536x1001-1.jpg?resize=1200,782"
+    },
+    {
+      "id": "56326a4db29960116d078e",
+      "title": "Amazon launches Ergo, an US open-weights AI model for coding and agents",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fbDJlN0U1bHA1TE1wTzBvNmVwWFJiRDczMThBQWJhZlBaVndVVTdxZGFSQkxkNGNiRm1wUW1ac0lScThPQTdyalh2eWYtZmxvaHo2alpuVnZjdlk?oc=5",
+      "source": "Beinsure",
+      "published": "2026-12-02T20:49:34Z",
+      "category": "Technology",
+      "topic": "Artificial intelligence",
+      "country": "",
+      "image": ""
     },
     {
       "id": "92c8a776335a37becf0ccd",
@@ -482,6 +710,18 @@
       "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801"
     },
     {
+      "id": "0d8738e9990d96e6962a95",
+      "title": "Downtown Boston saw 10% spike in foot traffic this year",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQekE5d0JhOE9panFhRFlsSlZweUJMWkY2UHNiVzlEdkdTSHY5ZEJNcDF5alNYTWw2eFRRVWg4N1lVWlFFbVFESDF6TEFzVGpBejJ3ejRicmVBcEdQQVJfN1RXaUdsT3FzaWNpRmg5SEVERUJ2clBxWk15NDhkNGFpSUwwTm4xQllmendmekczUG9JQ3RCZnhRMDcydWtfLXJtSXlMYW5wX2Y?oc=5",
+      "source": "The Business Journals",
+      "published": "2026-12-02T19:19:00Z",
+      "category": "World",
+      "topic": "World affairs",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "92111f50f30764bfbff03f",
       "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
       "summary": "With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience.",
@@ -526,6 +766,18 @@
       "published": "2026-12-02T19:05:00Z",
       "category": "Finance",
       "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "45adc0fab2c9a1a374d97c",
+      "title": "【FreeBit FY2027 Q1 Earnings Call】Japan's FreeBit Posts 10.2% Revenue Rise to ¥16.7 Billion but 2.7% Operating Profit Drop; New President Puts 140 Governance Reform Items at Top of Agenda to Restore Trust - finance.biggo.",
+      "summary": "【FreeBit FY2027 Q1 Earnings Call】Japan's FreeBit Posts 10.2% Revenue Rise to ¥16.7 Billion but 2.7% Operating Profit Drop; New President Puts 140 Governance Reform Items at Top of Agenda to Restore Trust &nbsp;&nbsp; finance.biggo.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEdFpIaVd0WnM5T2VpdkpVNGxZVFViNXNKY3dHaVhZN0l4NnlEckFkdzdvbklWTzV1VUpOdUZTbVNGdjA4VTJ4NkpPMVdtTHdaLWtIWkd6Y3NNU0lTdS1lSg?oc=5",
+      "source": "finance.biggo.com",
+      "published": "2026-12-02T19:04:00Z",
+      "category": "Finance",
+      "topic": "Corporate results",
       "country": "",
       "image": ""
     },
@@ -672,6 +924,18 @@
       "topic": "The Verge",
       "country": "",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2295095539.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "75baa0fb73753f74c3ecab",
+      "title": "Richard B. Alman Launches STRATEGICA Global Partners, an International Strategic Advisory Firm Serving Governments, Corporations, Investors and Institutions",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQX2c0LXBGTG05M1ZNMHFUZFlKUEtxTFY4bnZhS0NNMi0yUDRncnY4RWNDcWxPVll0YkFWcmJ3dXpQYVl0TlBrbENNRlY5cERGQS13YUwzMkN6QTI0a0tlUlo1ZUM3ZWxEdTFZZHpaSF85RDd5OThncGRYbG9vdnB3WGw3eEw5TTNIcXk3UFFQaDMwazlQMVI2UDRFUXJ5M0phVGsyczIxQkZCZXNpYXBRYlM0NHNNLUpZWHllbWxJQkNkMlFsemJEVlBYUzRnbk9Na05hN0xKUW15UlhQMzRUTzZIeEF2UDVxMkVld21BWkFEeV9Vc3h3OUczUnRHaG1FQlFEdWlvSjVEdkFvVEt6YVhHYW5DU0I5WnU4eTVlTUNZSXFFcnMyRm9JaWJZX1dt?oc=5",
+      "source": "Morningstar",
+      "published": "2026-12-02T17:44:00Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
     },
     {
       "id": "c22b5edc73af7b428427ac",
@@ -1176,270 +1440,6 @@
       "topic": "Americas",
       "country": "",
       "image": ""
-    },
-    {
-      "id": "c5f2036637bf722afd6e4b",
-      "title": "Anthropic announced its AI had cracked encryption. Here’s why not to panic",
-      "summary": "One of the company’s artificial intelligence models broke the process that protects sensitive online data Anthropic announced this week that one of the company’s artificial intelligence models had cracked an advanced form of encryption , the process that protects sensitive online data and provides the foundation for a secure internet. The AI firm stated on M",
-      "url": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai",
-      "source": "The Guardian",
-      "published": "2026-12-02T15:00:34Z",
-      "category": "Technology",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/8a0d769431cb7ce2879e4546962f114adb300b30/616_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2f5c6989274eb807612ab58613b619b0"
-    },
-    {
-      "id": "7d6f11b3065dadea29e6eb",
-      "title": "The Deals: Production Music Giant Slipstream Acquires Megatrax",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ3NVVE1IeDB0cW5BcU1hcEJWUEoxTllrc2ppajQwdHgzX0NkM1NKbDVRdVQtZGtKbk82V2s1NWFMZ3ZQaklGVHNmSTl5dS1Ick4wcDlWMEF4NTJsQmdQTkJXNTE1VVBMcXBxVnI0UmdtQ2s4TVBTamZyNjdrRlMzUF9JaHFLQktIUEFLbHM1Yw?oc=5",
-      "source": "Billboard",
-      "published": "2026-12-02T15:00:17Z",
-      "category": "Brands",
-      "topic": "Brands & business",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "b9bf5204c36cd0ea25335f",
-      "title": "Unlocking the economic benefits of health investment in Latin America and the Caribbean",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQY280YV9mTUtGVmpOWEJUUDNLZmdJYy1qQWt1VG1yeEo2eGM0Y0Z0X1ktdVV6TDlWanliV00xX2NpRDR6dXdHMHVGTGMzaE1RakhhMmhUVWNfU0ppNGw3MGRpeWt3ZVRwVFdVTlI0WjI2Vk9ZNkVuUXQ1MkR4ckRVaXM3b240dnptcDdtV0J5aVNiVlBNdWhYZXpwdnl1NHloRERIWW8xS283QUF4NUlxa1IwQ2h2Z2dpZm5MN2NQVXJ0ZWZidDVSM2hIMDJxZWRsUzB0b2R5ZEVLQWtEZTlSbkJzNHhKbzNU?oc=5",
-      "source": "Atlantic Council",
-      "published": "2026-12-02T15:00:00Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "c6b7270b3c34250ba824da",
-      "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-      "summary": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
-      "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-02T14:53:53Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff63/live/46050140-ee55-11f1-b874-cd6f22e3a956.jpg"
-    },
-    {
-      "id": "f7d09ab8e9744328f2ca9d",
-      "title": "NDTV And India Africa Entrepreneurship Forum Join Forces To Bring The NDTV World India-Africa Forum To India",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNX3JKVHU3ZkxQX24yRE9NaUhibE8wRUtQTE1RNVpfRXhYcjJFcWtNMXNMU083OEozQ3JpZjBNY2E2dENvMVRwNHY3Y1hsZk9LRzNLSjAyV29BTmphNjVFSlNCX2FpRUNxZDdpTG9INlFwenFpUXphV0VnY1hobEY4N190NE9NMzE5a0NtMGhyaGtKUUxIcGNIV2NuQ1oxNm5yTU52SktlWFJnbUpldlV5bzQwSXJ0bUNGaE1aY3o1MGFQSktMM3JuaFJad1F4V0xUYktJaERWenNKNzh2UTNYUUwwYVh2UTDSAe8BQVVfeXFMT1VnVW1RY3RQWG5BdF9IdnJaTVNDajdfQk55TmZoMk1SNXhnQkhPLVBVYXM0dkoydThSaURfMW5KV3dkYU04LS1DbDZ5UkhVbjdtcmI4YVRQZnBVRTN4dWU4c3BsSXpjRkE0UVFoRm4zMVRiZ0toQks3NFc0b2Ntcnd3R253LVBpa0FMZF90Yjc5V0pzdWpBb2JNU1pHSVM0Q1BFSjFLN3VZTlVHckNNOXhEeHhvNVN2VjY0SjFubmNMS3VvTXc3TlYzb0g3VFMwUkpWWS10V3c4dkVBM295WGxKM2RqS3kzTWFlSVJZM3c?oc=5",
-      "source": "NDTV",
-      "published": "2026-12-02T14:52:53Z",
-      "category": "World",
-      "topic": "Africa",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "01fa994207fd541adadc61",
-      "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
-      "summary": "Bolt, the Estonian transportation company, is taking over some of Bird's permits in several U.S. cities, while numerous others are shutting down.",
-      "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
-      "source": "TechCrunch",
-      "published": "2026-12-02T14:50:26Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/bird-scooters-getty.jpg?resize=1200,800"
-    },
-    {
-      "id": "38241f8adddb75a617ffd7",
-      "title": "Open second bank account in case of cyber shutdown, Britons told",
-      "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
-      "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "published": "2026-12-02T14:48:03Z",
-      "category": "Finance",
-      "topic": "BBC Business",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4563/live/6eaec1a0-ee35-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "id": "274c311ddda994cef4ed3d",
-      "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOakM4eHNLWkY0akxMaGFNcjdscnltTFlidF9lQlhOY1JGSk15N3lBcnY5RHFMNGFJSFFOa2pVajBlQjR5bHdmbkU3dTVFdkZ0NGVLN21UZUQ3Vm9lLV9fMkpucktKeVF5ZHZfcmR1RC1BNE1JQ0RvXzl0dGtqdEphZm1BQ1BxLTVlRGpWQjJmTDBwWlY0dUcyVm1tR3BKX0R1X3duWTZhVlRfalNQRnA1ckRRX2hTUndteXM3OXVCc0FpamFuVXdGRmxXOA?oc=5",
-      "source": "The Decoder",
-      "published": "2026-12-02T14:43:22Z",
-      "category": "World",
-      "topic": "Europe",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "b2e297b851d6969d2b018c",
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
-      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "source": "TechCrunch",
-      "published": "2026-12-02T14:35:00Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Family-scheduling.jpeg?resize=1200,675"
-    },
-    {
-      "id": "a6af0d6c996580ccd54f5c",
-      "title": "“We want to acquire global brands; sometimes they are hidden gems lying dormant,” says Ushopal and Payot's Lu Guo",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUWJEaG1yLTVhak1zUGVxSWZ5NXd1S2dCSkhscGNSbXc5N1RpUmloNjljazlKZ1RRNC1DQ0Y2UG96cTRNSlN4bWNqN3VpdlJsZklraUdtYWpYcFE5aDY2T0ZWVFZlZ2xHdUtoNm1sVUpmUWVLcHZhbTJkZDJQREhGOGktdW9kMjBnVUZsTXQyRXlObmZXZjVyXzZLTXJjZXFsVjhSQzJlTTNJLWstU1lOZ1NJNkVBOTFNZjU2TWphMHBHN1JXbVhuY3BkSmNGSGt2U2RRZTNvUENfejQyQkttaFFvU2pobnlGamt6aFhENA?oc=5",
-      "source": "FashionNetwork - The World's Fashion Business News",
-      "published": "2026-12-02T14:33:18Z",
-      "category": "Brands",
-      "topic": "Brands & business",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "5fe98f1be08c2523e9929b",
-      "title": "ARMONIA Acquires Global Event Staffing Agency Elevate Global",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqU2FaT3MxT1pLUkUzQnF6a1RtNTlmNDJ1ZG1BbVZobTM3Vm1rekhEQ1hMUFJDRDh0cDFSRlBYU2tPY20tZHdQZjRUN1R1Tkg5ZmJaRExDUTJwNkx5LXlrUGJyaE81UEpJ?oc=5",
-      "source": "Exhibitor Online",
-      "published": "2026-12-02T14:33:13Z",
-      "category": "Brands",
-      "topic": "Brands & business",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "056fa1be8b007179adb80b",
-      "title": "OpenAI just dropped the cost of Dots by $80 a month",
-      "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the [&#8230;]",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-      "source": "The Verge",
-      "published": "2026-12-02T14:30:00Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Activity-view-coming-soon.png?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "e130e244650c22e2d05015",
-      "title": "PIF To Take 25% Stake In Red Sea Aluminium Industrial In Yanbu",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbU5YbnhZV2tBUFV0UV9KSUxKSFNubnhYV0RQMVB6OWVUSWtBb0NVbFZueG9iOHBqc3NIX0ZRWUczM2U3R1dmamF3YlZsNTk5TDc2MkpMX1kzdy0yUU01VGIyWFlWQ3dxd2lWZ18tUkFTNFBQaWtvejllX1ZydXNJMFVPNnBnaFlabFBsZDhJRVpiOUl5MXdIbzcycFhmMUk0NjJ2dUZnYzg3UHZQTkd1S2gxNENwTGJG?oc=5",
-      "source": "Forbes Middle East",
-      "published": "2026-12-02T14:29:23Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "0f945d1df420c52ce9a4b9",
-      "title": "Micron Falls 24% in Three Months: Why Investors Should Hold MU Stock",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUDY0aDBRU2Qzc21IUjNaczVTb25PTXFzZDVMLW5xVW95MXpfWW9rdFg2Q1hUZ2J1UHVjZW5lZWREUmowZElZanJrX2JXNTNvcTJkeUQ1QUtTbzNLUnp1NXloN05qTmMwQUhGV1JsSmZ5S2VzRzhnNHg1ZFFOSzM0ZmItNmJLVHNveGk5MzNaMF93ZjY2b2E5eDl0SUdXY3B3b2N3Wi1idnkyWHlVUmtFMlpPX0xKWVVKZEMyVFhPaw?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-02T14:23:00Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "dcba74985f11b612337879",
-      "title": "CL: Premium innovation and omnichannel execution anchor growth, as North America’s recovery takes time",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNbHpiY3pqS3ZKeVVIbTVPYVczYjZnVFNid1BLUlNMM2l3UVgyVkdmVk5ibXNSeTE5NXlWMWJvbTA3Vkc4R2R1M05HdnEwOEs2Nzk5QmVDUXN5cDl5U1ZobUdHWFctQlBhVFN5akVPcldxdFQ3bFZ2a2ZfZkdhQ2JwNTZhZl84WWZ5bWZJUmpwbzlYTko0bjYzZzEzWjJQYVNhMEJsc21Kakl1QWxoa1dyVDlUdlhiUHF4VXdaTjA5WmtZM0Z5b2pYSkl0Zmp3Mjltc0FRbU1qQ1ZMeWhlNTR3Z0hOTlNheVpqY2dhUkR6QS1GbWVuWXFqNHhjbDJ2NFVtdFNSakI5QkkxR0tsck5oOEVWVW5xUQ?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-02T14:21:07Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "2d17e623a30563cba82ce3",
-      "title": "Did Anthropic just break encryption? – podcast",
-      "summary": "For days, rumours circulated that leading AI companies were sitting on a ‘bombshell’ revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. On Monday, details finally emerged around a startling breakthrough in mathematics, and thus cryptography, by the company Anthropic . To find out what the breakthrough ",
-      "url": "https://www.theguardian.com/science/audio/2026/dec/02/did-anthropic-just-break-encryption-podcast",
-      "source": "The Guardian",
-      "published": "2026-12-02T14:18:23Z",
-      "category": "Technology",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/9ba8cf463235bf00f881b27eb3f012d114c664bc/333_0_3333_2667/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5a7b87fd2323ddd1bae5345b96266bdd"
-    },
-    {
-      "id": "9fa291178e158e9a05f38d",
-      "title": "EU budget talks: Ireland vows to oppose 'self-defeating' digital tax",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbW1GY0dRMG5kYzNuREI1Q1A0WGNBcVZSMWQ0ZjZtanR5R19Tc1FSS29JNEY2dFlqd2oyUVJsMmxuN2NRaWVUblRVWUZxT2FCMXI2SkJvQm44SkZyYlduMlNOalNuUUVfWENiaWJUTzQyVlVLMnduVGtLMngxZzdKSFdNT1RFRUdNQ3ROSDFJY0xjMzhMX3NwSTIxbkUxeG9fRVNn?oc=5",
-      "source": "Euronews.com",
-      "published": "2026-12-02T14:18:14Z",
-      "category": "World",
-      "topic": "Europe",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "23a9d62779316c1897aa75",
-      "title": "Standard Chartered at Rothschild & Co Redburn CEO Conference: growth holds",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUDc1R2lRTThSNllRTGtVR0E2YWoxWXlubVZ5cjlKNmNnYnM4QTVMZlBBVW0xdFN1NUc2OG5vRDR2X3BzcTk1eV95MmYzd0VmRXU0ZUk4YlNBRkhfMS02MlQxOEtrYURQUGdNV2Q4RllPZzVsajZMM0IxOS0yczNRTWctLS16TlBVdF8xUkt1TlAtdzBITEVBdHdpbHI2SW9ZaE1zRDdtZmw0b0V2bzZDRmRTZU5Fdjc1UGphazB0a2lpbm5DMUZv?oc=5",
-      "source": "Investing.com",
-      "published": "2026-12-02T14:15:46Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "7abc84fc41816376f60089",
-      "title": "CNBC and Nasdaq Renew Partnership Across Programming and Events",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVzk1MmNlUDBsM2w0N3Bndk8zSGVoSlhYYTBsN1gwdXR5X3F1eHduMXBxNG5IcVhaSXBVcWJ4akIzeG95dnE1OWNvN2FpNFdvcGpITTBhcnpERDBHX3k3dVljT3VJN1htOERYSWdKb0hhRVJZUmhGOXVBNFQwM0N3eTdzYk1ubnlid3pYLXV3akVJdE93N3hmZW9ucFlZNjVqMXRr0gGoAUFVX3lxTE8tMVVIVXl6Ym1yZ1MzbEdPZVlGZnZrNDhpcFlsU0FoZENKN1dlbncwNFl1UXRLV0xGTDgzSjk0QUFMaHRBb1M2Zl91WkltRmc4VG8xSjlxRWo1VkhzQk9RX1R5bDRfOFFHaVdkUTF2QnhnQW9OSVpET2hITmQ4dV9iMFA2Zm1JX1FEdUt2cmdiaDkyYnFMbDFPNWJhNjZQbk9oUTh1RDlacw?oc=5",
-      "source": "CNBC",
-      "published": "2026-12-02T14:11:09Z",
-      "category": "World",
-      "topic": "World affairs",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "20f33281689d9f1c4e41e2",
-      "title": "Australia is not in a recession, but there truly is no reason to wish for things to be any worse | Greg Jericho",
-      "summary": "A slower economy with higher unemployment will only lead to more pain for no gain Get our breaking news email , free app or daily news podcast The September quarter GDP figures released on Wednesday showed the Australian economy barely grew as households cut back on non-essential spending. And yet at the end of September the Reserve Bank caused more pain and",
-      "url": "https://www.theguardian.com/business/grogonomics/2026/dec/03/australia-is-not-in-a-recession-but-there-truly-is-no-reason-to-wish-for-things-to-be-any-worse",
-      "source": "The Guardian",
-      "published": "2026-12-02T14:00:36Z",
-      "category": "Economy",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/b63d5e8928d819d832f94ca718d35651f3f98492/227_0_6732_5389/master/6732.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=faf4cefbd1cda63b3c110a686ffb536f"
-    },
-    {
-      "id": "543e2670fc3d976abfcc0f",
-      "title": "Nearly half of US states failing at child labor protections, report finds",
-      "summary": "Twenty-four states get F for protecting children from child labor exploitation, with no state receiving A grade Nearly half of US states are failing to protect children from workplace abuses, according to a new report. The report, conducted by the Child Labor Coalition (CLC) and the Campaign to End US Child Labor, along with several researchers and partner o",
-      "url": "https://www.theguardian.com/us-news/2026/dec/02/us-child-labor-protections-report",
-      "source": "The Guardian",
-      "published": "2026-12-02T14:00:34Z",
-      "category": "Brands",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/313641817f2102139cfacee7eba245406ea51f07/0_0_3699_2958/master/3699.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=41b5411c5450d40164859c88221d673a"
-    },
-    {
-      "id": "48e73841b742e24868596e",
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "source": "TechCrunch",
-      "published": "2026-12-02T14:00:00Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024"
     }
   ],
   "countries": [
@@ -6601,5 +6601,5 @@
       "source": "World Bank"
     }
   ],
-  "source_count": 20
+  "source_count": 22
 }
