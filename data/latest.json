@@ -1,17 +1,185 @@
 {
-  "last_updated": "2026-12-02T22:32:58.617637Z",
+  "last_updated": "2026-12-03T00:32:14.738102Z",
   "articles": [
+    {
+      "id": "cd47c0b504039c9d6b2244",
+      "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+      "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+      "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-03T00:31:07Z",
+      "category": "Technology",
+      "topic": "BBC Technology",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb33/live/dfa57600-ee3b-11f1-83a2-e1dbe21ba024.jpg"
+    },
     {
       "id": "121a051ec507e3e1c28b93",
       "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
       "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
       "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "published": "2026-12-02T22:23:32Z",
+      "published": "2026-12-03T00:15:42Z",
       "category": "World",
       "topic": "BBC News",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "id": "482ba5973853006486a0b7",
+      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+      "summary": "The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-03T00:10:18Z",
+      "category": "Technology",
+      "topic": "BBC Technology",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg"
+    },
+    {
+      "id": "e8e679ef89a883b3247444",
+      "title": "'It used to be against my morals': The young defence entrepreneurs",
+      "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-03T00:08:05Z",
+      "category": "Technology",
+      "topic": "BBC Technology",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11ef/live/46ae1df0-ed62-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "id": "b8951c73b24af36438904c",
+      "title": "Ibrahim Mahama tops annual art power list for second consecutive year",
+      "summary": "Ghanaian artist’s retention of top spot is only second time in list’s 25-year history anyone has done so, and first time for an artist The Ghanaian artist Ibrahim Mahama has been named the most influential figure in the art world for the second year in a row in ArtReview magazine’s annual power list – becoming the first artist to top the list in consecutive ",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
+      "source": "The Guardian",
+      "published": "2026-12-03T00:01:35Z",
+      "category": "World",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/db28896c46b164521366125adf3b7baafbabdb1c/159_544_6092_4874/master/6092.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1ecd099a814ece8cbd73c285ea04105b"
+    },
+    {
+      "id": "634b84fb2918497830014a",
+      "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
+      "summary": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
+      "url": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published": "2026-12-03T00:01:33Z",
+      "category": "Finance",
+      "topic": "BBC Business",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49cb/live/2d3ac9f0-ee83-11f1-a647-5d854ff6b6ff.jpg"
+    },
+    {
+      "id": "ad325e30baaa66864c9baa",
+      "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+      "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published": "2026-12-03T00:01:15Z",
+      "category": "Finance",
+      "topic": "BBC Business",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4597/live/facb5ae0-eead-11f1-b6e0-4d13b04cbf05.jpg"
+    },
+    {
+      "id": "3b355d446a3a1bc5ca42f7",
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-02T23:41:16Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg"
+    },
+    {
+      "id": "170a6d4375049d1b241f8e",
+      "title": "GameStop is auctioning off the ‘Game Informer Vault’",
+      "summary": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000 cataloged items spanning generations of video games and gaming culture.\" The price of the auction on eBay, as [&#8230;]",
+      "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+      "source": "The Verge",
+      "published": "2026-12-02T23:27:44Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/s-l1600-2.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "32997bbb3c7e5448a514ce",
+      "title": "The iPhone Duo might have more hinge issues",
+      "summary": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 and up foldable phone. But users have run into other potential problems with the [&#8230;]",
+      "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+      "source": "The Verge",
+      "published": "2026-12-02T23:04:30Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268762_iPhone_Duo_AKrales_1191.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "df963a43c0dda42594421e",
+      "title": "Ascentium targets Australian growth as Asia-Pacific business opportunities expand",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaW1xVnZWejF0b3NkNXhxaEpwMjdnbDBnNGlIRjZsS3JfTlRNcnNLU2FZMXpEQ0U0WmdaTVg4MkhBelFKVXRzSElPcUZpOVE3Vkp0RHRQYWdETlVnVmlVY3lPV2hELXd1cl9TUnh0MEl5d1lfZkVZQXVBdExuc1ptVkxnazJpSjkwblJ4UXhPczFCdlZxMU1hZzdfYWlsM3RqSEVOUWlabw?oc=5",
+      "source": "Ticker News",
+      "published": "2026-12-02T23:04:05Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "7a66fb271fcde1f9300630",
+      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+      "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
+      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-02T23:01:50Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb6d/live/f2740e40-ee81-11f1-a647-5d854ff6b6ff.jpg"
+    },
+    {
+      "id": "3275127dbcf969ab1552d9",
+      "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+      "summary": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market.",
+      "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+      "source": "TechCrunch",
+      "published": "2026-12-02T22:44:41Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024"
+    },
+    {
+      "id": "1fc9d902cc71bf03503c4a",
+      "title": "Decision on Rosebank oil field likely to be pushed into next year",
+      "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
+      "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published": "2026-12-02T22:37:03Z",
+      "category": "Finance",
+      "topic": "BBC Business",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60a5/live/584f1ed0-cfb0-11f1-9012-0172b9f73a72.jpg"
+    },
+    {
+      "id": "17e941c30c6145208730f3",
+      "title": "Ministers announce CCTV camera trial in nurseries in England",
+      "summary": "Exclusive: Pilot surveillance scheme comes as early years sector has been under scrutiny over child safety Ministers have announced a trial of CCTV cameras in nurseries in England after a series of high-profile abuse scandals. The pilot will see video surveillance in up to 90 early years settings after an expert review found compelling evidence they made nur",
+      "url": "https://www.theguardian.com/education/2026/dec/02/ministers-announce-cctv-camera-trial-surveillance-nurseries-england",
+      "source": "The Guardian",
+      "published": "2026-12-02T22:30:33Z",
+      "category": "Technology",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/b0f3ab1381a627d55ca6537846a1b841901a685f/444_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=534572eae951c23f0aca199483348982"
     },
     {
       "id": "d32385dedfd25a49df962e",
@@ -26,18 +194,6 @@
       "image": ""
     },
     {
-      "id": "7a66fb271fcde1f9300630",
-      "title": "US Supreme Court weighs state bans on assault-style rifles",
-      "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
-      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-02T22:20:42Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb6d/live/f2740e40-ee81-11f1-a647-5d854ff6b6ff.jpg"
-    },
-    {
       "id": "94bf32db012eac3cc7a48e",
       "title": "Google Meet&#8217;s new &#8216;Capturing&#8217; badge shows a call is being recorded",
       "summary": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the [&#8230;]",
@@ -48,6 +204,30 @@
       "topic": "The Verge",
       "country": "",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet-7412.png?quality=90&strip=all&crop=0,0,100,74.66384180791"
+    },
+    {
+      "id": "873fa9a5a2665fcf0176cb",
+      "title": "Government confirm 'historic' £1.7bn rail fleet deal",
+      "summary": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published": "2026-12-02T22:00:36Z",
+      "category": "Finance",
+      "topic": "BBC Business",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4aed/live/607cc510-ee75-11f1-b90e-97940d1d4fba.png"
+    },
+    {
+      "id": "21fe0ac6a98c61f0cac5fe",
+      "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd3h6S3ZSVmtuVjdqX2YxeGNOVVdMc3VuQlN4d2NWaFBJVUxvQzBjajNGeGdQRXlhXzlsczhmNDlSOXZLenpBN2gxMWVuN09ZX1EyaGg4alBUanBKNFBGbkdaTWt5aXlueWtGLURjV0NrbjNSNVJXYmh5VFozc2ZWWDlIOWtyeE5oclZPbXhzcFZrUVVfWXNHOHN1MzBDUDZMelN3N2JoX1FJYTU4ZEhObm5pdVM?oc=5",
+      "source": "MarketWatch",
+      "published": "2026-12-02T21:53:00Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
     },
     {
       "id": "ae02c2092a05cca4509d47",
@@ -63,7 +243,7 @@
     },
     {
       "id": "f8b493c4cfe9fff5320ac2",
-      "title": "Waymo is opening its robotaxi services to teens in six more cities",
+      "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
       "summary": "Teens can now hail Waymo robotaxis in eight cities total.",
       "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
       "source": "TechCrunch",
@@ -94,6 +274,18 @@
       "published": "2026-12-02T21:19:45Z",
       "category": "World",
       "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "a453d3530fa0078c1210ba",
+      "title": "APA NTA 02-12-2026 $3.80620",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdEtVSVRNWDNTbEFqX3VTTmpZRVZDUVU3T05EdHY1SFM5czg3OVc4N1FEdkNwOGp1ZFIwUmEwUEctOF9OcV9Ed01RZlZ6VzB2NzdSTS1OaVFiUWRlN3ZlWG5CaDNNdndoQWl5RjdkekpPS21hOFZ2Tm0zQzFJdlV2OHpyTzROaXZU?oc=5",
+      "source": "BusinessDesk",
+      "published": "2026-12-02T21:16:29Z",
+      "category": "World",
+      "topic": "Asia Pacific",
       "country": "",
       "image": ""
     },
@@ -136,7 +328,7 @@
     {
       "id": "92c8a776335a37becf0ccd",
       "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
       "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
       "source": "TechCrunch",
       "published": "2026-12-02T20:46:53Z",
@@ -218,6 +410,30 @@
       "image": ""
     },
     {
+      "id": "cc7a901ec145dab43c9865",
+      "title": "'Sorry about that': Jensen Huang speaks at Nvidia conference after company scandal – video",
+      "summary": "Nvidia’s embattled CEO made a surprise appearance at his company’s conference in Washington DC on Wednesday, the day after he was on Capitol Hill for interviews with US lawmakers over his relationship with an alleged Chinese intelligence asset Continue reading...",
+      "url": "https://www.theguardian.com/technology/video/2026/dec/02/jensen-huang-speaks-at-nvidia-conference-after-company-scandal-video",
+      "source": "The Guardian",
+      "published": "2026-12-02T19:57:07Z",
+      "category": "Technology",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/b4f592bf806dd315ba545e59e42af34e764cdb0d/273_0_3311_2649/master/3311.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0bb1e88e52dc3b3e6092c209880f925f"
+    },
+    {
+      "id": "50c065407bdcfb6b6cc8a1",
+      "title": "Scotiabank posts jump in Q4 profit as turnaround plan progresses",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZHBFZ0c1SzBhTUFTZTIwMEJZT2NCVGFZNzEzRFNMZDdtd2xnVXd3M1BmR21DUl9PSzI0TlN2VkRTNlpTVlRmQ09aY3dOYTNueTFCVHJ5c0NvNm41T1hWR1phcFRBeHN6czVCYmpuRXU4UTBYTlVGZk9KZ0ctVFZvN1hYcThmcUg4b0djanYwU2ExMXZVT0JpZ3U2ZkstVTRvd0wyeUdwa3g0d05oT0p2NURPZ1dpa3hBc2pZZVJONDM?oc=5",
+      "source": "BNN Bloomberg",
+      "published": "2026-12-02T19:52:03Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "8bc9cf647ab5d32949d2bb",
       "title": "Flock to lay off 28% of its staff",
       "summary": "The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.",
@@ -256,7 +472,7 @@
     {
       "id": "d2fdc11d0eb5e02527fe61",
       "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
       "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
       "source": "TechCrunch",
       "published": "2026-12-02T19:29:16Z",
@@ -338,6 +554,18 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_4_A.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
+      "id": "11ab7b216f77d5abbf1168",
+      "title": "Business Insider cuts a quarter of its staff in major layoffs",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWU9SeEZlUmxReUE4dk5sOEtsYlFLYTk3NlQtcjhTSEZkX3p0SERrclJ0Q01Namo4MTZpMFBiaXlqTHFPS0Z4bmVqMTFRYTVSWVFYallya0JmRTV4Xy1uQXRBaHVnVlE1V21PRklhUVpjLTZXa2ltTmFjS21CVkRoZ0ZNa0hqTnk3SUZ3NkVMOC1vSmRsV2p4UGYydkt0N0lYTzcwYTdqZGrSAa4BQVVfeXFMTnBvSGlfY0E0dlhoR3ZGNUIwaXNmejdxTThBTTNRVUNOdW9iUVVBLWFKSl9fcTZlYmo2ZTB3dzhvRmF5YVYzWlppZU92S1EtMUMyTTJfR3l4cjkzRzB5ZDY3WGtROUxUTTNjSU5WREY1YTRjMGJJLVVLcDJTNDM1RWNjMHVoMVp5LUJJS25yQVp4S3RfSXNUTng0bmZFR0x5eG4ydTZ4VkxlWWt4RW1R?oc=5",
+      "source": "Al Jazeera",
+      "published": "2026-12-02T18:52:58Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "ddef38d8ed04279816b795",
       "title": "This big and bold Bose Bluetooth speaker is $120 off right now",
       "summary": "The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale for $279 at various retailers, including Amazon, Best Buy, and directly from Bose. That’s over $100 cheaper than the retail price of $399.99, and matches the speaker’s lowest price. With 20 hours of battery life and a IP67 water and dust resistance rating, [&#8230;]",
@@ -363,7 +591,7 @@
     },
     {
       "id": "edd17ea69c471d80c7bf0e",
-      "title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
+      "title": "Twitch CEO Dan Clancy is stepping down after nearly 4 years at the helm",
       "summary": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.",
       "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
       "source": "TechCrunch",
@@ -458,18 +686,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e21c/live/83c668c0-ed79-11f1-b51d-fbf7c298adc7.jpg"
     },
     {
-      "id": "3b355d446a3a1bc5ca42f7",
-      "title": "Rubio warns Ukraine war risks spreading into other countries",
-      "summary": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-02T17:43:20Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg"
-    },
-    {
       "id": "b594a07a6dff7d2df0e261",
       "title": "Mastodon launches a big update with pop-out composer and a visual refresh",
       "summary": "Mastodon is getting a big redesign as part of its 10th anniversary, including a new pop-out composer that appears as an overlay on your feed - much like X, Bluesky, and Threads. The composer, which previously lived in Mastodon's sidebar, now more clearly displays visibility, language, and quote settings in the 5.0 update, and allows [&#8230;]",
@@ -504,18 +720,6 @@
       "topic": "Corporate results",
       "country": "",
       "image": ""
-    },
-    {
-      "id": "1fc9d902cc71bf03503c4a",
-      "title": "Decision on Rosebank oil field likely to be pushed into next year",
-      "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
-      "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "published": "2026-12-02T17:11:36Z",
-      "category": "Finance",
-      "topic": "BBC Business",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60a5/live/584f1ed0-cfb0-11f1-9012-0172b9f73a72.jpg"
     },
     {
       "id": "b549b4f0e6942e5cc05d4f",
@@ -694,6 +898,18 @@
       "published": "2026-12-02T16:39:00Z",
       "category": "Finance",
       "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "2c74f4ebc0501f147e915c",
+      "title": "Cosmos Health Launches New Corporate Website",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYlNHMXM2bFllREk2cWthV1dzRGRvc2ZqdlhiRjBudDlGRjMxU2xTNU5nYWdMYWhZVndxWXFzZ1B0c0NiaXlnRmJ4WFF0M3liSFJuWDA4R1YzMHd5amE3QjRLTUhKNnNOa2piaE1Db0NobDZrV3dhUG5TbmMzeURSdXZQSUVNUUhsS2dLTWhRTlBTd3R3RllXTmRDRXlBQQ?oc=5",
+      "source": "IndyStar",
+      "published": "2026-12-02T16:25:12Z",
+      "category": "Brands",
+      "topic": "Brands & business",
       "country": "",
       "image": ""
     },
@@ -1224,222 +1440,6 @@
       "topic": "TechCrunch",
       "country": "",
       "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024"
-    },
-    {
-      "id": "5c4671c5bbeb539cfc0c8a",
-      "title": "The Kindle Scribe will clean up your handwriting with a new update",
-      "summary": "Amazon announced a major update for the 11-inch Kindle Scribe devices the company introduced last year that includes new ways to navigate features and documents, note-taking upgrades that will appeal to those with sloppy handwriting, and new annotation tools. The over-the-air update will start rolling out today. The Scribe's redesigned navigation experience ",
-      "url": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation",
-      "source": "The Verge",
-      "published": "2026-12-02T14:00:00Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindlescribe1.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "7e95694e01373d6d8252be",
-      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-      "summary": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-02T13:50:57Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f12e/live/0e0882c0-ee4c-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "id": "98a99801432e622180f348",
-      "title": "AMTD Digital's subsidiary TGE Announces Expansion on Taiwan Strategy",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZE5lcGhBV2hSOHFVM2ZfZW1QYUNmeG5weW5QdnhrVTBWOGJOUEFjVGI2RzYyOFg1dEp2SFptc0JLSjB5bFU0ZzZMZUtuWkdYdHZjVlhva1A1M1AwTm1vaWVZZVNTcDZoNUZ5OVdReW00NFZCcHkxQ2pYekNyc0JYMmtsWGR3WnVnUnMzLUhKOWpRdnFaM2YxbHk4MGhuaDNFc092aHFaS1pRUVBYSl93emhsYlRfWGVBQTdGSU9hMW9GS0ZiRllFQQ?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-02T13:35:00Z",
-      "category": "Brands",
-      "topic": "Brands & business",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "10198b5203ae546fd1069b",
-      "title": "UAE businesses credit reform and innovation for economic growth",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRjJQb2ctbDN1QktuR1EyUG9tYWxBWmV6bHp0eDBOZ0I2TDJIaE1HVEJ1R09ienBGV1FmLTVVWVRoakNSR0xyM0ZjTDRfN3g4bTVnMHBscDhyODVxbnpmSV9ROEU1a0c5TXBiMEFVbF9fRUphYTdiU0t6azA5bmdPS3pOSE1iRWtyVXNfU0JBYjcwSFY2Ql9oOFc5OXhIXzJPS0Z2Xzc2SXZXSWPSAasBQVVfeXFMUEYyUG9nLWwzdUJLbkdRMlBvbWFsQVplemx6dHgwTmdCNkwySGhNR1RCdUdPYnpwRldRZi01VVlUaGpDUkdMcjNGY0w0Xzd4OG01ZzBwbHA4cjg1cW56ZklfUThFNWtHOU1wYjBBVWxfX0VKYWE3YlNLemswOW5nT0t6TkhNYkVrclVzX1NCQWI3MEhWNkJfaDhXOTl4SF8yT0tGdl83Nkl2V0lj?oc=5",
-      "source": "Khaleej Times",
-      "published": "2026-12-02T13:32:01Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "e8135dcfa5b8c0a7d2f9eb",
-      "title": "Hire Dedicated Software Developers in 2027: Why Businesses Should Consider Hyperlink InfoSystem",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQeDZTd0hCZW96NUF2RFVKZDk1RGtuYXZKTFpDeERKb1BPTk5hSzRsSFNBaHctX0U1VmttQWZ5NE9hRTNEbmhpNVJaWnRpdWZ2RmplYWNuc0xndDNZZXpiNG1rWk5URFJFN2lUVnFCaUZ0cEMybkxXMk1PeUJOVXY3bUFGUGhVYjJ1NVBnUzlfWnZKOHp4aWoxMGZNbmJpMTBocXU1V1ZWcFNZOTJkQk9DdTNfQkR4c0hlMUt1ZmxzbFlsM3RRcEx4V05LSFhXQXRTSFhXTUsxWDgwMjZ0TGlaN3c4R3I2dm8?oc=5",
-      "source": "PR Newswire UK",
-      "published": "2026-12-02T13:30:00Z",
-      "category": "Technology",
-      "topic": "Technology",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "70d7f8325a1b7ba759e6e5",
-      "title": "EGA’s Al Taweelah smelter restoration reaches 75% following Iranian attack in March",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdzMtdUlDUmRvcXpJOG15QUJhVUlSSFVVODJWVTRHdVNZWklSY2FTdGtJcXdKTDVwakRjYmdvUmV3cDFkaUhWT3FfVGp5U1BfX2x1bGphbTlwZlJqZURYc3BBRmJtS1NzVkF4QThjWDNGdkRuT0NZaFhLamNSMWdJcW92Y3R2ZHg2MGZhUnBvVEp1OW95d1FINW1HRkRONEJWaVdfYUJFLXFfbWtwNXdUckJQNUIxY2ZTam9LUw?oc=5",
-      "source": "Gulf Business",
-      "published": "2026-12-02T13:17:33Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "068b5a64efbb27115888ed",
-      "title": "Stran to Acquire Harte Hanks in $35.3 Million All-Cash Merger",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNF9JLWJrX180Zzh0eHN1cGxZUDdKV1JlSlRTOEtCRXdFcHdhSnNIb1NxN0hLa0JrMUozWHdQNTZxWGJoUVBBcTZjalBTUldCeThGeE5Fa3ZqbE44S0ZpX0VXY2U5N1RGVUpfTU5wdFVZbkFNUXowVUFxeFhwNjUtUlBYbDlDUzgtdHBubXRSbVFNVXN5c0N2Rm0ydks?oc=5",
-      "source": "Quiver Quantitative",
-      "published": "2026-12-02T13:13:00Z",
-      "category": "Brands",
-      "topic": "Brands & business",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "866c0e108fe17e9235fef7",
-      "title": "Where will Warren Buffett's billions go?",
-      "summary": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "published": "2026-12-02T13:11:25Z",
-      "category": "Finance",
-      "topic": "BBC Business",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18c9/live/73300530-ee4f-11f1-b874-cd6f22e3a956.jpg"
-    },
-    {
-      "id": "71df8e4117f593a7bbfa8a",
-      "title": "Universal Credit back online six days after cyber attack hit DWP",
-      "summary": "Millions of people lost access to online services following the cyber attack.",
-      "url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "published": "2026-12-02T13:10:16Z",
-      "category": "Technology",
-      "topic": "BBC Technology",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1be0/live/10be76d0-ee53-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "id": "37395608b6b5e1febddbac",
-      "title": "Golin Ketchum Sports launches",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pWTNqUW1Bc0pMZjJ4UmZTX0dpWk8tTXBpQTUxeFhqbTBtcnZSekZYaTdzaXZEZktjR01fQ0R6SF91anpDR0ZGNERVVnY2eVdXYkp4TDVZUmhTLWYxTThrSzM1RnpNVVhXSFM4dml1cmhNdTBSWE9udnFR?oc=5",
-      "source": "PR Week UK",
-      "published": "2026-12-02T13:07:54Z",
-      "category": "Brands",
-      "topic": "Brands & business",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "f99eb1d01c19c8e30dbc88",
-      "title": "Europe’s Hidden Geography of Economic Risk",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aOFktWDdjRDI1N0R1MFF1eGdldVZaVkJ2c2l5eXcyeHNiRTJ3NEp4Q2VKLU0wX3pzZnhhS211ZzhZLXRtMVdiLXlqSnRGSE9aZG5qSTdRUTBwTWlXNHlzcHV0alcyVjI3VFY1T0QxZEM?oc=5",
-      "source": "Impakter",
-      "published": "2026-12-02T13:06:02Z",
-      "category": "World",
-      "topic": "Europe",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "eb890834b9db8071e77c42",
-      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-      "source": "TechCrunch",
-      "published": "2026-12-02T13:01:50Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/accenture-ceo-julie-sweet-jio-platforms-md-akash-ambani.jpg?resize=1200,800"
-    },
-    {
-      "id": "155d82526fe9c0d3458940",
-      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
-      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-      "source": "TechCrunch",
-      "published": "2026-12-02T13:00:00Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ora-co-founders.jpg?resize=1200,800"
-    },
-    {
-      "id": "c102e7e68313a8c657f5ce",
-      "title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
-      "summary": "This year's Wrapped adds artist trading cards, musical matchmaking, a look back at your listening history, and more ways to compare tastes.",
-      "url": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
-      "source": "TechCrunch",
-      "published": "2026-12-02T13:00:00Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/4.Echo-R.jpg?resize=1200,675"
-    },
-    {
-      "id": "50927a770eb83096052002",
-      "title": "Motional goes driverless in Las Vegas",
-      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
-      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-      "source": "TechCrunch",
-      "published": "2026-12-02T13:00:00Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/motional-las-vegas.jpg?resize=1200,800"
-    },
-    {
-      "id": "a9378ddb05f35164422a2d",
-      "title": "Spotify Wrapped 2026 tells you how musically promiscuous you are",
-      "summary": "Spotify has gone all in on AI with Wrapped, turned it into a competition, and this year decided to get really weird. For Wrapped 2026, Spotify is launching nine new features, plus refreshing a number of classics, as it tries to prove it's still the queen of annual media-consumption recaps. You can check your Wrapped [&#8230;]",
-      "url": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026",
-      "source": "The Verge",
-      "published": "2026-12-02T13:00:00Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Spotify_26W_PR_Summary_Share.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "9adf392868bed61b744d63",
-      "title": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
-      "summary": "The expansion could further shift political influence toward populous northern states, raising concerns about unequal representation.",
-      "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
-      "source": "NPR",
-      "published": "2026-12-02T12:59:13Z",
-      "category": "World",
-      "topic": "NPR",
-      "country": "",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1532x1023+0+0/resize/1532x1023!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffc%2Fd9%2F55328a42423992731dcb5f326af2%2Fap26334177195920.jpg"
-    },
-    {
-      "id": "16d13efd125c48c7f4664d",
-      "title": "UiPath Q3FY26 Results: Consensus revenue $443.02 million; analysts cut targets",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZWFvT05HZ2FjZVdCaUpUeThMS0c3WjJDR2V4dHgxcEVmTlBnQlVkTVNwdHFRNTRIOTE2ZURTTGM3U3A0VG9lVm53UktlVkgtSnZ2aW5vaWQyVnRVSi1pMmNXMDlhVGZLd2diRnVVLUlPa0MzUWZYRVRoM0xUMlNMNGdvdXQteF94emhWUGJtRElZU0V2VGxHWWtEX0tNS2xYMnJMMVhoMXdKYW4yc0ZiZUpSbjRhNDMwaV9aVlkwSDl4dw?oc=5",
-      "source": "scanx.trade",
-      "published": "2026-12-02T12:46:29Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
     }
   ],
   "countries": [
@@ -6601,5 +6601,5 @@
       "source": "World Bank"
     }
   ],
-  "source_count": 22
+  "source_count": 20
 }
