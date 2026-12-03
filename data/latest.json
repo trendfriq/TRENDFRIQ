@@ -1,6 +1,270 @@
 {
-  "last_updated": "2026-12-03T07:57:14.933607Z",
+  "last_updated": "2026-12-03T10:44:36.349055Z",
   "articles": [
+    {
+      "id": "af55a975da928b2d44193f",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "summary": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-03T10:39:34Z",
+      "category": "Technology",
+      "topic": "BBC Technology",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa0e/live/f731d640-eef6-11f1-a5b4-fff2d6983830.jpg"
+    },
+    {
+      "id": "66a82598908536d99965c1",
+      "title": "Norway ousts Nobel Peace Prize chair in rare move",
+      "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
+      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-03T10:37:57Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14fa/live/671f4810-eee9-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "id": "dc589743ac39496863eb66",
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government &#8204;guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "source": "The Verge",
+      "published": "2026-12-03T10:28:30Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS505_QUANTUM_COMPUTING_C.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "8ead77f53601b5ffb1a231",
+      "title": "AI Solves SME Customer Acquisition Pain Points: Kelai Launches Angel Round Financing to Empower Business Growth",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwbnp1WDNmdEF2WGRwTEtpS0hzSHNXS3FWQndTRVZBckZhUk0wVEJjVDROVU04NE52c1pjQXh6dGFDQ29LT2JsQWNQbUotZVR1amJv?oc=5",
+      "source": "36氪",
+      "published": "2026-12-03T10:23:44Z",
+      "category": "Brands",
+      "topic": "Brands & business",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "1dff0333c380764a48575d",
+      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "summary": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
+      "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published": "2026-12-03T10:18:30Z",
+      "category": "Finance",
+      "topic": "BBC Business",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f701/live/9f60ef70-eefe-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "id": "6349c11f1b9cd602748132",
+      "title": "Argentina Eyes Citizenship by Investment Amid EU Concerns",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWVNET0xJX05wTXA3dzNESG1HMU9yWjRrRS1lV1ZhcnctLXZxOXV5MVRnUWIyZG56WlBrcXIzUy1ZcFBzYktxTXh6cmhSZWdmRnlBSDR2WldtRTRNME9DUi1VZFZnbGFvSExEd3dyV3lTeFdZMGdub18wQVlneHFQM2duMEdEQ1BXRktJLXYzeEg4bDZvUUxMMm1xYlM?oc=5",
+      "source": "Global Banking & Finance Review",
+      "published": "2026-12-03T10:15:37Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "d9105ab254ce4e12387891",
+      "title": "Audi, Volkswagen to Discuss $4B US Plant at Upcoming Board Meetings",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdy13b29mVDBQX3NhU3h2cER4OHZpNEFFS1ZhZVltUGxaNE50c3FUSkozUzg3OTVJcmltSVRQSldkWkg2VHY3TDYtalBXa0NrRXUwbnR4c1FvQjlyXzZ0N0w4MnBEZ1FHNTdpUm9QdzhSLW9VVHpwY09PTWdMVklMaGlhejZoclljUFBkT1ByWlhVSXBsY2NIZWlMMA?oc=5",
+      "source": "Global Banking & Finance Review",
+      "published": "2026-12-03T10:15:37Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "8c2e2ef4645db93c483d36",
+      "title": "British charity runner in critical condition after Colombia road incident",
+      "summary": "Mike Humphreys from East Yorkshire was only 150 miles from end of epic challenge when he was seriously injured A British endurance athlete who is running the length of South America for charity is in a critical condition in hospital after being involved in a road incident in Riohacha, Colombia. Mike Humphreys, 40, was only five days and 150 miles from the fi",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/03/british-charity-runner-critical-condition-colombia-road-incident-mike-humphreys",
+      "source": "The Guardian",
+      "published": "2026-12-03T10:06:02Z",
+      "category": "World",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/ae36a756eb840dd555e359dcc78f09d39c65bbbd/0_107_1350_1080/master/1350.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b7b4196f0834fd9c6bbaaf6a9cb933f7"
+    },
+    {
+      "id": "8f29d373edd0ab4108ea85",
+      "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+      "summary": "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries A coalition of major US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems “as soon as possible”, with one leading cybersecurity figure warning “do not ignore this”. The statem",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+      "source": "The Guardian",
+      "published": "2026-12-03T09:59:37Z",
+      "category": "Technology",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/cd84e84cb193ca5850e35d152911808d374db96b/2862_238_3175_2538/master/3175.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b948e73518f870d255260ee007c294bd"
+    },
+    {
+      "id": "873fa9a5a2665fcf0176cb",
+      "title": "'Christmas arrives' for Alstom with £1.7bn rail deal",
+      "summary": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published": "2026-12-03T09:50:12Z",
+      "category": "Finance",
+      "topic": "BBC Business",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4aed/live/607cc510-ee75-11f1-b90e-97940d1d4fba.png"
+    },
+    {
+      "id": "2ed7e371f3141212e164a1",
+      "title": "Record-breaking El Niño pushes global temperatures to new heights",
+      "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-03T09:49:12Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "id": "482ba5973853006486a0b7",
+      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+      "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-03T09:48:56Z",
+      "category": "Technology",
+      "topic": "BBC Technology",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg"
+    },
+    {
+      "id": "39d7877a75c5dcedd443e4",
+      "title": "APEC 2027: Viet Nam steps up engagement with U.S. business community",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeDMxQXJ6T2xfaUxRaW9Pbm5yX2hfUms2NlZsQlBnVmxRN0tVQ0JYZVlvdE1uUUI1ODAyMWtKWkdPWWhaVXdBTWt3cnZFdThfbS1ucm9ZMlZXWUNsQUg5VEl3WDdvSlp6anB5SGZNMlBJUlI5MGQwMnVCOEEwNkpHQ2hkdjZpMFgzejdQY1NFbUh5ZEh6T3FfaFFIVGJGRE5kSzI5V1p5bXFsSWdyYU1wM3ZfX05ibXlJdklTemtnc0VmSGo3?oc=5",
+      "source": "en.qdnd.vn",
+      "published": "2026-12-03T09:38:00Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "1ad4ccc42bd8026c7d5ddd",
+      "title": "Nepal confirms thousands more deaths from August floods",
+      "summary": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-03T09:28:18Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f31d/live/1d042f80-eede-11f1-9070-231887bae8fd.jpg"
+    },
+    {
+      "id": "95f6ff56eb4cd44560dcd2",
+      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+      "summary": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-03T09:25:15Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6811/live/042fd820-eee2-11f1-a0b9-812e845d8664.jpg"
+    },
+    {
+      "id": "b868fadfa378be14f85d88",
+      "title": "Goldman Sachs Alts Closes $6.2bn Growth Equity Fund",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWdyWUJOeUNwTmV3OFctc3E3WEFsV3RUNnhQb2VMeGVfN2kxVW5XMUE0alB0RVNWNjFVNHd5eVNWVm9rSFN2Z3NFNUFTSHNnS2MyNElwZkI0dHFaSHAxa2pkSGJsWUJTcWl5Z3h6U09mX1lxZjNLcTJmaFJ6a0RzbHFQNGFqNWM?oc=5",
+      "source": "Markets Media",
+      "published": "2026-12-03T09:11:09Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "6ff35f61571bc6c208e9fa",
+      "title": "AI Tracker: Study finds AI can flag critical patient messages",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0Zsbm5XcmxTU0JuTzczTC1fUF9FVzB3LTJ3X2hLYVRJUFl3ZXB6TEZoMldEOXlkTXBTOVp2amNpLXFVeWlBUUd4X2dZNzlvUnB2LUoybW9LRThOY2pjN18tbnB3S2NieGMwSm9fVVBuZHprWUFrTU50Wk91ZVREV3NDZ1hvQ3RxcW9zeEMxMGs?oc=5",
+      "source": "Modern Healthcare",
+      "published": "2026-12-03T09:10:09Z",
+      "category": "Technology",
+      "topic": "Artificial intelligence",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "3bac5ae8bdfbf20f33a9d4",
+      "title": "Okta shares drop 10% as profit forecast disappoints despite AI customer growth",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX3AxMllCZi1SRS1lTnpDUWF2eEY1Sy1VXy0zcnlmdUxtUEd4LUpLZHJQZkJ3NmdnYy1aUE96cG5kaERBVllzU2QyMk9CM2xfbXNWeEFDQ09IeGtzaEZlNjVOQS10b0tsbHlfMUhRVDlEYVFFLWh1TGtXMmhpY3cycmthWF8xbjdNWTZ1RjlzT3VoajMxUnRFZUhOQzJJQWRlVTAyR1BueHFGellQYjg5dA?oc=5",
+      "source": "Superpower Daily",
+      "published": "2026-12-03T09:03:43Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "2b6c71ca6ec2ea56ead554",
+      "title": "Cyprus-Saudi trade tops €1 billion as Eurobank looks beyond oil",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdS1pVWpQLXMwd0lfM3JuQklDUGx5bjRFMXBCUExZQUIxVnhQZnlYazMyb0laa2RWVE5JLTN2bGJzcFB4ZW9McjBMeUNvOVRGN0NNU3Y1TW1uVk9HME8wS2hJQk04U05zeGFQNkVXdE9DZHBYc2d5YW4wNkloTzNQS1M0Ty1zMjVWb3VzRkpNdlBicFpuSzBDSTk3SklVUzg?oc=5",
+      "source": "Cyprus Mail",
+      "published": "2026-12-03T09:02:50Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "075522d2bc5fba93f33bba",
+      "title": "Developing a startup ecosystem based on university research results.",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRzFwMjVGV05zU09ZS0FJMTdlUEVKOGtxVzdESDJxWkxEaENoZHdPeXlDcHJQM1JWbUgwckNyNWRUNTJacXBrSGRyU3ZJWmxjT3B2RE9KX1hjLXpPX1I3N1dncVcyYk51Yjhwb3FZRHk4SmhhdEZoNGRqWHo4ejVfZnVfQ1hoazZaNGVtNlhsUnh0cnRIMXJybGtXaw?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-03T08:49:41Z",
+      "category": "Technology",
+      "topic": "Technology",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "8bc605da2301a014406f5b",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-03T08:42:30Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg"
+    },
+    {
+      "id": "10735ad92b9140e3b5527d",
+      "title": "South Africa Sets From Stability to Scale Agenda for Davos 2027",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaGpuWE11YUkzWVVacFkyeVp6cnYwRVVxTDR5c0E5MDhqY1p1MTFibkhVVG5BYzR2Wm5QQUdyaGRycERKR1I3RlRxZ2lBMzl3d3hYNGZoZmFTa0xVWjVsazZsTkV1eHBrS25Fa1NSbWlKQXJqektnaExIU0t5Q2ZMYzZJWndKRmhEREs3UEp5ZktsWTkzSUVQQWpWQ3ByQVQtYWNNX0M0d2V1ZjZKMS1PaV91Tjk1WWFscnVtNk4yVm9JS3lqQVhv?oc=5",
+      "source": "Brand South Africa",
+      "published": "2026-12-03T08:37:51Z",
+      "category": "World",
+      "topic": "Africa",
+      "country": "",
+      "image": ""
+    },
     {
       "id": "1fba214b3916dd6432baa3",
       "title": "After APEC China 2026, OHKF’s Hong Kong forum explores how to advance the energy transition and build low-carbon AI infrastructure",
@@ -38,6 +302,18 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6e8/live/4f27e000-eee9-11f1-af3f-872a6c69bb08.jpg"
     },
     {
+      "id": "40097775a69b0a93e13962",
+      "title": "Water crisis costs Africa’s largest economy 2.3% of its GDP as household supply disruptions nearly double in 17 years",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaEM3MDg4dmpUeWFWYXVhQjdtZ3pOQjlvZmhWUDBRSHFwSVJKY0lPMURJM0h1RjlnUXBpdVByZmtFN1RiZzQzQWt2OUlkaVJsQmh2eFVXdFhvd2xIOUpXZkkteVMxX2doTlBodGJacUgtaGJHY3E4VHM0cXd0cE1hSE5kVVNZcUxya3RqdGVESDQ5LTFWVkpybmhSR2tkYkRzX1d4b1Z4SXFYZWpJX0JONEI1eVE2RWhYTExrb294X1A4Y0Vza0tEakVLNWMzUQ?oc=5",
+      "source": "Business Insider Africa",
+      "published": "2026-12-03T07:16:15Z",
+      "category": "World",
+      "topic": "Africa",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "b1ba4eeb3d33a6148022c7",
       "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
       "summary": "Authorities say they have already removed half a million microdramas deemed crass or formulaic.",
@@ -62,6 +338,42 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4597/live/facb5ae0-eead-11f1-b6e0-4d13b04cbf05.jpg"
     },
     {
+      "id": "20da98f9ef128d4f10c7b8",
+      "title": "YeePay and GLN Announce Strategic Partnership to Strengthen Cross-Border Payments Across China, South Korea and Asia",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdzc5cXp0T0k4NEtwbVRST29oUFc2T1Q3TkJEZV80QVpjWTFHUHFRVFlRTW5ITTBDWmZPMHlIWHBuSWZPeEtXYXFtYzB6VmhCRFJlTzJ0SmV5SHVWZVVKVmlYeVdvblNlWThUd2E4SFZWYjFjdkVVdkFlREtrMVR5UngxMWxWaGFEWFFkeVFEQ3R6RlJSS19fS0dWRnByTGJXRzBXNVBMX0I0WlRzX3llMGp2bkNVNmNjLWgxU3h4dGxyazRlLXFDLUVCVHVYQ2kydzl1VFljVVdETUdJbHRfVDY1SXE0aHY50gHuAUFVX3lxTE00N0x4bVR5MUQwdFFQMGN5UzU1VmdRWVk1YzZzd1B5Slkwd0JfMWU0THJYNkFxenBFeF9jdk96ZWUxVXUtdDBlQ3hmYzlDNFhWU2Q0eXVHNDZRcFhXY1JIYm13Vk12Ym42TjBxT21RY0l4WWJiNGpnUTJJcms3MXVfS0tiTGV1Q0p0ei1UMjNZXzQwMVJhV2NYRW9wamxDV3RXUnFsWFhiemZfd0gtQTZmVGR6Wi11UXdDYmVReDhSQ3NlNHEyWks0VFRBbWRjdVlfRkFHdGh1OFkzUzUxM2IzeTBpMnJxZWdaTHpWUlE?oc=5",
+      "source": "ANTARA News",
+      "published": "2026-12-03T07:12:23Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "0ae6257ffd4070c57561e7",
+      "title": "Australia’s largest gold miner faces pressure from US investor with $1 billion stake to open talks over South African giant’s $25.6 billion takeover bid",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNby1HRGl6dzc3MDZwazdCT2ttQnV5dUxUbGo1ckx0QklzNTRTZS1iaFhNdmZfeGxpYlFlZ1U4NE9XM3JmTlIyWEs3TlVlT2E3amZyUHhpelQyYlZnUUxFZ1V0M29Ra005bVhnakVTTmc1aHNYb2VqMkktd09SOW5pMFcyUGI2YXhyWU16VlNYQnlaWHhFWVU3cE53bTBxT1Q2Sk1xVE1DU05ia0NQRkJ1OXNrWjNVVmZEdzhoUGpNc3VQdTh4TzVqc20tZWNfdGM0Q0NGbE1R?oc=5",
+      "source": "Business Insider Africa",
+      "published": "2026-12-03T07:01:39Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "e0ee0363ef04a22a89a570",
+      "title": "The Constrained Vision",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ydnRuZmN2RmVLZlR2el9GR2E0ZFNLMS1TVGt1aEpjUjZRN1Vkc0w1SDdTYW1zWWxiRVBvMFNoeHFTYzJaSDZjWS13WXpxdV9JbER0S1B0d0Y3QU1IMjZRak5PX1VOUQ?oc=5",
+      "source": "Liberal Currents",
+      "published": "2026-12-03T07:01:09Z",
+      "category": "World",
+      "topic": "World affairs",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "6b7c921abec70c4d2ea0ff",
       "title": "A silent crash is rocking the housing market. Next year, it will get much louder | Aditya Chakrabortty",
       "summary": "Do you hear the rumbling? The central pillar of our political and economic model is beginning to crumble, and Labour has no answer Drums thunder up the valley, yet the couple in WH Auden’s poem pay no mind. Do not fret, they tell each other in O What Is That Sound: it’s just “scarlet soldiers”. Lights flash, but Auden’s subjects simply shrug. “Only the sun o",
@@ -72,6 +384,18 @@
       "topic": "The Guardian",
       "country": "",
       "image": "https://i.guim.co.uk/img/media/a819906ee4c4611b58690a273c9c9701d0e2d327/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=7c0943aecd0bc444e6f93c4abe93299a"
+    },
+    {
+      "id": "801a2f9391703ad6838dc3",
+      "title": "The Currency View: Onwards and upwards for the USD?",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYnFfOHdyaHU0ZEptSTBmZmdEN3MxVDlhR1poQnJRbEN3dVJwZmhvUkUtT2hwd1M3LVhra1Jhd2tpcGNtMlFCTGo0cU1KN3dkM1drMFgwME8tRWU5RXdhNXhjcENNREdSN3Bjdmg1S1NQRGVueGp4Y3hVNmx1TkMyR3Nkcm1FQ214MURpbFdRUHJhUUxLaHNaU3dSdlVxeVJ2S2c?oc=5",
+      "source": "CommBank",
+      "published": "2026-12-03T07:00:08Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
     },
     {
       "id": "e035513d35b0d40d2ff6d8",
@@ -122,6 +446,18 @@
       "image": ""
     },
     {
+      "id": "04395708f3b01e7010f32e",
+      "title": "'I'm on a low income - this economy's like a bin fire'",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uZ3RuSnFZR0Q3OGRGbHBWX3dGbWF4dDJyVXk0bDNpbnRtV0lWQnN5dnBqOFd6c3NYZDN5Y0pwX3lYOF8ybHp6b1JHWUxiLXc0anZtZHRDa0U4YmM?oc=5",
+      "source": "BBC",
+      "published": "2026-12-03T06:39:10Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "cbed54483eebf3aa865f74",
       "title": "Where China-North Korea Ties Sit After Kim’s Grand Beijing Visit",
       "summary": "",
@@ -134,18 +470,6 @@
       "image": ""
     },
     {
-      "id": "1ad4ccc42bd8026c7d5ddd",
-      "title": "Nepal confirms thousands more deaths from August floods",
-      "summary": "The 4,000 victims were previously listed as missing, meaning grieving families will no longer be stuck in legal limbo.",
-      "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-03T06:21:46Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f31d/live/1d042f80-eede-11f1-9070-231887bae8fd.jpg"
-    },
-    {
       "id": "12fc8885a746d93eb3995c",
       "title": "Tax hurdles, red tape and trade barriers block Sri Lanka growth: IMF, Central Bank",
       "summary": "",
@@ -154,6 +478,18 @@
       "published": "2026-12-03T06:03:15Z",
       "category": "Economy",
       "topic": "Global economy",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "0cf35d0ca4abe6f055443e",
+      "title": "NASA unveils AI model to aid medical research",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zeHAxdE00RkpwZnZFOFBLREdiZTNuYUtYNGsxUk1SRmtWa0dRZ3hFLUp2eDlIRERKRWN0MGZ2dG9DWFNtTUdFSllINUl3SWpJYmFldVo0RjlzdzA?oc=5",
+      "source": "Sharjah24",
+      "published": "2026-12-03T05:50:41Z",
+      "category": "Technology",
+      "topic": "Artificial intelligence",
       "country": "",
       "image": ""
     },
@@ -218,16 +554,16 @@
       "image": ""
     },
     {
-      "id": "482ba5973853006486a0b7",
-      "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
-      "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "published": "2026-12-03T05:14:35Z",
-      "category": "Technology",
-      "topic": "BBC Technology",
+      "id": "23092c20dac49202204018",
+      "title": "Turkish Stocks Are World’s Cheapest and Almost No One’s Bullish",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaGFQZG9mUXBVbUV5MDc3VEN4Q0tFdzhNQW45bG5jTHhEOVZSTzQ0aVVNNFMzeU9MQkNJY2FHQ2p5VFFlNm9Ra1ZjTWpuSXdpY0p4Zm5jbUhxdEFvbjljQlR4ZEVKRWUwZXZwNnVOdnRhTzRKX1VyRk4yb0lMZnQxdFk1X0pseGNvbDVQUy1MelQwbkE3dElXZkhSWUl1VTYwWW1HamdjNmZrSzhDNUc0NW1BRjI?oc=5",
+      "source": "Bloomberg.com",
+      "published": "2026-12-03T05:15:00Z",
+      "category": "Finance",
+      "topic": "Global finance",
       "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg"
+      "image": ""
     },
     {
       "id": "91b206eab187d242f40f93",
@@ -240,6 +576,18 @@
       "topic": "Americas",
       "country": "",
       "image": ""
+    },
+    {
+      "id": "96b93c41e1f06ba12711d2",
+      "title": "AI boom in Europe could create as much annual pollution as Belgium",
+      "summary": "Large-scale investigation finds planned datacentres would produce extra 116m tonnes of pollution a year Europe’s planned AI boom could pollute the atmosphere with as much planet-heating gas each year as the annual emissions of Belgium, an investigation has found. Carbon pollution from datacentres could increase eightfold if developers realise plans to build ",
+      "url": "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution",
+      "source": "The Guardian",
+      "published": "2026-12-03T05:00:44Z",
+      "category": "Technology",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/56a04f1949f47c707b65244dfd378b036a7df02c/829_0_6830_5464/master/6830.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2aeacc542c8d2f461c8f97f96c3b4163"
     },
     {
       "id": "0ef9ccc5ed7318a8eed43f",
@@ -266,28 +614,28 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/bharatpe-app.jpg?resize=1200,800"
     },
     {
-      "id": "6ff35f61571bc6c208e9fa",
-      "title": "AI Tracker: Study finds AI can flag critical patient messages",
+      "id": "386e684677ea0d361efdaa",
+      "title": "Nvidia’s top lawyer contradicted CEO Huang in testimony, US lawmakers say",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0Zsbm5XcmxTU0JuTzczTC1fUF9FVzB3LTJ3X2hLYVRJUFl3ZXB6TEZoMldEOXlkTXBTOVp2amNpLXFVeWlBUUd4X2dZNzlvUnB2LUoybW9LRThOY2pjN18tbnB3S2NieGMwSm9fVVBuZHprWUFrTU50Wk91ZVREV3NDZ1hvQ3RxcW9zeEMxMGs?oc=5",
-      "source": "Modern Healthcare",
-      "published": "2026-12-03T04:48:13Z",
-      "category": "Technology",
-      "topic": "Artificial intelligence",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVUlJbHI4YkpBaDFuamVocnZTR2pxQmhBZDdqMmFwdTZaeHVOMF9EdFh3cVU4U3FleHctcy1FUWlUMm1LbTI3TjZuU1JHNDkxLTRNN256QmJ1YjlWajdzeWFHSmU5S0FiWUhNRG5ub3lPcTJHbHJYTTFkUmJuaTlhUy1qallYWml6OUZVR0lGUVRIVFBGUUxjZEdzRW5jYnBwSHQxd1RRbDQxX2JPdjBPOFNzTUFXZ9IBuwFBVV95cUxPOWV0ZG9YTFM2bE1MNnphMnN5YV9wdVhPQlR0WTBwcDNBdDY4djZHQk1TT0lxSGFzaHFWdWotMXlVcW93LW9IajB5b0J2Wngzb0ljeVdkQUZmZERtM2gxbjZESkwxNjNJMHl6ZE5NVGRxWTVkS2RkcFVleDJSS3Q4bGVmanh0ZkFCMEkwMHY1SUZTWGswb2pYSGI4RG15VnJwc2ZQRHgxVDlWSDRwb0ZhUXpETm1hekdXMzVn?oc=5",
+      "source": "Al Jazeera",
+      "published": "2026-12-03T04:57:36Z",
+      "category": "World",
+      "topic": "Americas",
       "country": "",
       "image": ""
     },
     {
-      "id": "66a82598908536d99965c1",
-      "title": "Norway ousts Nobel Peace Prize chair in rare move",
-      "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
-      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-03T04:17:36Z",
+      "id": "10f190ec20fcaf602f346b",
+      "title": "APEC Leaders Meet in Shenzhen to Drive Global Economic Growth and Regional Cooperation",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc3oyMHVvRUEtUXRKeWN4VGFZcThxUk5CSGJRUWREX3dGZTlxNTM3aTQxamE1NU1aaXUyTnFDVlZFMTRpV0ZsSlJtZktqMENUcG91YnF6d1o3SW1Vd2ZTQ0FDeWZ2LXZjZElpckRFb1JGakdmaTdMQXNicHRFbF96UUhrQXpsTmtIcEZQYVIzeFY2eFRpa195d0FVT0xNSFBPTTZIcVphRm1NN2ZGd25hSHhXVXpsZw?oc=5",
+      "source": "Alwihda Info",
+      "published": "2026-12-03T04:45:18Z",
       "category": "World",
-      "topic": "BBC News",
+      "topic": "Asia Pacific",
       "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14fa/live/671f4810-eee9-11f1-99a1-253766e7ad8b.jpg"
+      "image": ""
     },
     {
       "id": "81619e2836ee3aeb3516af",
@@ -358,6 +706,18 @@
       "published": "2026-12-03T03:32:24Z",
       "category": "Finance",
       "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "f5e6c549ab9add87ab85e0",
+      "title": "Will Australia start 2027 in recession? | The CommBank View",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUVJBOWVseGpmdGxSV2szbGVvRWxza1hqX0NpWTdkdllJQVUyT2d5ZVBISW9XcDR5V1dITDBKLXNmQ1B4akM0NDJOUm1xVnhRbkV0N0xqSTNhczdMc1B2M2ZKN0FvVDBfc0xVOWVhdHFic0tTVzN1VTRvdmp6U190TnJxUFpSZml4dGhzcVhsVTdlZUUzVnZoYWdLamNURENtWHc2ZThYdEhPdGV0TFRRdw?oc=5",
+      "source": "CommBank",
+      "published": "2026-12-03T03:26:05Z",
+      "category": "Economy",
+      "topic": "Global economy",
       "country": "",
       "image": ""
     },
@@ -444,6 +804,30 @@
       "topic": "TechCrunch",
       "country": "",
       "image": "https://techcrunch.com/wp-content/uploads/2023/09/GettyImages-1474442258.jpg?resize=1200,675"
+    },
+    {
+      "id": "f7efd87c3ea6cd15e8f2b8",
+      "title": "US lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted Huang in closed-door testimony",
+      "summary": "Tim Teter reportedly was forthright with answers that at times differed from Jensen Huang’s testimony a day earlier US lawmakers said Wednesday that Nvidia’s top lawyer, ⁠Tim Teter, was forthright ⁠in ​answering their questions and at some points contradicted his boss Jensen Huang’s answers from a day earlier. Teter appeared in a closed-door hearing about ho",
+      "url": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang",
+      "source": "The Guardian",
+      "published": "2026-12-03T01:38:26Z",
+      "category": "Technology",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/f13d0d683105629c255ca0574b4a62a168076efa/247_0_2893_2314/master/2893.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fadbe50d3662c3963b5dd4a779e5bd0a"
+    },
+    {
+      "id": "63f9b3bc46ccebed12ea04",
+      "title": "Snowflake’s shares surge as strong revenue growth and guidance outweigh earnings miss",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZkswWmZLd1czLTVvbEdCUFAwbnBjUmtFcUZ1dzdXOVdEeWg4YnRHbVNPemxNaVZ5LUUtM2RHbHF5Z3dMY3V2alZEc0xhVnYwOVRjUVMzU2JzRUlxQ09obk9nMk40ZlllNVJfWXZrSEpKSUNTTm0zSWhuM2cxNXdlUVBPYno0TjJ5ZGdhbmFBM2NkWjVnVC00OGNIdGJtTnFxWVFnV3lEX1R2cUVUeVl4b2VSZVl2RzBmdDVmNnpB?oc=5",
+      "source": "SiliconANGLE",
+      "published": "2026-12-03T01:31:00Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
     },
     {
       "id": "25c4f29428db5f9ccca171",
@@ -575,7 +959,7 @@
       "category": "Technology",
       "topic": "BBC Technology",
       "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/067d/live/69e8bf00-ee3e-11f1-83a2-e1dbe21ba024.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6332/live/6ef63660-eeef-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "id": "7d6f11b3065dadea29e6eb",
@@ -647,7 +1031,7 @@
       "category": "Finance",
       "topic": "BBC Business",
       "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49cb/live/2d3ac9f0-ee83-11f1-a647-5d854ff6b6ff.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/795d/live/ab0ee520-eefe-11f1-99a1-253766e7ad8b.jpg"
     },
     {
       "id": "5dabb053c4204ef7900c0b",
@@ -746,18 +1130,6 @@
       "image": ""
     },
     {
-      "id": "04395708f3b01e7010f32e",
-      "title": "'I'm on a low income. This economy's like a bin fire'",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uZ3RuSnFZR0Q3OGRGbHBWX3dGbWF4dDJyVXk0bDNpbnRtV0lWQnN5dnBqOFd6c3NYZDN5Y0pwX3lYOF8ybHp6b1JHWUxiLXc0anZtZHRDa0U4YmM?oc=5",
-      "source": "BBC",
-      "published": "2026-12-02T22:48:25Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
       "id": "3275127dbcf969ab1552d9",
       "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
       "summary": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market.",
@@ -768,6 +1140,18 @@
       "topic": "TechCrunch",
       "country": "",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024"
+    },
+    {
+      "id": "048632a3702f8d7fa646a5",
+      "title": "Earnings Calendar and Analysis for This Week",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObERWb3J6WkNFaktWLUdJSFc5NldRblBMcGd5ZDlUaGVHeHhpcXd6WndUR05lcW9sOWQ2RDY5TVUtVFNQSkFQRUs0QnhwWG5PemJVMU9aVVlVczFXdm9WY2o5aElhYUgtdFdSWnJxb0lZRUdHWW9CUF9MSnBzS3VlMTd5dUFULVdBQnBzZGRJSm9WY0ZwX2Mxc3RjcXFNQXNjVzN3?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-02T22:37:07Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
     },
     {
       "id": "1fc9d902cc71bf03503c4a",
@@ -830,6 +1214,18 @@
       "image": ""
     },
     {
+      "id": "eb4f55cce8c0785a0c6aba",
+      "title": "Snowflake's Product Revenue Growth Speeds Up Four Quarters in a Row, a First as a Public Company",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLU5YOHVSS2xGVE1QcldIdVRFMlFrbTdhWW9DUTBRVmh2NjRINnVTNFpWQXlQcXRZMHhnWXdNR0Jkd2Vqd0RzeUVBN2h4bWV6YVdBOXhrbDdqdzE1SDJnSThsSERYUHdxWGJ1S0lXZ3VBLUN0OEZ6eFU5WUNlUFBqbG1SUnEtS2FXWjYwdlZ1ZDl2S09HWGd1STZTSXQ0RlczQXJvLXBR?oc=5",
+      "source": "Stock Titan",
+      "published": "2026-12-02T22:15:27Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "94bf32db012eac3cc7a48e",
       "title": "Google Meet&#8217;s new &#8216;Capturing&#8217; badge shows a call is being recorded",
       "summary": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the [&#8230;]",
@@ -840,18 +1236,6 @@
       "topic": "The Verge",
       "country": "",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet-7412.png?quality=90&strip=all&crop=0,0,100,74.66384180791"
-    },
-    {
-      "id": "873fa9a5a2665fcf0176cb",
-      "title": "Government confirms 'historic' £1.7bn rail fleet deal",
-      "summary": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
-      "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "published": "2026-12-02T22:00:36Z",
-      "category": "Finance",
-      "topic": "BBC Business",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4aed/live/607cc510-ee75-11f1-b90e-97940d1d4fba.png"
     },
     {
       "id": "ae02c2092a05cca4509d47",
@@ -1056,390 +1440,6 @@
       "topic": "Americas",
       "country": "",
       "image": ""
-    },
-    {
-      "id": "cc7a901ec145dab43c9865",
-      "title": "'Sorry about that': Jensen Huang speaks at Nvidia conference after company scandal – video",
-      "summary": "Nvidia’s embattled CEO made a surprise appearance at his company’s conference in Washington DC on Wednesday, the day after he was on Capitol Hill for interviews with US lawmakers over his relationship with an alleged Chinese intelligence asset Continue reading...",
-      "url": "https://www.theguardian.com/technology/video/2026/dec/02/jensen-huang-speaks-at-nvidia-conference-after-company-scandal-video",
-      "source": "The Guardian",
-      "published": "2026-12-02T19:57:07Z",
-      "category": "Technology",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/b4f592bf806dd315ba545e59e42af34e764cdb0d/273_0_3311_2649/master/3311.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0bb1e88e52dc3b3e6092c209880f925f"
-    },
-    {
-      "id": "50c065407bdcfb6b6cc8a1",
-      "title": "Scotiabank posts jump in Q4 profit as turnaround plan progresses",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZHBFZ0c1SzBhTUFTZTIwMEJZT2NCVGFZNzEzRFNMZDdtd2xnVXd3M1BmR21DUl9PSzI0TlN2VkRTNlpTVlRmQ09aY3dOYTNueTFCVHJ5c0NvNm41T1hWR1phcFRBeHN6czVCYmpuRXU4UTBYTlVGZk9KZ0ctVFZvN1hYcThmcUg4b0djanYwU2ExMXZVT0JpZ3U2ZkstVTRvd0wyeUdwa3g0d05oT0p2NURPZ1dpa3hBc2pZZVJONDM?oc=5",
-      "source": "BNN Bloomberg",
-      "published": "2026-12-02T19:52:03Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "8bc9cf647ab5d32949d2bb",
-      "title": "Flock to lay off 28% of its staff",
-      "summary": "The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.",
-      "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
-      "source": "TechCrunch",
-      "published": "2026-12-02T19:39:10Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/55589673156_64963eb090_o.jpg?resize=1200,800"
-    },
-    {
-      "id": "b824469f42bfa482b1a3c7",
-      "title": "Bernie Sanders declares AI ‘national emergency’ in US Senate speech",
-      "summary": "Independent senator urges pause on advanced AI systems as the industry’s own leaders call for safeguards on development Bernie Sanders declared AI to be a “national emergency” on the floor of the US Senate on Wednesday amid mounting fears over the potential effect of the technology’s rapid development. The independent senator – one of the country’s most prom",
-      "url": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech",
-      "source": "The Guardian",
-      "published": "2026-12-02T19:37:59Z",
-      "category": "Technology",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/6d4bb22d83481e325aa37ab0909635e3cf785a82/0_229_3872_3097/master/3872.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3e6cdb8ad9365a7bc8cbda28705f093e"
-    },
-    {
-      "id": "a5d458340da4165d90d564",
-      "title": "NASA launches AI model to support medical research in space, on Earth",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUkpiQ3lDY21VRzdrdFpid1lISEhyY0pkQjUtZXRLQmZ4TkIxV2hyc0MyX18wYVYyUklrWV9sa25VaVJFUjFkSU1HaWIxZXpfV19IMXFzZlloS1RwVVpGOXZPTWE4OVVlTU91RHRLUHpfMVVrMDVhNVh4SUN3MW9rN3F0YjhjMUZKMDdyMEhHOE5OTVlCNjJEc1V6bmYwYTJTTXJZWm1EU3Y4Zw?oc=5",
-      "source": "برق الإمارات",
-      "published": "2026-12-02T19:35:42Z",
-      "category": "Technology",
-      "topic": "Artificial intelligence",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "d2fdc11d0eb5e02527fe61",
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "source": "TechCrunch",
-      "published": "2026-12-02T19:29:16Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801"
-    },
-    {
-      "id": "0d8738e9990d96e6962a95",
-      "title": "Downtown Boston saw 10% spike in foot traffic this year",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQekE5d0JhOE9panFhRFlsSlZweUJMWkY2UHNiVzlEdkdTSHY5ZEJNcDF5alNYTWw2eFRRVWg4N1lVWlFFbVFESDF6TEFzVGpBejJ3ejRicmVBcEdQQVJfN1RXaUdsT3FzaWNpRmg5SEVERUJ2clBxWk15NDhkNGFpSUwwTm4xQllmendmekczUG9JQ3RCZnhRMDcydWtfLXJtSXlMYW5wX2Y?oc=5",
-      "source": "The Business Journals",
-      "published": "2026-12-02T19:19:00Z",
-      "category": "World",
-      "topic": "World affairs",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "92111f50f30764bfbff03f",
-      "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
-      "summary": "With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience.",
-      "url": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
-      "source": "TechCrunch",
-      "published": "2026-12-02T19:10:51Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/hero.png?resize=1200,750"
-    },
-    {
-      "id": "fd388567af6d55f5ce9c85",
-      "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
-      "summary": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
-      "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
-      "source": "TechCrunch",
-      "published": "2026-12-02T19:08:06Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2023/10/telehealth.jpg?resize=1200,675"
-    },
-    {
-      "id": "a42ee117d780e2dffadbda",
-      "title": "Turning plastic pollution into economic opportunity",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeGpMSU5yRG5zYkVWeHU0NEJzRXpVdVI5bVBPUjlMTEFCQWZnYWYwel9pcy02VThBbEJWZGVXVjlzQk5WNnMzVllMbnZoZWswV2hJcnNBN0FTX3NYNUt6QWtQZENrV2FHWk9KMG5EWTIwcTdtdHZuVlRObm9acmxNcndoeUdyLUYySXY0b2RBVzlyXzhFZnRfM2d4VzY?oc=5",
-      "source": "Bizcommunity",
-      "published": "2026-12-02T19:05:55Z",
-      "category": "World",
-      "topic": "Africa",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "a9b914539304a6ac687ae6",
-      "title": "John Hancock Multimanager 2015 Lifetime Portfolio Q3 2026 Commentary",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOekdGVExTcllOcl9TMkp2cXhnZFhKaUJ0MTVBay1FWU5rUkhTMzVVdWVMRmpiaWlhLXladUhqcWJNd3hVRHpvZGhRUng4NUstUjJWTDlUWHpWMXY0d09uUEl0NGtUcjAzQTMyU19sUmFxTWZGM3FValNXY2p1R0cwc2xTREtDNmtuUTgxMVhIYWZxWkU3R1hvcUwxU2ltM0E3T0duRmRmR2ZjLTIwQ1E?oc=5",
-      "source": "Seeking Alpha",
-      "published": "2026-12-02T19:05:00Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "c259eb840d4ccb0519b8ed",
-      "title": "John Hancock Multimanager 2015 Lifetime Portfolio Q3 2026 Commentary",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNDRzUTByQngxb3VQOVpIMml3akZpaU9GN2JFanNVdk9WcnVjQTZqQkktRG9PMUtpR2RpZlMzd2FrUXJaVlROTWl2SlZLZEhZNG5uOXVtR2UzQnU3cEt1d2xxdFVEX243YmdaZEJXa2FaVEdMY1RGOW1VblJxQ2RTTVQyREY4c3NseE5senpVX09oZ2tfS21XbTdMRjJOalVOVDhuNzFneXRyZ3NPbjFrYkVZdE5ET3pEMUsyMWZqT3hSaHpBbXIw?oc=5",
-      "source": "Seeking Alpha",
-      "published": "2026-12-02T19:05:00Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "45adc0fab2c9a1a374d97c",
-      "title": "【FreeBit FY2027 Q1 Earnings Call】Japan's FreeBit Posts 10.2% Revenue Rise to ¥16.7 Billion but 2.7% Operating Profit Drop; New President Puts 140 Governance Reform Items at Top of Agenda to Restore Trust - finance.biggo.",
-      "summary": "【FreeBit FY2027 Q1 Earnings Call】Japan's FreeBit Posts 10.2% Revenue Rise to ¥16.7 Billion but 2.7% Operating Profit Drop; New President Puts 140 Governance Reform Items at Top of Agenda to Restore Trust &nbsp;&nbsp; finance.biggo.com",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEdFpIaVd0WnM5T2VpdkpVNGxZVFViNXNKY3dHaVhZN0l4NnlEckFkdzdvbklWTzV1VUpOdUZTbVNGdjA4VTJ4NkpPMVdtTHdaLWtIWkd6Y3NNU0lTdS1lSg?oc=5",
-      "source": "finance.biggo.com",
-      "published": "2026-12-02T19:04:00Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "d7a4a1e1febff055c3406f",
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen [&#8230;]",
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "source": "The Verge",
-      "published": "2026-12-02T19:01:43Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "23377b3d1b49aa8f59db9c",
-      "title": "Xbox is cracking down on achievement stacking",
-      "summary": "Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same game. \"Achievements are a record of what players have accomplished, and that record should mean something,\" Xbox CTO Scott Van Vliet [&#8230;]",
-      "url": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
-      "source": "The Verge",
-      "published": "2026-12-02T19:00:00Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_4_A.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "11ab7b216f77d5abbf1168",
-      "title": "Business Insider cuts a quarter of its staff in major layoffs",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWU9SeEZlUmxReUE4dk5sOEtsYlFLYTk3NlQtcjhTSEZkX3p0SERrclJ0Q01Namo4MTZpMFBiaXlqTHFPS0Z4bmVqMTFRYTVSWVFYallya0JmRTV4Xy1uQXRBaHVnVlE1V21PRklhUVpjLTZXa2ltTmFjS21CVkRoZ0ZNa0hqTnk3SUZ3NkVMOC1vSmRsV2p4UGYydkt0N0lYTzcwYTdqZGrSAa4BQVVfeXFMTnBvSGlfY0E0dlhoR3ZGNUIwaXNmejdxTThBTTNRVUNOdW9iUVVBLWFKSl9fcTZlYmo2ZTB3dzhvRmF5YVYzWlppZU92S1EtMUMyTTJfR3l4cjkzRzB5ZDY3WGtROUxUTTNjSU5WREY1YTRjMGJJLVVLcDJTNDM1RWNjMHVoMVp5LUJJS25yQVp4S3RfSXNUTng0bmZFR0x5eG4ydTZ4VkxlWWt4RW1R?oc=5",
-      "source": "Al Jazeera",
-      "published": "2026-12-02T18:52:58Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "ddef38d8ed04279816b795",
-      "title": "This big and bold Bose Bluetooth speaker is $120 off right now",
-      "summary": "The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale for $279 at various retailers, including Amazon, Best Buy, and directly from Bose. That’s over $100 cheaper than the retail price of $399.99, and matches the speaker’s lowest price. With 20 hours of battery life and a IP67 water and dust resistance rating, [&#8230;]",
-      "url": "https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale",
-      "source": "The Verge",
-      "published": "2026-12-02T18:52:33Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bose-soundlink-max-roundup.png?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "c82d367e6e070759e63141",
-      "title": "AI Models Fail 57% of AML Investigations in New Bretton Labs Benchmark",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLVU5SEhhZU1lWi1jaDVDR3ZpVWlzQWRYRVRmU2xPS1NndjhydGxsNGpIbW5ZSUdxVExPcGp3aXpXNW1ZQV84SVBsN202TWtmMktRdHVBT1I0ZmdRYjBlWmlFYWpLbXhJZ0d4NE10X2pMb1pwM3kzd2trS3lIWXBaOV9xOE1WRW12OWx2Y0M1b2M4NThnZDhjQ24ybTVtQTVIbldZVG0zOTlHVkU2bm1JMXpaMA?oc=5",
-      "source": "FF News",
-      "published": "2026-12-02T18:49:43Z",
-      "category": "Technology",
-      "topic": "Artificial intelligence",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "edd17ea69c471d80c7bf0e",
-      "title": "Twitch CEO Dan Clancy is stepping down after nearly 4 years at the helm",
-      "summary": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.",
-      "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
-      "source": "TechCrunch",
-      "published": "2026-12-02T18:35:45Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/twitch-ceo-getty.jpg?resize=1200,800"
-    },
-    {
-      "id": "7535ecd537af124b9a1860",
-      "title": "AI, agile engineering key to keeping pace with faster EV battery development, say Voltaiq experts",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYnY2eTBIazVBVTZfdTZuX2VNc184N1pMTTU2ZDdjMm1lTXlEdG9JbWZuWDE5MGU3STJPY3dGTk10ci1rTERUYkFPWkRGOEpZMFVlQXM5WnBTTUtsUk9Ob1ZoTENGSUlMbXliVE5PSk82VVJab0RJZUJoU2NpVl9GS2MwdjJzUGdEZmtsRG5wU0ZVODQzNWVQUjdwQU5CejNkOGdhaVdlLWVBWlRRTXlZcEVHUlRfTjYzQVlUejFCUVdTS3hrMmtkR2V5YVBGZ3ZuZnVIdGRMbDc2R1RWRlhHbEE2SmRIZ2xCTzdwSHBTVERKWmfSAfgBQVVfeXFMT2ZTUFN4cVNaS3NrRVZicVNGaFBLRHZyNm9ZTEZlbDBBU0N2YjVlRjJ4X0F2WWFOMDlzdGlUOGpJdDlMOG9CNmMwNmpmb0p6RGhVZmxQdFVYeVhHb0dEMnZNdGV3QXIxa1lCZDFOTzdRZy1FX3BmcnlERHFiMHZvaEpxRFBmQm03Z0RRbHZzWlhfR0VtWkhEc3pVemJSZm9MUHdwcDhNUG1tLU5lR1VaVFJxTmFUYldTbktMVzVmcE45TFZmREozaWN6LU1ueHFETzlnVjRrTUhnSzdiM1V4QmcwQ09KVDVSSVZrM3FlY0hFSXZrMjM4SWk?oc=5",
-      "source": "ET Auto",
-      "published": "2026-12-02T18:29:45Z",
-      "category": "Technology",
-      "topic": "Technology",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "4f4a14ce32591f0ac6c4e9",
-      "title": "Jensen Huang&#8217;s 11-hour crash course on how to lose friends and alienate Congress",
-      "summary": "Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling. But 11 hours in a room on Capitol Hill produced unsatisfying results for four of his sharpest critics investigating Nvidia's compliance with US export controls and other national security concerns. House Foreign Affairs Committee Chair Brian Mas",
-      "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
-      "source": "The Verge",
-      "published": "2026-12-02T18:23:07Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "8baf8a65b71845f52d2ea5",
-      "title": "The risks of US dependence on Nvidia—and how to manage them",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdFl3VWZHczJFd2F2UTVJZm9XaFVfeWp5THRVZG12dzlBTmVsZnBQcUpmdHVmTVluTzhnSmVieWVFbk5DS3hHUG1oN1ZGUGZkT3ZsXzY4VmU4c0tlZ1ZBbjRnRGtZaU9rUk5aM09wQmtpRHYycFZPYkpzQWFEQ3hrWjZQdGtJTWxlM3ozeUxGMUhPMzdEMnVFRWRKN2d2TEc0MkhVRHIxZTJMWU9rREE4eXRn?oc=5",
-      "source": "Atlantic Council",
-      "published": "2026-12-02T18:17:00Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "679e4bcc40aad5e53e4d69",
-      "title": "Want to do your own peptide research? There’s a data problem",
-      "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. Opt in for Optimizer here. Show me the data. This is usually the first ask when it comes to evaluating any kind of health claim. [&#8230;]",
-      "url": "https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap",
-      "source": "The Verge",
-      "published": "2026-12-02T18:00:00Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS538_PEPTIDES.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "eab46dff19a5e7eb242eaf",
-      "title": "Twitch’s CEO is stepping down",
-      "summary": "Twitch CEO Dan Clancy is stepping down after four years in the role, he announced today in a blog post. The post doesn't name a successor, but Clancy says he'll remain CEO until a new one takes over and will also stick around to support them during the transition. \"You may be asking why I [&#8230;]",
-      "url": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down",
-      "source": "The Verge",
-      "published": "2026-12-02T17:47:21Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2295095539.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "75baa0fb73753f74c3ecab",
-      "title": "Richard B. Alman Launches STRATEGICA Global Partners, an International Strategic Advisory Firm Serving Governments, Corporations, Investors and Institutions",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQX2c0LXBGTG05M1ZNMHFUZFlKUEtxTFY4bnZhS0NNMi0yUDRncnY4RWNDcWxPVll0YkFWcmJ3dXpQYVl0TlBrbENNRlY5cERGQS13YUwzMkN6QTI0a0tlUlo1ZUM3ZWxEdTFZZHpaSF85RDd5OThncGRYbG9vdnB3WGw3eEw5TTNIcXk3UFFQaDMwazlQMVI2UDRFUXJ5M0phVGsyczIxQkZCZXNpYXBRYlM0NHNNLUpZWHllbWxJQkNkMlFsemJEVlBYUzRnbk9Na05hN0xKUW15UlhQMzRUTzZIeEF2UDVxMkVld21BWkFEeV9Vc3h3OUczUnRHaG1FQlFEdWlvSjVEdkFvVEt6YVhHYW5DU0I5WnU4eTVlTUNZSXFFcnMyRm9JaWJZX1dt?oc=5",
-      "source": "Morningstar",
-      "published": "2026-12-02T17:44:00Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "c22b5edc73af7b428427ac",
-      "title": "Canada warns some public websites may go offline after AI cyber threats",
-      "summary": "Ottawa says nearly 125,000 files were breached from one of its web-based systems last week, prompting fresh precautions.",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "published": "2026-12-02T17:43:28Z",
-      "category": "Technology",
-      "topic": "BBC Technology",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e21c/live/83c668c0-ed79-11f1-b51d-fbf7c298adc7.jpg"
-    },
-    {
-      "id": "b594a07a6dff7d2df0e261",
-      "title": "Mastodon launches a big update with pop-out composer and a visual refresh",
-      "summary": "Mastodon is getting a big redesign as part of its 10th anniversary, including a new pop-out composer that appears as an overlay on your feed - much like X, Bluesky, and Threads. The composer, which previously lived in Mastodon's sidebar, now more clearly displays visibility, language, and quote settings in the 5.0 update, and allows [&#8230;]",
-      "url": "https://www.theverge.com/tech/1048839/mastodon-redesign-5-update",
-      "source": "The Verge",
-      "published": "2026-12-02T17:42:27Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mastodon-5-update.png?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "140b49210fd9ddc70e1439",
-      "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-      "summary": "Leticia Ocampos, wife of jailed former President Santiago Peña, denies being a co-perpetrator in the collapse which triggered a financial crisis.",
-      "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-02T17:17:36Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b31e/live/c76c66b0-ee5f-11f1-b48a-a788ca38e8ae.jpg"
-    },
-    {
-      "id": "3732fe0cf9a181b5766a0e",
-      "title": "BMO Financial Group reports Q4 profit up from year ago, raises dividend",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYUZGcVF1Q1RZVjVjR19qYXhyTURSckZJeWZxd1JNdjVGY2hiRm1mN0xLQmdRMXU0TThrQ0tCaFJyQi1PN0ItRjVIVHR5X1pYQXdwSXJuWDV4MEl0Z2trV21KN3ZLMHNqWU1LOUVVNmpCOUEwZWhUemRheUJVYmVYN1lON2duZXpvdUR5MnY1RjRjTVV0QVpHb0RqcTI4Q2FFX0RUTjFEWktNNHpJY3lZeHM3ZEcyS0lJcU9vOFFEb1ZhZjNPZVNsUzhxRUw?oc=5",
-      "source": "BNN Bloomberg",
-      "published": "2026-12-02T17:15:31Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "b549b4f0e6942e5cc05d4f",
-      "title": "Broadcom stock in focus as Nvidia scrutiny raises stakes for earnings",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZlpTYTJENDJLU25IWEkwZEUwSmMzZ2lqQ2Z5eGIyOXhZa0N2LXhnOVZDM1B5R3c0S0htQmNhaVM2WVBWQUVtcUhrZHp6cjgzVU51a2pEME1qQXNXb0N1NXpobDhLYVRTQTNGbmlJVTJjZTRvckh5bThxcHB2QWFuOHpNYTFqOGdwTkFJVkJuVFQ1S1JrU2FoN1lfdE83QkMtbEFvUGU3SmN0bFUyNG9YUWg3TnJtd0ZSNDh6c3FpTzAzczky?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-02T17:10:22Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "11c889721f6161ad869039",
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "source": "TechCrunch",
-      "published": "2026-12-02T17:02:00Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/tariq.webp?resize=1200,801"
-    },
-    {
-      "id": "449cdf3333e3ff94db8978",
-      "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
-      "summary": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
-      "url": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
-      "source": "TechCrunch",
-      "published": "2026-12-02T17:00:02Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/05/los-angeles-metro.jpg?resize=1200,800"
     }
   ],
   "countries": [
