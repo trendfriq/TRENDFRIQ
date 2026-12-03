@@ -1,5 +1,305 @@
 [
   {
+    "id": "74482f51809718c09fcf1d",
+    "title": "Electricity grid operator boss resigns as government backs change in leadership",
+    "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed",
+    "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-03T13:00:42Z",
+    "category": "Finance",
+    "topic": "BBC Business",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fd4/live/f96925a0-ef17-11f1-8cfa-0705f7da6c54.jpg"
+  },
+  {
+    "id": "74b7b707b9fb251f2ae12b",
+    "title": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant. Here’s how it will build one.",
+    "summary": "Inertia Enterprises wants to build a power plant with 1,000 lasers, but first it needs to build one. Here's how that will happen.",
+    "url": "https://techcrunch.com/2026/12/03/inertia-enterprises-needs-100m-laser-diodes-for-a-single-fusion-power-plant-heres-how-it-will-build-one/",
+    "source": "TechCrunch",
+    "published": "2026-12-03T13:00:00Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/05/nif-laser-preamplifier.jpeg?resize=1200,800"
+  },
+  {
+    "id": "e6baaec7f193416e513bdb",
+    "title": "Nvidia’s Jensen Huang to be grilled by US lawmakers over affair with alleged Chinese spy",
+    "summary": "Senate testimony comes after House lawmakers accused Huang of ‘willful blindness’ to national security concerns Jensen Huang, the CEO of Nvidia, will say he is “deeply sorry” as he testifies publicly for the first time since becoming embroiled in what US intelligence believes to be an international espionage scandal. After a closed-door session earlier this ",
+    "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+    "source": "The Guardian",
+    "published": "2026-12-03T12:49:10Z",
+    "category": "Brands",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/97841aa3fc2443f9ee14f0d575feee83b4943cbd/87_0_2742_2194/master/2742.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5bd0090ef57889208b28be20b9e0947a"
+  },
+  {
+    "id": "4dfaa953d317f11cb9e891",
+    "title": "Cyber security and quantum warning - how worried should we be?",
+    "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
+    "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Technology",
+    "published": "2026-12-03T12:48:28Z",
+    "category": "Technology",
+    "topic": "BBC Technology",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da62/live/d7b90700-eefd-11f1-a5b4-fff2d6983830.jpg"
+  },
+  {
+    "id": "98dbca6b366e6b5ce43e2d",
+    "title": "Science Applications International Corporation Reports Third Quarter Fiscal Year 2027 Results",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWVJPeFBYSzBRbkszaFZLYlRDZ191ZDl1WmZEQ2dYLUFLYTJsenBHRm9TTXRVelRvYW8zdWdaM1ZtTUhIRlVXUXlSUGo1RzhDNXBfaTJsQ2NZSEdDeFZtN3pWbUNrVVAzUVVXZjVPRGxUNXNiOUJwVUM2THpJSnhXb3NlVHhHTnFIemZhejlUV2kyTXMtSUtDT1pZMTRUXzZlNkpvRjhVN1pJZWFFcEt6RE83c2RzdU4x?oc=5",
+    "source": "Nasdaq",
+    "published": "2026-12-03T12:38:00Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "187752789f78de29ce7c46",
+    "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
+    "summary": "The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells' parents sit down for an interview with NPR.",
+    "url": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
+    "source": "NPR",
+    "published": "2026-12-03T12:24:02Z",
+    "category": "World",
+    "topic": "NPR",
+    "country": "",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x4644+0+430/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F9c%2F2ee312a74746bb78696bffbe11d8%2Fgettyimages-2307913615.jpg"
+  },
+  {
+    "id": "e7cc4a45ad438b8820a6ca",
+    "title": "Remgro Backs Stitch As SA Payments Startup Expands Into AI Software And Lending",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iQjZTOEFJcmktRlNQTElzVTFTQ3lZZXQ2ckJmTDdTdmIwNG1GTmg4YnlLb1dJZ3VPNDNxcGk0XzU4YjNhYVRrUTFrZjNsRU9Gal9ubVVfc0FIMUdXN1Bsd3RsQjQ3YWppMkViN0tjalNPNzlvX1VEX1Nmcw?oc=5",
+    "source": "Tech Build Africa",
+    "published": "2026-12-03T12:05:17Z",
+    "category": "Technology",
+    "topic": "Technology",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "7ce47c7dcc1946c45b571b",
+    "title": "IMF Renews Warning to Central Banks Over ‘Fiscal Dominance’",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc3NTcFBpMWN5NFdKSzZkMkVhQ3U4bXpzZHVWOE1MUDRjM0tLdVczLTdORFVxalFHaGFpZUxvUWlSNDRsMlpGX05sS1lkcjhISWQtWXh5cE80S2ZzUDg5NTlSekhDRE9oRHdac2F2S1NGMFMxZVZzdnV0S0pFLWhpTDlORk00R1l0UWI0MEhFbEVXejdzTEQzU2xUcEdEZ2VJb2dIMjVaRF9GeWFhazgyag?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-03T12:03:11Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "f8686af62d2008aa8b0a16",
+    "title": "American Eagle Shares Drop on Ongoing Weakness in Women's Denim Sales",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ0U5aHJHTkxwa3ZYMWtIWjN0bTJhQXlzRUxIcmhLUzBSUDR4TnlGVWxvV0RhVkFuSlM0Nmk5eUVRMEFUZ196bFhuVWc2R0oyVnltNlY3aTFnUHp6a1VEdWVIM0R4VXZhRDlRZU9TTURvVzUySDdhUk1mcDNycnk1TGNqVzNoa1RidG1NMUN6ZU5rZ3hzRGt5QmU5XzBUT0xi?oc=5",
+    "source": "Global Banking & Finance Review",
+    "published": "2026-12-03T12:00:34Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "aeb3d75f11ae59eade5ab1",
+    "title": "2026 showed that Windows cannot be Xbox",
+    "summary": "One year ago, Microsoft said it would make Windows \"the best place to play.\" The company had just recently released its first \"Xbox\" handhelds, marketing the new Ally portables as the way to \"#playALLYourgames.\" While the handhelds technically were Windows PCs, the company kept dropping hints that they were the future of the entire Xbox [&#8230;]",
+    "url": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally",
+    "source": "The Verge",
+    "published": "2026-12-03T12:00:00Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/verge-ally-x20-sean-hollister-1-7.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "ce9bd6720b298aec496dbb",
+    "title": "TiEcon 2026: India’s Startup Ecosystem Looks Beyond Valuations",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcmp0ckJwRXBCRlZvQVp6Z1A1RUlOdVhBTGVrYUhxM1RVOGNYNGNqNUstZDRYYVQ1RjJJS0RxQVlEQUpPM241RzVKSTVJeG1KeWhNWVZTLUdVQ2FwQks3OC1teVgxRFBTOWVzc0lzZW4xeFBLUWRKaVoxZ3RFNm16RUVCcDlXYlN3SUZ2NkZCclNsd0J0YmwtTUVDVdIBmwFBVV95cUxOcmp0ckJwRXBCRlZvQVp6Z1A1RUlOdVhBTGVrYUhxM1RVOGNYNGNqNUstZDRYYVQ1RjJJS0RxQVlEQUpPM241RzVKSTVJeG1KeWhNWVZTLUdVQ2FwQks3OC1teVgxRFBTOWVzc0lzZW4xeFBLUWRKaVoxZ3RFNm16RUVCcDlXYlN3SUZ2NkZCclNsd0J0YmwtTUVDVQ?oc=5",
+    "source": "CIOL",
+    "published": "2026-12-03T11:51:15Z",
+    "category": "Technology",
+    "topic": "Technology",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "4f3ad1339b4d489734d8ea",
+    "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+    "summary": "Secretary of State Marco Rubio warns Russia's war on Ukraine could spill beyond its borders as escalating drone attacks raise fears of a wider NATO conflict.",
+    "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
+    "source": "NPR",
+    "published": "2026-12-03T11:44:42Z",
+    "category": "World",
+    "topic": "NPR",
+    "country": "",
+    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
+    "id": "57b49aa13c3d37e4270ac0",
+    "title": "IMF sees Syria’s economy growing 10% or more in 2026",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0tNTRYR2ZIWmZtMU5FZnAxVkNWX2JlQzBrMFFzV0Z0aGFhRWdmOXR1WUxxaHdmYnpjS3pGY0xtYl9xT2h6R25SVVg1M1M?oc=5",
+    "source": "سانا",
+    "published": "2026-12-03T11:32:20Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "dd36788cf7ff7b12c51dbf",
+    "title": "Ghana: From Wall Street to the oil board, 10 things about Solomon Quaynor",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV29aUkdUMy1BM2o4SUp5YjJpQjRvdi1OMFBYdXJSTE5TVUJ2TUhGbWhsNjkwS1JtOGhtTzlCWEhMTHZicXVRQTMwRVY4a3lMaFVFdnlQRWJRVWNpRmlfNEhMNEF6amt0TDZvVG56U1JDa1QyaEhoUXhFM3dhVGJyV0pBUTdFVzlsaUZ3d3NNMExDdjlKeTlUQVR0eDFWQmVWdlBNRXFaWjZyYUJDWGNQaw?oc=5",
+    "source": "The Africa Report",
+    "published": "2026-12-03T11:31:17Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "9a3aae2c95445977b20d1b",
+    "title": "CIBC tops quarterly profit estimates as wealth management drives record full-year results",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbEdlM3M0MjlCZXd3Unh6ellMNWlCR3lwTnAtTnl6YTVvbHg5bmJTcjQ2a1pTRlo5QTRhWWtqc0RhaUp1VmFLNTZIVDFGckpsSmpSZG00U2dmZWdvbFVmVWczOWhiN2dqbVhaR0dVNEJ4YUJWc2RabVRtZTQxWEt3ckdzYnZnVnloV0xZMlBtbHdRaHpVVzhXaFk1Y2ppb090dll5M0dLUFFiM3BTMnc?oc=5",
+    "source": "The Globe and Mail",
+    "published": "2026-12-03T11:22:33Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "e79dbf4cf41bc9647fee0b",
+    "title": "Why Has the US Stock Market Gotten so Volatile?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ0FWS2VBa1owdUhqMDJmTjc3YlhMTHdTbU9Dd0VLX0lLSjRHMGlOZkEyMGsxZnUxcmpiQmJIdVcxdm01ZFJsR3pPVmpROEt5R3M2bElFTDU5WDRpamMzT21Xam8tWHFXVEZnTjljNjVqY195RWhLbnEzeHB3VmRPREk0WE42Z0xQQlpfOA?oc=5",
+    "source": "Morningstar",
+    "published": "2026-12-03T11:12:52Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "860ddf90a78cb399b0453b",
+    "title": "Make Europe great again: how the rising far right wants to emulate America",
+    "summary": "Proposed tax and spending cuts based on a hostility to immigrants are right out of Trump’s playbook. But will Europeans accept more threadbare states? France is in flames. Spain’s far-right Vox party just got a shot at government. Germany’s extreme Alternative für Deutschland (AfD) looks set to become the largest force in the Bundestag . Europe, it seems, is",
+    "url": "https://www.theguardian.com/business/2026/dec/03/europe-far-right-analysis",
+    "source": "The Guardian",
+    "published": "2026-12-03T11:00:49Z",
+    "category": "Brands",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/5c07def1ee7cdb79d868e7b6f342bb8b29ca5da2/452_0_4081_3264/master/4081.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7c18098da042b9d2ac8f6043284165c9"
+  },
+  {
+    "id": "9a30b52e01ea56d4578441",
+    "title": "Safran's Theon Deal to Reinforce Leadership in Super-Soldier Tech",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeFJ2MmViSjAyNl9SSHF0ZE1LdU0wYzlsbFNKV3FoZGd5OTB5MUlPZTlOS3FTZG1vcW9jWEFIQTNpbU1KdGotVkZBVTFWenNyXzhEdFBFdE1LdEhLQ3YxME0zUXQwN01LTmF6RWN0SWVva1BoUkU2eXRHLW5OTHV0OUhhSTRfUlNyTC1pcGpiamF3SXBzUk5QVVVUSQ?oc=5",
+    "source": "Global Banking & Finance Review",
+    "published": "2026-12-03T11:00:39Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "9c72f6d10502224a0a5c89",
+    "title": "This geothermal startup is betting lasers can slash drilling costs 95%",
+    "summary": "Superhot rock geothermal could end debates about data center power, and TerraWave says its lasers could cut drilling costs by 20x.",
+    "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
+    "source": "TechCrunch",
+    "published": "2026-12-03T11:00:00Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2024/05/GettyImages-1452392871.jpeg?resize=1200,800"
+  },
+  {
+    "id": "a1239a89520a610d58c7ef",
+    "title": "APEC CEO Summit 2026 Concludes Successfully in Shenzhen",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdlBDUXBSZTM4NjJFWGc2UU9SVXBWQnFEZF9FeTZuVmNxYm1pS2lvd0pyamM5UnB5bXlrTElqN19VUWxvX3JHbFpZM3JOV2dhQ3daV3NZRDJjRG1PMENOYklnUUZ2SmtEbXg3NjdOT3JsUllqU3MzaklGbFRsTVhyYklIeS1ZTjVDMDBSZHJ3TUpwX0tHRkw2TtIBngFBVV95cUxPcjQ2QndrTFdmVTIyb2V4ejRaeDQ2NGFDaE1sOWR2SThweExfQjlWSTR0QWNTOVRveHZHcEMxM0JnQldQUWlxZmNwQzRQQWdONW9wRHFRb3RNQnRxbFJaNHg1QjFnR29qaFp5dnY5ZUQ2YXFQR0dHZ2FMUmpxWU1UVTF6bU9FdjJacHh2d3ZLSzhxYzhlQ2p2RUNxTWl0Zw?oc=5",
+    "source": "ANTARA News",
+    "published": "2026-12-03T10:58:42Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "58a5d46319292c0a8d1b21",
+    "title": "Arm CEO ‘negotiates hundreds of millions in pay’ after rejecting Nvidia approach",
+    "summary": "Rene Haas affirmed ‘long-term commitment’ to chip designer hours before Jensen Huang’s reinstatement Business live – latest updates Arm’s chief executive has reportedly negotiated a pay package worth hundreds of millions of dollars as the UK-headquartered chip designer fought off an approach from Nvidia. Rene Haaswill become one of the highest-paid executive",
+    "url": "https://www.theguardian.com/business/2026/dec/03/arm-ceo-rene-haas-pay-rise-nvidia-approach-jensen-huang",
+    "source": "The Guardian",
+    "published": "2026-12-03T10:54:15Z",
+    "category": "Technology",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/f21eb53dc72fa9cd7d67a5b46be72b0bfc245c09/820_0_4583_3667/master/4583.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=bf3d82dcbc98300783abd472e8b4ffbe"
+  },
+  {
+    "id": "cbe36554a5675f6e8bb58c",
+    "title": "QNB Group Announces Up To $500M In Sustainable Financing At COP31",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWkIwcHVFN1VpN2owZzY0SnpqRHI4NlBwdUh6ZjFkbU5YMDNHYXIyUm5CZ3N3YmpCWlVVakdhV1JrV2l1M2VDLURWbm95Q20tS3hQZ1pESVlFbUItb091RzBva0N3ckNENVZWSzEyZDA4TEpaRzBmM3ZJeG1ZR2d4aHJFUW05clZuVDI3bFpWb0JwSjJqQ2xEemJqREJtNzBLZjlmU0tnZ0lkU21oektCY25BZzQyT00?oc=5",
+    "source": "Forbes Middle East",
+    "published": "2026-12-03T10:48:48Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "5640b23dad9fc3ff164489",
+    "title": "South Africa's water crisis threatens economic growth, World Bank warns",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaWo0TzR0czR1UTZoTDdGSHQ4eG44TmI3Z3ZDTGQ4djNNQjc1M3N5Nkh5d1dkZ1BVNjY5RTg3RkEyd1ZMbl9kMjFLcmZwYV9tWFF0WFB4UDI3bVNJN21wSTRTWE9yQlJQT2lQazFvcGk2NlA1dFYta1NlZGo4TllPMXU3Ul9sQUtxSjhGQXE2UjJKYzJMNndRclNGOGZhZWhGQlBBTG1nUHRzaTc1aVRwNl9zcl90ZVpjWFBMaDc4Q2Q?oc=5",
+    "source": "IOL",
+    "published": "2026-12-03T10:43:19Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "7ff4f99f2e65f9867a7188",
+    "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+    "summary": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
+    "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-03T10:41:17Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f78/live/e3bdd240-eedc-11f1-9070-231887bae8fd.jpg"
+  },
+  {
+    "id": "384a2b43cdb1d2d9892170",
+    "title": "Fading tourism boost, global uncertainty weigh on Greek economic outlook",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVFBVQ0llMnc5RldydXp0cTBOV0dUeXpLVldoR05GZ1l2ZXhiVnJleTVUa0dHNk1fY1hKV2tmalpEalg4UUJFM3hpUlV4eGI0cnhNejd0dVJIaGNBeUdnajJuYUhKTER2WFM4Skp3R3B1ZE9oTjRLaGpxNERsd1VLUkFhemEtcDZRLURZbDllUG1sYmFmX084c0ZHeEU4YTlZSFFMQ21KZGZvT2xMeDQ5WQ?oc=5",
+    "source": "Anadolu Ajansı",
+    "published": "2026-12-03T10:41:06Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "af55a975da928b2d44193f",
     "title": "Tech companies issue urgent call for advanced security over AI threat",
     "summary": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
@@ -32,6 +332,18 @@
     "published": "2026-12-03T10:23:44Z",
     "category": "Brands",
     "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "d71283f6946c874cd07764",
+    "title": "Diversifying supply chains is hard—just ask Europe",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUnhvTWpjTW5aT2JxTENFNkZpRENCcHEtT2hCRHdrZ2QzeUVoZUZHZDhDMW5obURMSVdkZjRMaWFUa0FDeWthZ0VZRzI1S0tMSFRDVUE1SnlfNEh2Z0tUYUd1czlzQ2oxSWgyOE80TXc2dW5kSzBDdGxVVWVHdEhZQkJaV0czSnhpR3dDZmppWWVYVFZBNGF5QW04WXBmVG1peE1meFMyekxxZVE1V1E?oc=5",
+    "source": "The Economist",
+    "published": "2026-12-03T10:19:15Z",
+    "category": "World",
+    "topic": "Europe",
     "country": "",
     "image": ""
   },
@@ -94,6 +406,18 @@
     "topic": "The Guardian",
     "country": "",
     "image": "https://i.guim.co.uk/img/media/cd84e84cb193ca5850e35d152911808d374db96b/2862_238_3175_2538/master/3175.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b948e73518f870d255260ee007c294bd"
+  },
+  {
+    "id": "631e489cc105c280478a42",
+    "title": "Stellantis considering partnership with Chinese automaker in Germ",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUl91TEtYMEt3ZU9LUlUtcnM1YTlYa0Z1N0YwalIxTHE1ckhqV05TVDQ0Wi14aXdMVy1BVFFfMmhhclFRbTJSMjc1OFpFcEl6TnBBNXdrTXZJN3g2czZSaExLUE9wZGpJVU0tb2NEc0N0ekxjVlJaR2ViRFJaUExzT09KSzVfbUJJN3JrRnV6NWNrNEhtSl9HYUpmQ29TdjFET2FV?oc=5",
+    "source": "Global Banking & Finance Review",
+    "published": "2026-12-03T09:50:38Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
   },
   {
     "id": "2ed7e371f3141212e164a1",
@@ -204,6 +528,18 @@
     "image": ""
   },
   {
+    "id": "c465e7b732662d4a0be8b6",
+    "title": "MyCEB secures 543 business events, driving RM9.95b economic impact for Malaysia",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPM0J0QmVwOG9SUmtOSkpuU1lraVpPRDJmNkFFenI2bEpmRWdldFVXM3UxS1Y3cjVoYzQyaDNqSEhIVTFCZmljX28tTEJpWEJtLU9LVEFPZm0wUjYzQkM1VUI1eXl3U2NrWU1NMVFKVmx2MWk1ZmdkODN0bXZxQ0k2eGMtVV85SDRGdHYydHJsY3hfNXpHTnpoNjFQOTk4dERxT2FnX0ZvQTNpdjF1Wm04NEczZ0lObHBVSkJwTlhuN2J2dGpCbGZoLVN6Y9IB0AFBVV95cUxQZDZWeDdIWlZDTnBrRlJMTzR5Q1o1S3RXUGFNSmtMMmhwcnA1VGhVSmZHamdJRmwtdlFhaXl4bEgxdlhZSU9SQW01VW5xM2pBX0Z0YTBNbkJOWWFXb3dHVlNYY0V6NjBUa3NaNWNwN2dNd3Z1b1ZtWXh5b0d5TkdIWHpadGpDcmp3N0FYanhMaHlkTFRGVVdUeUZUUDdzRHJTLXJFQkIweVYyQ015M1BJdWxuRGpNQnFERFVVYUo5ZFM1akRpbnU0bHZjcF9XSGZC?oc=5",
+    "source": "Malay Mail",
+    "published": "2026-12-03T08:17:43Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "1fba214b3916dd6432baa3",
     "title": "After APEC China 2026, OHKF’s Hong Kong forum explores how to advance the energy transition and build low-carbon AI infrastructure",
     "summary": "",
@@ -212,6 +548,18 @@
     "published": "2026-12-03T07:50:20Z",
     "category": "World",
     "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "4d323a5ed1ce3fa9e59f69",
+    "title": "STMicro to Acquire PICadvanced, Boosting Silicon Photonics for AI",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQnRXYjduSkk4em5HTG9QVURWZU84Nks1d3VzcGNUOWZYbGhwRXJYNjRoMHpoNERhQmZlaldEdFF4VWgwR0dPLUFmTG9PTk9zc3JtcndGN2U5SzRkQ25NSFBnM2lYTzRPOXpaVnlmRnNWa0pQeU1SWElWdXdvTWxTRWRwcDRoUzZUYk1UbEJ3a19RdmdEOE5NMTBjQzJaS2NyclE?oc=5",
+    "source": "Global Banking & Finance Review",
+    "published": "2026-12-03T07:25:37Z",
+    "category": "Finance",
+    "topic": "Global finance",
     "country": "",
     "image": ""
   },
@@ -660,6 +1008,18 @@
     "image": "https://i.guim.co.uk/img/media/181b937139ed74703f507acdab1e3177daeb9731/307_0_4341_3472/master/4341.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b685e9f756592b3e8d1c47752dc08668"
   },
   {
+    "id": "e67fb1295f76a39b40fef9",
+    "title": "Unlocking resources and fostering innovation.",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1abFdfX0NBb3EtQURFdnNieHQxdzBENGVldUtRUmFqbGZZcjdKTUZrT2lISXBOakQ1UzJIVmN2M0RMQ0VtN3c5cElpZXB4eVY0SVg0aHlBZXd6dkNPRVl1Y3RJdl9oNWhFR2oxc3lUOE1oLXVUMVVpY1VXMng?oc=5",
+    "source": "Vietnam.vn",
+    "published": "2026-12-03T02:41:33Z",
+    "category": "Technology",
+    "topic": "Technology",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "f6d39816f00b6aa33b8c5b",
     "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
     "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security - including about Huang's relationship with a customer whose executive was reportedl",
@@ -1032,6 +1392,18 @@
     "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024"
   },
   {
+    "id": "bdba4cf8ba48ef699ebd36",
+    "title": "Trade deal hopes and upgraded GDP forecasts fuel Mexican Peso rally",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZHZXSW1qdnJ4T2VCVjVHZFVrc211UzFqLW1wZ3JiMmN4NmxoV1dCSnNoQ3hONU1hNUVueGd5NnZHaWVpekZaUFNsNi0tRGptN012ZG5YQjhKTmJ6SUYwMzJLTFlaUGd6bFNZMWtnck5sLUpqX2kwT1h2dXBnQUk4c0hKYlRfSTB5WGZHV282NVVrNm5DQnU2dmtDUVFnWUZoaHplSFZ6UGhYRUphd0xrbFltRExvejRSZktLZWtzSDQtdG1tLUVTLVduUUo?oc=5",
+    "source": "www.tmgm.com",
+    "published": "2026-12-02T22:35:29Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "17e941c30c6145208730f3",
     "title": "Ministers announce CCTV camera trial in nurseries in England",
     "summary": "Exclusive: Pilot surveillance scheme comes as early years sector has been under scrutiny over child safety Ministers have announced a trial of CCTV cameras in nurseries in England after a series of high-profile abuse scandals. The pilot will see video surveillance in up to 90 early years settings after an expert review found compelling evidence they made nur",
@@ -1232,6 +1604,18 @@
     "published": "2026-12-02T20:59:36Z",
     "category": "Brands",
     "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "c4f140e8887017d0f44dee",
+    "title": "Novo Opens State-of-the-Art AI Lab and Launches Global Incubator Program",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZlcxa1Zlb0RWZ3JPS1c4WmlvMzJxQmRBa0RIbFA0OEM4eDNzM3FyMnpwcDJmOTdqUnY3TVdSNV9DSXFGR0VzTFBkQ2Fzbl85TVM4ZVhocTBBejZiZWt2MTI2MWtQRlA1VTVMSGtXdFo3Wjc0cFNtd1NkT0hsc1NOZ05XOF9HTWMwaE5iZjlHVDF0Qng3cXJ5WHVkcG9aX204Q19QRnRZcklBbmltVWw1d19hWkxRZw?oc=5",
+    "source": "HPCwire",
+    "published": "2026-12-02T20:57:05Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
     "country": "",
     "image": ""
   },
@@ -2076,6 +2460,18 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b31e/live/c76c66b0-ee5f-11f1-b48a-a788ca38e8ae.jpg"
   },
   {
+    "id": "decfd830784a048c5d514d",
+    "title": "JPMorgan forecasts a $1.35 trillion supply-demand gap in global equities by 2027! Could institutional rebalancing ignite an AI-driven bull market?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQkQ3TEVLVEI4Zk1VRHJLZGRCclF6dTBCNmhmU0VWb0NEOU54YlV4NWYwX3RXZnFkbURXcWRYdmRqUjF4NnJwSEswMlFCWmd5d1VsR3hia0dSTDZqcmZabl9fMFYyTk5sWFpzLXM1bFBvcF9zenZ0eHNqdWtUOHRUZVN5T2V0M3c3REw0MmEyQ0ptTEJsVk1hMFJFdUd6WUk?oc=5",
+    "source": "富途牛牛",
+    "published": "2026-12-02T15:16:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "c5f2036637bf722afd6e4b",
     "title": "Anthropic announced its AI had cracked encryption. Here’s why not to panic",
     "summary": "One of the company’s artificial intelligence models broke the process that protects sensitive online data Anthropic announced this week that one of the company’s artificial intelligence models had cracked an advanced form of encryption , the process that protects sensitive online data and provides the foundation for a secure internet. The AI firm stated on M",
@@ -2376,6 +2772,18 @@
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindlescribe1.jpg?quality=90&strip=all&crop=0,0,100,100"
   },
   {
+    "id": "42c6f8316def986fee564e",
+    "title": "Dart Marketing Transforms Into an AI Growth Company After a Year Building AI Systems for Global Brands",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZktXTHprUFpKcUJJdzY5d2NKa2RabGxndmFqalpMQVF3NGM2NnFaZnhSTU5Cak53VnZtQXZUbld1N1RlZHU3bUdVTm0tTDZqYjltdlVZWjJENzNPaUhiWFIwdDktUXRHZmhBaUotSnI2UEJjUTZiNDIwVG1xd0M0eHZwUmMwVU1fVFZuUEo3Zm9nTWh6OVE3WVI4Q0Jqcmx6elNqVjBhOVp4c2xwZ1ZuTkk0ZWdCZ2ljX1JXUlBIb00wNEVmc1pROFRTcU9kaV9rQ1B1ZHBoN19LNTJyMWNoLWY5T21jMTNvVXJOalVvd0E3d3M?oc=5",
+    "source": "Enterprise News",
+    "published": "2026-12-02T13:59:26Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "7e95694e01373d6d8252be",
     "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
     "summary": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
@@ -2554,6 +2962,18 @@
     "topic": "The Verge",
     "country": "",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Spotify_26W_PR_Summary_Share.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "390ecbd62ca06939d91e6d",
+    "title": "Adjusting to a world with less cooperation",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tc3VydmR4ekt5OE4zYldsRk5nOHF2UWdocUV6dEo5U1dTTG94X1ltSXVHYm9xNWdDMXd1dGlZa0hrdXJieWlMeUlOelgtV2JmM2ZDbHBydEk1OUFxa0h1aWc0RVk3NDc1NGxvMDhMRl81X3oxdWc?oc=5",
+    "source": "Harvard Business School",
+    "published": "2026-12-02T13:00:00Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
   },
   {
     "id": "9adf392868bed61b744d63",
@@ -3540,6 +3960,18 @@
     "image": ""
   },
   {
+    "id": "2a6d5206d94caf5660a4f4",
+    "title": "Climate summits need radical reform – here’s how to transform global negotiations",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZUt1U2xCdW5SYUtOTGY1Qzc4SUN6YzlQLXRNZE9KWWVjVXFHTktkb1BVaExvRFN0MTNia2R2ZGJyNGtmSzVQd2pUSVJUajRVNnd2OHIwbF9mT1U2ZWpQdE5Db2wySmxlNU5ybGpKMm4xWEN4YkduZ3NoR3JvV1hkZHZ6MFhuQjJPczBzdUFqODRnVC02V3RGbWN3M09nSW1aRUUyX1QxM19La1k2YzVVLXhzZXFzTGc?oc=5",
+    "source": "Eco-Business",
+    "published": "2026-12-02T05:43:00Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "cbbde7d0dba5ad2565041e",
     "title": "Morning Bid: In memory of the Oracle",
     "summary": "",
@@ -4312,6 +4744,18 @@
     "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9SQ0l5S3lRSnY4T1MtRUpkcG9sNnh2V0FTcmE5UG1EUlh6bndGWHItZHFlTnUtOEtYeW4yaGszMXBiZ0ZSeG9RN3Y1Sy14d2RnbTRPNGlvTUZybHBHa1NQV2t2TWNPQmZ6MUpoR1pROS1mWjcy0gF6QVVfeXFMUEQwWDQ4RnByWHQycE1rT3RoeTFvNzV1R1VrZTBpTVB2Q1dPdWtSUENQNjFlVTRaMGJzZ1ZQQ2dscDMtN3EwSVBZdkhZRWhmRmpua3NFdWhwR1ZJNjViaDY3LW1uS2lmTFd0OFRpRzlpZ3BaNjMzdXNrVFE?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-01T23:01:10Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "f4447bbc6c4e5451e1ea75",
+    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9SQ0l5S3lRSnY4T1MtRUpkcG9sNnh2V0FTcmE5UG1EUlh6bndGWHItZHFlTnUtOEtYeW4yaGszMXBiZ0ZSeG9RN3Y1Sy14d2RnbTRPNGlvTUZybHBHa1NQV2t2TWNPQmZ6MUpoR1pROS1mWjcy?oc=5",
     "source": "CNBC",
     "published": "2026-12-01T23:01:10Z",
     "category": "Finance",
@@ -10076,6 +10520,18 @@
     "published": "2026-11-30T17:39:18Z",
     "category": "Brands",
     "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "72cc0da35e0c5fca1cbb87",
+    "title": "Know the New America & Beyond: November 2026",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJaHZVZllwZWlBN2M4ZWpZd05vdExBa0cyelVYNUZXUk5PamZqMXdBWWljRGphbWc2Skx0RjBBX0g1T3RIeWNfX2RIREtBVjV0SWFpXzRDTXBwVlFPTlh2REZQY1FXNG03Y2RqckJiNWhDcUU?oc=5",
+    "source": "Ipsos",
+    "published": "2026-11-30T17:38:53Z",
+    "category": "World",
+    "topic": "World affairs",
     "country": "",
     "image": ""
   },
