@@ -1,5 +1,257 @@
 [
   {
+    "id": "99b5421dfae28939efb800",
+    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+    "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+    "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+    "source": "TechCrunch",
+    "published": "2026-12-03T17:36:34Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-7.25.15-AM-1.png?resize=1200,715"
+  },
+  {
+    "id": "343e54a63d9e3771f3eacc",
+    "title": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
+    "summary": "Bahrain's fort, known as Qal'at al-Bahrain, represents what UNESCO calls an \"exceptional example\" of nearly 4,500 years of continuous occupation.",
+    "url": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
+    "source": "NPR",
+    "published": "2026-12-03T17:34:54Z",
+    "category": "World",
+    "topic": "NPR",
+    "country": "",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd0%2F07%2F69a9725345d6a4d4878bc6c43ae7%2Fayab.jpg"
+  },
+  {
+    "id": "00836808fd0e9893abc35a",
+    "title": "Amundi Bullish on China's Economy, Cautious on Chinese Stocks in 2024",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc1lVNTRseWUyLWxpTTlZM2gwWU50cXdnZTM4MXcyTzJMR1FKRk5xY3Y2TWFOZTRDSW5LRHppWWtPeVU4NndLMnVQeTdlUnRvekZiTzMwWGVSQk5RT01pcTR6U2pJU25kZFdoRVB2ZXRQSklsRkhuWGxybEFZYkFacWRQamk3SjljeGc?oc=5",
+    "source": "Global Banking & Finance Review",
+    "published": "2026-12-03T17:30:39Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "d44ee207c5415fbe8a6ba2",
+    "title": "LinkedIn still has a ton of AI posts",
+    "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, comments, and responses on [&#8230;]",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+    "source": "The Verge",
+    "published": "2026-12-03T17:30:05Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_D_54a015.png?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "803889898f71ed6e39c1ba",
+    "title": "Backbone expands into PC gaming and debuts its new PlayStation-style controller",
+    "summary": "The company adds PC gaming and a $99.99 Backbone Neo, designed with Sony, to bring familiar PlayStation controls to its device.",
+    "url": "https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/",
+    "source": "TechCrunch",
+    "published": "2026-12-03T17:25:40Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Tori_18_Phone-16x9-Crop.png?resize=1200,675"
+  },
+  {
+    "id": "e590ad7a21aecce239f787",
+    "title": "Canada's TD Bank plans Europe expansion, hires former Natixis ban",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR1hlX004ZGZ0SG5FN2YzRThkOTcyNm43ajBxVktoZ3BBZXYxVzZGaDJWbnZrTVFub0d6aXB3ajJHTTVSY0ROOTR0RHVhNXo0RjZMVDNPQmMyRU1zQVZoX254cDJJbklRZlpEX1VSaVpubE13aEhjUkFYQzBtS1RSX0E3X0ZXS1d1cUkxaDA2Z2hzUS11Z2EzVGY0R3FadU5iMXc?oc=5",
+    "source": "Global Banking & Finance Review",
+    "published": "2026-12-03T17:11:14Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "2c722d5df820097971e640",
+    "title": "Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans",
+    "summary": "Activision is revealing the new studio that will create the next flagship installment in the Halo franchise. Methodical Games is now joining Activision as a dedicated Halo studio, after originally being founded in 2022 to build multiplayer action-adventure games. \"From the beginning, our commitment has been to assemble a purpose-built team to shape the futur",
+    "url": "https://www.theverge.com/news/1049267/activision-next-halo-game-methodical-games-xbox",
+    "source": "The Verge",
+    "published": "2026-12-03T17:05:00Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-155038075.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "f25d133bdd18c176a5f7af",
+    "title": "Artificial Analysis Launches Tokedex for Benchmark-Based AI Routing",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRVJVXzJGQUVGZlU2dERDZEhJTy1IcE1sNVBFUXFfYVNTZl9mWkU0dFhMRWNrZzNrNzJhZXhvWE5sLVdMWmJ6Ni1vQjZQYXY4dmVfSHQ3THZjUEIzUW5BWDRvejktRG1tZE5lMlZIX1V6WV9tTlBoVFNKQnB4Z3o0WmpHU3VaMUVGWnBYNUstY1pCWDQ?oc=5",
+    "source": "Unite.AI",
+    "published": "2026-12-03T16:55:09Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "ec4720d75273487aed053c",
+    "title": "YouTube TV’s base plan now costs $89.99 per month after a price hike",
+    "summary": "YouTube is increasing the cost of YouTube TV's base plan by $7 per month, meaning the price of the subscription is going up from $82.99 to $89.99 per month, Variety reports. \"We're updating the price of our most comprehensive YouTube TV plan to support the rising costs of content while allowing us to continue investing [&#8230;]",
+    "url": "https://www.theverge.com/streaming/1049530/youtube-tv-price-increase",
+    "source": "The Verge",
+    "published": "2026-12-03T16:45:45Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK092_04.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "a874373c84227709238ac2",
+    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+    "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "source": "TechCrunch",
+    "published": "2026-12-03T16:40:08Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024"
+  },
+  {
+    "id": "84c0f1c5bed17988500c40",
+    "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+    "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+    "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+    "source": "TechCrunch",
+    "published": "2026-12-03T16:27:49Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Aikido-founders.jpg?resize=1200,800"
+  },
+  {
+    "id": "9b7473e5ac43f8238b9076",
+    "title": "Economic outlook 2027: The world economy between AI investments, inflation pressures and higher interest rates",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54bUhsaGoxckxvNUljZXlMVkZIalJGUWdDSmJJaWNyeEx5RGdPRmVMclJJQWZFQ2xVRldjR3pYc2ZLZHJzdHFNRWY5VzNOUGRWZHZ2c1R5dVhxNXBhMmRVVlZub0NnYThKeU5Ta0FEZEhFbmZlZng4YkJYRQ?oc=5",
+    "source": "Munich Re",
+    "published": "2026-12-03T16:26:59Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "4f25c40a108b53be25009d",
+    "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+    "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education Fund reports that Amazon is [&#8230;]",
+    "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+    "source": "The Verge",
+    "published": "2026-12-03T16:24:27Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "eeff9df97bf123d80f4b8a",
+    "title": "Flock is laying off 28 percent of its workers after ‘challenging’ year",
+    "summary": "Flock is laying off 28 percent of its employees as its automated license plate readers (ALPRs) face backlash across the US. In an email to staff, Flock CEO Garrett Langley and chief people officer Paige Todd say the past year \"has been the most challenging we've faced,\" as reported earlier by 404 Media and Axios. [&#8230;]",
+    "url": "https://www.theverge.com/tech/1049496/flock-is-laying-off-28-percent-of-its-workers-after-challenging-year",
+    "source": "The Verge",
+    "published": "2026-12-03T16:16:41Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS532_ALPRs_B.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "57159d273d102035899c19",
+    "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+    "summary": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections The detention under a controversial cyberstalking law of two Nigerian journalists who reported on alleged government corruption has sparked outrage in the run-up to crucial elections in January. Daniel Ojukwu, a reporter with t",
+    "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+    "source": "The Guardian",
+    "published": "2026-12-03T16:13:15Z",
+    "category": "World",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/939cd5976aca74143903331f81b3b55a06f4b670/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6ae78033f72c722c96a69cca45e23d96"
+  },
+  {
+    "id": "87128f0f060eae299a8e8c",
+    "title": "EA shows off first trailer for Iron Man, launching in 2027",
+    "summary": "EA published a reveal trailer today for Marvel's Iron Man, a new single-player action-adventure title from Dead Space remake developer Motive Studio. The game is set to launch sometime in 2027 on PC, PS5, and Xbox Series X / S. The 3-minute trailer shows that the game will include a lot of Iron Man hallmarks: [&#8230;]",
+    "url": "https://www.theverge.com/games/1048807/ea-marvels-iron-man-reveal-trailer",
+    "source": "The Verge",
+    "published": "2026-12-03T16:11:16Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_30457.png?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "5c3408ec5622cd80fccd75",
+    "title": "Sales or profit? Two ways of reading Saudi Arabia's minimum tax",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44ZDc0UEJiSmZYMVdXWVFEa1FRTTdfbkxjUWZ5Mm5HMlF6b2xKanNocnVGOWJuNGlCU0NtOXVNcVFjSEQzOTNSWHlBWUZ2YnUxblo2NjhzTkZtb1h2dFFzeUxjRWhZNGY5Vmc?oc=5",
+    "source": "Argaam",
+    "published": "2026-12-03T15:59:55Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "c3acc5dacdc840ae88a22b",
+    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+    "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+    "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+    "source": "TechCrunch",
+    "published": "2026-12-03T15:48:02Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-senate-banking-committee.png?resize=1200,672"
+  },
+  {
+    "id": "85e86324e7c11a9e5277cc",
+    "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
+    "summary": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, film-like photography, and playful design -- but not AI.",
+    "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
+    "source": "TechCrunch",
+    "published": "2026-12-03T15:44:54Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/6841066a2bdf10300d9ff436_holdme-big.jpg?resize=1200,1063"
+  },
+  {
+    "id": "e36c7e1ac800b4b6b38cee",
+    "title": "Is the UK government prepared for an AI attack? – podcast",
+    "summary": "Earlier this week, Andy Burnham seemed taken aback by the strength of the threat that AI posed after a cyber-attack on the Department for Work and Pensions. Speaking to MPs at the liaison committee, he said AI was reaching a dangerous tipping point. Now, a further warning has emerged from firms including OpenAI and Anthropic that stronger safeguards are need",
+    "url": "https://www.theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast",
+    "source": "The Guardian",
+    "published": "2026-12-03T15:39:50Z",
+    "category": "Technology",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/302a68f27eaf0c9cfc7f66a0b341325ea65f90d2/877_0_6400_5120/master/6400.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f567e7522ef10968caf8e312270a63af"
+  },
+  {
+    "id": "94265df7e920fc084cb5ee",
+    "title": "Yellow Wood Partners completes its acquisition of the Holistic Health platform from Nestlé",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWmZObk93amdfdVBjQnR6VTAyeUlVWUNTSlNpN2FjZVAwdC1oeVN3V2xweW9vVnZEZTV5Tzh5SmdpazVtNnYycklXcVRiTUNfWHY1bWFYSTdYYnItQV9aQ3NuS2RFQkNRWG9YLS01cDdLWmcyMjZrUlVVejU5V21GNDVaTVJDbjBNMWhXNTRZdmlPNnV0S1BUZmpQTC1Fb0d3ZTJqcUJTTzhzdFV2dklMZWtERnJFV3l6QWlxa1RBbHY?oc=5",
+    "source": "Mass Market Retailers",
+    "published": "2026-12-03T15:31:28Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "f760f8ceb02744e7a2b9c6",
     "title": "Province supports City of Vancouver’s bid to host Defence, Security and Resilience Bank",
     "summary": "",
@@ -58,6 +310,18 @@
     "topic": "The Verge",
     "country": "",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK428_CRYPTO_2_C.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "e91e6a0a73123cdd83d423",
+    "title": "Italia and the Arab world: beyond exports, the challenge of industrial and strategic partnerships",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWVJtSmdyS0t0X0JOMlpfRkN5cVMwdU8xSDVYdGhiZlVEMnNhZUtydU1vLWFMZnRkWW5ZM2VGZVU2REhwWEZqVTQ1WFBUTTdiX2hVM2wtVWtxM0pINGFxcTNpODJ6VGt3V2s4NG9xZmdCdWhSZmFjTmVoWnQxRVlOZS1YR3VjTzZlS05iNnd3cThNYXZrZDBSeWtlTGUyVEs2bVFLYjlWNUo1a1lvY2lreEJ1WTEwcjNKSndRQkt5ZkVCSEdTb3J3ai1NNHYtbWdt?oc=5",
+    "source": "Il Sole 24 ORE",
+    "published": "2026-12-03T15:14:24Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
   },
   {
     "id": "9e71b7a060793c0b9f70cb",
@@ -168,6 +432,18 @@
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/backbone1.jpg?quality=90&strip=all&crop=0,0,100,100"
   },
   {
+    "id": "9e934343e35eca572d474e",
+    "title": "BMW Group to Invest $288 Million in Brazil by 2029",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRGR3bEtmemNGNURSSHREVjBzcjJIa3RMNlBiNEd4UG45MWt6T2xOSDdPSjk0MzNmYVlTc01QNWtfMEtXanNrV0tQUmdwcGlYcXVzNjVBZWJ6R3k0V0puVVJYaHJ6VWIzQ2JRUHlnRktQUlVxYklEbml6SjJFYWFHNjhkek8tRHNf?oc=5",
+    "source": "Global Banking & Finance Review",
+    "published": "2026-12-03T14:29:32Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "7a5fa7ff499d751b146016",
     "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
     "summary": "The expansion ties to delimitation, potentially affecting representation between northern and southern states. Critics fear it could advantage Modi's strongholds, despite government assurances of fairness.",
@@ -178,6 +454,18 @@
     "topic": "NPR",
     "country": "",
     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7688x5125+0+0/resize/7688x5125!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa4%2F83%2F3f4f13ff4bc0bc0e75c4c41eb23f%2Fap26337441754642.jpg"
+  },
+  {
+    "id": "daa37f39303bceb651d5f5",
+    "title": "Global markets await US interest rate amid pressure on Nvidia",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFAyZjI1THJQNjJGRExlQkFhTjlZM19NMjE3R294MFR5aDNiZzZJSVExcUd5alFMdV9QMVotaGtDSQ?oc=5",
+    "source": "jawlah.co",
+    "published": "2026-12-03T14:24:06Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
   },
   {
     "id": "44550e8e1e6f24430aa99b",
@@ -204,6 +492,18 @@
     "image": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675"
   },
   {
+    "id": "17cde5b1e97da792cd48b6",
+    "title": "He covered Burford as an analyst. Now Mark DeVries will lead its investor relations.",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNXU0Nkt4V05CWWlEd2NybGlQQnR1V3lFSjlkaXd1RDQxenhVWnBZNmVKVDREakZacWlaOGFTemFSc2FieUhVamJzRjJ5N2h3Wk8wQmFFbkcyMmhXZm53Qk1zdWdTWW44bW9JLUlXUjQ3SE5iX1I0ZlNxclR2d0NUcko2YXRVMzRCVjdpZ3VKTWdqY0VER1Y1QXdyV21ZTWVCWVlYdXV3SGpzeW1ZTmJxZVJ3?oc=5",
+    "source": "Stock Titan",
+    "published": "2026-12-03T14:13:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "1ad542ceb95d3574b041ee",
     "title": "Ford rethinks hands-free driving from the chip up, starting with its Fathom electric truck",
     "summary": "Ford said Wednesday the advanced driving system is inexpensive enough to make the hardware standard on all Fathom vehicles, which are expected to go on sale in 2027 with a planned starting price of $28,350.",
@@ -226,6 +526,18 @@
     "topic": "Technology",
     "country": "",
     "image": ""
+  },
+  {
+    "id": "bd209599b279ad0eaa6e78",
+    "title": "Australia’s planned AI copyright shake-up in doubt as Coalition declares it’s ‘not convinced’",
+    "summary": "Labor government expected to release draft laws covering datacentres, copyright, privacy and security in 2027 Get our daily political email , free app or daily news podcast The Coalition has declared big AI “hasn’t made a convincing case” to change Australian copyright law, with resistance firming to Labor’s looming legislation threatening to shatter hopes o",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition",
+    "source": "The Guardian",
+    "published": "2026-12-03T14:00:18Z",
+    "category": "Technology",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/3f8a96b300626b709c624088c646a6bb4534d880/497_0_4956_3967/master/4956.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ae67d2c590a321dcaef02a592f19e6b2"
   },
   {
     "id": "a5aa0f33da7ac3ed36c768",
@@ -274,6 +586,18 @@
     "topic": "The Verge",
     "country": "",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Leica_Q3_43_Monochrom_03.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "f006af7335854e6a02f814",
+    "title": "Invesco Releases 2027 Investment Outlook \"Beyond Concentration,\" Expects Continued Economic Expansion and Greater Differentiation",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNUjRvdF91aEc5dThvc0RVbDdhMnAyVzl5SERTSUtzNjhyT1hOOG8ySjItX1JXa0Fwa2FWREVhZ1pxMXNTdzlBVzBISHdhX0oxYkppbFRkYkFENjhTVFFEYXY5aFJFd3hZQ2pvZXh0cG1WWEZPY1N3dU5oMUtGS0hETEV4NVFVaUlzRzVCY05YRzZzQnd0eVhtOHJhSXVYUmJoR1ZtR1ZiZDZYZjhKa25fVlNLWXVpdU5NMHhWTTRSUXZxME9IQlZkdFlPSWx1THZOZklUSG81YjA3bElLQ3RwX0JGNXJwNEh0VjB5eHhOSkEtYjkxUGFZMVAzdW1sTDd1R3F0Y0pmMXR0dkFZdHdJ?oc=5",
+    "source": "PR Newswire",
+    "published": "2026-12-03T14:00:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
   },
   {
     "id": "24b02627aec5af0671b08b",
@@ -332,6 +656,18 @@
     "published": "2026-12-03T13:38:29Z",
     "category": "World",
     "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "2ce731d01174f314678468",
+    "title": "European Stocks Rise, Bolstered by Industrial and Tech Sectors",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN0lPdUpGbGpVQVRxekx4ZkJjV3BKbWhZZldQTkd6N24zc1JOdl9zVjdsa2dPZWdXZ3M0UU9Wd18waWRHaHJUNC1mWGZzbUZaR3RsNF9Pb0ppOGkyOUpjMWpZRzdZV2RjQTJrQ2NaYWhOd3kzZFMzT0d5MmZONUNVbHJONTA4ZUxrR3BhUXo4SDFpdw?oc=5",
+    "source": "صحيفة مال",
+    "published": "2026-12-03T13:20:02Z",
+    "category": "World",
+    "topic": "Europe",
     "country": "",
     "image": ""
   },
@@ -612,6 +948,18 @@
     "image": ""
   },
   {
+    "id": "106274ffb94042a1716e1e",
+    "title": "Why East Africa's Wealthiest Families Keep Investing in Familiar Industries",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wcFRIempTVHNLUnc5WnFoSVVObWt0THd6NEUydGwtYllqSmcwRGhGbGdWemFUUXRsenpNM2pteEJtYXRYci1ENTBjcjk5R1FOUmJyR2gzUGFsZUFoUWJGa1JLRFJJaWR2?oc=5",
+    "source": "Uchumi360",
+    "published": "2026-12-03T11:12:45Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "860ddf90a78cb399b0453b",
     "title": "Make Europe great again: how the rising far right wants to emulate America",
     "summary": "Proposed tax and spending cuts based on a hostility to immigrants are right out of Trump’s playbook. But will Europeans accept more threadbare states? France is in flames. Spain’s far-right Vox party just got a shot at government. Germany’s extreme Alternative für Deutschland (AfD) looks set to become the largest force in the Bundestag . Europe, it seems, is",
@@ -888,6 +1236,18 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg"
   },
   {
+    "id": "767c506e033f4fc3e197dd",
+    "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GZXUxZlBzeDlVQUZqekVxWFUyWHN6REREcFBfNjdlSURoeHJvY0ZNd0lzQkZUWXJVNEU3aG5qZWNSMmcwaEtrai16S2RHZkY3aFBjc3YwRE9sejg?oc=5",
+    "source": "BBC",
+    "published": "2026-12-03T09:48:56Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "39d7877a75c5dcedd443e4",
     "title": "APEC 2027: Viet Nam steps up engagement with U.S. business community",
     "summary": "",
@@ -996,6 +1356,18 @@
     "image": ""
   },
   {
+    "id": "69d218f584c492d55d710c",
+    "title": "Walmart picks former BlackRock Asia head to lead its Indian e-commerce company",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNVBsSE00X0xjVWhqYjJrSDNnUmpPX0hTZEdHb0YyUVBGZjZtWWdlRDM0dUN4ZWNEUGtUMmhtcF9PN1JoOTNNNkw1QUV2U3ZGMkZ3TlVRS044OWVWNGJVSjk0aUtfOUQ1UVRSRFU3ZkFNZjNNNkQ0YXlQWV92Q1VQaXUya0pMQdIBiwFBVV95cUxPeF80LWxfVkFIYlhIR2ptZ3RUVzEzQjJJakZBQjdPcXhLVmdMYndBSW84SExIbmFJam1GWWRQSmpCLWs2d0xQd1pQVW1MY3NrMWdRTV9kRHBWSmFGVkFiVkM2VkhtZEpnVExoZHBHR1NleEFSVUNUS2wyOE9ZR0d5RWxDMkhTQ3NwbHpF?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-03T08:24:59Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "1d528dc607b5439a85bf8f",
     "title": "Hensoldt To Deepen India Presence With Tech Transfers and A Software Centre in Bengaluru",
     "summary": "",
@@ -1016,6 +1388,18 @@
     "published": "2026-12-03T08:17:43Z",
     "category": "World",
     "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "152acbcd2a1d1cbbefb458",
+    "title": "Stagwell (STGW) to Acquire Future B2B, the Business-to-Business Media and Marketing Division of Future PLC",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLVFtQW0wRk9ncFZvaTlSYXoxZlZualFWWldWaVdMbEpZV3NwOUtCRVUzQzBvRUczOV9hamlDaVM3VFVYZnVUcm9udTZOeE1aUlpEREs5amNtbWdPcEtKWTRoaFNpNkRsREtYNC1YTEFxNUd2ZlBVMWRMelRuNE1mYm9LZ3ltS3RpYWtWdF93a3Z3ZzZaazRZTVcza2pUc1lmek1TbEFPLV9ULVpTM1Z6RXdwZmx5T3R3dzBNbldnV1p2NkxybFdQTDNReHp6NTNXajlrUFJrWWpDMEZhci03RDdHYWVVWjhVOWkydXZ6QV8?oc=5",
+    "source": "The Detroit News",
+    "published": "2026-12-03T08:17:17Z",
+    "category": "Brands",
+    "topic": "Brands & business",
     "country": "",
     "image": ""
   },
@@ -1212,6 +1596,18 @@
     "image": ""
   },
   {
+    "id": "f4b397ddacbb806d92e14f",
+    "title": "[Pigeon FY2026 Q3 Earnings Call] Pigeon Raises Full-Year Operating Profit Forecast to ¥14.8 Billion; North American Nursing Bottles Surge with Pigeon Up 130% and Lansinoh Up 70%",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yc3hWQ05xRzlET09FZk1nTmlid3hZX3kzOTlnaGpNWmJHNGU2aDJLUHNsUjFsLWc0Y3k4WjdKM1hnYkdaZWhCNGdjMW1hUG04UWxXX1RBTWotWU96a29iUQ?oc=5",
+    "source": "finance.biggo.com",
+    "published": "2026-12-03T06:44:00Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "cfd614a73bae90aeb4a7b6",
     "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
     "summary": "The sinking of the Halima container ship near a Cuban port last week has been a windfall for residents suffering from the country's severe economic crisis.",
@@ -1326,6 +1722,18 @@
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYy1YNTR5MG04Rmt4azVITHNScV9vWFJ4ZTJyQzBNX0lDaWlkLVgxcVBrZ0EtSlk0TXQwMEM5QmdwcmltTXc3V1VYLUtpZnBNM0UxaERvN1pKQVYtWTlSVFN1dUFoeS1ORVprS0hKeXpJNTRCVzR6d3Fqb3hCLUoxU2hmay03VmJickVSMUZacTBRUUNUVmx0UmwtWFAxc2pEczN3WWxYcFpjM3oxME8tQWVhZlJaVGxVUDRWQg?oc=5",
     "source": "Belga Share",
     "published": "2026-12-03T05:31:13Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "ac07116c7330a83d5fd296",
+    "title": "Which jobs are set to grow or decline by 2032?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTDgtSnBRNHlYTlJhSDY0Vl9WNElJdW9kYXd0Z2dhalY1Vkx3QWo1RVhXRm1HX2p4dUhtV0VJUjhndHNkUGY3czBPM1owaGdTWHFoeEJsSDUtYWtZQW0tRlQyVkFGU3lfb2VQT3JhOWFRRnVCZGdmUUw2YWxnVFozRUhtd3NlVUlxQWZyblB3eDRXaTAyRDNQVHJ0NEpaaTA1Ny1BNThibzh0b0VxQTk5cE5Qc0FtUDg?oc=5",
+    "source": "Euronews.com",
+    "published": "2026-12-03T05:30:47Z",
     "category": "World",
     "topic": "Europe",
     "country": "",
@@ -1860,6 +2268,18 @@
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/s-l1600-2.jpg?quality=90&strip=all&crop=0,0,100,100"
   },
   {
+    "id": "6d389699ae7d3ad9c0c14d",
+    "title": "What C3.ai (AI) Said on Its Q2 Earnings Call",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT1FSV1BRWUNGQlp1Um1sSFduZnMzM3BpOTF0d1dlZ2RHVTAzVWVleHBYZHItWlppQlFEYnN5cFlmZWFxVm9fbnV5RTBvWHZhenNlMEJpTEVVTGczdml2S2t6blhHcU5JTVFseFM0NENyNW5uSVRuNkdqS19NZ0p1MEMxRVhpVm1aejU3b0tjNlJ6VEhUSGdUclpYTDNhMjY2SHIyaEtB?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-02T23:12:52Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "32997bbb3c7e5448a514ce",
     "title": "The iPhone Duo might have more hinge issues",
     "summary": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 and up foldable phone. But users have run into other potential problems with the [&#8230;]",
@@ -2364,6 +2784,18 @@
     "image": "https://techcrunch.com/wp-content/uploads/2023/10/telehealth.jpg?resize=1200,675"
   },
   {
+    "id": "50c16952e68b0fd3f14cd2",
+    "title": "Brazil sees first quarterly GDP decline since 2021",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iazVXdm9kaEdPcFp1SHc3T0ZKSDVwRzFzVHpiWkQwZDNtZlE0dmFjazZ0V0NfTUI1Y0s2Snl1TVpKeFRiZW5UOEJNNWM3eFY4b0prZ3pGcXpTZFNRQTNpQUoyNWlNc252SDhNYWliU0NwcS1kalE?oc=5",
+    "source": "AFP.com",
+    "published": "2026-12-02T19:05:04Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "a9b914539304a6ac687ae6",
     "title": "John Hancock Multimanager 2015 Lifetime Portfolio Q3 2026 Commentary",
     "summary": "",
@@ -2806,6 +3238,18 @@
     "topic": "BBC News",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64d1/live/b3d49d50-ee61-11f1-b48a-a788ca38e8ae.jpg"
+  },
+  {
+    "id": "7d5fe7dde1c44bb3e65bb5",
+    "title": "India GDP Growth Near 8% Strengthens the Emerging-Market Growth Story",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU21hQTFoX3hHSzA0amYxQ2NoV2FETVVFQzRtVTQxVUNZcnhuUDlIbG0tWDJKbUlzTFVsckJvMGYyUlhvNnVvRFZJUjN0WXNKeTBGTExFdUVSUVkxdnRCc0NMMi1BUElPTm5rUW42RW1yRTNBNHUtTjJhY3RfQ2tEU2pHb1d4S00wNDlYVTd2LURrUy1zREJYUlJja1l3M0h5ZWh3OFRnM2hWZw?oc=5",
+    "source": "kalkine.ca",
+    "published": "2026-12-02T16:07:00Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
   },
   {
     "id": "cc755601990bba4c706c64",
@@ -6108,6 +6552,18 @@
     "image": ""
   },
   {
+    "id": "e4ffc559390c32c7cbfec8",
+    "title": "Tech unicorn companies list & tracker",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55SFZfSXlGb1l4ZXVjYno0bjhsOWxKQ1dnWXVyd3lUc2R0cm5KSkxmTTM2WjFXdS1ZTVc3QjRWdnlndGZVeVMtbEJPUV9mZl9nNTNoZXpleHhVNDJFeS1HVVU5TVVGWEF5M2VjTEtfeF9TZw?oc=5",
+    "source": "PitchBook",
+    "published": "2026-12-01T18:00:00Z",
+    "category": "Technology",
+    "topic": "Technology",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "086f822d24ec1c2a3faf1a",
     "title": "Beats’ fitness-focused Powerbeats Pro 2 are still at their Cyber Monday low",
     "summary": "With the new year just a month away (!!), now is a great time to save on some fitness gear if you want to get a head start on your resolutions. Luckily, many of the best Cyber Monday deals we found are still hanging around, including one on the fitness-focused Beats Powerbeats Pro 2. Right [&#8230;]",
@@ -8732,6 +9188,18 @@
     "published": "2026-12-01T08:00:00Z",
     "category": "World",
     "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "5c7e1be6cfdea11c4786e4",
+    "title": "10 Top-Performing UK Dividend Stocks",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZXcxYmZHaVZiaDd6RGJIejAwMFZqd19qUm1QS05YSVdkWTdqbVQ3SnJfTFkxenBUd3A5M1NiT0U1YjY4TXVIdU9GOG1zRWhFaFFVTjRWMWsxOVdwZVFSOU1qSEEtWmltaVVSTUJrd0JCOGlDUUFmUmhjX1VrRV9oNkxtUVE3VEE?oc=5",
+    "source": "Morningstar",
+    "published": "2026-12-01T08:00:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
     "country": "",
     "image": ""
   },
