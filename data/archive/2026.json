@@ -1,5 +1,101 @@
 [
   {
+    "id": "45661b8941e1b12706b6f6",
+    "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "summary": "The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns.",
+    "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-03T21:15:15Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg"
+  },
+  {
+    "id": "94bcc8641b1b8f6ddf04f8",
+    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+    "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to [&#8230;]",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+    "source": "The Verge",
+    "published": "2026-12-03T20:22:46Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "f1318df539535fd6bfd3d4",
+    "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
+    "summary": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge the price, but an opportunity to get one while also saving some money? I must [&#8230;]",
+    "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
+    "source": "The Verge",
+    "published": "2026-12-03T20:13:23Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25072864/110923_new_Playstation_5_Slim_ADiBenedetto_0001.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "852a4b89227eeb9d7d4d4f",
+    "title": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
+    "summary": "Isha Khan told staff of her departure after Nakba exhibition drew heavy criticism from Jewish Canadian groups The head of Canada’s human rights museum has resigned amid mounting controversy over an exhibition exploring the historical displacement of Palestinians. On Thursday, Isha Khan, a former human rights lawyer, told staff at the Winnipeg-based Canadian ",
+    "url": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
+    "source": "The Guardian",
+    "published": "2026-12-03T20:07:38Z",
+    "category": "World",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/039fcbd4d035f5baf7dae92a30dc897e9064c346/126_0_3780_3024/master/3780.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7c8eac7df92a512599ccdb5eeb0ad9e0"
+  },
+  {
+    "id": "d2473b0fef1d2773184b21",
+    "title": "The most important indicator in AI hasn’t turned red yet",
+    "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "source": "TechCrunch",
+    "published": "2026-12-03T19:59:55Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/01/Screenshot-2025-01-06-at-10.13.37PM.png?resize=1200,588"
+  },
+  {
+    "id": "6c88cc0705e85188ea43fc",
+    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+    "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+    "source": "TechCrunch",
+    "published": "2026-12-03T19:52:11Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756"
+  },
+  {
+    "id": "cff775014d547d433c8f27",
+    "title": "Big Tech’s AI encryption warning puts Middle East's digital ambitions on alert",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWjlsYWlEUlh3b0pYZW9MbVVDQ2tXVHhEQlhGeTRmUGtwajZYOXlnMk5md1BtX0cxdGM3R3ZKZW8wcVc5eFdLaUZIVFdGdXZkb1JxdllON3g5MTRQaDdBeTluTVoza0lISWU1bUZnTzlnMHV0MG0zUGhKVUV5dkpONjFZcFhKellQUlF1NmJmdHU1OHVGdDNndU1xOFdfRzZiczVHZlRhYnNwWUdwYTEzR0ItUHZseWp0UWc?oc=5",
+    "source": "Al-Monitor",
+    "published": "2026-12-03T19:44:51Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "fa6b876481770b7541987f",
+    "title": "CourtAvenue Launches Corporate Advisory, Appoints Preller Chief Advisory Officer",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcTg5RVJCMXdKdGdJOXYxS1JsZzVYMFlWcF9iNWotRlU3VGgzNkQtZll2Rzl3bEdxbUdQdW4zTEsxeTBJWFZkclo2Ri0xYjFGX0Y0Qmotb2ZSRzg0dVM4cGxzdDBJLVdUSHJlOXl1QkxINnc0U0ZkMGVELXF2TW5OZ012dHVidnd1VzFlekhlY1JKUzRPZzdJNjJ6NHQ4eTNJdTdNLQ?oc=5",
+    "source": "Roastbrief US",
+    "published": "2026-12-03T19:25:24Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "e371d90fc56ed95ed8c5ff",
     "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
     "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
@@ -46,6 +142,18 @@
     "topic": "BBC News",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg"
+  },
+  {
+    "id": "2d657c117149f4200de4d0",
+    "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+    "summary": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
+    "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-03T18:50:25Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/83ce/live/ff1c0300-ef3f-11f1-be65-512cd77945b3.jpg"
   },
   {
     "id": "267718e9a6d402eefd5f9d",
@@ -312,6 +420,18 @@
     "image": ""
   },
   {
+    "id": "a4dbef7adee1684aa84a84",
+    "title": "Moldova to Require Food Businesses to Meet EU Modernization Standards",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOEtETHlSbHVxdVkzaExCLXNEWnNIQ2dPZ3phd2tiUDhtaURGTzhpSnNRa0gwekYwc0tNVmUwclBtNWpReWZycVBZbXZUOUtXdlNIMGhXeFNKZjBfOWJETGpxb0F1b2FhTVl4YVdMRkd6QW5NVTc5V1RwSi02d3FIOV9DT0UybEJGNG9JVHZEVlR1Zk90a2RuUTM1UTUyaUFvMkR2X29adjFOZENRQVRuNlVqc3FCamMwZXc?oc=5",
+    "source": "logos-pres.md",
+    "published": "2026-12-03T16:54:42Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "8277e104bd7a74ccec7853",
     "title": "EU Losses From 2026’s Extreme Summer Weather Top $120 Billion, Study Says",
     "summary": "",
@@ -462,6 +582,18 @@
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpbWJhQ0tCZDhHSG1tVElrRzNfZGN3bW9yUnF0RWZjc0ZvS1BlaDdXQmJ4bGJlclRXb1l1VEM4R0RZRkV4aXpmaW02MUkwd0pkcWwxM0ExWVpLNzRnS2huT1V0ZXNUbjlCQXJMVll3VVJnb2dGSDdONA?oc=5",
     "source": "Invesco",
     "published": "2026-12-03T15:55:19Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "d9ce5fffb1a65a435761bb",
+    "title": "BP sets up $6 billion fund investing in US Treasuries to draw lin",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX0ozTi1hY0c0NVFCNXVGMjgxTWh6VEhPczlRRXY0MW9UdlE1cm1MREh2ZGVNdW9nTWtoWVVMaERoa0gwWmZYSThCOUdtUFd6S1gyd2NVT1l3YXRfQjRONWwySHdMMXpWcmdGRnNuXzIzQlRoUVlpWGhsNFk0NEZqYmV0S09fcFMwVnl4RnlQdFRHSmFReGxCSWhuNnpRaVE?oc=5",
+    "source": "Global Banking & Finance Review",
+    "published": "2026-12-03T15:48:28Z",
     "category": "Finance",
     "topic": "Global finance",
     "country": "",
@@ -1140,6 +1272,18 @@
     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x4644+0+430/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F9c%2F2ee312a74746bb78696bffbe11d8%2Fgettyimages-2307913615.jpg"
   },
   {
+    "id": "7455d46e242dd10d398d76",
+    "title": "The Hershey Company Announces Intent to Acquire BUILT Brands",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbldHV1ZtZWxoNjVSemtCa2pXUGRPTWNPQlpOYXlueHRYWGxTS1NkNkVvOFJPZnp0ak5qbVpZU1dIMjBYOFBYQWEwYkdkeGxYaFJPT3NPbm1oaDNKTHNNTkVqaTFEWkxoSlpYV1RxeU4ydGRpU2RiUG1OUC1rZDZjcVpUYjA2bVZhYnYzaDBDVkJnd1ZNNC1CclNrV0dJSi1QTjkzb1RxNlpLbElwR3hZeGs3YVFpaFA5Z1o0andYd1oxVS1ULWpfbkI3MUpYZ0xJelRyY01vbzRtcUhE?oc=5",
+    "source": "The Hershey Company",
+    "published": "2026-12-03T12:18:34Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "e7cc4a45ad438b8820a6ca",
     "title": "Remgro Backs Stitch As SA Payments Startup Expands Into AI Software And Lending",
     "summary": "",
@@ -1196,6 +1340,18 @@
     "published": "2026-12-03T11:51:15Z",
     "category": "Technology",
     "topic": "Technology",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "9b36d386c6e88b1226e6be",
+    "title": "IMF Executive Board Concludes 2026 Article IV Consultation with Norway",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNHBkcFBEVENxODMzcFhZTGNkNmpXYkp3d0VQYVJPMDdoZkFNMEpkdUJOSkJaYnJEcHFTSWdyaEx4Nm5Jb2Z3U2k3b1NiQ09hTmFxSk00eEw2NzR0ckVKc0Vkb0lFc2FKTHhOamhfckEzcEhqSDZhZExMRWxoX2gxdFJLNTJPdkxaSUJFS0hOUFVRT2poS0FZdWhOSmx6UjV6WEhQWG50MnM2NmsyXzZnNEdzbXVWNUU?oc=5",
+    "source": "Disruption Banking",
+    "published": "2026-12-03T11:46:46Z",
+    "category": "Economy",
+    "topic": "Global economy",
     "country": "",
     "image": ""
   },
@@ -1856,6 +2012,18 @@
     "published": "2026-12-03T07:12:23Z",
     "category": "World",
     "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "96ba45f125d3d8202c8849",
+    "title": "Commission takes stock of EU Agenda for Cities one year after its launch, and announces €62 million for urban innovation",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTDlicWNFN1NCTGUtaWp1X0FHbWJKNlNWQm5GZE9SdFVGZS1mWkpGT0hDa3VHMlk2SG5Dd2JKcXZFTXNoeUhpS2JtNnpoSXVmaUZrRUt6WnFIdTlBRl9CekVVYWtWZ3EtdHVQN1NYYkF1WHVUQVhPNlhzdXdjaGNWRGJTZU5Ga0pBMzJjVFVsemkxZkVINmh5dmw5bzZwdHE3eng0R280TVoycTBfbVB1SFAwUlRPLXpLcXdpMDNDYjEzZTNJYjc4b21FdEJpYzdhM3pJeVhJUDUyMFExUVFGQjAwV2EzeGJTZTdnQmV3?oc=5",
+    "source": "The European Sting",
+    "published": "2026-12-03T07:08:10Z",
+    "category": "World",
+    "topic": "Europe",
     "country": "",
     "image": ""
   },
@@ -3660,6 +3828,18 @@
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268386_iPad_Air_M4_AKrales_0020.jpg?quality=90&strip=all&crop=0,0,100,100"
   },
   {
+    "id": "a17889c6f01f1566b1498c",
+    "title": "Warren Buffett Dies at 96: The Investor Who Built Berkshire Hathaway and Redefined Long Term Wealth",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWlJheHlHMjFheU8zOGdBQ1Fjd0pibWUyT2gwdnlwWkdGM0FfdUF4SmtJMlAxQTU3YWNwX0pocTd0TngtSGdyeTVQRVpkNjZfSXFYcklkRHVKSUY2Q3F6MXdLZDR2RW5NRzVIREpheUlycEZOMUZwQ3ZCZnEwZHNkYUNEMkpWSnRvbXFTV3lRMkE1c0dGa1NiUDdhbUNTVE52ckFxeHdoTWtFby1FMy14VHp6V2VvZnRJTGo3UkdYSUlPYkFmUVRUNkhYQTR4VzFRVFBZRnJB?oc=5",
+    "source": "The Voice of Africa",
+    "published": "2026-12-02T15:51:34Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "4f8aab370052911a72572d",
     "title": "Discovery Loop Raises $1.2B Seed to Automate Science and Engineering",
     "summary": "",
@@ -3790,6 +3970,18 @@
     "topic": "BBC News",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b31e/live/c76c66b0-ee5f-11f1-b48a-a788ca38e8ae.jpg"
+  },
+  {
+    "id": "306e4b2f12a1cac936a410",
+    "title": "Dangote Refinery IPO Raises $2.05 Billion as Africa Records Its Biggest Stock Market Offering",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVnpNY21aR0xrcEgwTjlld19mdlZFYzZmT2dpeXVRYTB5RG1Oc0RzckdBb0d2Q29jcklzODRoeXIxTk0xZmhOMWE1cHl3aC1jZXpmcmxwOHdIQXF6cGdGV3VWVWVBRl9NWDZZRHFIOFdhUnAyVDZ2VTBVdldVbjdIRUIyRFNCMkZ2WGFFNk5kYnhCcXpuMUhKZHd5RzBMOXctT29nWDh2aTE0SGF1em1lMHVPX01NclFmSFE5NmFDczJ0OUhqR3VkM29VaXFNZw?oc=5",
+    "source": "The Voice of Africa",
+    "published": "2026-12-02T15:21:32Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
   },
   {
     "id": "decfd830784a048c5d514d",
@@ -4126,6 +4318,18 @@
     "topic": "The Verge",
     "country": "",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindlescribe1.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "1f615ca370e00fe7371c48",
+    "title": "Fender Welcomes Leo Fender Home",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wZ1U2dzB3bExBcFc0b0trbUVrTHVfcFQ3U2tyQ2tNWnRTQVFQQ0h5RlFRVUIwZE9nYlVzT0ZpNUtKa0NKajZKT2JVWmhjLUo3cDU3Mm90S29sd0stQzJiVXRyUWMtV3duUEtjTXBIQlpXMlNyX2JmQk5uSQ?oc=5",
+    "source": "Fender",
+    "published": "2026-12-02T14:00:00Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
   },
   {
     "id": "42c6f8316def986fee564e",

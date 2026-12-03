@@ -1,6 +1,138 @@
 {
-  "last_updated": "2026-12-03T19:30:34.359431Z",
+  "last_updated": "2026-12-03T21:31:52.776637Z",
   "articles": [
+    {
+      "id": "45661b8941e1b12706b6f6",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "summary": "The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns.",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-03T21:15:15Z",
+      "category": "Technology",
+      "topic": "BBC Technology",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "id": "7ce47c7dcc1946c45b571b",
+      "title": "IMF Renews Warning to Central Banks Over ‘Fiscal Dominance’",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc3NTcFBpMWN5NFdKSzZkMkVhQ3U4bXpzZHVWOE1MUDRjM0tLdVczLTdORFVxalFHaGFpZUxvUWlSNDRsMlpGX05sS1lkcjhISWQtWXh5cE80S2ZzUDg5NTlSekhDRE9oRHdac2F2S1NGMFMxZVZzdnV0S0pFLWhpTDlORk00R1l0UWI0MEhFbEVXejdzTEQzU2xUcEdEZ2VJb2dIMjVaRF9GeWFhazgyag?oc=5",
+      "source": "Bloomberg.com",
+      "published": "2026-12-03T21:04:15Z",
+      "category": "Economy",
+      "topic": "Global economy",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "94bcc8641b1b8f6ddf04f8",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to [&#8230;]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "source": "The Verge",
+      "published": "2026-12-03T20:22:46Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "f1318df539535fd6bfd3d4",
+      "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
+      "summary": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge the price, but an opportunity to get one while also saving some money? I must [&#8230;]",
+      "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
+      "source": "The Verge",
+      "published": "2026-12-03T20:13:23Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25072864/110923_new_Playstation_5_Slim_ADiBenedetto_0001.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "8bc605da2301a014406f5b",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-03T20:08:37Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg"
+    },
+    {
+      "id": "852a4b89227eeb9d7d4d4f",
+      "title": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
+      "summary": "Isha Khan told staff of her departure after Nakba exhibition drew heavy criticism from Jewish Canadian groups The head of Canada’s human rights museum has resigned amid mounting controversy over an exhibition exploring the historical displacement of Palestinians. On Thursday, Isha Khan, a former human rights lawyer, told staff at the Winnipeg-based Canadian ",
+      "url": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
+      "source": "The Guardian",
+      "published": "2026-12-03T20:07:38Z",
+      "category": "World",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/039fcbd4d035f5baf7dae92a30dc897e9064c346/126_0_3780_3024/master/3780.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7c8eac7df92a512599ccdb5eeb0ad9e0"
+    },
+    {
+      "id": "d2473b0fef1d2773184b21",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "source": "TechCrunch",
+      "published": "2026-12-03T19:59:55Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/01/Screenshot-2025-01-06-at-10.13.37PM.png?resize=1200,588"
+    },
+    {
+      "id": "8c823d15eb8a6f724399bb",
+      "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4M1VXUU5QSjBURmczcEQwaUZxMEtkZnc4eS11dzRacngwbDhjUjh2aWdjU1R0X09qVGpLNlBRZlZrR3dhUThkbDl1VGY4SGExamJJOXhxYThkYllPbWVtWThUdnpoNExhWllPMFptdFpUYndSbVZOdndNZGdqQQ?oc=5",
+      "source": "The New York Times",
+      "published": "2026-12-03T19:53:31Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "6c88cc0705e85188ea43fc",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "source": "TechCrunch",
+      "published": "2026-12-03T19:52:11Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756"
+    },
+    {
+      "id": "cff775014d547d433c8f27",
+      "title": "Big Tech’s AI encryption warning puts Middle East's digital ambitions on alert",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWjlsYWlEUlh3b0pYZW9MbVVDQ2tXVHhEQlhGeTRmUGtwajZYOXlnMk5md1BtX0cxdGM3R3ZKZW8wcVc5eFdLaUZIVFdGdXZkb1JxdllON3g5MTRQaDdBeTluTVoza0lISWU1bUZnTzlnMHV0MG0zUGhKVUV5dkpONjFZcFhKellQUlF1NmJmdHU1OHVGdDNndU1xOFdfRzZiczVHZlRhYnNwWUdwYTEzR0ItUHZseWp0UWc?oc=5",
+      "source": "Al-Monitor",
+      "published": "2026-12-03T19:44:51Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "fa6b876481770b7541987f",
+      "title": "CourtAvenue Launches Corporate Advisory, Appoints Preller Chief Advisory Officer",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcTg5RVJCMXdKdGdJOXYxS1JsZzVYMFlWcF9iNWotRlU3VGgzNkQtZll2Rzl3bEdxbUdQdW4zTEsxeTBJWFZkclo2Ri0xYjFGX0Y0Qmotb2ZSRzg0dVM4cGxzdDBJLVdUSHJlOXl1QkxINnc0U0ZkMGVELXF2TW5OZ012dHVidnd1VzFlekhlY1JKUzRPZzdJNjJ6NHQ4eTNJdTdNLQ?oc=5",
+      "source": "Roastbrief US",
+      "published": "2026-12-03T19:25:24Z",
+      "category": "Brands",
+      "topic": "Brands & business",
+      "country": "",
+      "image": ""
+    },
     {
       "id": "e6baaec7f193416e513bdb",
       "title": "Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
@@ -11,7 +143,7 @@
       "category": "Brands",
       "topic": "The Guardian",
       "country": "",
-      "image": "https://i.guim.co.uk/img/media/7d94a001b03b68bf0cb99e06e5094af986fd33cf/421_0_4165_3333/master/4165.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=214a58ebca4e2b35b6d78066c5105f30"
+      "image": "https://i.guim.co.uk/img/media/60932ad79233b705c18b1ed85ab5eeeb5cc8d67a/673_390_2731_2186/master/2731.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=317a4ab6d1cf10e69806a292a3be1bd4"
     },
     {
       "id": "e371d90fc56ed95ed8c5ff",
@@ -62,6 +194,18 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg"
     },
     {
+      "id": "2d657c117149f4200de4d0",
+      "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+      "summary": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-03T18:50:25Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/83ce/live/ff1c0300-ef3f-11f1-be65-512cd77945b3.jpg"
+    },
+    {
       "id": "07f12cb937b11a775b5678",
       "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
       "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and you were lucky enough find one available at full price, if at all. However, [&#8230;]",
@@ -72,6 +216,18 @@
       "topic": "The Verge",
       "country": "",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/ss_39f75ae27f9b1a9c8d2d6ed93c672e88dac75943.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "d9924612e8e1a15af99008",
+      "title": "US earnings season - Q3 2026",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMUVkWHU5Q1pNaGRjOG5fdE1kQnBPSm5YRlY4MENZUzVWU25xNlZzQkFZN0NfUmtSU1BERUUzcnVXbkR2ejhjbEtKVlRhX1hxQ05mamx4STJkSlVPZUFIR1RqMjRNeFlSMFUxWFhNQVRrZnV1VnJOUnZIZHdMc2I4THNEekpjUmVa?oc=5",
+      "source": "Interactive Investor",
+      "published": "2026-12-03T18:35:22Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
     },
     {
       "id": "267718e9a6d402eefd5f9d",
@@ -92,8 +248,8 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1TmhBa0R6akNkV1RGbHJHY0F1ZXF3Qm5TRkVRZFVrRWRlTE5EekZQQVM2bDRZMUE2Qnc1RjBpcXZDcXFfWmR1M1FlNHJRd2NzeWlnQVFWbUJyNmZtWFItYkNMdW9wWW4yTGlzbmU2TFJ0Mzg0Z2c?oc=5",
       "source": "BigGo Finance",
       "published": "2026-12-03T18:25:00Z",
-      "category": "Finance",
-      "topic": "Global finance",
+      "category": "Economy",
+      "topic": "Global economy",
       "country": "",
       "image": ""
     },
@@ -123,8 +279,8 @@
     },
     {
       "id": "e80007847ac4e2bdf452d5",
-      "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
-      "summary": "Google is announcing a new experimental AI game-making tool, and Monument Valley developer Ustwo has already started using it. The new Google Labs web tool, called Pillowfort, is designed to let people build, iterate on, and publish 2D and 3D games, and it's designed for \"co-creation with AI,\" according to a Google blog post. It's [&#8230;]",
+      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer [&#8230;]",
       "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
       "source": "The Verge",
       "published": "2026-12-03T18:00:00Z",
@@ -156,6 +312,18 @@
       "topic": "BBC Business",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fd4/live/f96925a0-ef17-11f1-8cfa-0705f7da6c54.jpg"
+    },
+    {
+      "id": "2d4d8c7d93bdce21db8796",
+      "title": "Indian startups weigh the promise and price of expanding beyond the US",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQ1BIbC1qbWx4OVI4dWpRbWExd29YOHZrbVVUWHRRcGVXQ2N3V0Z1QjJrYUUzZ0tDSklEcHFRdnFqVDNaTkdDQUwzZ0s1eE5BYm9kTGMtV2ZXZkhWS0QyV2ZZckpuMGNzS3lsdXJHSTR6aWFteUtZMEFwRTRJMzNfb3h3alYydXExcHMtc2ZLY1RBS2d5WjAtRGtINkxtTzY1R0xVNHZrRFhNUlcxcEVYMjdXSWlMeXlkdEtmX3RfdHRFam9iQ19GWExhY0I1dXR1Q0RTbjRxS2VobDJvdXZj0gHkAUFVX3lxTFBaTFgtMTV5R2FWNEFnOGlTMURyQ09VbVNOZ21ueXZRWnpKY3VjUW1HRHBrN0lMYi1YOWFNSmtBMnBuTzJySVhFU3dVZEJvTEo5ZC1vRU0zZU1rZW5aeXpiNTluejZsSUo2RGp3OFN1Qm1wanptN1Y1Z2RmZkxXaXBrQ3FvY2ZLclZJSTVKUnRUNTRVUlBleVh6RDc5R3ducDVxOXdRbk9LRkdMaWNkeUJvbUpOUG1Edko2Skt3aHhuOXB4UVUtY0FrOG1wN3Z6bWpPaU9zc0lBemZrc1lYR25FSFhxTA?oc=5",
+      "source": "ET Entrepreneur",
+      "published": "2026-12-03T17:47:42Z",
+      "category": "Technology",
+      "topic": "Technology",
+      "country": "",
+      "image": ""
     },
     {
       "id": "cc81c93ee0e11daafa7c40",
@@ -338,18 +506,6 @@
       "image": ""
     },
     {
-      "id": "8c823d15eb8a6f724399bb",
-      "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4M1VXUU5QSjBURmczcEQwaUZxMEtkZnc4eS11dzRacngwbDhjUjh2aWdjU1R0X09qVGpLNlBRZlZrR3dhUThkbDl1VGY4SGExamJJOXhxYThkYllPbWVtWThUdnpoNExhWllPMFptdFpUYndSbVZOdndNZGdqQQ?oc=5",
-      "source": "The New York Times",
-      "published": "2026-12-03T16:57:12Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
       "id": "f25d133bdd18c176a5f7af",
       "title": "Artificial Analysis Launches Tokedex for Benchmark-Based AI Routing",
       "summary": "",
@@ -358,6 +514,18 @@
       "published": "2026-12-03T16:55:09Z",
       "category": "Technology",
       "topic": "Artificial intelligence",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "a4dbef7adee1684aa84a84",
+      "title": "Moldova to Require Food Businesses to Meet EU Modernization Standards",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOEtETHlSbHVxdVkzaExCLXNEWnNIQ2dPZ3phd2tiUDhtaURGTzhpSnNRa0gwekYwc0tNVmUwclBtNWpReWZycVBZbXZUOUtXdlNIMGhXeFNKZjBfOWJETGpxb0F1b2FhTVl4YVdMRkd6QW5NVTc5V1RwSi02d3FIOV9DT0UybEJGNG9JVHZEVlR1Zk90a2RuUTM1UTUyaUFvMkR2X29adjFOZENRQVRuNlVqc3FCamMwZXc?oc=5",
+      "source": "logos-pres.md",
+      "published": "2026-12-03T16:54:42Z",
+      "category": "World",
+      "topic": "Europe",
       "country": "",
       "image": ""
     },
@@ -372,18 +540,6 @@
       "topic": "Europe",
       "country": "",
       "image": ""
-    },
-    {
-      "id": "8bc605da2301a014406f5b",
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-03T16:49:43Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg"
     },
     {
       "id": "91c15e17662fcbd6dd26dc",
@@ -562,6 +718,18 @@
       "published": "2026-12-03T15:55:19Z",
       "category": "World",
       "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "d9ce5fffb1a65a435761bb",
+      "title": "BP sets up $6 billion fund investing in US Treasuries to draw lin",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX0ozTi1hY0c0NVFCNXVGMjgxTWh6VEhPczlRRXY0MW9UdlE1cm1MREh2ZGVNdW9nTWtoWVVMaERoa0gwWmZYSThCOUdtUFd6S1gyd2NVT1l3YXRfQjRONWwySHdMMXpWcmdGRnNuXzIzQlRoUVlpWGhsNFk0NEZqYmV0S09fcFMwVnl4RnlQdFRHSmFReGxCSWhuNnpRaVE?oc=5",
+      "source": "Global Banking & Finance Review",
+      "published": "2026-12-03T15:48:28Z",
+      "category": "Finance",
+      "topic": "Global finance",
       "country": "",
       "image": ""
     },
@@ -1157,7 +1325,7 @@
     {
       "id": "10f43f261bafadbb1b070b",
       "title": "Even an aggressive moratorium may not be enough to stop this huge datacenter",
-      "summary": "The state passed one of the most aggressive moratoriums in the US, yet hasn’t ruled on its impact on a major project When Grandell Logan was growing up, his dad would take him into the Big Woods, a 400-hectare (1,000 acre) forest on the Tonawanda reservation near Buffalo, New York , to teach him about plant medicines and the spirituality behind them. “It’s s",
+      "summary": "The Tonawanda Seneca Nation in New York is fighting plans to build a hyperscale datacenter next to a cherished forest When Grandell Logan was growing up, his dad would take him into the Big Woods, a 400-hectare (1,000 acre) forest on the Tonawanda reservation near Buffalo, New York , to teach him about plant medicines and the spirituality behind them. “It’s ",
       "url": "https://www.theguardian.com/us-news/2026/dec/03/new-york-datacenter-moratorium-indigenous",
       "source": "The Guardian",
       "published": "2026-12-03T13:00:52Z",
@@ -1263,182 +1431,14 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x4644+0+430/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F9c%2F2ee312a74746bb78696bffbe11d8%2Fgettyimages-2307913615.jpg"
     },
     {
-      "id": "e7cc4a45ad438b8820a6ca",
-      "title": "Remgro Backs Stitch As SA Payments Startup Expands Into AI Software And Lending",
+      "id": "7455d46e242dd10d398d76",
+      "title": "The Hershey Company Announces Intent to Acquire BUILT Brands",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iQjZTOEFJcmktRlNQTElzVTFTQ3lZZXQ2ckJmTDdTdmIwNG1GTmg4YnlLb1dJZ3VPNDNxcGk0XzU4YjNhYVRrUTFrZjNsRU9Gal9ubVVfc0FIMUdXN1Bsd3RsQjQ3YWppMkViN0tjalNPNzlvX1VEX1Nmcw?oc=5",
-      "source": "Tech Build Africa",
-      "published": "2026-12-03T12:05:17Z",
-      "category": "Technology",
-      "topic": "Technology",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "7ce47c7dcc1946c45b571b",
-      "title": "IMF Renews Warning to Central Banks Over ‘Fiscal Dominance’",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc3NTcFBpMWN5NFdKSzZkMkVhQ3U4bXpzZHVWOE1MUDRjM0tLdVczLTdORFVxalFHaGFpZUxvUWlSNDRsMlpGX05sS1lkcjhISWQtWXh5cE80S2ZzUDg5NTlSekhDRE9oRHdac2F2S1NGMFMxZVZzdnV0S0pFLWhpTDlORk00R1l0UWI0MEhFbEVXejdzTEQzU2xUcEdEZ2VJb2dIMjVaRF9GeWFhazgyag?oc=5",
-      "source": "Bloomberg.com",
-      "published": "2026-12-03T12:03:11Z",
-      "category": "Economy",
-      "topic": "Global economy",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "23092c20dac49202204018",
-      "title": "Turkish Stocks Are World’s Cheapest and Almost No One’s Bullish",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaGFQZG9mUXBVbUV5MDc3VEN4Q0tFdzhNQW45bG5jTHhEOVZSTzQ0aVVNNFMzeU9MQkNJY2FHQ2p5VFFlNm9Ra1ZjTWpuSXdpY0p4Zm5jbUhxdEFvbjljQlR4ZEVKRWUwZXZwNnVOdnRhTzRKX1VyRk4yb0lMZnQxdFk1X0pseGNvbDVQUy1MelQwbkE3dElXZkhSWUl1VTYwWW1HamdjNmZrSzhDNUc0NW1BRjI?oc=5",
-      "source": "Bloomberg.com",
-      "published": "2026-12-03T12:01:30Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "aeb3d75f11ae59eade5ab1",
-      "title": "2026 showed that Windows cannot be Xbox",
-      "summary": "One year ago, Microsoft said it would make Windows \"the best place to play.\" The company had just recently released its first \"Xbox\" handhelds, marketing the new Ally portables as the way to \"#playALLYourgames.\" While the handhelds technically were Windows PCs, the company kept dropping hints that they were the future of the entire Xbox [&#8230;]",
-      "url": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally",
-      "source": "The Verge",
-      "published": "2026-12-03T12:00:00Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/verge-ally-x20-sean-hollister-1-7.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "95f6ff56eb4cd44560dcd2",
-      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
-      "summary": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-03T11:58:17Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6811/live/042fd820-eee2-11f1-a0b9-812e845d8664.jpg"
-    },
-    {
-      "id": "ce9bd6720b298aec496dbb",
-      "title": "TiEcon 2026: India’s Startup Ecosystem Looks Beyond Valuations",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcmp0ckJwRXBCRlZvQVp6Z1A1RUlOdVhBTGVrYUhxM1RVOGNYNGNqNUstZDRYYVQ1RjJJS0RxQVlEQUpPM241RzVKSTVJeG1KeWhNWVZTLUdVQ2FwQks3OC1teVgxRFBTOWVzc0lzZW4xeFBLUWRKaVoxZ3RFNm16RUVCcDlXYlN3SUZ2NkZCclNsd0J0YmwtTUVDVdIBmwFBVV95cUxOcmp0ckJwRXBCRlZvQVp6Z1A1RUlOdVhBTGVrYUhxM1RVOGNYNGNqNUstZDRYYVQ1RjJJS0RxQVlEQUpPM241RzVKSTVJeG1KeWhNWVZTLUdVQ2FwQks3OC1teVgxRFBTOWVzc0lzZW4xeFBLUWRKaVoxZ3RFNm16RUVCcDlXYlN3SUZ2NkZCclNsd0J0YmwtTUVDVQ?oc=5",
-      "source": "CIOL",
-      "published": "2026-12-03T11:51:15Z",
-      "category": "Technology",
-      "topic": "Technology",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "4f3ad1339b4d489734d8ea",
-      "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
-      "summary": "Secretary of State Marco Rubio warns Russia's war on Ukraine could spill beyond its borders as escalating drone attacks raise fears of a wider NATO conflict.",
-      "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
-      "source": "NPR",
-      "published": "2026-12-03T11:44:42Z",
-      "category": "World",
-      "topic": "NPR",
-      "country": "",
-      "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
-    },
-    {
-      "id": "907f852ea6180a9e44a280",
-      "title": "Europe Asked for Change. Brussels Isn’t Listening",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVTdYR0NfTjRYVkVNODJkMzd2ZDFrX2gxUUhTV2RmaU1KM1RnMlB1ODdoU1ZSZFFxY1lvYl9SUTMxNk81OWxKclRDSXYxOG95QW1QUFdKWG9rZUhhaUd6SFpIQ2VHUUdCaE41VElqZ3B1SlozWWd3QWVhd3VFbGdIUzVFWUx2YVJXdjRSOFN0NUQtdHNVTlV1dG83dlo1ZWJr?oc=5",
-      "source": "Fundacja Warsaw Enterprise Institute",
-      "published": "2026-12-03T11:41:42Z",
-      "category": "World",
-      "topic": "Europe",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "57b49aa13c3d37e4270ac0",
-      "title": "IMF sees Syria’s economy growing 10% or more in 2026",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0tNTRYR2ZIWmZtMU5FZnAxVkNWX2JlQzBrMFFzV0Z0aGFhRWdmOXR1WUxxaHdmYnpjS3pGY0xtYl9xT2h6R25SVVg1M1M?oc=5",
-      "source": "سانا",
-      "published": "2026-12-03T11:32:20Z",
-      "category": "Economy",
-      "topic": "Global economy",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "dd36788cf7ff7b12c51dbf",
-      "title": "Ghana: From Wall Street to the oil board, 10 things about Solomon Quaynor",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV29aUkdUMy1BM2o4SUp5YjJpQjRvdi1OMFBYdXJSTE5TVUJ2TUhGbWhsNjkwS1JtOGhtTzlCWEhMTHZicXVRQTMwRVY4a3lMaFVFdnlQRWJRVWNpRmlfNEhMNEF6amt0TDZvVG56U1JDa1QyaEhoUXhFM3dhVGJyV0pBUTdFVzlsaUZ3d3NNMExDdjlKeTlUQVR0eDFWQmVWdlBNRXFaWjZyYUJDWGNQaw?oc=5",
-      "source": "The Africa Report",
-      "published": "2026-12-03T11:31:58Z",
-      "category": "World",
-      "topic": "Africa",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "9a3aae2c95445977b20d1b",
-      "title": "CIBC tops profit estimates as wealth management, capital markets drive record full-year results",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbEdlM3M0MjlCZXd3Unh6ellMNWlCR3lwTnAtTnl6YTVvbHg5bmJTcjQ2a1pTRlo5QTRhWWtqc0RhaUp1VmFLNTZIVDFGckpsSmpSZG00U2dmZWdvbFVmVWczOWhiN2dqbVhaR0dVNEJ4YUJWc2RabVRtZTQxWEt3ckdzYnZnVnloV0xZMlBtbHdRaHpVVzhXaFk1Y2ppb090dll5M0dLUFFiM3BTMnc?oc=5",
-      "source": "The Globe and Mail",
-      "published": "2026-12-03T11:22:33Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "21fe0ac6a98c61f0cac5fe",
-      "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd3h6S3ZSVmtuVjdqX2YxeGNOVVdMc3VuQlN4d2NWaFBJVUxvQzBjajNGeGdQRXlhXzlsczhmNDlSOXZLenpBN2gxMWVuN09ZX1EyaGg4alBUanBKNFBGbkdaTWt5aXlueWtGLURjV0NrbjNSNVJXYmh5VFozc2ZWWDlIOWtyeE5oclZPbXhzcFZrUVVfWXNHOHN1MzBDUDZMelN3N2JoX1FJYTU4ZEhObm5pdVM?oc=5",
-      "source": "MarketWatch",
-      "published": "2026-12-03T11:16:00Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "e79dbf4cf41bc9647fee0b",
-      "title": "Why Has the US Stock Market Gotten so Volatile?",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ0FWS2VBa1owdUhqMDJmTjc3YlhMTHdTbU9Dd0VLX0lLSjRHMGlOZkEyMGsxZnUxcmpiQmJIdVcxdm01ZFJsR3pPVmpROEt5R3M2bElFTDU5WDRpamMzT21Xam8tWHFXVEZnTjljNjVqY195RWhLbnEzeHB3VmRPREk0WE42Z0xQQlpfOA?oc=5",
-      "source": "Morningstar",
-      "published": "2026-12-03T11:12:52Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "106274ffb94042a1716e1e",
-      "title": "Why East Africa's Wealthiest Families Keep Investing in Familiar Industries",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wcFRIempTVHNLUnc5WnFoSVVObWt0THd6NEUydGwtYllqSmcwRGhGbGdWemFUUXRsenpNM2pteEJtYXRYci1ENTBjcjk5R1FOUmJyR2gzUGFsZUFoUWJGa1JLRFJJaWR2?oc=5",
-      "source": "Uchumi360",
-      "published": "2026-12-03T11:12:45Z",
-      "category": "World",
-      "topic": "Africa",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "59be09ec3b7a5efcbb4edb",
-      "title": "2027 economic and market outlook",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazk1SWlkR0kxVUJrdThCMmhUVi12eXJ4ZS1haHNtbmdMelRQN3RwQkd4RlRlaVhxOEhjcUtYMVdMZU5KeEFiMFlPVVVCaUtJdVlXS2N2NGVMSEFxSml5djNGbnlXQVMwVnBZV3lDMmRuZDcyVUxRQ1F2VkVHZGFGX18xNDI3clQ2N011ZjlaOEs?oc=5",
-      "source": "Fidelity Investments",
-      "published": "2026-12-03T11:10:58Z",
-      "category": "Finance",
-      "topic": "Global finance",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbldHV1ZtZWxoNjVSemtCa2pXUGRPTWNPQlpOYXlueHRYWGxTS1NkNkVvOFJPZnp0ak5qbVpZU1dIMjBYOFBYQWEwYkdkeGxYaFJPT3NPbm1oaDNKTHNNTkVqaTFEWkxoSlpYV1RxeU4ydGRpU2RiUG1OUC1rZDZjcVpUYjA2bVZhYnYzaDBDVkJnd1ZNNC1CclNrV0dJSi1QTjkzb1RxNlpLbElwR3hZeGs3YVFpaFA5Z1o0andYd1oxVS1ULWpfbkI3MUpYZ0xJelRyY01vbzRtcUhE?oc=5",
+      "source": "The Hershey Company",
+      "published": "2026-12-03T12:18:34Z",
+      "category": "Brands",
+      "topic": "Brands & business",
       "country": "",
       "image": ""
     }
@@ -6602,5 +6602,5 @@
       "source": "World Bank"
     }
   ],
-  "source_count": 22
+  "source_count": 18
 }
