@@ -1,9 +1,93 @@
 {
-  "last_updated": "2026-12-04T04:42:34.270631Z",
+  "last_updated": "2026-12-04T05:47:53.874226Z",
   "articles": [
     {
+      "id": "832660188153288c1efe68",
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-04T05:45:05Z",
+      "category": "Technology",
+      "topic": "BBC Technology",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg"
+    },
+    {
+      "id": "e41de7b060bd71fba94df7",
+      "title": "EE Awards Asia 2026 Celebrates Excellence in Electronics Innovation",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS3ViNm9rTlZVZ1kwZUlJOHJjSnZJMzNTeFRXdWg2ZHFrYlFMVFV1V1RKb0tYdUZGWjE5UWh6bWgwY3JtenFZUlJ5WWlpRE9PNmY5TE85N3cyYlJoa1JGOFNTUnNNeDdmSzVEWmJxd282c2d4STJPWGtYMnJZempaVk9HbXgwclhhNWtNb3dOZzJVWDM0ODl3?oc=5",
+      "source": "EE Times Asia",
+      "published": "2026-12-04T05:31:42Z",
+      "category": "Technology",
+      "topic": "Technology",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "401c398d0e96b00b0a331f",
+      "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+      "summary": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations Mark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure and incentives ahead of regulations. The prime minister said on Thursday that t",
+      "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+      "source": "The Guardian",
+      "published": "2026-12-04T05:24:32Z",
+      "category": "World",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/4c88d1add099c6c3b3ded55639b8edc0d08fe00e/488_0_5807_4648/master/5807.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5e18fe908ebe42637bea9eeb15898019"
+    },
+    {
+      "id": "9c2e4296673f586d58bb42",
+      "title": "RBI announces jumbo 50-bps rate hike amid inflationary pressures, robust GDP growth",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeUxvcGpTTlhZbElQWWRuVnM4aERjb0RkUE9VOU9CTzA3UkRsa3A5eldaUW8tRXVqQjlqR0FkMG55U21VYWs1VzFKQkF5MDhydklyZ3NCb2w0MG9ONlZpMkc5d2dwOWxyZjk4bGRVY3lmcTN3M0VOVG1peHZqNWowaDEtTHN3QTJaLWFnSjRIeGx4MHY5RDczX2I0a18zRG1BakZNcmw4bGg4aVBpLXpWTWNoNUN6eGI3cFJ4RGc1eWxoV3JlVjFoa3ZLZURUUm5VcjY0dnFERW9mSk3SAeABQVVfeXFMTXd1bjd6UTEyU2JNZ2hUWlpLNy1QNzE3aGJNcmJrbzFxbkYwdlJta0FjTHpabjQxX3YxYnFCeVVuQXkwOFU1X3hqNWYzVlJkdGlxX0Z0dk5JdTJzZjFYc3ZTTTQ4QVBnWWVvRVppWmFGbm9oWHJRNjhqaWlwZ3FiUzNCbHdOMU4xbXdPMzV6NUZCWkxLb0wwMGk5bVc2WlRpRFRSV0JhNWQxUVQ0OWxoSGZiS0FWUEdRYjJFWjNIYmRKc2JiaFM3WFpXTlgxMHJBYlBEdHZKRTlVMUxxWFFIM3k?oc=5",
+      "source": "bfsi.economictimes.indiatimes.com",
+      "published": "2026-12-04T05:17:01Z",
+      "category": "Economy",
+      "topic": "Global economy",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "ece2c92a52a9b6bb46f6cf",
+      "title": "2027 business outlook: proving AI value, driving efficiency and building resilience",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRVMyakhiMnJpUTJSR0VqcnhiQ3d2YUJuZzdTVGtodEx4SU1vcnZFUElKNDdwa3lTUnBEenRCWGhlWWlSek1UZXc0RGpqU2dQQkhzNVcxb3Nabkc2ZXdTX1dPY3l2WlZKTmlxbFFTNHQ0MzVDWUgxb3hTMVg5RjZCSU9TejZIMThDbzY3VHUxQ0xuZnZFd0JjWUJFMFYtSm1NdEpnS0N4OXRaZlctZjVBanVRanpGUQ?oc=5",
+      "source": "Fast Company Middle East",
+      "published": "2026-12-04T05:14:37Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "9e1cd3d5f48a669e6346dc",
+      "title": "Quantum-Safe Assets Surge Amid Fears AI Could Break Encryption",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOGl3VGY4N093a3FyT05QUG5JUVVCZVA2N1VUSjI1YUlaOFhDaVZsWnhtRzlzRU03Tkltb1h4enhWS0thS3NQM0gtemhGYmd5eXU1Qk5uVEF3anNlYnFLdFBySWQxVGFtQUh4OVlReXBWS1dpRk1rSDlfQ3N2UjlDUngxZV9XQ1h4WEhwWHZDREpjS2s?oc=5",
+      "source": "Global Banking & Finance Review",
+      "published": "2026-12-04T05:11:52Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "3e2757bd30e55e2f37c019",
+      "title": "RBI MPC Meeting 2026: FY27 GDP growth forecast raised to 7.5%, Q1 FY28 projection at 7.2%",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSG5fX2J6aWFiVWRUbGZ1UVBjUV92d09OdlFxdVZSNHlrS1dHc2NuU0FlQlFpbHhST2ZrVy1TcklHRTVUMmpGTHYyQlJtTE9tZDlFMUpqdHpvd2M0eU5iNW1yTzVRUVdNTWdITVJEb04zNC13RWlnQjZXWTQ2MjJxYU9lOFlraFdNY3pIQXM2cmtZa0J3Nk9oQWt3QWhPN0NvbEUyekV4QU9ValJDUHdZUm81X2RKTFgzWlNoc29OZXpOQdIBxwFBVV95cUxQSndmNExXTlkxaElOS1duM18xeG15SDBFYmlfQ2pEX0diNWhmWjZJYjhnc1A2eGVnY0dFLThBR1RUd2s1czBIaFFOSjY5RVNKYU1pR0prLTVGaFR4eGxnejd3NTA4Y2hpZTZhTEJOcVdESjdIeHBJSzQxU05NaUhPOEFyYmZMWUgwYURjcUN3RDA2NkZaM0QyT0h0Tmt1M3IyOWVMQnp6Ni05LUxQd2o0RDBEUVBReVhFVXY1NDM1aDg0YllqQWJv?oc=5",
+      "source": "Moneycontrol.com",
+      "published": "2026-12-04T04:42:05Z",
+      "category": "Economy",
+      "topic": "Global economy",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "c5d260915a64877309ebb0",
-      "title": "Ex-husband and in-laws of HK influencer Abby Choi found guilty of murder",
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
       "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
       "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -26,18 +110,6 @@
       "image": ""
     },
     {
-      "id": "832660188153288c1efe68",
-      "title": "Bitcoin at two-year low over AI encryption fears",
-      "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
-      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "published": "2026-12-04T04:33:50Z",
-      "category": "Technology",
-      "topic": "BBC Technology",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg"
-    },
-    {
       "id": "eecec51205fb75d6b93cfc",
       "title": "Exiled opposition leader Edmundo González returns to Venezuela",
       "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
@@ -47,7 +119,7 @@
       "category": "World",
       "topic": "BBC News",
       "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8ec/live/e77bad40-ef8f-11f1-8a42-af75a4c04751.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b65/live/158f41d0-ef9d-11f1-9475-63e4841fc6c1.jpg"
     },
     {
       "id": "9444b9a2b51a74284bcb3e",
@@ -56,6 +128,18 @@
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZG5CZVZkcGY4eVY3S21qOFIzTWVLODZMaGE1MWZabk1UNWNTbEk4OTltZS1VbUVYRXNIdThLS1ZMUm91MFlINk55UG9kbGJNSjAzNjdXQ0lzUFcyNWpfd24tZmZ2bktNNlV5UHpWNnJUUElkZV9iQW94aDdJWG5pMmlqNmRNSVNPQXQ4VWJfdlczMzBMcl9sTm5OaE40VnY3bEJid1dBOTZMQldyQzY5bUlidHozTE01OV81MDhodGlOSGVHczJVYjFQeHVEcjJ6Zzl5LURqSnpDSkZIenRERTNtT0lXM3dydkNQdkJSZ3lJbHdBZWc?oc=5",
       "source": "StreetInsider",
       "published": "2026-12-04T04:15:45Z",
+      "category": "Brands",
+      "topic": "Brands & business",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "5753ea72eb668fc18fb5c2",
+      "title": "BrandPal and Nativex Announce Strategic Partnership to Help Global Brands Enter and Grow in the U.S. Market",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNT1ktdmhYMFdMdkxVdUdyT3FzVXlKMzlqTlZaS3k2aVVUZnlTTmRCSXU0ay1xMXI4dVV4ck40MDFGaWN5RW0zZjV1aDg4MkN2Y1ZUQkRtYWg4QXdkZ2lQeDBveDN6Ty12RVphczlqa09LTENISEZlN0pzd0g2VEN5d2Y4NklpOWtsM19nbzN2NnplOXBIUnV1Rk5rMDVvNGRhU3E3OFZ1MndZaF9zRUh6RjdZOVhLdFNqbUVtUnZNVWtoclBPSVNaZGUySFM3VE5zTUNOVHp6aDhWM1pKM1p1N1ZCWllLOU54cVFnbQ?oc=5",
+      "source": "Detroit Free Press",
+      "published": "2026-12-04T04:08:03Z",
       "category": "Brands",
       "topic": "Brands & business",
       "country": "",
@@ -95,7 +179,7 @@
       "category": "World",
       "topic": "BBC News",
       "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bb5/live/da669c90-ef86-11f1-a85c-95a64e111c76.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg"
     },
     {
       "id": "489f9a5ec777fce4c26fa1",
@@ -170,6 +254,18 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13f2/live/8c8ff0b0-ef7d-11f1-9a02-21b7fa3f7630.jpg"
     },
     {
+      "id": "c3f25b25ff2284383a218a",
+      "title": "Oil Prices Edge Up as US Supplies Rise, Middle East Tensions Loom",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWHFWRHpKU01NMk1ST0ZhdVN3TmdPU3lKYmtVV1JjaW9ZVnY2MzYwVG0tcWo2Q3lXQVV2VnhOWnA2YTI3VDgyZFhMMWxjVnF3bTh0X0ZpdmRyQ0FGSjd3OUhvd1h6ZUh1Y3FVSG90SVBHdGpLNG5xZjhQenVwemV0UTNfYUUtNUdNYkJkOTBxa0ZNeTF6ZUFzdVlFSnVUdE1f?oc=5",
+      "source": "Global Banking & Finance Review",
+      "published": "2026-12-04T01:46:34Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "9432b5d458c1ec3761841c",
       "title": "Carney abandons 2030 climate target as his major projects bill advances",
       "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
@@ -190,6 +286,18 @@
       "published": "2026-12-04T01:30:09Z",
       "category": "World",
       "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "520fba8d6ac3b7f3efd963",
+      "title": "South Korea Pushes for KRW 20 Trillion Strategic Sovereign Wealth Fund with KRW 500 Billion Cash Capital Injection Next Year",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkUWY4UlpPeVJ2SDhMcUNYZDlpeFJDa1Ezd0ZuNktlREZvSWtzeG93eWFoNEttWVlYUmJ0LTA5VTRkLThydW15NEo2RzB1TWYzWGlRNUc4YkFXRUViOVJsZWx6dkpiVEV6REFYTEh3?oc=5",
+      "source": "news.sbs.co.kr",
+      "published": "2026-12-04T01:23:34Z",
+      "category": "World",
+      "topic": "Middle East",
       "country": "",
       "image": ""
     },
@@ -264,6 +372,18 @@
       "topic": "TechCrunch",
       "country": "",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024"
+    },
+    {
+      "id": "6ab4aa564cb6f2538ebb25",
+      "title": "Asia-Pacific growth to remain resilient in 2027, burst in AI boom poses risk: Fitch",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORHE5NllVT3UtQVZkVXhndHRQUGVJdXllTmdSYzJENlg5ZUtEaXNSSi1BRkdiQVVvNXV5dU1yVFV3dUdjOElkRjRGa21IMTNKMlRFcWVLdkFYNGtYY1hzQ0hzVTVjcEg0UXFuTUhZN1M0UFVuMkYtZF92aEQ5YmRlZU1DUlFSdFRaZDJRNmNBa2FHbkg5eTBsOEdsTkdNRUdLSjdaWFNpWDZ2cUhHZmNBR09mTlYtRm9UUUVhYzlGN0tEVGs?oc=5",
+      "source": "https://www.indiagazette.com/",
+      "published": "2026-12-04T00:30:00Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
     },
     {
       "id": "0ac5084823f82723144df1",
@@ -776,8 +896,8 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpbWJhQ0tCZDhHSG1tVElrRzNfZGN3bW9yUnF0RWZjc0ZvS1BlaDdXQmJ4bGJlclRXb1l1VEM4R0RZRkV4aXpmaW02MUkwd0pkcWwxM0ExWVpLNzRnS2huT1V0ZXNUbjlCQXJMVll3VVJnb2dGSDdONA?oc=5",
       "source": "Invesco",
       "published": "2026-12-03T20:50:24Z",
-      "category": "Finance",
-      "topic": "Global finance",
+      "category": "World",
+      "topic": "Middle East",
       "country": "",
       "image": ""
     },
@@ -840,18 +960,6 @@
       "topic": "TechCrunch",
       "country": "",
       "image": "https://techcrunch.com/wp-content/uploads/2025/01/Screenshot-2025-01-06-at-10.13.37PM.png?resize=1200,588"
-    },
-    {
-      "id": "8c823d15eb8a6f724399bb",
-      "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4M1VXUU5QSjBURmczcEQwaUZxMEtkZnc4eS11dzRacngwbDhjUjh2aWdjU1R0X09qVGpLNlBRZlZrR3dhUThkbDl1VGY4SGExamJJOXhxYThkYllPbWVtWThUdnpoNExhWllPMFptdFpUYndSbVZOdndNZGdqQQ?oc=5",
-      "source": "The New York Times",
-      "published": "2026-12-03T19:53:31Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
     },
     {
       "id": "6c88cc0705e85188ea43fc",
@@ -986,6 +1094,18 @@
       "image": ""
     },
     {
+      "id": "cf112c87a4ddb74f244c7f",
+      "title": "Experian plc (EXPGY) Stock Price, News, Quote & History",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mZUFqem5WWkZnMGhLeGxHRDc0bmlPZTc5Sm5GWVVKUzdHdWZKYVFkNG1EX1RkaG1OVEYxSExxT2M5Q3hKS055ekFHY2pzSTBjOGl3?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "published": "2026-12-03T18:32:23Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "267718e9a6d402eefd5f9d",
       "title": "Bank of Montreal (TSX:BMO) Posts Higher Quarterly Net Income and Adjusted EPS, and Raises Its Dividend",
       "summary": "",
@@ -1004,8 +1124,8 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1TmhBa0R6akNkV1RGbHJHY0F1ZXF3Qm5TRkVRZFVrRWRlTE5EekZQQVM2bDRZMUE2Qnc1RjBpcXZDcXFfWmR1M1FlNHJRd2NzeWlnQVFWbUJyNmZtWFItYkNMdW9wWW4yTGlzbmU2TFJ0Mzg0Z2c?oc=5",
       "source": "BigGo Finance",
       "published": "2026-12-03T18:25:00Z",
-      "category": "Finance",
-      "topic": "Global finance",
+      "category": "Economy",
+      "topic": "Global economy",
       "country": "",
       "image": ""
     },
@@ -1286,6 +1406,18 @@
       "image": ""
     },
     {
+      "id": "8c823d15eb8a6f724399bb",
+      "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4M1VXUU5QSjBURmczcEQwaUZxMEtkZnc4eS11dzRacngwbDhjUjh2aWdjU1R0X09qVGpLNlBRZlZrR3dhUThkbDl1VGY4SGExamJJOXhxYThkYllPbWVtWThUdnpoNExhWllPMFptdFpUYndSbVZOdndNZGdqQQ?oc=5",
+      "source": "The New York Times",
+      "published": "2026-12-03T16:57:12Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "f25d133bdd18c176a5f7af",
       "title": "Artificial Analysis Launches Tokedex for Benchmark-Based AI Routing",
       "summary": "",
@@ -1308,138 +1440,6 @@
       "topic": "Europe",
       "country": "",
       "image": ""
-    },
-    {
-      "id": "8277e104bd7a74ccec7853",
-      "title": "EU Losses From 2026’s Extreme Summer Weather Top $120 Billion, Study Says",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLTRqbWhQTUxRazZiVHJmWjEtOFFTWmFFdTZaa1FFT2R3V1VFaGdTeGoxaDBWcHQ1S0hZSjJ2cFRHcU9MTjg4MXZwUHMyOVVKQ0gxck5YWmpEcjBnQUYydXl6UE8ycXZ0TzhNUTZMV0NyTzA2X3Ztd2JrU3F0VG5Ea2RpZG13S1NldzBWUlNSSGZLd2w5bmtENm00Q1M1VFluVWlIcUlFaVJOVjhaRDR2am13?oc=5",
-      "source": "WSJ",
-      "published": "2026-12-03T16:50:00Z",
-      "category": "World",
-      "topic": "Europe",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "91c15e17662fcbd6dd26dc",
-      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-      "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
-      "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-03T16:46:35Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6e8/live/4f27e000-eee9-11f1-af3f-872a6c69bb08.jpg"
-    },
-    {
-      "id": "ec4720d75273487aed053c",
-      "title": "YouTube TV’s base plan now costs $89.99 per month after a price hike",
-      "summary": "YouTube is increasing the cost of YouTube TV's base plan by $7 per month, meaning the price of the subscription is going up from $82.99 to $89.99 per month, Variety reports. \"We're updating the price of our most comprehensive YouTube TV plan to support the rising costs of content while allowing us to continue investing [&#8230;]",
-      "url": "https://www.theverge.com/streaming/1049530/youtube-tv-price-increase",
-      "source": "The Verge",
-      "published": "2026-12-03T16:45:45Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK092_04.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "f5ed4da92c3a225c26fa50",
-      "title": "RBC reports Q4 profit up from year ago, raises quarterly dividend",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUkpoZkxCOXQ3M0QyTk9kdzZIYTEtdlVsLW5aM0lSX3d3djB3RXY3X0RJeHFrY1FaQTZmVnRoc2p2ZktjUm9YTERUdGJKNUZabzJoaGtNR0RKTndsZmJGeUJ1Z3F5Z2E2WS1PMWxLRTU0UnpObGpCaFVkTV9UaG5wbU9zUHpZQWRKZjBULWFlZDNXSVo5WTlyVnJpNnVfZkJITE9ScV9uamcxTGZUb3FlVkxPMkhISFlvMDc5VXY4LU1CRUhD?oc=5",
-      "source": "BNN Bloomberg",
-      "published": "2026-12-03T16:45:31Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "a874373c84227709238ac2",
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
-      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-      "source": "TechCrunch",
-      "published": "2026-12-03T16:40:08Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024"
-    },
-    {
-      "id": "4700fa17298f16dd88272d",
-      "title": "Beer Added €76 Billion to Europe’s Economy in 2025, an Industry Study Estimates",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdGpZWEFncFI4Q2g1X2J2dWpPWG1WX1VobEtUMG1RMzhXVkFyWmExT2RoQ2lsX1EtclRKcVROYUVwUlNLMVB5X3E2RFpuRHAyQ0RhMVVhSnhwdUZ5ekZ2VjVDRmhBRXczMWg3OTFNSmc4X1dQUm1XYWZKT0pBQVhoSE1xRkNmdE1KckktbENwWjMyRE1EVm5RdWMwN0R5LTNubktDbUw5ZURXRHdKTVh2SlNZdGlVYnpiVms0MEw5ZXpqc1R1RWfSAcsBQVVfeXFMTS01dnJRTzEtcjdiUTNmTjVfWXdiUldSUUc1VVJKT2F3X0d4Y0hSLTBpY0VMM2lGcFdOSS10dUR3dW5KNnNKYUFWaENBalNEajNNMy13UGRKekx1T0RaWGZ6OHl5VjlPSTVSQmpLaThmZXVMZzRTZ1NDRlJPU3VmM2hYS1pFbmZLYXE4eU5SWVZHVTZpVFVPWFRaRkFWZWJIS1dyeVFEOEFNWFhWLUVCV09MUk4xQUF4LXFST1RncVgzdmVhUTF0azlwekE?oc=5",
-      "source": "Vinetur",
-      "published": "2026-12-03T16:32:51Z",
-      "category": "World",
-      "topic": "Europe",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "84c0f1c5bed17988500c40",
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-      "source": "TechCrunch",
-      "published": "2026-12-03T16:27:49Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Aikido-founders.jpg?resize=1200,800"
-    },
-    {
-      "id": "cf112c87a4ddb74f244c7f",
-      "title": "Experian plc (EXPGY) Stock Price, News, Quote & History",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mZUFqem5WWkZnMGhLeGxHRDc0bmlPZTc5Sm5GWVVKUzdHdWZKYVFkNG1EX1RkaG1OVEYxSExxT2M5Q3hKS055ekFHY2pzSTBjOGl3?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "published": "2026-12-03T16:27:27Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "9b7473e5ac43f8238b9076",
-      "title": "Economic outlook 2027: The world economy between AI investments, inflation pressures and higher interest rates",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54bUhsaGoxckxvNUljZXlMVkZIalJGUWdDSmJJaWNyeEx5RGdPRmVMclJJQWZFQ2xVRldjR3pYc2ZLZHJzdHFNRWY5VzNOUGRWZHZ2c1R5dVhxNXBhMmRVVlZub0NnYThKeU5Ta0FEZEhFbmZlZng4YkJYRQ?oc=5",
-      "source": "Munich Re",
-      "published": "2026-12-03T16:26:59Z",
-      "category": "Economy",
-      "topic": "Global economy",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "4f25c40a108b53be25009d",
-      "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-      "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education Fund reports that Amazon is [&#8230;]",
-      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-      "source": "The Verge",
-      "published": "2026-12-03T16:24:27Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "8f29d373edd0ab4108ea85",
-      "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
-      "summary": "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries A coalition of US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems as soon as possible, with one leading industry figure warning: “Do not ignore this.” The statement followed",
-      "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
-      "source": "The Guardian",
-      "published": "2026-12-03T16:23:58Z",
-      "category": "Technology",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/cd84e84cb193ca5850e35d152911808d374db96b/2862_238_3175_2538/master/3175.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b948e73518f870d255260ee007c294bd"
     }
   ],
   "countries": [
