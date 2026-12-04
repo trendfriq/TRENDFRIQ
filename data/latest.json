@@ -1,17 +1,125 @@
 {
-  "last_updated": "2026-12-04T08:17:42.326413Z",
+  "last_updated": "2026-12-04T09:37:31.694375Z",
   "articles": [
+    {
+      "id": "eed61d06ca0882ed173784",
+      "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+      "summary": "A key research facility in the closed town of Sarov has reported an accident, but local officials say there is no cause for concern.",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-04T09:21:24Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d797/live/d1c5b040-efbc-11f1-a716-1bf9cf1a0445.jpg"
+    },
     {
       "id": "b5d84d72fb83d26eabdd8a",
       "title": "Stocks hit as OpenAI ‘missing revenue targets’, and encryption fears hurt bitcoin – business live",
-      "summary": "Rolling coverage of the latest economic and financial news Bitcoin dips to lowest level in two years after encryption warnings stoke fear The pound has dropped to its lowest level against the US dollar since April 2025 – the time of Donald Trump’s “Liberation Day” tariffs. Sterling is down 0.25% today at $1.2936, on track for its eighth daily fall in a row. ",
+      "summary": "Rolling coverage of the latest economic and financial news Bitcoin dips to lowest level in two years after encryption warnings stoke fear Britain’s FTSE 100 share index is rising towards its record high this morning. The ‘Footsie’ is up 50 points at 10,977 points, up 0.45% today. That puts it rather close to its intraday high of 10,989.45 points set at the e",
       "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-04T08:10:54Z",
+      "published": "2026-12-04T09:14:42Z",
       "category": "Economy",
       "topic": "The Guardian",
       "country": "",
-      "image": "https://i.guim.co.uk/img/media/901d94b2f16ff25018ebd1b369c0d44e0937ded1/370_0_2760_2209/master/2760.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=472cfd9dbef3b8173e38bbd22850ccd9"
+      "image": "https://i.guim.co.uk/img/media/4248f81d3e8a7646823647cf8ebd1a3636e56ce4/669_0_6686_5351/master/6686.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=40c199d67e47d17827628b10dfb686c2"
+    },
+    {
+      "id": "dd1ebf2bf9c2d29521f301",
+      "title": "VinFast acquires Mexico plant, plans EV factory in Philippines",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2cUlKdDJjRzNZNGFnYzVaTFE2R0NvS0tJOFZlOGpWRXdoeVFiRnp1ZUZSSzNIVUhDekE1aUgtZFdhblgybXJ2azlYQzNkQktNNDJMcWsxaTVGVHBqWmx3UEdQSQ?oc=5",
+      "source": "jiji press",
+      "published": "2026-12-04T09:07:40Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "e7dd5d5a4bc2b09e18b8f8",
+      "title": "[Closing Market] KOSPI Falls 5.01%, KOSDAQ Drops 5.92% on OpenAI Shock",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vVWQ5NFZTWlBtM3FBWjZienZESDJOaFg1TjZ1bV80UXpwNy04Q0hzMHV4UVdMTy1iMkxQNmNQU2plc2trX0tlWFN6VXVnX0hVXzVCTEtLR3VWR2RQNXFfWXRGc1E0dlVlS28xQ0oySVJiTkJH?oc=5",
+      "source": "Businesskorea",
+      "published": "2026-12-04T09:04:53Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "aa1f0b676f6f0c4fa7b019",
+      "title": "Indian startups must capitalise on India's advantage in physical AI and develop indigenous robotics techno",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPeldLdklHY19KdnU5NFEtQS1XRnc1WFkzZ0ktaXRnS216Qm9SQ0ZzbEdVSDYzRG9QUHpnQjRCUWNhVWtuQ3lvTTV0VWhYXzIzZjQ1Smg3SUhUV19uMjJUOENweXdrQ0hVbWZ6VkRoRWktM2FseVpsaGRDT1lrNjEtcXlUUTA1RjdQOG5xWW5PTkliOU9maFpjUnFQWlpOczdtNHozYURERmRFS0dUZnFLck1fMm9oVW82aHdmTndmZDJXZHpiZzZpVDZOZ2JQTVBnakE0M3FVeFRHNkM1S1E2VjNNMnVhS2lIYVZQaVhQeEVPZ2tRVEprdjNYN1E0QWpRdk02d2NxT05xSktaM2NYVTE0NEtPaHFiUU5pZlNETGZLMEZTVXNYMmt6WUpKaEcwbHlkSlZ2VGxhQ21wbFZmZmNuUEIwRWpQRWlNb9IB0gJBVV95cUxQdXdkdXZEVFB1YnpsSFM5dkh1TGZCS1g3cjdNTUc4dkdGanphNmhLeHZXMHlDUlhwalc3ZXZSRWVnSWdVak1yekhFZnVnaTdJZmFpZF9hMlFaN0VKUTl2ZVMxU3E5TlBkMzh1c241aHFwMTZmSE0tamNiNHp3cGxVTW9XSGRTTWdqVWJQOWFucURsTEpsLW1NWFZmN3RtcTg0eGI1cWFDMEQxYkJnd0dHVTRReDhtSDF0RzNrdGFhcDZaSlozY0dqVXFNczUycWxuemhCczlkTU1kRWlSaEt6WUpmVUFjMWdQc0lqbk9ZdzZPQWFIeFBPbVlxU0g0ZDFWem9vUFVFSFN6Z3haWU8wLXFINXF4ZVNNSmJIaGVQcnk0OWRPbXZQWlNjZGREWURHa29hM1dad3dORGNfUW5XOFMwdXJOVEYtUUN4Q1NjRXhTdw?oc=5",
+      "source": "The Economic Times",
+      "published": "2026-12-04T09:04:51Z",
+      "category": "Technology",
+      "topic": "Technology",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "a0ef836b49f17c9af36755",
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "summary": "Firm, which has struggled to increase sales since September, under pressure before potential flotation Business live – latest updates OpenAI is missing its internal revenue targets, putting further pressure on the ChatGPT maker before a potential stock market flotation and prompting a sell-off of tech stocks. OpenAI has struggled to increase its sales since ",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "source": "The Guardian",
+      "published": "2026-12-04T09:02:39Z",
+      "category": "Technology",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/afa227f056660d072021f84c9ba658f3100733f4/441_141_2662_2131/master/2662.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5e9955550e9518dbf538117ed78e3bea"
+    },
+    {
+      "id": "14d9a5b4b4cbd40ff66b0a",
+      "title": "Vietnam leads Asia-Pacific in demand for role-based cybersecurity training",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IaHlaamVmMTFUTkQ0LU80TjhjT0lyX3Z0eTlqazVpNjhPby1HbDN5NVlzclZndHlETUwtcDlxTTR6OUZqSENSVjJRT3Y2NGxQN2NYWkVRNzlzZ1dVcVJvWE5LQQ?oc=5",
+      "source": "jiji press",
+      "published": "2026-12-04T08:57:47Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "f7e2efc0d738059b551582",
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "source": "TechCrunch",
+      "published": "2026-12-04T08:50:43Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Tech-Zity-Vilnius.jpeg?w=1182"
+    },
+    {
+      "id": "a70ebd29e3f72bbab27df7",
+      "title": "Citi sees 11% upside in Europe’s STOXX 600 by 2027-end, raises tech outlook",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMDdfZmdmLWZZOW5LLUtwNHRaMHJfTWsyaG5Ba3RaZHQ2Q05kN1k1RDdjcUdpSDJ4cEgyOWVPaXIwck96bm5BaFFyNlF5eExRNGJxa2ozUUNJWDJDWl9KMVhRZU9oaEJlRUFRbTd6Q21Mc1NwV0VMemdoWldEMjh6Y1pqaWFaN0h2bWdUdkNValVxVkFCSFJpdW55OFpEMlZUcnpza05vSHpoVFk2R0FRT2xLRm9QVFo2S1N0UXVQNlI4T1o3V1VBZnp3ZVozX20wX2xiWXcxdE1aMnlvenE0U1dxWdIB6AFBVV95cUxPZGlVaHBGNERBRklUWVhnMTVFOWNqckZzbXRSR21iWTFRek1Hcmx6Y2FjSHNzTWdfRUx1Z1pEM3lsY3BsbFl0VHlJWVJmYTNqRUt4NVptdjYwUzBfTTNrWVozbVZuOW45MlRTTm80SnhRUWJTQUNyR0xBLTVlb203bHlEOElpVmZuWVZnWWJzNjloLTlHMUItSUU1WC02S29vbTdXdWprSEZ0VGtaVl8yX0ZwVFlhLUZVVEJGX3dsX1NnY3BIOTRLdE5TVGZqOHF2Q3FVOGkzRzd1NGZsVTdXTFRJUHJPUXlZ?oc=5",
+      "source": "The Economic Times",
+      "published": "2026-12-04T08:49:33Z",
+      "category": "World",
+      "topic": "Europe",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "832660188153288c1efe68",
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-04T08:48:49Z",
+      "category": "Technology",
+      "topic": "BBC Technology",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg"
     },
     {
       "id": "e1a2e2289ec0b42852e6da",
@@ -38,18 +146,6 @@
       "image": ""
     },
     {
-      "id": "832660188153288c1efe68",
-      "title": "Bitcoin hits two-year low over AI encryption fears",
-      "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
-      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "published": "2026-12-04T07:59:34Z",
-      "category": "Technology",
-      "topic": "BBC Technology",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg"
-    },
-    {
       "id": "e5ac02c3be5052739d379e",
       "title": "Expert on Belarus' relations with Middle East, Asia: exports, technologies, investments",
       "summary": "",
@@ -70,6 +166,30 @@
       "published": "2026-12-04T07:34:19Z",
       "category": "Economy",
       "topic": "Global economy",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "cb68da46370bb7765c5e4b",
+      "title": "RBI Flags El Niño Risk To Food Prices, Rural Consumption",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeUw3aUJWX2xFaC1YWHFQNzU5ZVd5NUlQV09LZVRRNG5nUC1QeFVxMWVWMTY0bnNrbDNvbzRQZWdBckdvcXN5MXNiNVM2bHFKLXJLS0VIZVJjSW5MZ05Eb3hTeUpGUTVUOENnVXJBb2RRNENjXzRDZ090UDY3X2pDWVNfUmFMUFJPV1lkZU1hMFZiQThRVWlYM0FFMHUydDhTLWE4eXJjTl9aeWkzUEo1QXdR?oc=5",
+      "source": "TradingView",
+      "published": "2026-12-04T07:31:00Z",
+      "category": "Economy",
+      "topic": "Global economy",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "bef5f309275aa7f12251ba",
+      "title": "The latest AI-powered martech news and releases",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBra2tjM1Z6R0tQZmxSUHdPTFNsNlczNWdlUjRLVFFMUEtBMHlTSnJxTnJ5dUNPMFNFeXFzdkxDV25pX0l1eWp3bXJSOTZyRzlORm9CaU05S25iMVUzdVMxTHZzeGc5eFNOTDVHRHpxZVkwY09hWEtn?oc=5",
+      "source": "MarTech",
+      "published": "2026-12-04T07:16:56Z",
+      "category": "Technology",
+      "topic": "Artificial intelligence",
       "country": "",
       "image": ""
     },
@@ -146,6 +266,18 @@
       "image": ""
     },
     {
+      "id": "7bd181164e5b6ff67dd9ca",
+      "title": "DevSparks Delhi 2026: Meet technology leaders from Zoho, NVIDIA, IBM, and more",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOczhtbU5OWHlIM0pNWFFpeml2SEZCWGtnMWJDd0hyWC1JY3ZiVXRzaDZyQWNCLVFJUlZDQUtXQjN3RDVBQjlkYUROcUVjREQ2MGxkcncxSDNpODA5bEZuYWlEbnBnMnRpRFRHbkZPdFFmT09KMFZmcGxwSXRyOUxiVzltdFoxWTNVaW01NVVSUWR3ejh4b1NoN29pWlFINFdENmpJ?oc=5",
+      "source": "YourStory.com",
+      "published": "2026-12-04T07:02:18Z",
+      "category": "Technology",
+      "topic": "Technology",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "6b7359659511376c943289",
       "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
       "summary": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this year One of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief executive after the alleged discovery of illegal firearms and wildlife trophies. Justin Heath was taken into custody on suspicion of possessing wildlife ",
@@ -156,6 +288,18 @@
       "topic": "The Guardian",
       "country": "",
       "image": "https://i.guim.co.uk/img/media/25baeec4fecadd21c242ea5a6631fb74e459694b/408_0_2915_2333/master/2915.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a2a5e12dacf8782c13b6121ddd29ca53"
+    },
+    {
+      "id": "799788783cf06bc0b9d480",
+      "title": "Plans for 140 datacentres in UK could see sector consume half country’s 2025 electricity use",
+      "summary": "The UK’s datacentre pipeline is the biggest in Europe and could consume 153TWh of electricity each year, analysis finds Plans to build 140 datacentres in the UK could leave the sector using more than half the electricity used by the whole country in 2025, an investigation has found. The UK’s datacentre pipeline is the biggest in Europe, the Guardian and Sour",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals",
+      "source": "The Guardian",
+      "published": "2026-12-04T07:00:38Z",
+      "category": "Technology",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/d84a6bf908db0c0abc5013ac73fb7b4a7918c7c2/385_0_4819_3854/master/4819.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=276b67e981416df49f061e5ff91e92ab"
     },
     {
       "id": "3ca1cbfe690ff7fa0cfdbe",
@@ -278,6 +422,18 @@
       "image": ""
     },
     {
+      "id": "02de72475666332026fa83",
+      "title": "Around 756 million jobs across Asia and the Pacific are highly exposed to labor market risks linked to the 2026–27 El Niño phenomenon, the International Labour Organization said. | via ANC 24/7 Link to the full story in ",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPb3lYcGZ2UThNWjdvTDlxRUh0V2FlcUI2NTRjOHZxRW1OTkxaQUgwWWQxVmhPUTEwd2FaQTNWQ2lnYm00R3hjaVNGMnNSLXF3MlpMWWtYdTZjUGZwNmxLV2hqdWppcjFEOUw0Z0lYSUtyZ2EtWFVRWTJ2U3VDLXBfRERtZTRteC1fUEVqVEs5N00yYlFPdlhxVDBOUTExTEU2anRNcXVOamVONFhHd3Y4LXRid2tpMGlldDdKWF9IcjdOcjRWd09heExtWDkzb0JiSnlYQmpEVWE?oc=5",
+      "source": "Facebook",
+      "published": "2026-12-04T06:03:03Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "83e92d58903972976f6ddc",
       "title": "Finland’s security and economic growth require strong international engagement and influence",
       "summary": "",
@@ -338,6 +494,30 @@
       "image": ""
     },
     {
+      "id": "afe7b31d0a9176e5cb7fb6",
+      "title": "Citywire Middle East panels at ADFW to explore investing's next frontier",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY3FuU0g5WDVlVmNhRG9MTmduRmJ6TG5lWndPWk5LbjhQTmt0VUZ1TTdEbk11d3lQd1R4STRjaTFvUlJER1NTN0cyM3pRc0pJQmdzVmI1YWJNOWM5RUVPemhHZVhaRURVZVhGZXFwbm5EMnhIUkYxb25ac0VSTm9RRHYtVnBjMGFkQWlKSldTbGxXSXNObTM1Q0hSY29Zc05TUG11NDUxby1pS2ZkY2VuSzh6eF9pUUdYa2c?oc=5",
+      "source": "Citywire",
+      "published": "2026-12-04T05:44:59Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "ece2c92a52a9b6bb46f6cf",
+      "title": "2027 business outlook: proving AI value, driving efficiency and building resilience",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRVMyakhiMnJpUTJSR0VqcnhiQ3d2YUJuZzdTVGtodEx4SU1vcnZFUElKNDdwa3lTUnBEenRCWGhlWWlSek1UZXc0RGpqU2dQQkhzNVcxb3Nabkc2ZXdTX1dPY3l2WlZKTmlxbFFTNHQ0MzVDWUgxb3hTMVg5RjZCSU9TejZIMThDbzY3VHUxQ0xuZnZFd0JjWUJFMFYtSm1NdEpnS0N4OXRaZlctZjVBanVRanpGUQ?oc=5",
+      "source": "Fast Company Middle East",
+      "published": "2026-12-04T05:43:46Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "9f1a57ae4f53e17c93c298",
       "title": "RBI raises FY27 GDP growth forecast to 7.5%; inflation seen at 5.3%",
       "summary": "",
@@ -362,6 +542,18 @@
       "image": ""
     },
     {
+      "id": "59be09ec3b7a5efcbb4edb",
+      "title": "2027 economic and market outlook",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazk1SWlkR0kxVUJrdThCMmhUVi12eXJ4ZS1haHNtbmdMelRQN3RwQkd4RlRlaVhxOEhjcUtYMVdMZU5KeEFiMFlPVVVCaUtJdVlXS2N2NGVMSEFxSml5djNGbnlXQVMwVnBZV3lDMmRuZDcyVUxRQ1F2VkVHZGFGX18xNDI3clQ2N011ZjlaOEs?oc=5",
+      "source": "Fidelity Investments",
+      "published": "2026-12-04T05:26:46Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "401c398d0e96b00b0a331f",
       "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
       "summary": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations Mark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure and incentives ahead of regulations. The prime minister said on Thursday that t",
@@ -382,18 +574,6 @@
       "published": "2026-12-04T05:17:01Z",
       "category": "Economy",
       "topic": "Global economy",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "ece2c92a52a9b6bb46f6cf",
-      "title": "2027 business outlook: proving AI value, driving efficiency and building resilience",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRVMyakhiMnJpUTJSR0VqcnhiQ3d2YUJuZzdTVGtodEx4SU1vcnZFUElKNDdwa3lTUnBEenRCWGhlWWlSek1UZXc0RGpqU2dQQkhzNVcxb3Nabkc2ZXdTX1dPY3l2WlZKTmlxbFFTNHQ0MzVDWUgxb3hTMVg5RjZCSU9TejZIMThDbzY3VHUxQ0xuZnZFd0JjWUJFMFYtSm1NdEpnS0N4OXRaZlctZjVBanVRanpGUQ?oc=5",
-      "source": "Fast Company Middle East",
-      "published": "2026-12-04T05:14:37Z",
-      "category": "World",
-      "topic": "Middle East",
       "country": "",
       "image": ""
     },
@@ -548,6 +728,18 @@
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPX3h2RzB1Y08zcGh0RFZlUVJYQTR1SF9FbzlzWElBdW9oQ0pjNUM4MWZrSHY5MVIzODBTOGh0YzVuVS1Ec3ZxYXpmZjFkZHdOZnBxN0hfdTFlUGR0dnlqQnJQRnNTcmd0ejJzd3pKdnlHQlhVVkRsQmtSMjdjX2NwUUFZSVQ0WU1Jd3FIQVlpenMzVG5FV0tLVlVBQ1psbmRsUGtGY3pVOUd2U0VGWU1HZUhvSmRtWlJuVkwxYVpTWHhFSW5jN041SWtKNndFcml1VTV5R0tsdkxZbFRVZ05PTWdocE5vUGlmSzRNOVFTRzNnaENDaU9kVnZR?oc=5",
       "source": "StreetInsider",
       "published": "2026-12-04T04:01:55Z",
+      "category": "Brands",
+      "topic": "Brands & business",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "f74c3bbb0bfa4fc4893831",
+      "title": "BrandPal and Nativex Announce Strategic Partnership to Help Global Brands Enter and Grow in the U.S. Market",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQb05ESXpZcnc2ZWJSd1drSWJDdzExZFFCWFl1dFBwdWJHMUFBQktRSEFVQWt0QWNkMmg5Q0VtVTlNb3FES29GcWJGY3VsVm5QUU92SUItRDVMZTZHWmpZYUU1ajhid0NfMGs4eDFFSUg4MmNkYzNXb0RBb1o5U0Q3QllsOXoxLV9TSWFZbnA2UWpXUDRBTEQ1OV9FOFRoNlJZbW43UUNhS3FBMjVxU01XemxBbElXLUhPR0IzV1VvLUgxUldmc3pwOGgxa3cxMTZBeE9sdzNmaENicDVNVEdJUGhGTmhMSnVZRGZKcUpwWEIwczgwSlE?oc=5",
+      "source": "Florida Today",
+      "published": "2026-12-04T04:00:06Z",
       "category": "Brands",
       "topic": "Brands & business",
       "country": "",
@@ -734,18 +926,6 @@
       "image": ""
     },
     {
-      "id": "bef5f309275aa7f12251ba",
-      "title": "The latest AI-powered martech news and releases",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBra2tjM1Z6R0tQZmxSUHdPTFNsNlczNWdlUjRLVFFMUEtBMHlTSnJxTnJ5dUNPMFNFeXFzdkxDV25pX0l1eWp3bXJSOTZyRzlORm9CaU05S25iMVUzdVMxTHZzeGc5eFNOTDVHRHpxZVkwY09hWEtn?oc=5",
-      "source": "MarTech",
-      "published": "2026-12-04T01:16:56Z",
-      "category": "Technology",
-      "topic": "Artificial intelligence",
-      "country": "",
-      "image": ""
-    },
-    {
       "id": "1810fbfb37b830e4fb35e6",
       "title": "T. Rowe Price raises $880M for late-stage startups",
       "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
@@ -806,18 +986,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11fe/live/1b067cc0-ef78-11f1-99a1-253766e7ad8b.jpg"
     },
     {
-      "id": "59be09ec3b7a5efcbb4edb",
-      "title": "2027 economic and market outlook",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazk1SWlkR0kxVUJrdThCMmhUVi12eXJ4ZS1haHNtbmdMelRQN3RwQkd4RlRlaVhxOEhjcUtYMVdMZU5KeEFiMFlPVVVCaUtJdVlXS2N2NGVMSEFxSml5djNGbnlXQVMwVnBZV3lDMmRuZDcyVUxRQ1F2VkVHZGFGX18xNDI3clQ2N011ZjlaOEs?oc=5",
-      "source": "Fidelity Investments",
-      "published": "2026-12-04T00:19:52Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
       "id": "875743a342808f42c97743",
       "title": "New York City to ban fast e-bikes after fatal crashes",
       "summary": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
@@ -854,8 +1022,20 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-Nvidia-hearings.png?resize=1200,731"
     },
     {
+      "id": "cace40f16f52a5f7d15da3",
+      "title": "Why understanding China matters in a changing world",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94T3MxTWdBdWQzLVRJM0JrbGR4TkozR0NSSWZpVk1LSjVnUHFTaERHOXR6UjYwLTBGYklfTDlVQ0pTVUdpUHlLX3FNMlBXRVUxZDBFbUxvSjhuenNHdVZNeUpULW0?oc=5",
+      "source": "People's Daily Online",
+      "published": "2026-12-04T00:13:00Z",
+      "category": "World",
+      "topic": "World affairs",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "4c4c834d357c65f129e2d9",
-      "title": "Don't flirt or go too far: How to get Secret Santa gifting right",
+      "title": "From spending limits to wacky gifts: What makes a good Secret Santa present?",
       "summary": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
       "url": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
@@ -1260,186 +1440,6 @@
       "topic": "Corporate results",
       "country": "",
       "image": ""
-    },
-    {
-      "id": "ea5cd927a171321ad7d1b2",
-      "title": "What is the 2026 UN Water Conference and why is it important?",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFVoa2poWllFanFCaG5tSUV3ZGpOWFZOaFdlbVJjNEh2Y3NYX0lOUVZOLVNNRV9ycy1IX28wcFhIWE5PVWJHalZPenhYcTVURFBpYWNDVjJxYWZJaEl5SnlIN0pjZng1cEpGMzVXb1dNYmVaLTZocEwtcE9WY3l0RE1yNGRoOFE3eDJIT29ZbHRiaGo5SDlVSER6UmhXcmowNFNvakRB?oc=5",
-      "source": "World Economic Forum",
-      "published": "2026-12-03T20:58:17Z",
-      "category": "World",
-      "topic": "World affairs",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "f3215f6fc71c52251b5247",
-      "title": "Big Five banks leaning into AI while reporting higher Q4 profits",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSk5kWlQzbVJGdnN1UGZKekgzRWh4aGc4dEpEWU9ZRnRjNVhBTjVJemx3enBISVlJMFRNbTM5ZS03OUhtaFJmcGlmT3pFcl84TGJXaDc0emZ6LUN2TW03b2hwMl85Y1prR014cXloZVNxX3M1bW9RUGc2aGJHRzh3aDhVSHlaNFlXcWRFZWpjQktTc1Mzc2UxUlJoaXp3TG9rN1ZwM0F3WExtRzgtcy1ZQmF1ZU9kUjQ4YUx1NS05QUNiZw?oc=5",
-      "source": "BNN Bloomberg",
-      "published": "2026-12-03T20:52:40Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "fba176f7135f01a93cd8bb",
-      "title": "2027 investment outlook: Beyond concentration",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpbWJhQ0tCZDhHSG1tVElrRzNfZGN3bW9yUnF0RWZjc0ZvS1BlaDdXQmJ4bGJlclRXb1l1VEM4R0RZRkV4aXpmaW02MUkwd0pkcWwxM0ExWVpLNzRnS2huT1V0ZXNUbjlCQXJMVll3VVJnb2dGSDdONA?oc=5",
-      "source": "Invesco",
-      "published": "2026-12-03T20:50:24Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "94bcc8641b1b8f6ddf04f8",
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to [&#8230;]",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "source": "The Verge",
-      "published": "2026-12-03T20:22:46Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "b4bfe37eefb03e3ecae8a5",
-      "title": "Too Lost acquires catalog of Dubai-based electronic label GoodBrother",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcUhtUzd0WnYyR2JfcXdEZmYxaTg3aWJnUnE5SUw4RTllbS00TmkwbUpPWEE3cWx0Ml8tYUlncmNiTlJvNmlJcEVIbGdKLXpnUGV5VUlpZDNCNEJfSkJNRHF0NkNPNDBjZGJnekJMbE5TQ3hfZDJ0d05kbGpHQVJDU2ZEbm1fSDY1V0d6LTZlV2JYQkFfYU8yTWl0MldlY1Rza3FMc1plckFYekEtc3c?oc=5",
-      "source": "Music Business Worldwide",
-      "published": "2026-12-03T20:21:01Z",
-      "category": "Brands",
-      "topic": "Brands & business",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "2e94a0cfc7be95d4042d84",
-      "title": "Texas Study Puts GA Airports' Economic Output at $17 Billion as Fee and Closure Debates Spread Across US",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RS2djbnRYaWw4d2g4MG5EeDBvM25CN2pLS1BUSjBYSExRRnhJQmUwam1vUHB4M1NCY1l1UlAxMzdQc3pja1U3TjJpejdWMFJ4QnkzdXRaVjNBMU10ZXo3SXc2NmFNN0pvV05mT0p0cVdzQnc?oc=5",
-      "source": "Avi-Go",
-      "published": "2026-12-03T20:15:06Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "f1318df539535fd6bfd3d4",
-      "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
-      "summary": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge the price, but an opportunity to get one while also saving some money? I must [&#8230;]",
-      "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
-      "source": "The Verge",
-      "published": "2026-12-03T20:13:23Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25072864/110923_new_Playstation_5_Slim_ADiBenedetto_0001.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "852a4b89227eeb9d7d4d4f",
-      "title": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
-      "summary": "Isha Khan told staff of her departure after Nakba exhibition drew heavy criticism from Jewish Canadian groups The head of Canada’s human rights museum has resigned amid mounting controversy over an exhibition exploring the historical displacement of Palestinians. On Thursday, Isha Khan, a former human rights lawyer, told staff at the Winnipeg-based Canadian ",
-      "url": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
-      "source": "The Guardian",
-      "published": "2026-12-03T20:07:38Z",
-      "category": "World",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/039fcbd4d035f5baf7dae92a30dc897e9064c346/126_0_3780_3024/master/3780.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7c8eac7df92a512599ccdb5eeb0ad9e0"
-    },
-    {
-      "id": "d2473b0fef1d2773184b21",
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "source": "TechCrunch",
-      "published": "2026-12-03T19:59:55Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/01/Screenshot-2025-01-06-at-10.13.37PM.png?resize=1200,588"
-    },
-    {
-      "id": "6c88cc0705e85188ea43fc",
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "source": "TechCrunch",
-      "published": "2026-12-03T19:52:11Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756"
-    },
-    {
-      "id": "cff775014d547d433c8f27",
-      "title": "Big Tech’s AI encryption warning puts Middle East's digital ambitions on alert",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWjlsYWlEUlh3b0pYZW9MbVVDQ2tXVHhEQlhGeTRmUGtwajZYOXlnMk5md1BtX0cxdGM3R3ZKZW8wcVc5eFdLaUZIVFdGdXZkb1JxdllON3g5MTRQaDdBeTluTVoza0lISWU1bUZnTzlnMHV0MG0zUGhKVUV5dkpONjFZcFhKellQUlF1NmJmdHU1OHVGdDNndU1xOFdfRzZiczVHZlRhYnNwWUdwYTEzR0ItUHZseWp0UWc?oc=5",
-      "source": "Al-Monitor",
-      "published": "2026-12-03T19:44:51Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "fa6b876481770b7541987f",
-      "title": "CourtAvenue Launches Corporate Advisory, Appoints Preller Chief Advisory Officer",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcTg5RVJCMXdKdGdJOXYxS1JsZzVYMFlWcF9iNWotRlU3VGgzNkQtZll2Rzl3bEdxbUdQdW4zTEsxeTBJWFZkclo2Ri0xYjFGX0Y0Qmotb2ZSRzg0dVM4cGxzdDBJLVdUSHJlOXl1QkxINnc0U0ZkMGVELXF2TW5OZ012dHVidnd1VzFlekhlY1JKUzRPZzdJNjJ6NHQ4eTNJdTdNLQ?oc=5",
-      "source": "Roastbrief US",
-      "published": "2026-12-03T19:25:24Z",
-      "category": "Brands",
-      "topic": "Brands & business",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "f1a412ec2f7138287e1b3c",
-      "title": "Rush Street Interactive (NYSE:RSI) Stock: 18% Gain Follows a Quarter of 39% Revenue Growth and Held Guidance",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU3ZwelJ4dlZ3T0xBZW02cGpQcTJrRUIyZmF5bE4wY0E0OUdaVXVXTW5LV3BHdER1d3Z5MFZibUx0amxqd2R3YUlQV1piRkVqTEVFNUtWcW5DMTZ1VnZ2dEtOODlZZjUyY2lqb2tuUGxHZDlHMWdKUVJVR3lXaW5hWkJ5eVU1RWNOZWZVZUpYY0NvX2lCcE93c3NvWVlDTTQwaFJTMEdYSVctSVRkcFZhcDJ6RmRkcFI1Tm1McGtfdU8yLWxLTmU0WEtyNTUtTmlqVkluYzZB?oc=5",
-      "source": "Kalkine",
-      "published": "2026-12-03T19:21:00Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "e371d90fc56ed95ed8c5ff",
-      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-      "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-03T19:10:57Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd73/live/433764a0-ef4d-11f1-8981-7532b4bad465.jpg"
-    },
-    {
-      "id": "e5de46e58b81fc88bd3ca1",
-      "title": "YouTube TV’s base plan price is increasing by $7",
-      "summary": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
-      "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
-      "source": "TechCrunch",
-      "published": "2026-12-03T19:10:41Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2021/12/GettyImages-1184040131.jpg?w=1024"
     }
   ],
   "countries": [
