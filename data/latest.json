@@ -1,13 +1,61 @@
 {
-  "last_updated": "2026-12-04T16:34:05.737552Z",
+  "last_updated": "2026-12-04T17:32:41.116494Z",
   "articles": [
+    {
+      "id": "4504dd6866c20f1e07e0ee",
+      "title": "AI and the power to transform society",
+      "summary": "Phil Godsiff and Cathy Mulligan say solving the Riemann hypothesis and determining what constitutes a just society are fundamentally different endeavours. Plus letters from Lewis M Lewin and Charles Walker Your editorial on artificial intelligence and the Riemann hypothesis ( 27 November ) rightly raises questions about democracy and the concentration of pow",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/ai-and-the-power-to-transform-society",
+      "source": "The Guardian",
+      "published": "2026-12-04T17:30:44Z",
+      "category": "Economy",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/43cd2c27bfe407c0fc63aad353b724a994d369a6/413_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8e0d4179d636e029f5baec885b876d45"
+    },
+    {
+      "id": "c3e897fe33d74f410cc6e4",
+      "title": "Turkey touts over $30 billion in incentives for AI, other high tech through 2030",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeW80eHBxRjhJaUYtdFFfNERXZFZZSDZkZXlDdkVyM2w1QjRCTmlSS2d6Z3RhSVRHZXpqcXk0MEZzYmFUU1YycmNkOE1GcmZWUkl2TGV4ekVnSTBkRnVnZUtoSGhudldnTy0zN1pEc3gyVUdYYVo3QThFUWE5VTVCZlh4NXhmekNia0dGNTVrSFNQb0EtQnBMYXdvX3QyYWw2dG5NU0hGUVE0Um8xYUtwWENkLWktZTg?oc=5",
+      "source": "Al-Monitor",
+      "published": "2026-12-04T17:16:20Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "c7bdccc4a724bbe1077703",
+      "title": "Mexico's GDP to Grow 2% Through 2028 Amid Trade Risks: OECD",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUE0wOS1oRzVMMkFaN1UwS2duTmM2QjM1bHktZFJ0RUpnbTQyVkJJZ1ZLOTBqMHVxaVRmTVRZZnJnRERIYmt0dllLWWdvTVZYc2VNdnU1RjIzdmFiYk91bjliak1GcDlPM3FvOXRLY1VNdGx1emxHQTROT1paTmNTbTVaTlhtcjJZYjBTT21Ud0U4WnRIMDNDYlR3?oc=5",
+      "source": "Mexico Business News",
+      "published": "2026-12-04T17:10:35Z",
+      "category": "Economy",
+      "topic": "Global economy",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "4e61f0147b23a2a06fb86a",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-04T17:01:21Z",
+      "category": "Technology",
+      "topic": "BBC Technology",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg"
+    },
     {
       "id": "b5d84d72fb83d26eabdd8a",
       "title": "UK’s FTSE 100 share index hits record high; US economy sheds jobs in November – business live",
       "summary": "London’s blue-chip share index has hit a new peak, as investors seek out ‘old economy’ stocks London’s FTSE 100 breaks through 11,000-point barrier for first time World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns Carmakers sold a record share of electric vehicles in November, with overall new car sales passin",
       "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
       "source": "The Guardian",
-      "published": "2026-12-04T16:22:32Z",
+      "published": "2026-12-04T16:43:55Z",
       "category": "Economy",
       "topic": "The Guardian",
       "country": "",
@@ -24,6 +72,18 @@
       "topic": "NPR",
       "country": "",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F59%2F86%2Fb40dce1b4f1282e567c4e7be5a61%2Fgettyimages-2304153829.jpg"
+    },
+    {
+      "id": "f8ae1f91426af5a1941b16",
+      "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSEhVRVhaYy12YjNwakljZGRDNVNGNXE5ekxRRGNrRGh4TkZvUHc0Nk05X2ROZXFTUllRcEIwY3VWLWtvTk1vVjZ6UUloanVQc1lfenRYOTBSUzZVeE9SMDJva0pVa3VMS0NSQU5qaXhrTFluU1VlX1hHYUNHZHU5Z3dsTDNfS01zTmYwMVRKeFBfczN3TklFUEdIOA?oc=5",
+      "source": "The Guardian",
+      "published": "2026-12-04T16:21:00Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
     },
     {
       "id": "a0c200bd362face4f73251",
@@ -69,7 +129,7 @@
       "source": "Al Jazeera",
       "published": "2026-12-04T15:45:00Z",
       "category": "World",
-      "topic": "Asia Pacific",
+      "topic": "Europe",
       "country": "",
       "image": ""
     },
@@ -86,6 +146,18 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg"
     },
     {
+      "id": "53c7c74322ee244d6fa8f7",
+      "title": "Cable channel MS Now reaches last-minute labor deal, avoiding potential strike",
+      "summary": "Zohran Mamdani had joined with network’s biggest stars in pushing Versant Media management to come to agreement The union representing about 300 writers, producers, bookers and other editorial staffers at the cable network MS Now reached a labor agreement with management late on Thursday night, narrowly avoiding a potential employee action. The contract had ",
+      "url": "https://www.theguardian.com/media/2026/dec/04/ms-now-reaches-deal-avoiding-employee-strike-zohran-mamdani",
+      "source": "The Guardian",
+      "published": "2026-12-04T15:37:27Z",
+      "category": "Brands",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/9a4597406602d1ac2348669ea203fe6718bb30aa/620_943_3301_2641/master/3301.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=63dea16c039b616e09d745f6693cf23d"
+    },
+    {
       "id": "2bdda575c7153d1711fc26",
       "title": "Big 5 Advertising Agencies: Who Owns What After IPG",
       "summary": "",
@@ -94,6 +166,18 @@
       "published": "2026-12-04T15:30:00Z",
       "category": "Brands",
       "topic": "Brands & business",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "abd755df405c77cb0a0fac",
+      "title": "Nigeria invites global investors, entrepreneurs to Africa business, investment expo",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc2Y2aU1pbFd1T3dTTDd5ZUVKX3RpZnhZenczYVFWUjN4cnkycE5ISWQ4eWZQVy1wNlBpeExRZlR1T05rMWtsWllER3MyenpMZmFzSUVYYm1aeDZ6ZnFwcmh0VVpwVFRKTVZoRHNhQ1Zrd2JMSlRUVkJWSmxFRHh4Q05DX0FESHdseWsyWDB3NnhYRTJFYTAybGJoZFJ6SUZBdGk1ME1YalpsdDBELUl2NHc3MXJGZGR3QUhtTkxhYw?oc=5",
+      "source": "Business News Nigeria",
+      "published": "2026-12-04T15:18:41Z",
+      "category": "World",
+      "topic": "Africa",
       "country": "",
       "image": ""
     },
@@ -230,18 +314,6 @@
       "image": ""
     },
     {
-      "id": "f8ae1f91426af5a1941b16",
-      "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSEhVRVhaYy12YjNwakljZGRDNVNGNXE5ekxRRGNrRGh4TkZvUHc0Nk05X2ROZXFTUllRcEIwY3VWLWtvTk1vVjZ6UUloanVQc1lfenRYOTBSUzZVeE9SMDJva0pVa3VMS0NSQU5qaXhrTFluU1VlX1hHYUNHZHU5Z3dsTDNfS01zTmYwMVRKeFBfczN3TklFUEdIOA?oc=5",
-      "source": "The Guardian",
-      "published": "2026-12-04T14:21:00Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
       "id": "cdc426e6e30deda5bde352",
       "title": "Supplement Shorts: Misinformation and launches",
       "summary": "",
@@ -328,7 +400,7 @@
     {
       "id": "c2b076fcd4c63414c92aa9",
       "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. \"The user data impacted [&#8230;]",
+      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted [&#8230;]",
       "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
       "source": "The Verge",
       "published": "2026-12-04T13:57:34Z",
@@ -350,9 +422,21 @@
       "image": "https://i.guim.co.uk/img/media/f16e1dc4024dd7fee945db34b1fac81d267fb209/368_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=60eb78e64455c09754a4c7dbefd23f28"
     },
     {
+      "id": "d15568d3033e45d1506172",
+      "title": "Press briefings - Eurogroup meeting of 10 December and Economic and Financial Affairs Council of 11 December 2026",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZHc0a25PQjNBdHBhNE5PZ1MySDN6d0YtWkF3c3F5SjVGZl9faHd5SWtXWXlwWlNMRmc1ZG9ta3lIN2pRd0ZiSkJGSGVpU2F4MjNCT0xOcTM3eUpkWkl4UVR4Q2drQ2RhZE14VTdpNjU4a2dJNUZNY19oWkRnVXNJcGkzOGgyRFppdkFLWTZtbTYtY004V1VOdGJCNFlLZWlOc01obW9xVjBJNlpJeVMxbTFLM1VKOVdEWHVINktScVlGRERVVnpLaFRESjlWbWIwLVVEVjZQRHBXM25LemRrSG1JdzVrbEpRdHJ5bk1uOGJZbE5VdmZOV3hWbXpxSUxIckNWUWVpeVhobUk?oc=5",
+      "source": "Council, European Union",
+      "published": "2026-12-04T13:41:14Z",
+      "category": "World",
+      "topic": "Europe",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "bb7c772011af90a2ae02e8",
       "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
-      "summary": "Labor department also revised down employment figures from past two months by a combined 78,000 fewer jobs than previously reported The US lost 6,000 jobs in November, the first time the economy has seen job losses since July, though the unemployment rate ticked down slightly to 4.0%, according to new data published on Friday. The Labor department also revis",
+      "summary": "Labor department also revised down employment figures from past two months by a combined 78,000 fewer jobs The US lost 6,000 jobs in November, the first time the economy has seen job losses since July, though the unemployment rate ticked down slightly to 4.0%, according to new data published on Friday. The labor department also revised down employment figure",
       "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
       "source": "The Guardian",
       "published": "2026-12-04T13:41:07Z",
@@ -758,6 +842,18 @@
       "image": ""
     },
     {
+      "id": "ed8a1e450e07c3b3abb322",
+      "title": "Global economy to grow 3.2% in 2026 despite energy shock, OECD says",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOE1wdFdoZXkzZURRTkFIUTlMazY1Y2loejlDWHQ4d3dJN05ZZngtNzJzY0swei04ckRaOWdITVFlbG44clgwaWt6Z3J2LVVsdkZ0TlhwUC1qMTVkbkVTY0xSOXNTMk5BRXllNk5vTzEzVDFPOWJPajVuZVhUQ0JsREZtbGFVQ3ZkdC1UUlBCeUdZN1lZcnVwcjhuX0pZR3JMekw2d1BodXdBUQ?oc=5",
+      "source": "Euronews.com",
+      "published": "2026-12-04T11:53:54Z",
+      "category": "Economy",
+      "topic": "Global economy",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "34dc45084d0a6a77a06a83",
       "title": "Italy growth forecast: 0.6% GDP growth in 2027",
       "summary": "",
@@ -807,7 +903,7 @@
     },
     {
       "id": "87be3c35af338e4c15698b",
-      "title": "Senators subpoena Nvidia's board. And, the Gulf war could expand after recent strikes",
+      "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
       "summary": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
       "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
       "source": "NPR",
@@ -816,6 +912,18 @@
       "topic": "NPR",
       "country": "",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7134x4013+0+372/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0d%2F04%2F529a12be475895a35413ac5fdf09%2Fgettyimages-2307444562.jpg"
+    },
+    {
+      "id": "ba1649cc5e752e281ff493",
+      "title": "South Africa takes investment and jobs agenda to Davos 2027",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLXhKd0RmMnZkbXBsd0oyZWt1NGQzbHc0ZWw0anpmLWVNdTRwQ1ZMaFRHZXRxTG5FTVpCS1FLZ2ptUUNlWXdnU2dCM0xCb2E1dFJjRk53c2xJRXZDbThKamZORjZnV0Zad0ZqNE93Q3NRVzZ6dGRMNUFiS0FUdGNkSjdMY3k0Sko2bWJkVF9zc24zZW9QZVQ2bnJkVWlRdUpQTFd5ZHo0Ujg4Mmhmd0JpWHBBSQ?oc=5",
+      "source": "IOL",
+      "published": "2026-12-04T11:36:45Z",
+      "category": "World",
+      "topic": "Africa",
+      "country": "",
+      "image": ""
     },
     {
       "id": "58d08989448824f604dd08",
@@ -862,18 +970,6 @@
       "published": "2026-12-04T11:10:18Z",
       "category": "Finance",
       "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "ba1649cc5e752e281ff493",
-      "title": "South Africa takes investment and jobs agenda to Davos 2027",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLXhKd0RmMnZkbXBsd0oyZWt1NGQzbHc0ZWw0anpmLWVNdTRwQ1ZMaFRHZXRxTG5FTVpCS1FLZ2ptUUNlWXdnU2dCM0xCb2E1dFJjRk53c2xJRXZDbThKamZORjZnV0Zad0ZqNE93Q3NRVzZ6dGRMNUFiS0FUdGNkSjdMY3k0Sko2bWJkVF9zc24zZW9QZVQ2bnJkVWlRdUpQTFd5ZHo0Ujg4Mmhmd0JpWHBBSQ?oc=5",
-      "source": "IOL",
-      "published": "2026-12-04T11:07:49Z",
-      "category": "World",
-      "topic": "Africa",
       "country": "",
       "image": ""
     },
@@ -1166,6 +1262,18 @@
       "image": ""
     },
     {
+      "id": "ca2ab6f40660d140a00ed9",
+      "title": "Europe approves €2.1 billion support package for eSAFs",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdUM4OFVYR1ZpdVZwQUc0Zjk3V0pwN2p5VjV4cS1NcjlORHZiQ3JsZmtHN3pZX3E0dzdxbHIteTBROVJqa1hWY0RVcXo0dEo4TzZjV1VjT3ZmdDRsbF9KLUlUek9YVVRyUkt3TDM0b01EcE9LMWZQaE1zY1JwX0llR1FWV052cG4yWUJ4T1hRNjNoTVFWMnRYSjRCd1VOLXBRTXZ1M0lzdw?oc=5",
+      "source": "Business Travel News Europe",
+      "published": "2026-12-04T09:49:43Z",
+      "category": "World",
+      "topic": "Europe",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "8a957376c10ab7bd24e0a1",
       "title": "Türkiye-Singapore trade committee expected to open new chapter",
       "summary": "",
@@ -1226,6 +1334,18 @@
       "image": ""
     },
     {
+      "id": "18165c1dd57911a6d9e0d8",
+      "title": "Equitable Holdings (EQH) Q1 2026 Earnings Call Transcript",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yWXN3b1Y3bFpSRGlERkdaa0FEc290R0o0RmI1eVA5cm4xYjk4OThEdng4aGlqZzIxZUZvbVh1Z2N6STRlTFV3eS03VVVrZlNQcEJwdTBySHZ1cDQza2Z0Y1dGdjhqdnMwak5OZkVjd3ZLdw?oc=5",
+      "source": "Fortune",
+      "published": "2026-12-04T09:05:29Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "e7dd5d5a4bc2b09e18b8f8",
       "title": "[Closing Market] KOSPI Falls 5.01%, KOSDAQ Drops 5.92% on OpenAI Shock",
       "summary": "",
@@ -1246,18 +1366,6 @@
       "published": "2026-12-04T09:04:51Z",
       "category": "Technology",
       "topic": "Technology",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "cf112c87a4ddb74f244c7f",
-      "title": "Experian plc (EXPGY) Stock Price, News, Quote & History",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mZUFqem5WWkZnMGhLeGxHRDc0bmlPZTc5Sm5GWVVKUzdHdWZKYVFkNG1EX1RkaG1OVEYxSExxT2M5Q3hKS055ekFHY2pzSTBjOGl3?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "published": "2026-12-04T09:01:17Z",
-      "category": "World",
-      "topic": "Americas",
       "country": "",
       "image": ""
     },
@@ -1330,114 +1438,6 @@
       "published": "2026-12-04T08:26:15Z",
       "category": "World",
       "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "4602ba6c82c994632f3e17",
-      "title": "Global number of billionaires passes 3,000 for first time, Swiss bank finds",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdlJab3FmU2RMLUNBck1LRDRXVEpEQVA5elRqRkRvWE5JM1hOb1d6azZwUlJkYy1jZ0d5SEE1MkJtODRmV1FxTUsxVXVoNjJEazQwSjBhbFFadElYcXZGYTZqUlZkUENwX0c2U2tQLUZ5bHNmRUZfVXo2R2lEQ2twYVFKc2ROVEpMZDd2LWUwQmxCWS16ZkRPc3dZMVMyNmxTSzZTYVFnT3l3clR5VnhFYjZaelZrRkJ1OU1oadIBvAFBVV95cUxQdlJab3FmU2RMLUNBck1LRDRXVEpEQVA5elRqRkRvWE5JM1hOb1d6azZwUlJkYy1jZ0d5SEE1MkJtODRmV1FxTUsxVXVoNjJEazQwSjBhbFFadElYcXZGYTZqUlZkUENwX0c2U2tQLUZ5bHNmRUZfVXo2R2lEQ2twYVFKc2ROVEpMZDd2LWUwQmxCWS16ZkRPc3dZMVMyNmxTSzZTYVFnT3l3clR5VnhFYjZaelZrRkJ1OU1oaQ?oc=5",
-      "source": "Al Jazeera",
-      "published": "2026-12-04T08:22:44Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "d06b865a96a707daea8d5b",
-      "title": "International Earnings Are Broadening. Is Your Portfolio?",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPM3dMMU9NVi1EMmRzVkNDbFFNdWw2UUNoTjV1TVJWWDRPcnVlNWtjQm1qZHdQZDNqZEtDNndib01DWnhlOTVpektsVWx2NHZXUWh1dVd6MVF4MTg1WXBFN3JrallTZlliMFBBTnZEUmNseDRRUEtzNGFHSzdEQ181azRyZVc5bjBralZieml1U2N2b2JrZk1zNFJhTXFNcDhCb0xod2pSbVdqdjJtNmowYVo0OEFPeXAxUFhTNFh3OVBPaC1xbER2bHRjZVhjd2M2aXJwbFVmX09FWUt6dUhsY1ZoVnpvLU1QeVlzSmhLVQ?oc=5",
-      "source": "AllianceBernstein",
-      "published": "2026-12-04T08:12:14Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "e1a2e2289ec0b42852e6da",
-      "title": "Expert panelists give briefing on the 2026 Asia business landscape",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeDd1ZFVFSE5uYVhkVmlTTVNxcXNfNUx3M2RyTmZ5YjlwdWtIazlzVVEwcHByUjVWenJDVjNXQkN3dGhnbGlKQVdPUTF2S1RvM3Q0cTViYmJ2YmxkcVRiQ0R0cGc1cmowd014cFpiM2ViYUNsUXhFbnVzdWI5Skc1RDNoRFY3TTMwVF90eWNNMnVsYm1jeUNvVVd3VzdxQ1E2NGJ0WlZUdGtmVlR5c2trVQ?oc=5",
-      "source": "The Business Journals",
-      "published": "2026-12-04T08:00:00Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "cbbb670ed6f8b572d0c106",
-      "title": "El Salvador's economy takes off after crackdown on gangs. But many are left behind",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNamNDdGdFUjFsRHdfNjVSYUs3ODFhUFlCVy0ya3o4dFVQRExWTVR2Z3ctb0xVdjV4Zi1FZWtTN1RCQnFGWHhqZnBDQVFoZTJGaHlCeGRlMFVUUkVEa2kxZkpBVHlCZXdXZG9xT2p4aWhEeTBNcmhYYTUzN3lNbDQ0T2ppbVdCWGZxTWNXWDVZNndJQmhEM0trbWVfV1RjeTAyaVlSMHY1TQ?oc=5",
-      "source": "Audacy",
-      "published": "2026-12-04T08:00:00Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "e5ac02c3be5052739d379e",
-      "title": "Expert on Belarus' relations with Middle East, Asia: exports, technologies, investments",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQWhJQXUwVER2RzNHSmNNcUQyNTJxLUx5ai1kVHhzMEZBX1dveWVvb1JzUVFyQUt6TmU2akRHaXBxanpKYWZzNXpPSjNxMjlIaGhHSlM2MENyRU85UGk2WkszU21QWms4aTNUY1drNnNwQ3NGTTZ0R2dDZ0Nrci1xTFZ2U0tFVGtwOUJTQVdac2FULTRKUHNCR0d2eTlITWhjSHl2RGdxVDhVRkc0M3c?oc=5",
-      "source": "СБ. Беларусь сегодня",
-      "published": "2026-12-04T07:59:00Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "7ce47c7dcc1946c45b571b",
-      "title": "IMF Renews Warning to Central Banks Over ‘Fiscal Dominance’",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc3NTcFBpMWN5NFdKSzZkMkVhQ3U4bXpzZHVWOE1MUDRjM0tLdVczLTdORFVxalFHaGFpZUxvUWlSNDRsMlpGX05sS1lkcjhISWQtWXh5cE80S2ZzUDg5NTlSekhDRE9oRHdac2F2S1NGMFMxZVZzdnV0S0pFLWhpTDlORk00R1l0UWI0MEhFbEVXejdzTEQzU2xUcEdEZ2VJb2dIMjVaRF9GeWFhazgyag?oc=5",
-      "source": "Bloomberg.com",
-      "published": "2026-12-04T07:34:19Z",
-      "category": "Economy",
-      "topic": "Global economy",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "cb68da46370bb7765c5e4b",
-      "title": "RBI Flags El Niño Risk To Food Prices, Rural Consumption",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeUw3aUJWX2xFaC1YWHFQNzU5ZVd5NUlQV09LZVRRNG5nUC1QeFVxMWVWMTY0bnNrbDNvbzRQZWdBckdvcXN5MXNiNVM2bHFKLXJLS0VIZVJjSW5MZ05Eb3hTeUpGUTVUOENnVXJBb2RRNENjXzRDZ090UDY3X2pDWVNfUmFMUFJPV1lkZU1hMFZiQThRVWlYM0FFMHUydDhTLWE4eXJjTl9aeWkzUEo1QXdR?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-04T07:31:00Z",
-      "category": "Economy",
-      "topic": "Global economy",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "0a0986333ffa8e09438995",
-      "title": "Tesla board chair says no merger deal yet with SpaceX",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYUJrUHRxdDF3VFczNmZKSkliZ1diLUFYdVVRM0I5amtJNmpweGRPWGhSUXluY2JIQXg0aFpCYUVxaXJac1FORjJWQXExWlpKbGU1SC1jNGgyTWFIYjVQMXprWll0d0ZVaFlpRUVQMDZVNWZHaUlpSnYyYXRKN0xvYjc5R0FyaF9GOTlOZE5ULTdRLUdta2tUanNR?oc=5",
-      "source": "Yeni Şafak English",
-      "published": "2026-12-04T07:16:18Z",
-      "category": "World",
-      "topic": "Europe",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "8470a86c7f017b1e748241",
-      "title": "Forbes Middle East to host third edition of Medical Tourism & Wellness Summit in Dubai on December 8–9, 2026",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQTnI4blBoRmhGV2V5Z09ObDRKd0FzTWxXQXM4RUJSN081aUZWb3hIa1FKSWhSNEtSQnRiekpyUmlXTURrc25CXzc0ekRqMHNkUFhDUFQtRGxXWUcxZmpuMG1ERmZMczB2ZGphc0FKckNsM29vOHAyQ2EzellvM0hqcWRlX043UTQ0N1Bta2FESURKSnJVYmI3VU1oMGlyQTdxZUhkcjNRdkJianVrZURka1lPUWN2OEpWYVRJMDR0YUFNdU4wSlhVYjdSMENpY0pCR3Q0WEJLODZOUUNlZW1ydmlJMXp0T0N4ZjREd0dtajc5OHItRkY1RXhiV3hjLXc?oc=5",
-      "source": "Zawya",
-      "published": "2026-12-04T07:13:00Z",
-      "category": "World",
-      "topic": "Middle East",
       "country": "",
       "image": ""
     }
