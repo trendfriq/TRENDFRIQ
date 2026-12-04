@@ -1,6 +1,138 @@
 {
-  "last_updated": "2026-12-04T14:21:59.727738Z",
+  "last_updated": "2026-12-04T15:30:14.116602Z",
   "articles": [
+    {
+      "id": "b5d84d72fb83d26eabdd8a",
+      "title": "UK’s FTSE 100 share index hits record high; US economy sheds jobs in November – business live",
+      "summary": "London’s blue-chip share index has hit a new peak, as investors seek out ‘old economy’ stocks London’s FTSE 100 breaks through 11,000-point barrier for first time World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns Carmakers sold a record share of electric vehicles in November, with overall new car sales passin",
+      "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-04T15:23:33Z",
+      "category": "Economy",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/4248f81d3e8a7646823647cf8ebd1a3636e56ce4/669_0_6686_5351/master/6686.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=40c199d67e47d17827628b10dfb686c2"
+    },
+    {
+      "id": "a0c200bd362face4f73251",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-04T15:08:12Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg"
+    },
+    {
+      "id": "6603fb0782e1d654c72e23",
+      "title": "Jensen Huang’s testimony does not compute",
+      "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone seems to have [&#8230;]",
+      "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+      "source": "The Verge",
+      "published": "2026-12-04T15:03:43Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VRG_VST_120426_Site.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "9f755e240a2a5f7b6e4faf",
+      "title": "Penguin Random House Launches In-House Media Production Group",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcUZfYTRMNFVXM2ZZNkNtdXM5OGlFU25maGFOTXoyQjlqMk55bGZIWUZaOGRfZFRBZXFLU3BZaTFmNXZmQXlQWGJuR3RBRVkzUXM3LTRUM1IyVEFfTTU2VWYtU29ESm9jQzFCVUM1MXlRNG9CTUJCbmM1VXZ6QW10bXhFWkdHTkR0Y3NQRlVaOTY4aWpSM3k3OF9LNjNleDlIaVFFaXlWMzZqZ2JXVjRwSDhoeUo?oc=5",
+      "source": "Penguin Random House",
+      "published": "2026-12-04T15:02:26Z",
+      "category": "Brands",
+      "topic": "Brands & business",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "e235ac8d7c431dcc26f534",
+      "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
+      "summary": "Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest smartwatch. The 41mm, GPS-enabled Google Pixel Watch 5 is still going for $284.99 ($115 off) in black at Amazon, matching its Black Friday low. Other colors [&#8230;]",
+      "url": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
+      "source": "The Verge",
+      "published": "2026-12-04T15:01:58Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/googlepixelwatch5vergedeals.png?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "a96dc7cd6ecaeb80a60240",
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "summary": "Economists had expected the economy to add 90,000 in the month.",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published": "2026-12-04T14:59:42Z",
+      "category": "Finance",
+      "topic": "BBC Business",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg"
+    },
+    {
+      "id": "884aa0fc0e07d291e530b8",
+      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+      "summary": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
+      "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-04T14:55:25Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ab/live/d07aeeb0-efe6-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "id": "88316a8b955596fe4dc099",
+      "title": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc19mTUlibmUwZ3h4ekxtT0ZqVkx3VnJwWk9ZU0xmVi1lTHhOd1lKX1hlNE9yUzVNZVhSZGpabXhvSGVRaWVTYVBycWxqVEdnUVIwZVk5R0VOYlB0b1NjaXVmWnJUenIwa2J0S2lqRzFaUVZicmpmM2pjd215djRVcmM1RnVJQ2d0Q1B4WHc4SGctT2JYa3BCRkhpcE1Ic0lnclR6TjM4ZFBCOUM0YkU5N1NJbFltQjZRNm1qaTBaZW1ZcHB6aUFoYQ?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T14:31:28Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "f590fc3686f6503ccd6ebd",
+      "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+      "summary": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
+      "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+      "source": "TechCrunch",
+      "published": "2026-12-04T14:29:53Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/12/49688202642_09fd5ccc38_k.jpg?resize=1200,800"
+    },
+    {
+      "id": "fc0294eddebdf98499dceb",
+      "title": "Gold Fields hits back at Northern Star’s takeover claims",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSUNxSzk4T2FpcENhWjlTQkRhRC1CdlVldTZUN1pjTldGR0FrNElZWnFMSTlYaVVwbUhyVW1UNTdNYjlKb1lGZlJORGp1V0FxbG85NUpzUUFKaGt0WkZEWVZFMEVIZVhYX3dRd2tfWUtJRlV5TnhzenFPZ0VtOTFIbHBYOFZ3dw?oc=5",
+      "source": "Mining.com",
+      "published": "2026-12-04T14:22:52Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "f8ae1f91426af5a1941b16",
+      "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSEhVRVhaYy12YjNwakljZGRDNVNGNXE5ekxRRGNrRGh4TkZvUHc0Nk05X2ROZXFTUllRcEIwY3VWLWtvTk1vVjZ6UUloanVQc1lfenRYOTBSUzZVeE9SMDJva0pVa3VMS0NSQU5qaXhrTFluU1VlX1hHYUNHZHU5Z3dsTDNfS01zTmYwMVRKeFBfczN3TklFUEdIOA?oc=5",
+      "source": "The Guardian",
+      "published": "2026-12-04T14:21:00Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
     {
       "id": "cdc426e6e30deda5bde352",
       "title": "Supplement Shorts: Misinformation and launches",
@@ -14,16 +146,16 @@
       "image": ""
     },
     {
-      "id": "a96dc7cd6ecaeb80a60240",
-      "title": "US unexpectedly sheds 6,000 jobs in November",
-      "summary": "Economists had expected the economy to add 90,000 in the month.",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "published": "2026-12-04T14:14:46Z",
-      "category": "Finance",
-      "topic": "BBC Business",
+      "id": "02b035ffe16f658908c402",
+      "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+      "summary": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South American country after more than two years exiled in Spain. The 77-year-old former diplomat fled to E",
+      "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+      "source": "The Guardian",
+      "published": "2026-12-04T14:14:50Z",
+      "category": "World",
+      "topic": "The Guardian",
       "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg"
+      "image": "https://i.guim.co.uk/img/media/0b338470eff279d20abe4d5ce47c2a38769747c1/559_0_5160_4128/master/5160.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5206d79d76d6980367f8779d5ab2e918"
     },
     {
       "id": "27729823abe24643551d91",
@@ -36,6 +168,18 @@
       "topic": "TechCrunch",
       "country": "",
       "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861"
+    },
+    {
+      "id": "807cd4b5b530547616b861",
+      "title": "Schulich School of Business Receives $2-Million Gift from Eva and Allen Lau to Help Build World-Class Deep-Tech Companies",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPOUtaYmZnTWVkeGlKYUJ1TEV2SFplNmZKRVlvMHdqbFJiM19Mc1FfLTdiT2pJdHBMVnQySGR5b0J5dmpEem0xdFFsWTFja1JfdF9TUzZTelRMWUdQYzJidWVMMmdUcFpBMmdOc1BjOXlMSkl3aXNwNEd4SzVyRmxHVTU3SlZHR3dvVkE3blNLR1ZvclBBS1R6NF82Q0Vrckt6T19oUm9UOXdDajV4T2FLY2QtMmxEVW9ZMUtwbG5VZ21pTGt2YjZBVnpKUUhLMzNFTFM2amVSOTgtS2dQc25Ka0lpZ0JmUzlieWxhZUdrMlBBRXd4Smxsc0ZNM0cxUWFWcFdtRDJoYklSVlAwSnhoUkE5bFB4RXRsVVJPTTBLc9IBpAJBVV95cUxOcXcxZjFjTnlQWkV0WlB1SmF3aHdYUXJYZXVEVEpWN1h6YnprYTVoQUZJLTVoZU5Ea29rb0NNTWZ2bjNLVm9oRHhIYlJfVU42LW9OUHp3MEVrQXR6bS1ZaWF1ZkE4cWo3ZGpVd3NJWkdsT3MtS0ZKblp6MDdubk1rSnRuQ2xIT1BpT0pxcVdVLXNxT2tLNnlHaGNfNlFCcXlPSk15TzJ0Q0Z6OVdGNVgzUkFmQ01HakhtWTZyeUNKTDhhY3gzVm5nZHJfcndMU0xhTFZjQWtyaHlld1c3Szk4TGVqbThDYzlPaEZoemRueHEtMWFUOTZobXVqYnVfLWNwNjRjUWE4MDNVZVRIUlFPZ3pScDk5dmE0NkpLSlZhLUljaURZ?oc=5",
+      "source": "The Manila Times",
+      "published": "2026-12-04T14:05:03Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
     },
     {
       "id": "70ced0257285185d1dfe52",
@@ -86,21 +230,9 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "b5d84d72fb83d26eabdd8a",
-      "title": "UK’s FTSE 100 share index hits record high; US economy sheds jobs in November – business live",
-      "summary": "London’s blue-chip share index has hit a new peak, as investors seek out ‘old economy’ stocks London’s FTSE 100 breaks through 11,000-point barrier for first time World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns Carmakers sold a record share of electric vehicles in November, with overall new car sales passin",
-      "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-04T13:56:21Z",
-      "category": "Economy",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/4248f81d3e8a7646823647cf8ebd1a3636e56ce4/669_0_6686_5351/master/6686.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=40c199d67e47d17827628b10dfb686c2"
-    },
-    {
       "id": "19f8bac901b97d2c70efa7",
       "title": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
-      "summary": "President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an ‘act of truth’ France has returned the remains of six Indigenous people who died while on exhibit at a “human zoo” in 19th century Paris, in a move that Emmanuel Macron described as confronting “a dark chapter in France’s history”. On Thursday, afte",
+      "summary": "President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an ‘act of truth’ France has returned the remains of six Indigenous people who died while on exhibit at a “human zoo” in 19th-century Paris, in a move that Emmanuel Macron described as confronting “a dark chapter in France’s history”. After 134 years i",
       "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
       "source": "The Guardian",
       "published": "2026-12-04T13:55:17Z",
@@ -112,14 +244,14 @@
     {
       "id": "bb7c772011af90a2ae02e8",
       "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
-      "summary": "Labor department also revised down employment figures from past two months by a combined 78,000 fewer jobs than previously reported The US lost 6,000 jobs to the economy in November, though the unemployment rate ticked down slightly to 4.0%, according to new data published on Friday. The Labor department also revised down employment figures from the past two",
+      "summary": "Labor department also revised down employment figures from past two months by a combined 78,000 fewer jobs than previously reported The US lost 6,000 jobs in November, the first time the economy has seen job losses since July, though the unemployment rate ticked down slightly to 4.0%, according to new data published on Friday. The Labor department also revis",
       "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
       "source": "The Guardian",
       "published": "2026-12-04T13:41:07Z",
       "category": "Brands",
       "topic": "The Guardian",
       "country": "",
-      "image": "https://i.guim.co.uk/img/media/37d838a51a55ba977c4aab6d121a7f3cc8cf0cc1/500_0_4998_3999/master/4998.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5979a0475998a3c13083d86b0fbef7b1"
+      "image": "https://i.guim.co.uk/img/media/b0ef3d6df94771b225d78edf742dee0f9dbf5fdd/1_0_2999_2400/master/2999.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=cd2483beb58c1ea7f2024b9953dc3ccf"
     },
     {
       "id": "1d117f868597a633b869c0",
@@ -182,6 +314,30 @@
       "image": ""
     },
     {
+      "id": "f12520c297d71b03396f34",
+      "title": "Blackstone Private Credit Fund Sees Dip in Q4 Redemption Requests",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUG83RFoxZklDZ1p5NG41TE1sVWh0cmVURmVvMk5wT1ZlZkhLU0VVbTZJN3VRdGFnTVZhUFQwc195TXFKUTNSVmlNWFpZOXBEbWwzMjUyRFFSWUlpNXhsZkJHYUlUTU84cWxHRHVka3ZmUGhFNVM3dU1XamlOakZvUHdFSDIxSHRzUVpVSVVMUUtXamxseHl6cGJwOA?oc=5",
+      "source": "Global Banking & Finance Review",
+      "published": "2026-12-04T13:21:54Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "25b22e90ec56dea36856e7",
+      "title": "Caribbean Businesses Offered Opportunity to Secure International Buyers at Major 2027 Trade Event",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd3BMSE54YVBjYkxsT3liUWdiaWgyWkgtR3ZiZG9GQ2cxLUNLMXE0M1NLQWVmTlJSZk8taUFQSmVhcy1EcDJwWDdRVGNUTHFpSTNaa1VSOW1EbVJyUFl3by1SMFRXTHlyMk0xS1E3YnZPYTF4QlhJVXppVXJFLTkxMFI2TGxoUWhOaGlZSGZWcFZ5dFBhdzZCa1VURWF3dkRoTVViUlBqOTZFU2trNmEzb2dYd2FEeW8xa2o5MC1FMDEyeEwzVTNMYg?oc=5",
+      "source": "Antigua News",
+      "published": "2026-12-04T13:19:01Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "7ba0c8739edc3c975b5890",
       "title": "Stock market bubble analysis and corporate earnings growth in the US S&P 500 index valuations examined today safely now profit growth rates high future expectations trends continue expanding strong profits safely overall",
       "summary": "",
@@ -204,6 +360,30 @@
       "topic": "BBC Technology",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/913d/live/3e403c40-efcc-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "id": "0fe5c81da22d2359201bc9",
+      "title": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’",
+      "summary": "Americans are calling for oversight as AI-empowered safety threats, hacking incidents and scamming accelerate. But legislation isn’t on the federal agenda Even as some AI safety researchers call unrestricted artificial intelligence development an existential threat to humanity, the posture of the Trump administration has been to fight regulation. In the name",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
+      "source": "The Guardian",
+      "published": "2026-12-04T13:06:12Z",
+      "category": "Technology",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/38f6133c53114641c4f3fa139e9c506521994e15/1_0_2999_2400/master/2999.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9ee0d500e304f82092a07391aa4daba1"
+    },
+    {
+      "id": "22245002f00a9d176d17f5",
+      "title": "Durham contributes to major global study on AI and the future of work",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeDdPeXhYT1hIcGRXV0FiaDZ1RjJCdzkyVE1Db01Jd3I3c1o1SWYtUzVrTy0xdThQbUZMLUlpOW9Od0tYRFFINmNoWW15NkplYnp6d3V5OXg3RTR5LVI0WWlHUVNVNVkxaFJyU1NyTTBXZndndU90UkVHdGl3Q3RiQkJ4SkVZbDIwa0xxeU1ESmRLMWNRMVNiTkZ0dHJWYlpH?oc=5",
+      "source": "Durham University",
+      "published": "2026-12-04T13:01:18Z",
+      "category": "World",
+      "topic": "World affairs",
+      "country": "",
+      "image": ""
     },
     {
       "id": "5be1d72e7c0eb145ee075f",
@@ -254,18 +434,6 @@
       "image": ""
     },
     {
-      "id": "02b035ffe16f658908c402",
-      "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
-      "summary": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South American country after more than two years exiled in Spain. The 77-year-old former diplomat fled to E",
-      "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
-      "source": "The Guardian",
-      "published": "2026-12-04T12:43:24Z",
-      "category": "World",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/0b338470eff279d20abe4d5ce47c2a38769747c1/559_0_5160_4128/master/5160.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5206d79d76d6980367f8779d5ab2e918"
-    },
-    {
       "id": "45661b8941e1b12706b6f6",
       "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
       "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
@@ -276,6 +444,18 @@
       "topic": "BBC Technology",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "id": "741bd8ef218b0925c0c7fe",
+      "title": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00NzBTaUZYVzhiT2tCWFlRck9QUDNDRWh5OEt6X1hrWktBSU4yQmpEQ2V3MWF2SUhKalNKb0stRHNyQUNtbTNBbXZyaE1rbGZEaUpPb0oyVFEtZjg?oc=5",
+      "source": "BBC",
+      "published": "2026-12-04T12:41:08Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
     },
     {
       "id": "6b94a13feea7bd03ca79a3",
@@ -370,6 +550,18 @@
       "published": "2026-12-04T12:17:21Z",
       "category": "World",
       "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "ec5c0b38ac778186a5c169",
+      "title": "Turkey growth and inflation outlook for 2027–2028",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ySlo4Sk1ROXRyZ0ROVFRrVEl6ZVVyNzRhRTJIYXNUaHM5NFkxdml3a0N1OVBkZEZXRE45UWJSbkhSWFpNSDB1d3l0ZHVncHJMTlZvUUo2MklJNjZrWFVPeVkwTVA0amp5d2MwMmc1MWpPOWFpYWc?oc=5",
+      "source": "CEO Magazyn",
+      "published": "2026-12-04T12:13:37Z",
+      "category": "Economy",
+      "topic": "Global economy",
       "country": "",
       "image": ""
     },
@@ -518,18 +710,6 @@
       "image": ""
     },
     {
-      "id": "f8ae1f91426af5a1941b16",
-      "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSEhVRVhaYy12YjNwakljZGRDNVNGNXE5ekxRRGNrRGh4TkZvUHc0Nk05X2ROZXFTUllRcEIwY3VWLWtvTk1vVjZ6UUloanVQc1lfenRYOTBSUzZVeE9SMDJva0pVa3VMS0NSQU5qaXhrTFluU1VlX1hHYUNHZHU5Z3dsTDNfS01zTmYwMVRKeFBfczN3TklFUEdIOA?oc=5",
-      "source": "The Guardian",
-      "published": "2026-12-04T11:23:00Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
       "id": "b18b6c505e0bccd2707ab1",
       "title": "London’s FTSE 100 breaks through 11,000-point barrier for first time",
       "summary": "Index of blue-chip shares extends rally that has included a series of record highs this year Business live – latest updates The UK’s FTSE 100 share index has broken through the 11,000-point barrier for the first time. The index of blue-chip shares listed in London hit 11,021 points on Friday, a new peak and extending a rally that has included a series of rec",
@@ -550,6 +730,18 @@
       "published": "2026-12-04T11:10:18Z",
       "category": "Finance",
       "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "ba1649cc5e752e281ff493",
+      "title": "South Africa takes investment and jobs agenda to Davos 2027",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLXhKd0RmMnZkbXBsd0oyZWt1NGQzbHc0ZWw0anpmLWVNdTRwQ1ZMaFRHZXRxTG5FTVpCS1FLZ2ptUUNlWXdnU2dCM0xCb2E1dFJjRk53c2xJRXZDbThKamZORjZnV0Zad0ZqNE93Q3NRVzZ6dGRMNUFiS0FUdGNkSjdMY3k0Sko2bWJkVF9zc24zZW9QZVQ2bnJkVWlRdUpQTFd5ZHo0Ujg4Mmhmd0JpWHBBSQ?oc=5",
+      "source": "IOL",
+      "published": "2026-12-04T11:07:49Z",
+      "category": "World",
+      "topic": "Africa",
       "country": "",
       "image": ""
     },
@@ -590,18 +782,6 @@
       "image": ""
     },
     {
-      "id": "ba1649cc5e752e281ff493",
-      "title": "South Africa takes investment and jobs agenda to Davos 2027",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLXhKd0RmMnZkbXBsd0oyZWt1NGQzbHc0ZWw0anpmLWVNdTRwQ1ZMaFRHZXRxTG5FTVpCS1FLZ2ptUUNlWXdnU2dCM0xCb2E1dFJjRk53c2xJRXZDbThKamZORjZnV0Zad0ZqNE93Q3NRVzZ6dGRMNUFiS0FUdGNkSjdMY3k0Sko2bWJkVF9zc24zZW9QZVQ2bnJkVWlRdUpQTFd5ZHo0Ujg4Mmhmd0JpWHBBSQ?oc=5",
-      "source": "IOL",
-      "published": "2026-12-04T10:44:58Z",
-      "category": "World",
-      "topic": "Africa",
-      "country": "",
-      "image": ""
-    },
-    {
       "id": "c02a4f2478c22e8958c292",
       "title": "India's AI startup ecosystem is expanding. What does it take to stand out?",
       "summary": "",
@@ -622,6 +802,18 @@
       "published": "2026-12-04T10:35:59Z",
       "category": "Brands",
       "topic": "Brands & business",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "2d7f43db30fb4bfa030013",
+      "title": "APA NTA 03-12-2026 $3.82979",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSlFHRG0yUTB3STV4X1ZXWUwwb2Fha01oSGMtWkxlXy1VMFVaVXdUOGJMVTFIZk00eXRBbnBGSUJDYlR2NF9XTFNBUF85V2hjeURBcVVFa3E0ZGdiN3dxSUhLT3FFTTdmeVpxWEtuQkxLM0k2bWZySFlxYXBXRExOYmp0eFZZd3hM?oc=5",
+      "source": "BusinessDesk",
+      "published": "2026-12-04T10:33:18Z",
+      "category": "World",
+      "topic": "Asia Pacific",
       "country": "",
       "image": ""
     },
@@ -914,6 +1106,18 @@
       "image": ""
     },
     {
+      "id": "94782615941f7124a50cfc",
+      "title": "Global growth to be marginally higher in 2026 supported by tech-related investments: RBI Governor",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaFJ2QVFNZUJVa1Rvb0NlWmhiYmNhNWNRMlVlYUNHSGY0c3UwcWlrYlVpRmR2RFI5dmdEUmprQ1NkUGlYUUpkdUtISTFYLWJPVVdXT1Y4bUt0ck5HN3NueF9QQUxobWhPMG92ZnpfdGVPUVNvYUpPXy04b05OS3B1X3preFlkbVMzWnY3LU4yU3VicmpKOUw2UV93UEZNZ05oOUlGaHQ4UUd2Y2c1cW1PTHlkVlF5WGE0WS13TmJNbw?oc=5",
+      "source": "DD News",
+      "published": "2026-12-04T08:59:46Z",
+      "category": "Economy",
+      "topic": "Global economy",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "14d9a5b4b4cbd40ff66b0a",
       "title": "Vietnam leads Asia-Pacific in demand for role-based cybersecurity training",
       "summary": "",
@@ -1054,30 +1258,6 @@
       "published": "2026-12-04T07:31:00Z",
       "category": "Economy",
       "topic": "Global economy",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "bef5f309275aa7f12251ba",
-      "title": "The latest AI-powered martech news and releases",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBra2tjM1Z6R0tQZmxSUHdPTFNsNlczNWdlUjRLVFFMUEtBMHlTSnJxTnJ5dUNPMFNFeXFzdkxDV25pX0l1eWp3bXJSOTZyRzlORm9CaU05S25iMVUzdVMxTHZzeGc5eFNOTDVHRHpxZVkwY09hWEtn?oc=5",
-      "source": "MarTech",
-      "published": "2026-12-04T07:16:56Z",
-      "category": "Technology",
-      "topic": "Artificial intelligence",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "741bd8ef218b0925c0c7fe",
-      "title": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00NzBTaUZYVzhiT2tCWFlRck9QUDNDRWh5OEt6X1hrWktBSU4yQmpEQ2V3MWF2SUhKalNKb0stRHNyQUNtbTNBbXZyaE1rbGZEaUpPb0oyVFEtZjg?oc=5",
-      "source": "BBC",
-      "published": "2026-12-04T07:16:32Z",
-      "category": "World",
-      "topic": "Americas",
       "country": "",
       "image": ""
     },
@@ -1260,186 +1440,6 @@
       "topic": "BBC Business",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1baf/live/05d54b50-ef51-11f1-8981-7532b4bad465.jpg"
-    },
-    {
-      "id": "e2c612ba64be73a6d9d916",
-      "title": "BBC News North America - Schedules, Friday 11 December 2026",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EelM4X0FSTXRjNkRsY0d3SGFQZEVMODBscmVmTExMS1U3YlpQdUdnMTZxVFhvVVNYT0hHbTZKclhjS1VYMnBkZldkTTZjZFppUEhjQlZrUWUyY1U4MnU4cQ?oc=5",
-      "source": "BBC",
-      "published": "2026-12-04T06:16:25Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "4e27bb312a90aee0962ec7",
-      "title": "Why Are Global Markets Falling?",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZRTdjZGU2QnhEbTV6Y3NTWDhsQS1BWTl2LXczQ0xEc1EyVUVqWmJhclR0aHhtd2NoWWV5ZER4VE4zc2xjZlVNZzFLTDhoWEhOb1dsTzdhQUZWUW1DTWZDQ3hDNlphZGdpakR3eGc2aFRHcDBiWnBOag?oc=5",
-      "source": "Modern Diplomacy",
-      "published": "2026-12-04T06:13:51Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "fb5468a1b39d1c920d00f4",
-      "title": "RBI Hikes Repo Rate by 50 Basis Points: Key Highlights, Inflation and Home Loan EMI Impact",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWDNPNmRFU2RBenB3VHMxOXI4S281MEdfY2YwT0xaQy1za1J5RU9vc1IxdkJjNU9lUkUySlRPTFp4Wml4by1GU0lBV3hNTGNYQWpMTmVOWTlsZkZWRHNjSHpXa05JaDkxUDNNZEFSZnJldVA1d0tFRVM3MUt2OEZyZU5MdFZiTFBnSWJSWDBRT1o2VHQ0T2xMd3hXdHJXU2hQc250aGdiWW9KMGVoYTlvYU1DUnhaSU5QS1dSbDYwQ1VEQWc3aDhmSFhKaw?oc=5",
-      "source": "India Infoline",
-      "published": "2026-12-04T06:06:49Z",
-      "category": "Economy",
-      "topic": "Global economy",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "02de72475666332026fa83",
-      "title": "Around 756 million jobs across Asia and the Pacific are highly exposed to labor market risks linked to the 2026–27 El Niño phenomenon, the International Labour Organization said. | via ANC 24/7 Link to the full story in ",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPb3lYcGZ2UThNWjdvTDlxRUh0V2FlcUI2NTRjOHZxRW1OTkxaQUgwWWQxVmhPUTEwd2FaQTNWQ2lnYm00R3hjaVNGMnNSLXF3MlpMWWtYdTZjUGZwNmxLV2hqdWppcjFEOUw0Z0lYSUtyZ2EtWFVRWTJ2U3VDLXBfRERtZTRteC1fUEVqVEs5N00yYlFPdlhxVDBOUTExTEU2anRNcXVOamVONFhHd3Y4LXRid2tpMGlldDdKWF9IcjdOcjRWd09heExtWDkzb0JiSnlYQmpEVWE?oc=5",
-      "source": "Facebook",
-      "published": "2026-12-04T06:03:03Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "83e92d58903972976f6ddc",
-      "title": "Finland’s security and economic growth require strong international engagement and influence",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdFpYd0JDNFpBdlNLTFFmNndPQkZ1bm5YaXdGQTZRcVBQbEpSXzdDZWpyR3U2TllKT1ZBOVE4STl6WWF5ZF92cmZrZjMydTZ0LU50bFdrVERqSlRnOGJNa0s3MW0yZnBDbExKRjE2Z0JTZG9UX0RmLWtkMjRKT0pSMjJwSGlrSm5ObWZjZ1RyZDNKbloxZXpkeTM3YWNjTmhRbEpfTlRvclY1d2Z2bFhNTlV4NUctRXJ0VXEwZlhOQlo?oc=5",
-      "source": "Valtioneuvosto",
-      "published": "2026-12-04T06:03:00Z",
-      "category": "World",
-      "topic": "World affairs",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "7831a3dbe4764e143a91c3",
-      "title": "The economic added value of beer",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc1BHNUNHYXdBeHc1T1Z6Z2c3MFN6QURTTm55b1cxR1QtVDNnY29MUHVEbnR1alptX2I1WVVlQkVNdWw2RVVTMTd2UFJjNlpNcV9Gai1mcGlPT0RTWDBJdF9QZjZFVnRrVEItZTZESnZ6NDRxdnZ2Wm9GdUZTcjZRcmJtYzNjOHdSR09KRFEtLVVwaTZZR1Zr?oc=5",
-      "source": "EU Reporter",
-      "published": "2026-12-04T06:01:59Z",
-      "category": "World",
-      "topic": "Europe",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "e5c7ccc221f8dcde874a23",
-      "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84QnI5Wk9Rd0kxcUJEamJZS2JwWXFQRVZmRHFheTZnNHRKaXBXNUNEYURqS0diNW5zaVlydmlxSEdYZG5wMjRBci1oZWo0SkJVb25aRHJqU1BJNmY1SXAyYXgwdy1XbUk2eUxLbDJ1U21LWkN2Y2VGeXp3aE5aT2_SAYQBQVVfeXFMT0FMTGtfUUdFSndRSjFJNzQ1bG4zZ0hPQWd1WDM4bUFxNjFjZEp1YjU4ZWMxYmxfak9uSEpuSFNYZ0Q0OXEyY1NiX0VCZzF4T2E2NjdSUzVvTTFiNkVUdnZHSlFydjN3NUl3a05vV3FQVVhkMVVYYWhvZDNWZVpocXIzWDlp?oc=5",
-      "source": "CNBC",
-      "published": "2026-12-04T05:50:43Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "5079e30955ec7cd5bbf819",
-      "title": "Asia-Pacific economy set for resilient growth in 2027: Fitch",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYk1MdWpVTVRzVERzODFJUW16cUN4bF9VV2JwWmZmUlU5UnRXX3pxX3hldlBEa2k5R3RMbGFKekRFR0FwU21KaEEwcmt5R1pWQlhJYzYyS0lxWFV4bllMVEJ5RFJpTUpNamM0VjVxejRsblV1S251YmwyX19zalV4aDZDUWxuci10U3ppOVVmQzZIZnVjUDdZbktKenJDZ1RpRmN5aGJBVjRzRFk?oc=5",
-      "source": "Awaz The Voice",
-      "published": "2026-12-04T05:50:15Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "c32ccff5c0bbf7f9368321",
-      "title": "Repo rate, inflation and GDP projections: Key takeaways from RBI MPC meet",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTzBfQ0FoaFVYWGxvdFZnUnJ0NWZyZTNDOWs0TEs1ZXBVcTdTMGpwNl9ndXk3UWpQMHU0V3VieU56QnV6TERhLTNSNzN6SzZmSmtYZTNDVkRwU2FDRnBnbXRRb19fajlVaTlPU210OFpVeEowd3hsZEcxMFgzQVF1QlBGdkNSSWQwVjFtTXhQX0JDbG5lYzBONGFiZEFYU056RkdLWGlpU2JXeUl3cnlfMmlKVFBOa1JsNDF6Sk5fOWN1OVh2b1RNSnY3aG5tdGo0SGR0bNIB2gFBVV95cUxOOWgtUTJTeDFPNjlkd051TzNjWDBKWldVclgyckpJdVN1djl5VUxGZk00TmZYT3RhZFNXdVFCTG5weHRvYmVDcllGQ2NlZTh6eF8wUWpUUUlza2RFRElpQnZ6NHV6VEl6TXNRVnNkT21IU1dIakJ6cWxmRTEyZXBCc2FqTWNsQmNrekhfdzIxejMxVWUtQ3EwblhGeG1SQmV4RGIwa1J2QlZncllCMmhQWGtrZUFJakpHWm9QUjZVTTJLbVlmM1NPazFkT0YxVDBQXzVGWmZZcW01dw?oc=5",
-      "source": "Business Standard",
-      "published": "2026-12-04T05:47:57Z",
-      "category": "Economy",
-      "topic": "Global economy",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "afe7b31d0a9176e5cb7fb6",
-      "title": "Citywire Middle East panels at ADFW to explore investing's next frontier",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY3FuU0g5WDVlVmNhRG9MTmduRmJ6TG5lWndPWk5LbjhQTmt0VUZ1TTdEbk11d3lQd1R4STRjaTFvUlJER1NTN0cyM3pRc0pJQmdzVmI1YWJNOWM5RUVPemhHZVhaRURVZVhGZXFwbm5EMnhIUkYxb25ac0VSTm9RRHYtVnBjMGFkQWlKSldTbGxXSXNObTM1Q0hSY29Zc05TUG11NDUxby1pS2ZkY2VuSzh6eF9pUUdYa2c?oc=5",
-      "source": "Citywire",
-      "published": "2026-12-04T05:44:59Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "ece2c92a52a9b6bb46f6cf",
-      "title": "2027 business outlook: proving AI value, driving efficiency and building resilience",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRVMyakhiMnJpUTJSR0VqcnhiQ3d2YUJuZzdTVGtodEx4SU1vcnZFUElKNDdwa3lTUnBEenRCWGhlWWlSek1UZXc0RGpqU2dQQkhzNVcxb3Nabkc2ZXdTX1dPY3l2WlZKTmlxbFFTNHQ0MzVDWUgxb3hTMVg5RjZCSU9TejZIMThDbzY3VHUxQ0xuZnZFd0JjWUJFMFYtSm1NdEpnS0N4OXRaZlctZjVBanVRanpGUQ?oc=5",
-      "source": "Fast Company Middle East",
-      "published": "2026-12-04T05:43:46Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "9f1a57ae4f53e17c93c298",
-      "title": "RBI raises FY27 GDP growth forecast to 7.5%; inflation seen at 5.3%",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcHQ5dUpNaThBejJPdFE5MVRGV2lGak1qQXlQaUdlT0dCYWc5dnBxamRObjJCSEszZDBrdzlpbWlJdVNiZ0paY2hQNElCZTRNX1JNTzhKYUloOFNlOEI1WUI2UTBFTEdjZEJ5by1FZzQtejhvMGlLR2RGaUczQ1oxeWF3LTJzMTJneVd0bGNWWTVVMHVYOVhmVF9uMFVUYnFxMkV5enNIcWdITmNtSFNLMjEtSlFrSHU1YVpGQzM1ckbSAc4BQVVfeXFMTmpTSFZDNVJqdFZYZUF0VVRQYkpYZTYzQWV3Qlo5RVJEQ3ljZ2VjTVl4SVlhdU9hLVpoZXdrVDVRMzBEOElWN2NoVHNJOWNZMU5zSEl3NUFMUGlGNGJQSHZMcFc1ZThiY2RFNF90T2paTWtUNVdXcXVTek1Tbk0yejJOdmtwNzM1WHFXMjIxTHcxY1hEbFdBc2FsVUlhRFdzSkExMWhnYnlUdDN2S3hJUG5Takxfd1lWT0lOaFN5cW5TRm1fazhDbXRTbTNuZEE?oc=5",
-      "source": "Fortune India",
-      "published": "2026-12-04T05:40:36Z",
-      "category": "Economy",
-      "topic": "Global economy",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "e41de7b060bd71fba94df7",
-      "title": "EE Awards Asia 2026 Celebrates Excellence in Electronics Innovation",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS3ViNm9rTlZVZ1kwZUlJOHJjSnZJMzNTeFRXdWg2ZHFrYlFMVFV1V1RKb0tYdUZGWjE5UWh6bWgwY3JtenFZUlJ5WWlpRE9PNmY5TE85N3cyYlJoa1JGOFNTUnNNeDdmSzVEWmJxd282c2d4STJPWGtYMnJZempaVk9HbXgwclhhNWtNb3dOZzJVWDM0ODl3?oc=5",
-      "source": "EE Times Asia",
-      "published": "2026-12-04T05:31:42Z",
-      "category": "Technology",
-      "topic": "Technology",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "59be09ec3b7a5efcbb4edb",
-      "title": "2027 economic and market outlook",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazk1SWlkR0kxVUJrdThCMmhUVi12eXJ4ZS1haHNtbmdMelRQN3RwQkd4RlRlaVhxOEhjcUtYMVdMZU5KeEFiMFlPVVVCaUtJdVlXS2N2NGVMSEFxSml5djNGbnlXQVMwVnBZV3lDMmRuZDcyVUxRQ1F2VkVHZGFGX18xNDI3clQ2N011ZjlaOEs?oc=5",
-      "source": "Fidelity Investments",
-      "published": "2026-12-04T05:26:46Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "401c398d0e96b00b0a331f",
-      "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
-      "summary": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations Mark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure and incentives ahead of regulations. The prime minister said on Thursday that t",
-      "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
-      "source": "The Guardian",
-      "published": "2026-12-04T05:24:32Z",
-      "category": "World",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/4c88d1add099c6c3b3ded55639b8edc0d08fe00e/488_0_5807_4648/master/5807.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5e18fe908ebe42637bea9eeb15898019"
     }
   ],
   "countries": [
@@ -6601,5 +6601,5 @@
       "source": "World Bank"
     }
   ],
-  "source_count": 21
+  "source_count": 22
 }

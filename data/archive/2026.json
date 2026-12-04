@@ -1,5 +1,101 @@
 [
   {
+    "id": "a0c200bd362face4f73251",
+    "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+    "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-04T15:08:12Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg"
+  },
+  {
+    "id": "6603fb0782e1d654c72e23",
+    "title": "Jensen Huang’s testimony does not compute",
+    "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone seems to have [&#8230;]",
+    "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+    "source": "The Verge",
+    "published": "2026-12-04T15:03:43Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VRG_VST_120426_Site.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "9f755e240a2a5f7b6e4faf",
+    "title": "Penguin Random House Launches In-House Media Production Group",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcUZfYTRMNFVXM2ZZNkNtdXM5OGlFU25maGFOTXoyQjlqMk55bGZIWUZaOGRfZFRBZXFLU3BZaTFmNXZmQXlQWGJuR3RBRVkzUXM3LTRUM1IyVEFfTTU2VWYtU29ESm9jQzFCVUM1MXlRNG9CTUJCbmM1VXZ6QW10bXhFWkdHTkR0Y3NQRlVaOTY4aWpSM3k3OF9LNjNleDlIaVFFaXlWMzZqZ2JXVjRwSDhoeUo?oc=5",
+    "source": "Penguin Random House",
+    "published": "2026-12-04T15:02:26Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "e235ac8d7c431dcc26f534",
+    "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
+    "summary": "Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest smartwatch. The 41mm, GPS-enabled Google Pixel Watch 5 is still going for $284.99 ($115 off) in black at Amazon, matching its Black Friday low. Other colors [&#8230;]",
+    "url": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
+    "source": "The Verge",
+    "published": "2026-12-04T15:01:58Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/googlepixelwatch5vergedeals.png?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "884aa0fc0e07d291e530b8",
+    "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+    "summary": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
+    "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-04T14:55:25Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ab/live/d07aeeb0-efe6-11f1-99a1-253766e7ad8b.jpg"
+  },
+  {
+    "id": "88316a8b955596fe4dc099",
+    "title": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc19mTUlibmUwZ3h4ekxtT0ZqVkx3VnJwWk9ZU0xmVi1lTHhOd1lKX1hlNE9yUzVNZVhSZGpabXhvSGVRaWVTYVBycWxqVEdnUVIwZVk5R0VOYlB0b1NjaXVmWnJUenIwa2J0S2lqRzFaUVZicmpmM2pjd215djRVcmM1RnVJQ2d0Q1B4WHc4SGctT2JYa3BCRkhpcE1Ic0lnclR6TjM4ZFBCOUM0YkU5N1NJbFltQjZRNm1qaTBaZW1ZcHB6aUFoYQ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-04T14:31:28Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "f590fc3686f6503ccd6ebd",
+    "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+    "summary": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
+    "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+    "source": "TechCrunch",
+    "published": "2026-12-04T14:29:53Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2024/12/49688202642_09fd5ccc38_k.jpg?resize=1200,800"
+  },
+  {
+    "id": "fc0294eddebdf98499dceb",
+    "title": "Gold Fields hits back at Northern Star’s takeover claims",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSUNxSzk4T2FpcENhWjlTQkRhRC1CdlVldTZUN1pjTldGR0FrNElZWnFMSTlYaVVwbUhyVW1UNTdNYjlKb1lGZlJORGp1V0FxbG85NUpzUUFKaGt0WkZEWVZFMEVIZVhYX3dRd2tfWUtJRlV5TnhzenFPZ0VtOTFIbHBYOFZ3dw?oc=5",
+    "source": "Mining.com",
+    "published": "2026-12-04T14:22:52Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "cdc426e6e30deda5bde352",
     "title": "Supplement Shorts: Misinformation and launches",
     "summary": "",
@@ -34,6 +130,18 @@
     "topic": "TechCrunch",
     "country": "",
     "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861"
+  },
+  {
+    "id": "807cd4b5b530547616b861",
+    "title": "Schulich School of Business Receives $2-Million Gift from Eva and Allen Lau to Help Build World-Class Deep-Tech Companies",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPOUtaYmZnTWVkeGlKYUJ1TEV2SFplNmZKRVlvMHdqbFJiM19Mc1FfLTdiT2pJdHBMVnQySGR5b0J5dmpEem0xdFFsWTFja1JfdF9TUzZTelRMWUdQYzJidWVMMmdUcFpBMmdOc1BjOXlMSkl3aXNwNEd4SzVyRmxHVTU3SlZHR3dvVkE3blNLR1ZvclBBS1R6NF82Q0Vrckt6T19oUm9UOXdDajV4T2FLY2QtMmxEVW9ZMUtwbG5VZ21pTGt2YjZBVnpKUUhLMzNFTFM2amVSOTgtS2dQc25Ka0lpZ0JmUzlieWxhZUdrMlBBRXd4Smxsc0ZNM0cxUWFWcFdtRDJoYklSVlAwSnhoUkE5bFB4RXRsVVJPTTBLc9IBpAJBVV95cUxOcXcxZjFjTnlQWkV0WlB1SmF3aHdYUXJYZXVEVEpWN1h6YnprYTVoQUZJLTVoZU5Ea29rb0NNTWZ2bjNLVm9oRHhIYlJfVU42LW9OUHp3MEVrQXR6bS1ZaWF1ZkE4cWo3ZGpVd3NJWkdsT3MtS0ZKblp6MDdubk1rSnRuQ2xIT1BpT0pxcVdVLXNxT2tLNnlHaGNfNlFCcXlPSk15TzJ0Q0Z6OVdGNVgzUkFmQ01HakhtWTZyeUNKTDhhY3gzVm5nZHJfcndMU0xhTFZjQWtyaHlld1c3Szk4TGVqbThDYzlPaEZoemRueHEtMWFUOTZobXVqYnVfLWNwNjRjUWE4MDNVZVRIUlFPZ3pScDk5dmE0NkpLSlZhLUljaURZ?oc=5",
+    "source": "The Manila Times",
+    "published": "2026-12-04T14:05:03Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
   },
   {
     "id": "70ced0257285185d1dfe52",
@@ -156,6 +264,30 @@
     "image": ""
   },
   {
+    "id": "f12520c297d71b03396f34",
+    "title": "Blackstone Private Credit Fund Sees Dip in Q4 Redemption Requests",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUG83RFoxZklDZ1p5NG41TE1sVWh0cmVURmVvMk5wT1ZlZkhLU0VVbTZJN3VRdGFnTVZhUFQwc195TXFKUTNSVmlNWFpZOXBEbWwzMjUyRFFSWUlpNXhsZkJHYUlUTU84cWxHRHVka3ZmUGhFNVM3dU1XamlOakZvUHdFSDIxSHRzUVpVSVVMUUtXamxseHl6cGJwOA?oc=5",
+    "source": "Global Banking & Finance Review",
+    "published": "2026-12-04T13:21:54Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "25b22e90ec56dea36856e7",
+    "title": "Caribbean Businesses Offered Opportunity to Secure International Buyers at Major 2027 Trade Event",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd3BMSE54YVBjYkxsT3liUWdiaWgyWkgtR3ZiZG9GQ2cxLUNLMXE0M1NLQWVmTlJSZk8taUFQSmVhcy1EcDJwWDdRVGNUTHFpSTNaa1VSOW1EbVJyUFl3by1SMFRXTHlyMk0xS1E3YnZPYTF4QlhJVXppVXJFLTkxMFI2TGxoUWhOaGlZSGZWcFZ5dFBhdzZCa1VURWF3dkRoTVViUlBqOTZFU2trNmEzb2dYd2FEeW8xa2o5MC1FMDEyeEwzVTNMYg?oc=5",
+    "source": "Antigua News",
+    "published": "2026-12-04T13:19:01Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "7ba0c8739edc3c975b5890",
     "title": "Stock market bubble analysis and corporate earnings growth in the US S&P 500 index valuations examined today safely now profit growth rates high future expectations trends continue expanding strong profits safely overall",
     "summary": "",
@@ -164,6 +296,30 @@
     "published": "2026-12-04T13:17:24Z",
     "category": "Finance",
     "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "0fe5c81da22d2359201bc9",
+    "title": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’",
+    "summary": "Americans are calling for oversight as AI-empowered safety threats, hacking incidents and scamming accelerate. But legislation isn’t on the federal agenda Even as some AI safety researchers call unrestricted artificial intelligence development an existential threat to humanity, the posture of the Trump administration has been to fight regulation. In the name",
+    "url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
+    "source": "The Guardian",
+    "published": "2026-12-04T13:06:12Z",
+    "category": "Technology",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/38f6133c53114641c4f3fa139e9c506521994e15/1_0_2999_2400/master/2999.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9ee0d500e304f82092a07391aa4daba1"
+  },
+  {
+    "id": "22245002f00a9d176d17f5",
+    "title": "Durham contributes to major global study on AI and the future of work",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeDdPeXhYT1hIcGRXV0FiaDZ1RjJCdzkyVE1Db01Jd3I3c1o1SWYtUzVrTy0xdThQbUZMLUlpOW9Od0tYRFFINmNoWW15NkplYnp6d3V5OXg3RTR5LVI0WWlHUVNVNVkxaFJyU1NyTTBXZndndU90UkVHdGl3Q3RiQkJ4SkVZbDIwa0xxeU1ESmRLMWNRMVNiTkZ0dHJWYlpH?oc=5",
+    "source": "Durham University",
+    "published": "2026-12-04T13:01:18Z",
+    "category": "World",
+    "topic": "World affairs",
     "country": "",
     "image": ""
   },
@@ -308,6 +464,18 @@
     "published": "2026-12-04T12:17:21Z",
     "category": "World",
     "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "ec5c0b38ac778186a5c169",
+    "title": "Turkey growth and inflation outlook for 2027–2028",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ySlo4Sk1ROXRyZ0ROVFRrVEl6ZVVyNzRhRTJIYXNUaHM5NFkxdml3a0N1OVBkZEZXRE45UWJSbkhSWFpNSDB1d3l0ZHVncHJMTlZvUUo2MklJNjZrWFVPeVkwTVA0amp5d2MwMmc1MWpPOWFpYWc?oc=5",
+    "source": "CEO Magazyn",
+    "published": "2026-12-04T12:13:37Z",
+    "category": "Economy",
+    "topic": "Global economy",
     "country": "",
     "image": ""
   },
@@ -524,6 +692,18 @@
     "published": "2026-12-04T10:43:16Z",
     "category": "Technology",
     "topic": "Technology",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "2d7f43db30fb4bfa030013",
+    "title": "APA NTA 03-12-2026 $3.82979",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSlFHRG0yUTB3STV4X1ZXWUwwb2Fha01oSGMtWkxlXy1VMFVaVXdUOGJMVTFIZk00eXRBbnBGSUJDYlR2NF9XTFNBUF85V2hjeURBcVVFa3E0ZGdiN3dxSUhLT3FFTTdmeVpxWEtuQkxLM0k2bWZySFlxYXBXRExOYmp0eFZZd3hM?oc=5",
+    "source": "BusinessDesk",
+    "published": "2026-12-04T10:33:18Z",
+    "category": "World",
+    "topic": "Asia Pacific",
     "country": "",
     "image": ""
   },
@@ -1392,6 +1572,18 @@
     "image": ""
   },
   {
+    "id": "085c3c52d48378aee950cf",
+    "title": "Asia-Pacific growth to remain resilient in 2027, burst in AI boom poses risk: Fitch",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUXlxSlFKUjczZHMwXzdmU1Q2dl9PVG5GbGhKZVNjWThxTnVwWlVsUEw2enQ4ekZvMWlNem5FdW9xaWE5Z2x0Z1FBQzNkY2ZiVEFQU1gyOEZlOFpuQnc5QWFpQl9lWG5KZkVoZXgwUWxnbXNDZWhaM2IxNWtGMkhRZ0tpc0tmeEN5Y1VTdUNuSnlPUzVtLTcwNkJpSkRuamhfSG02Q3JTa3JxeGRhVmlyRm50Ym56bnI5cHRtSzRDQ3laTXR1Qm1Ob0VQWWttRHVRak8xVUVB0gHWAUFVX3lxTE9ReXFKUUpSNzNkczBfN2ZTVDZ2X09UbkZsaEplU2NZOHFOdXBaVWxQTDZ6dDh6Rm8xaU16bkV1b3FpYTlnbHRnUUFDM2RjZmJUQVBTWDI4RmU4Wm5CdzlBYWlCX2VYbkpmRWhleDBRbGdtc0NlaFozYjE1a0YySFFnS2lzS2Z4Q3ljVVN1Q25KeU9TNW0tNzA2QmlKRG5qaF9IbTZDclNrcnF4ZGFWaXJGbnRibnpucjlwdG1LNENDeVpNdHVCbU5vRVBZa21EdVFqTzFVRUE?oc=5",
+    "source": "Devdiscourse",
+    "published": "2026-12-04T05:10:29Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "f552e1c325947f07724cfa",
     "title": "NIFTY50 and SENSEX jump 0.3% after 50 bps rate hike; NIFTY Bank surges 800 points; FY27 GDP forecast raised to 7.5%",
     "summary": "",
@@ -1594,6 +1786,18 @@
     "topic": "BBC News",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bb5/live/da669c90-ef86-11f1-a85c-95a64e111c76.jpg"
+  },
+  {
+    "id": "b1fa6d7ca4b419f45632b9",
+    "title": "UiPath (PATH) earnings date: next report expected early March 2027",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KUzlSYzNWWGdfcXlBcUNXZkVSQVoxWG1CVFdrNEJSRnhTT3FRZUlWQTRXZHlDa3g3dDZhUVJTckk0Nl9HWVBZUTB0YXBoU1dKZ0E?oc=5",
+    "source": "Quantisnow",
+    "published": "2026-12-04T03:38:04Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
   },
   {
     "id": "489f9a5ec777fce4c26fa1",
@@ -7208,6 +7412,18 @@
     "published": "2026-12-02T14:00:00Z",
     "category": "Technology",
     "topic": "Technology",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "b28454352cb46bf9e75003",
+    "title": "Exclusive: New Cisco benchmark tests whether AI agents can do real cybersecurity work",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSEwtRkluRUpKa1RNbEhlajlhT29tUVB4ZURPTUtkZ3BlRDlmeHRiNER4bUxkVFlfMkZhNGdrZ3Y3a3ZhZHl5WXByQ2wzZW1VTTc3WWxWdVp3VFRqaXdIdFdqQW93TGhDVmpCT294UGwxYlo1a2hKQXI1SkxBLTZ4ZDBUZjlONTN5UVVJX0xtYnl1dFRvOEpPYmVJNXQzOVg4Ml9LNHc4MW1JVUtETHFLSkY5YV9YbDZSb3Y0d3Fn?oc=5",
+    "source": "SiliconANGLE",
+    "published": "2026-12-02T14:00:00Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
     "country": "",
     "image": ""
   },
