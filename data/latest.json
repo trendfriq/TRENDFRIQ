@@ -1,6 +1,186 @@
 {
-  "last_updated": "2026-12-04T11:46:33.472569Z",
+  "last_updated": "2026-12-04T12:54:15.881892Z",
   "articles": [
+    {
+      "id": "45661b8941e1b12706b6f6",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-04T12:41:08Z",
+      "category": "Technology",
+      "topic": "BBC Technology",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "id": "cc7f860d4f430a89796e05",
+      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+      "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-04T12:39:42Z",
+      "category": "Technology",
+      "topic": "BBC Technology",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/913d/live/3e403c40-efcc-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "id": "6b94a13feea7bd03ca79a3",
+      "title": "ECOWAS Faces $873 Million Financial Crisis as Member States Fall Behind on Contributions",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNVFFMzVMb2JmNmVlYTJWRUVhWV95ZGhaZ0pSWVBtTXZSMFUwVHhScjNGenZJaVFqTHNzclBJZzJYZUl6RW9Qb001eko1TWk4dHNsZnlMdC1CcFZqQUJFajR0T2FjTHo4OTNVTUtZd2tsaXROc3dWaWdoUGRZb1JMTEtENl9CbTRDclkwblJneHI4MDRXUEd6ZkZxVG82WjI5LUNPdEpJSk55bmI4TjAyVjh6RWJoTWVpNlozLTVyQlQxaDlrOXE4?oc=5",
+      "source": "The Voice of Africa",
+      "published": "2026-12-04T12:39:02Z",
+      "category": "World",
+      "topic": "Africa",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "64181ca2a0d332e5997a20",
+      "title": "Hungarian minister backs wealth tax despite business concerns",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZUoyb3k0WXRaN2xpMXRIaHZsaGs5U3NuZldRWnA3ZTM2UnZySzc4VVVuT0prRkRKM2xlUnVlS1EwY3FKNU52VDM5UWF1bFo4N3VGb0FhT0tPMWpScmtpNEdBOVQwaDVYSGt4WFIxeGhBR2NiSkxEdWNyLWg5cVBuQlVDQkpGbXhiMjN3TV9kZE1sdTVGX2hQMHNISVdXMGNBVXY4VlY4VkdhQVZXRklINVVkdWtONUE5ZEgxa0MwT3hoR1hT?oc=5",
+      "source": "Euronews.com",
+      "published": "2026-12-04T12:35:20Z",
+      "category": "World",
+      "topic": "Europe",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "b5d84d72fb83d26eabdd8a",
+      "title": "UK’s FTSE 100 share index hits record high as AI fears hurt tech stocks – business live",
+      "summary": "London’s blue-chip share index has hit a new peak, as investors seek out ‘old economy’ stocks London’s FTSE 100 breaks through 11,000-point barrier for first time World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns Carmakers sold a record share of electric vehicles in November, with overall new car sales passin",
+      "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
+      "source": "The Guardian",
+      "published": "2026-12-04T12:31:12Z",
+      "category": "Economy",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/4248f81d3e8a7646823647cf8ebd1a3636e56ce4/669_0_6686_5351/master/6686.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=40c199d67e47d17827628b10dfb686c2"
+    },
+    {
+      "id": "9f52289c92cc3b78895965",
+      "title": "Why More Nigerians Are Turning to Grenada’s $235,000 Citizenship-by-Investment Programme",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPal95dHQ4OXRoYl9KaXk0d1pWNi1vN250bEo4dFIzR3pLRThZSTZlSXZJNTRXTGpuYThiZmtkUFdhR0p4T3paZVdzY3NIdnMtLXNfV1lqRVdJVG55bmRwWG1MWThVM3RoS2l6c0d1YzFXZkl1cEYyYmJyaHlFdDV4bUYwWGx0U25Dd09vV3Nua2ZMN1RBbHViSGZGQVpBU2xqNU43enlCRjd6RnZoNGRTS0JKVkt3cVhyRHNIRWc4R0JqTm1l?oc=5",
+      "source": "The Voice of Africa",
+      "published": "2026-12-04T12:18:12Z",
+      "category": "World",
+      "topic": "Africa",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "201b02b6042d536ed18647",
+      "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+      "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published": "2026-12-04T12:17:21Z",
+      "category": "Finance",
+      "topic": "BBC Business",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a075/live/5b080e90-efc0-11f1-a716-1bf9cf1a0445.jpg"
+    },
+    {
+      "id": "a0ef836b49f17c9af36755",
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "summary": "ChatGPT maker, which has struggled to increase sales since September, under pressure before potential IPO Business live – latest updates OpenAI is missing its internal revenue targets, putting further pressure on the ChatGPT maker before a potential stock market flotation and prompting a sell-off of tech stocks. The company has struggled to increase its sale",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "source": "The Guardian",
+      "published": "2026-12-04T12:01:26Z",
+      "category": "Technology",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/afa227f056660d072021f84c9ba658f3100733f4/441_141_2662_2131/master/2662.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5e9955550e9518dbf538117ed78e3bea"
+    },
+    {
+      "id": "c898fbbaef292e48c432da",
+      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+      "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-04T12:00:42Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg"
+    },
+    {
+      "id": "48f4bde22a126992ec901d",
+      "title": "Reframing reality",
+      "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, [&#8230;]",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "source": "The Verge",
+      "published": "2026-12-04T12:00:00Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "f29612d08f9dd8361fa4e5",
+      "title": "OECD raises 2026 global GDP growth forecast to 3.2% despite energy shock",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zV1JFTVZPSnBWbUJ4aFlyVWRfU2VBejNYMXl2Wk9KckhIdmQtTG4xS0tHX0w0b3FYVktpMXNOWGpGMTJ3LUItMDRRend4bWNfcGotWUY2TDlNaHlyaGlGc0NQTXFvNDZJZEVCUXJWUUtOV0FQakNITUFYaDlHUQ?oc=5",
+      "source": "AOL.co.uk",
+      "published": "2026-12-04T11:53:54Z",
+      "category": "Economy",
+      "topic": "Global economy",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "34dc45084d0a6a77a06a83",
+      "title": "Italy growth forecast: 0.6% GDP growth in 2027",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRSG05Z1dRZXBJaEEtYjliaHpSNjJOQTdVM3JEVFlZNWlfMXRvaVFoTVFCc01kcG5GVUptREJQcEpjOFZ4OGNiNXUzZnVUakdRN0N3S3RjWS1kTXJCdEl5RExwYjRueV9YdWRUUmdwM1B3Wnc?oc=5",
+      "source": "CEO Magazyn",
+      "published": "2026-12-04T11:49:44Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "ab6f65af5bdc21fae5a2b9",
+      "title": "Bank of Japan rate could reach 2% by end-2027 as growth slows, OECD forecasts",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBEbWFyTUpWb1dqaWFicTlSODc1cUJpNC1MNkJDZGFsVTIxMzdmbUszNW52bWE5UHhHZUtNLUtYZHdxMnRGQXRDaUJFVUNMMUhtRXlmaU4yeksyZW5lalpmNV8zclZKeTJhcGJCUVlaRjBWR2pNMEFJWEhB?oc=5",
+      "source": "CEO Magazyn",
+      "published": "2026-12-04T11:49:41Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "5683462805f4c0fb915f46",
+      "title": "OECD: UK growth and inflation trajectory will depend on Middle East conflict resolution",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTk1JX2dtdGdFZVdGajlIMjhreUhVRlhXYlpSNVE4MkdqV3QwSzc4N3RKY1FlOTlseFloSEI3aUxsYlJMVHNZSmdmSWlnT1Buek1yMnJNZG9GXzNhNnM4Z2p3T2FpQkxuWTB2Qm1aYUh6UlRIWlJ3UUZDRVRvMWw3bUUyckVrMy10TGluYVpKMGZmNGRtYndJeS1YZUs1RXo5aXhBeHUxY1NBS1JSeGR1QzBFSmd0Wlo5Q2JKbQ?oc=5",
+      "source": "Investment Week",
+      "published": "2026-12-04T11:43:33Z",
+      "category": "Economy",
+      "topic": "Global economy",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "87be3c35af338e4c15698b",
+      "title": "Senators subpoena Nvidia's board. And, the Gulf war could expand after recent strikes",
+      "summary": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
+      "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+      "source": "NPR",
+      "published": "2026-12-04T11:40:42Z",
+      "category": "World",
+      "topic": "NPR",
+      "country": "",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7134x4013+0+372/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0d%2F04%2F529a12be475895a35413ac5fdf09%2Fgettyimages-2307444562.jpg"
+    },
     {
       "id": "58d08989448824f604dd08",
       "title": "Sebastian Mallaby wins FT business book prize for his DeepMind biography",
@@ -12,18 +192,6 @@
       "topic": "World affairs",
       "country": "",
       "image": ""
-    },
-    {
-      "id": "b5d84d72fb83d26eabdd8a",
-      "title": "UK’s FTSE 100 share index hits record high as AI fears hit tech stocks – business live",
-      "summary": "OECD has lifted its growth forecast for the UK, and the global economy World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns Carmakers sold a record share of electric vehicles in November, with overall new car sales passing the two million mark for the first time at this point in the year since 2019, my colleague",
-      "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-04T11:27:40Z",
-      "category": "Economy",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/4248f81d3e8a7646823647cf8ebd1a3636e56ce4/669_0_6686_5351/master/6686.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=40c199d67e47d17827628b10dfb686c2"
     },
     {
       "id": "f6fec37eddc4cc8db36349",
@@ -52,7 +220,7 @@
     {
       "id": "b18b6c505e0bccd2707ab1",
       "title": "London’s FTSE 100 breaks through 11,000-point barrier for first time",
-      "summary": "Index of blue-chip shares extends rally that has included a series of record highs this year The UK’s FTSE 100 share index has broken through the 11,000-point barrier for the first time. The index of blue-chip shares listed in London hit 11,000.19 points on Friday morning, a new peak and extending a rally that has included a series of record highs this year.",
+      "summary": "Index of blue-chip shares extends rally that has included a series of record highs this year Business live – latest updates The UK’s FTSE 100 share index has broken through the 11,000-point barrier for the first time. The index of blue-chip shares listed in London hit 11,002 points on Friday morning, a new peak and extending a rally that has included a serie",
       "url": "https://www.theguardian.com/business/2026/dec/04/london-ftse-100-breaks-11000-point-barrier-first-time",
       "source": "The Guardian",
       "published": "2026-12-04T11:19:09Z",
@@ -62,16 +230,28 @@
       "image": "https://i.guim.co.uk/img/media/8edcc16e961e2bed3ee11c59373a62da8a68ad01/4_0_3333_2668/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e594215f3ea6e786769d0e7a55ee4ea0"
     },
     {
-      "id": "c898fbbaef292e48c432da",
-      "title": "BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate",
-      "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-04T11:09:58Z",
+      "id": "ba1649cc5e752e281ff493",
+      "title": "South Africa takes investment and jobs agenda to Davos 2027",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLXhKd0RmMnZkbXBsd0oyZWt1NGQzbHc0ZWw0anpmLWVNdTRwQ1ZMaFRHZXRxTG5FTVpCS1FLZ2ptUUNlWXdnU2dCM0xCb2E1dFJjRk53c2xJRXZDbThKamZORjZnV0Zad0ZqNE93Q3NRVzZ6dGRMNUFiS0FUdGNkSjdMY3k0Sko2bWJkVF9zc24zZW9QZVQ2bnJkVWlRdUpQTFd5ZHo0Ujg4Mmhmd0JpWHBBSQ?oc=5",
+      "source": "IOL",
+      "published": "2026-12-04T11:12:55Z",
       "category": "World",
-      "topic": "BBC News",
+      "topic": "Africa",
       "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg"
+      "image": ""
+    },
+    {
+      "id": "669382e1b8e5c91cd4b6fa",
+      "title": "Sterling Faces Steepest Weekly Loss Against Dollar Since May 2023",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ1dzRGpPMlI5ek0ycnFsN0NPckl4bHN2cjI3U0tZb2NNd0Vzc1ZBUlJ3dnFyM0FmZUt1dzN6UVEzUDBsaDVoZFV3LW1CSUFiZk80RFhkb3NFcFpQWFJCN05wSUUyZkYzVjRPMlNRR3Jwb0IyMGZvTm1ZMnY3bVJrTmYxNU1kaW1QNUw5YkVWOV9IQnFPR3hZT0JSbktQQQ?oc=5",
+      "source": "Global Banking & Finance Review",
+      "published": "2026-12-04T11:10:18Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
     },
     {
       "id": "7dba4639c09b05203e31b9",
@@ -98,30 +278,6 @@
       "image": "https://i.guim.co.uk/img/media/2fa42d3d49a0c84545c4b794cb8078a9f6aaf6e1/501_0_4991_3995/master/4991.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=84c5a998a98e83e86aec444a33dae96b"
     },
     {
-      "id": "201b02b6042d536ed18647",
-      "title": "OECD upgrades UK growth outlook but says inflation risks remain",
-      "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "published": "2026-12-04T10:51:22Z",
-      "category": "Finance",
-      "topic": "BBC Business",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a075/live/5b080e90-efc0-11f1-a716-1bf9cf1a0445.jpg"
-    },
-    {
-      "id": "ba1649cc5e752e281ff493",
-      "title": "South Africa takes investment and jobs agenda to Davos 2027",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLXhKd0RmMnZkbXBsd0oyZWt1NGQzbHc0ZWw0anpmLWVNdTRwQ1ZMaFRHZXRxTG5FTVpCS1FLZ2ptUUNlWXdnU2dCM0xCb2E1dFJjRk53c2xJRXZDbThKamZORjZnV0Zad0ZqNE93Q3NRVzZ6dGRMNUFiS0FUdGNkSjdMY3k0Sko2bWJkVF9zc24zZW9QZVQ2bnJkVWlRdUpQTFd5ZHo0Ujg4Mmhmd0JpWHBBSQ?oc=5",
-      "source": "IOL",
-      "published": "2026-12-04T10:44:58Z",
-      "category": "World",
-      "topic": "Africa",
-      "country": "",
-      "image": ""
-    },
-    {
       "id": "e06d57bc42557a0e80c73a",
       "title": "Game companies told to do more to protect children from loot boxes",
       "summary": "The government says agreements with game companies are not working, but stops short of legislation.",
@@ -142,6 +298,18 @@
       "published": "2026-12-04T10:30:00Z",
       "category": "Brands",
       "topic": "Brands & business",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "94c83b3e62cbc3203ef115",
+      "title": "6 Investing Strategies for 2027 As Markets Exit a Tumultuous Year",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcFJScnh5dDdrT0NTNDVDXzNLenJKZXhqakw4VHc3cGdmV041b3NkNXY4N2kxOFdrcnc3QmtOQ1FCdU1YOGNZUzI3Tm56WGpCa2NDdC1QUXgxM3JjR0VSbjhXRTJhQXlFMW5fd096aFY1cGZZRG1aaU5FbUwxSlFfRGVnOXM3cmwtMmZ0MDBjZUtCbDVMNm9HWmZVeU1idw?oc=5",
+      "source": "Business Insider",
+      "published": "2026-12-04T10:30:00Z",
+      "category": "Finance",
+      "topic": "Global finance",
       "country": "",
       "image": ""
     },
@@ -219,7 +387,7 @@
     },
     {
       "id": "eb46cb3e428c8d6877da71",
-      "title": "UK growth forecast upgraded for next year by OECD",
+      "title": "OECD upgrades UK growth outlook but says inflation risks remain",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YSWpBYUhtUHFwVUlxcnBOZUhEUUxFblRDMG5pbG82bDI5Y3dVUG1GRGpfLTZDU09OY01GbTRHVG5rVmlPVVU3UE80cUNXMlRCR1RXSDRSU1lLSDB0alE?oc=5",
       "source": "BBC",
@@ -278,6 +446,18 @@
       "image": ""
     },
     {
+      "id": "41006ce3de3a46c365b63a",
+      "title": "Broadcom, Costco and Adobe Report Earnings in the Week of December 7",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVVBKWF9GOF9zSmpNQUJobXA4T3pVU0s4YWs4VVNOYTh4Uk1PRnlQLXBmRkNfSlRUZm1NdHhJNm85eGV4UnNzcmZDb1lrVFFjUW1VR29kWHdKNVR5TnluUnJCUGRtNjkzY0gzQlJZaXJTWUFjX09QcUNtTG5zbGU1THVldw?oc=5",
+      "source": "Stock Titan",
+      "published": "2026-12-04T09:54:45Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "8a957376c10ab7bd24e0a1",
       "title": "Türkiye-Singapore trade committee expected to open new chapter",
       "summary": "",
@@ -315,8 +495,8 @@
     },
     {
       "id": "eed61d06ca0882ed173784",
-      "title": "Five dead in serious incident at Russian nuclear centre, officials say",
-      "summary": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+      "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
+      "summary": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in the town of Sarov.",
       "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "published": "2026-12-04T09:21:24Z",
@@ -372,18 +552,6 @@
       "topic": "Technology",
       "country": "",
       "image": ""
-    },
-    {
-      "id": "a0ef836b49f17c9af36755",
-      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-      "summary": "Firm, which has struggled to increase sales since September, under pressure before potential flotation Business live – latest updates OpenAI is missing its internal revenue targets, putting further pressure on the ChatGPT maker before a potential stock market flotation and prompting a sell-off of tech stocks. OpenAI has struggled to increase its sales since ",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-      "source": "The Guardian",
-      "published": "2026-12-04T09:02:39Z",
-      "category": "Technology",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/afa227f056660d072021f84c9ba658f3100733f4/441_141_2662_2131/master/2662.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5e9955550e9518dbf538117ed78e3bea"
     },
     {
       "id": "14d9a5b4b4cbd40ff66b0a",
@@ -542,18 +710,6 @@
       "image": ""
     },
     {
-      "id": "45661b8941e1b12706b6f6",
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "published": "2026-12-04T07:16:32Z",
-      "category": "Technology",
-      "topic": "BBC Technology",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
       "id": "741bd8ef218b0925c0c7fe",
       "title": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling",
       "summary": "",
@@ -691,7 +847,7 @@
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMHdUVlBmTlFTVWRsT2VXWENfNmxxS3pSbDJmT2l3WXVTbVJWbEpYeVV1M0tzT2NXRmJvQ2FDN2RRdVNEX0lfZDhNU2Jzdms4bGVoN1RYejZuandjV3UtTFlod1hUY0FMaG1GOGdCcE93N2k4V0FYc2ZTbVZxZVpJV19tWjB6elR6Z3NvbnJEcHVXbTk2U3FsS1hYai1NOXBfWkpNUG9HQmNldEVuVTJlT3dmdw?oc=5",
       "source": "SME Futures",
-      "published": "2026-12-04T06:42:41Z",
+      "published": "2026-12-04T06:42:40Z",
       "category": "Economy",
       "topic": "Global economy",
       "country": "",
@@ -1238,6 +1394,18 @@
       "image": ""
     },
     {
+      "id": "cfced532d20caf3efa876f",
+      "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5",
+      "source": "WSJ",
+      "published": "2026-12-04T01:58:00Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "25dff6ddda40fd50ec333b",
       "title": "Fitch Sees Resilient Asia Pacific Growth In 2027, Upgrades Malaysia",
       "summary": "",
@@ -1272,174 +1440,6 @@
       "topic": "Middle East",
       "country": "",
       "image": ""
-    },
-    {
-      "id": "9432b5d458c1ec3761841c",
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-04T01:41:18Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg"
-    },
-    {
-      "id": "f0982026cdc83b69acd7de",
-      "title": "Opinion | Hong Kong can build on its trade in used mobiles to attract business",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOazQyS0k0OGpZY3FnVWFJSkNtZGY1OW1meThnLXl6Vjk4R0RZTVA5Nndybzd4c1JaMndIX2kySlp6OTR3NGp3ZWZjT1ZZQ3E3a1V3Y043akp1VWx5R21LY2ZONnhNRVVQamRibW04M0kwSjh5OG1sM2RFOHZvUE9WdVlvVGRUN1J4Y2I0bUxmekwyQUxIOVJwQ1N3R1JFSG5hcFB0dHZIWG9yYWpEOUE5VFhkX1NEOU9ZN2NGVHl2ONIBvwFBVV95cUxPTmdLUU0zZUxIcDNpdDZpVkN5V19MNjZpNElJMmZFZk9lRXNmaFAtT0Fkc08wYnpwcTZEYU41YkZpSU8xV1MzS01neDQwX0RYQWpqWTExOW5vNFowQTlZOFVYMGZTdnBVZTdIQk1iNnl4bEpJSkxOeUlPU1UtelNyYW9XaERxa0hJRVlHVWV6RGM0VEpLZmpKdjg5RVU1SGx2eUdsU3VranpvSVR1N0dnTjFBaGVXRzZEWW44YUxsNA?oc=5",
-      "source": "South China Morning Post",
-      "published": "2026-12-04T01:30:09Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "72bbefda1962615ccff480",
-      "title": "Senegal and European Union strengthen digital cooperation at Tech Business Day",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa1MyTEt5RUpzQ0VLYi1aUC1OU1QwSlJmbTEyZ0wya1JieGZfQ3NPY1YtazlTZU9USHpjQ2swMndRUlFxRUx2RWVQallCWXBKekRBRmtlY1dVVWNYVHA2aW16MXlIc2h4enZzQm02Nm9Xc09EUm9XRm1BcjZrcDRJN1pTdGE2ZlNaZGhfRUhjQzBHa1UtS2syMlljUTJUM1pqeWNnQVpHVlNTZS1qb29Vd1JVbS1SVXls?oc=5",
-      "source": "Tech Review Africa",
-      "published": "2026-12-04T01:26:17Z",
-      "category": "World",
-      "topic": "Europe",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "520fba8d6ac3b7f3efd963",
-      "title": "South Korea Pushes for KRW 20 Trillion Strategic Sovereign Wealth Fund with KRW 500 Billion Cash Capital Injection Next Year",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkUWY4UlpPeVJ2SDhMcUNYZDlpeFJDa1Ezd0ZuNktlREZvSWtzeG93eWFoNEttWVlYUmJ0LTA5VTRkLThydW15NEo2RzB1TWYzWGlRNUc4YkFXRUViOVJsZWx6dkpiVEV6REFYTEh3?oc=5",
-      "source": "news.sbs.co.kr",
-      "published": "2026-12-04T01:23:34Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "03f34e8a2630c46f23fc8c",
-      "title": "Bridging Economies and Cultures: How APEC Connectivity Drives Asia-Pacific Integration",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWTc0dTRwSHN0M25zRjE1ZlJWb0VuM2ZmeGFpcHBBZno3YWs2T0dFeUp1OFktSEdyamZUUVpoSV9hZzVGOE02aFlMaHpENzZoLXhtLTA0OTdOb1FPbnhMN2paakNyWUNJU2g1aUxsc0VsVFp1QUVaWGJDelFqalZQWUhVRUhTekpwcG9UMU02QmNCX0JPZTlEeTNnem1SSUFNOFZTWHlzN3Z2N2N5ckpUbDNYekI?oc=5",
-      "source": "Alwihda Info",
-      "published": "2026-12-04T01:20:24Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "6d8900ea90e2e828c23445",
-      "title": "Veeva Systems Inc. Announces Fiscal 2027 Third Quarter Results",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWURMNnQ3WXlaMHVVcUZQaVREZzdvODVtcVlMNE1YUU5aSVpod2NxUmt0a2JrTFJHbk5GczBQMkR0cklJMnhlLXVKWk53RFlxajN1eWdSTl9HZnJyX05BWkNDQ3lKYzlFOS14V09BV0V1WkQwTm5zamtDVjA3dUFLcmlIeFZhMW9mOWQ4aDVWcFBieWFuT1lScw?oc=5",
-      "source": "Nasdaq",
-      "published": "2026-12-04T01:18:00Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "cf112c87a4ddb74f244c7f",
-      "title": "Experian plc (EXPGY) Stock Price, News, Quote & History",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mZUFqem5WWkZnMGhLeGxHRDc0bmlPZTc5Sm5GWVVKUzdHdWZKYVFkNG1EX1RkaG1OVEYxSExxT2M5Q3hKS055ekFHY2pzSTBjOGl3?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "published": "2026-12-04T00:53:42Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "1810fbfb37b830e4fb35e6",
-      "title": "T. Rowe Price raises $880M for late-stage startups",
-      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
-      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-      "source": "TechCrunch",
-      "published": "2026-12-04T00:38:56Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cash.jpg?resize=1200,923"
-    },
-    {
-      "id": "0c1750a6b201fbe946b9f6",
-      "title": "Digi International officer sells $616,593 in company stock",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRFBRM2N2eDdrcXdFdlhBbE1VYUtYaW1jdkZBTFFTaU1EVjhiVllrRVRzTVZza1BwcV9FVVd1UXVxVUhsSk05NV9EaEcyVW56T0tDNVgxUnVEODJpUVZrTlNycWdJS2VBRWFPUGFzV1dfbWdDdVNodzRSNGtMVjRTemVaQm9oU3dyenlSdmxBeVdoZlg2Z0xMZU1yS09oczRRYkk1U2FQSUlaT0JYSmQ3by1ZeGZMOE5yX1FLNG13?oc=5",
-      "source": "Investing.com",
-      "published": "2026-12-04T00:37:18Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "458d16cbba8b2a9d7539fe",
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "source": "TechCrunch",
-      "published": "2026-12-04T00:35:52Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024"
-    },
-    {
-      "id": "6ab4aa564cb6f2538ebb25",
-      "title": "Asia-Pacific growth to remain resilient in 2027, burst in AI boom poses risk: Fitch",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORHE5NllVT3UtQVZkVXhndHRQUGVJdXllTmdSYzJENlg5ZUtEaXNSSi1BRkdiQVVvNXV5dU1yVFV3dUdjOElkRjRGa21IMTNKMlRFcWVLdkFYNGtYY1hzQ0hzVTVjcEg0UXFuTUhZN1M0UFVuMkYtZF92aEQ5YmRlZU1DUlFSdFRaZDJRNmNBa2FHbkg5eTBsOEdsTkdNRUdLSjdaWFNpWDZ2cUhHZmNBR09mTlYtRm9UUUVhYzlGN0tEVGs?oc=5",
-      "source": "https://www.indiagazette.com/",
-      "published": "2026-12-04T00:30:00Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "0ac5084823f82723144df1",
-      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-      "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
-      "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-04T00:22:08Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11fe/live/1b067cc0-ef78-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "id": "875743a342808f42c97743",
-      "title": "New York City to ban fast e-bikes after fatal crashes",
-      "summary": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-04T00:19:25Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0671/live/a9b7dad0-ef65-11f1-8d3a-df41663ad6e4.jpg"
-    },
-    {
-      "id": "0ee167329570a7e37c7167",
-      "title": "Why people see totally different social media comments",
-      "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
-      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "published": "2026-12-04T00:14:54Z",
-      "category": "Technology",
-      "topic": "BBC Technology",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg"
     }
   ],
   "countries": [
