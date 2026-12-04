@@ -1,5 +1,125 @@
 [
   {
+    "id": "a41b47309b24b5ddd2a1be",
+    "title": "State pension and child maintenance sites back online after cyber-attack",
+    "summary": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
+    "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-04T19:29:18Z",
+    "category": "Finance",
+    "topic": "BBC Business",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/19bca950-f015-11f1-99a1-253766e7ad8b.jpg"
+  },
+  {
+    "id": "5b6efdf1035fdf849ecba6",
+    "title": "RPI Computer Scientists Create ‘Reinforcement Learning’ Model to Prevent Network Failures",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOR2pDWnlRRC00dHRaaFFvSzRwVzlzdVhqTkE3R21tNUZUM0lLN0F6X1VpN21sY2htNFAzbTFleXREZ0Q2OGtYZENPWVdGRzNfTV9mN0Fla250LXE0VGRKYmRUd3ZlazcyQjBCcElsWXVTdFdMai1KVWRZQTI1TS1LcmhjeU1uMHZaSlNTN0tVemowSlExWWlfY2h1aFZHV3dDdzVzbjAzZHhsbjRrM255Um13aHBEeUxGb2xDSlFaM0Jfby1DOS1CVkRmekl6THBScTh3?oc=5",
+    "source": "HPCwire",
+    "published": "2026-12-04T19:23:49Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "262096ea2b697f2acf4590",
+    "title": "Outgoing ECB chief Lagarde named World Economic Forum chief",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVnBNcndVOWd1alA2YktiTXdDYlE0Z2RadnNZLXhWRXZnUUdOUlViX244TFg0UTZpcV9FN2lGMFhGWFV0SDhkSGx6X3ZzVXdmNmpHQnAzU2VlYkc3LTlkWXJ1LVl1RzJZMUVUVFYtZXR5OFJvV1E4M1g0UnZhNXR5WjM0dmNrMXZxU2c?oc=5",
+    "source": "AFP.com",
+    "published": "2026-12-04T19:20:56Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "ab463d637616ae26995f94",
+    "title": "Chinese EVs Shift to Local Mexico Plants",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQzFyX2tOR0lLUUlaQmtxZU9LTTh4QktUVF9XLW16Nl8wYjFvVVJUZS1TMmZENzZHWjFWUzhfeC1nQUgtbjJES1lLUXcxRll1ZDNBbEVhU2RjbWpjVHljSmN3TGN4Tng2UUNMdzk1ZnpwckZiWTROSWFTM1FNN2x2X0F3a0VkRThFbjlndEQzQ285aWUweFE?oc=5",
+    "source": "Mexico Business News",
+    "published": "2026-12-04T19:08:15Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "766a1e9ebccb6c7d81746b",
+    "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+    "summary": "Trump's former national security adviser is sentenced to six months in prison.",
+    "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-04T19:07:37Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c25/live/524418d0-f015-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+    "id": "8ddf9e3124c00b883198d2",
+    "title": "Six charts that show how the US and Mexican auto industries are interconnected",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOakhua3J3MDJvYUFLbGNJbmZEY1B6UkxOWkpRN3BRRWdjNWxrLUZxemhOVjFGaTNrcUpDMFZpM0R4Zl9SZWJULWQ0Sk1fT3I2QVhPXzRCbUZDcHQ4V2M5WVZyT3lVcWFqNV9jTmk0V3plVm1YcVJhc2cyN0ktdHpIVElHUW55OEpab1BtbHcxSS1wclZHOUpYeFFRQTdWcVBJaFRyMXI2ZGQ5NWtOQ2RSZGhaR1hrTXpIc1U1ZzdYQQ?oc=5",
+    "source": "Atlantic Council",
+    "published": "2026-12-04T19:05:32Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "d62c8719f3858e8cd15196",
+    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+    "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.",
+    "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+    "source": "TechCrunch",
+    "published": "2026-12-04T18:52:15Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200"
+  },
+  {
+    "id": "215836d68b7127166b4706",
+    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+    "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should [&#8",
+    "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+    "source": "The Verge",
+    "published": "2026-12-04T18:45:03Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "323921e51bd25cbab2f4b3",
+    "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
+    "summary": "Chocolate, beer, cigarettes and electrical goods were among items strewn along coast after cargo ship sank in storm Thousands of people flocked this week to a stretch of beach west of Havana strewn with everything from chocolate gold coins to cans of beer, Marlboro cigarettes and rechargeable fans ⁠after a container ship sank 3 miles (4.8km) off Cuba’s north",
+    "url": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
+    "source": "The Guardian",
+    "published": "2026-12-04T18:38:47Z",
+    "category": "World",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/ebebc565ec82a1c289e6608173daf90e18ebd4cf/884_0_6688_5350/master/6688.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c3249f6f47df4ab4ad3822b9480eaade"
+  },
+  {
+    "id": "985fc2d49763c301fb581e",
+    "title": "National Bank sets ‘ambitious’ new profitability targets for 2029",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOakZLSUVxRERUYUJaSHd5LVRCaHMwWEZ0T1l2cG5MczRTUmtROU1IVFlPRThCeGZhT0t6MkhLNzVJVXBRR3BrY2ZZdDdmaUhxSnZjWnJUS21ld2czUjJCTUljbGYwTzRUUjBieVBmVkoxeWk4R3VORk85SXNJc0lKd3dBXy1tTm9tY3U5U2RRWE1iM2RPWVRwNkFraEhaVW5hY0ctTnVvbUdHVDlrOVpWYjh4QUQ0T0hTSnhLWk93NGd1TnM?oc=5",
+    "source": "BNN Bloomberg",
+    "published": "2026-12-04T18:28:28Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "61789b5a21dffc55555167",
     "title": "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
     "summary": "",
@@ -54,6 +174,18 @@
     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNeVlCRHV3REg4ZTAxQ241Q2NTWmIxQ3U4MlFLdlJTdDd4M01qMkRZUU1Ya0g4anlSamVRMVN1Z2ZGNGFJU1dvbXpiMFFzREFqSnBQTmVaSWRSa2JtblZrWHN5Q2pGTm9YN25BYnBHMHV3Q3IwSVNhWWUxOFBac0lFVW45VU9QRUtpXzNIZkhtaVdqR2dnS2ZtTHZUTkQtZ2NsMm1ONGhFaVA3cmwyZXdVZnBCRm1TTUR5X3BhbzZQUk9VTnNUTXVDV0t3V0FlR203NURzZlZEa29TOXV2UkNUXy1CYUpsSWdEcWhzYXhlbDZ2SGV0dXM2cjgtMmZJSHc?oc=5",
     "source": "The Killeen Daily Herald",
     "published": "2026-12-04T17:49:27Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "59b4c4db3468619907c286",
+    "title": "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOW1vam1zZ1ZpdldYNjJtZ3k2YWE3SnBSUkFXOGFJQ085aTVwRldUZUN3X3doS2h5Sk41T2cxZzdYOUMtOXhUWklXdG5NV1MyOERzdGQ5YlRyWnZWT0lENEFzVDVNSUZGbHg3XzE4MUM5ejdmMDZFa0F5NmlrdDN4b3dPdFg3T01ycXF6T0t3RFhrM3g4YmJGSGY5UUpUcDNzZnVQazhIa3hLNTM2cFdocnk4bGh3dkxzTHp5THZISHJubVR2bEpyeQ?oc=5",
+    "source": "Audacy",
+    "published": "2026-12-04T17:49:00Z",
     "category": "World",
     "topic": "Europe",
     "country": "",
@@ -168,6 +300,18 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg"
   },
   {
+    "id": "dfe6e4c2c6c2ffc62de55d",
+    "title": "Kenya to cut SEZ minimum investment requirement from Sh5bn to Sh1.3bn",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPem5ZWGNaWGVHSGc2S0FQcy1pcEVNZDFlVk9RdVVTZTZtM2ZSZlBrbHpmbUZLNXZiWEhaNDgzZUMwZEY4c1hzRnV2anhqeHVvd2JTSlNXNGF4R0tUZjhJYkVudllEZXhpX2tXeEZDMFc4MllRVzZwZFpUdmhncUpNd1ctNDdmekE0QU8xM0c5ZHozWjhRN09VZ2s2bEhra0ZxYnpKZUtB?oc=5",
+    "source": "Business Daily",
+    "published": "2026-12-04T16:45:00Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "55935dcc739a82c9e721ec",
     "title": "Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings",
     "summary": "",
@@ -272,6 +416,18 @@
     "published": "2026-12-04T15:30:00Z",
     "category": "Brands",
     "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "ff7970655818dd74c14bee",
+    "title": "Veeva Systems Stock Down Despite Q3 Earnings and Revenues Top Estimates",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV01lSDllNWpORE0xTmd3UHhLTjZtYzF0YU1KZk1iR0JfSk9Kc2ppZlotUDN4bVRNNVBUZFBuc1J3NkZlM19IU3VoVmhsaXJJYS11WmcyVUJfRU50em8ydlpZTXNJRkxmOXJiTTNpX0RDcHRGRkd0ZGF1VHZ1WS1fSFY4X05FYVE3QW91NEotNGlOT0Q2VUc0X2pZTU9WWWdKQl9mZEw3cnFhcjdFWDdnNFBJM2lFN0Y1OTVhWXRKbGRoM2Z1MlE?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-04T15:25:00Z",
+    "category": "Finance",
+    "topic": "Corporate results",
     "country": "",
     "image": ""
   },
@@ -1224,6 +1380,18 @@
     "image": ""
   },
   {
+    "id": "233c9de0449ec53175bb07",
+    "title": "Safaricom Ethiopia to Benefit from €433 Million EU-Backed Investment",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSkh6YmY5R3pMLUhwVnZvUklwZGdVMzdXTjVfTk1EYjNEN3pJWDUzZzlGOWJnQmlOUGRzM2RvaGxVWVlCZmxMR1FaOGlaRHdTYlVLenNpYUFZWHQ3NnBWWXNZZTY2RmhPVk03NlJScWpobjlqdzBDeXdyTEphQlc1OURoWE1MY21kckR3QnVoTXQwQ3NC?oc=5",
+    "source": "TechAfrica News",
+    "published": "2026-12-04T10:23:21Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "201b02b6042d536ed18647",
     "title": "OECD upgrades UK growth outlook but says inflation risks remain",
     "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
@@ -1628,6 +1796,18 @@
     "published": "2026-12-04T07:59:00Z",
     "category": "World",
     "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "2cfd049796c56e7bcee3cc",
+    "title": "India surprises with outsized hike, stays hawkish as inflation risks grow",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpSnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-04T07:58:44Z",
+    "category": "Economy",
+    "topic": "Global economy",
     "country": "",
     "image": ""
   },
@@ -3898,6 +4078,18 @@
     "topic": "The Guardian",
     "country": "",
     "image": "https://i.guim.co.uk/img/media/302a68f27eaf0c9cfc7f66a0b341325ea65f90d2/877_0_6400_5120/master/6400.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f567e7522ef10968caf8e312270a63af"
+  },
+  {
+    "id": "2f3628ff91b40859ceba16",
+    "title": "Financing Africa’s future - why activating the financial ecosystem is the key to building economic resilience",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdnFWQk9UcGhZUFpQT1dlUURVd2V3aUxwV1QzeUdRZy1Hc3N2RmpSeVN2UWdpVUdQeVk5YUt4VElYVURFLUxva1BGS3g2VjJHQkpwbFBQd0E3VGx4VlZZMHJpYzhfY2dxNmh5aW45dTRVTlg1WUlzOW5OaXF1bTR0cFRFN0VyYXpoR3FUc0tpR1BtcXNGdHJYTQ?oc=5",
+    "source": "British International Investment",
+    "published": "2026-12-03T15:36:44Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
   },
   {
     "id": "94265df7e920fc084cb5ee",
@@ -6720,6 +6912,18 @@
     "image": ""
   },
   {
+    "id": "e0042b791e9c038e98621a",
+    "title": "Africa must shape its own future of work, ILO Director-General tells regional meeting",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTmVSejlYeDZjNG9ITTVJUWZCNjlIeXdOdkVsZnJvQ2dvU2FxeVVIZHFlUF9BbUVDMDZRelNvTE54dmVKeF9LeG9xUFpVVzZaNjNHem1DVGQ1WVpKY3h1YTFqQ3Jxb2VOTGQtd1FBakdLMXpiYmFtenZQR2NkU29FeHIxdUgweUpxWjJaTGVYSlVBc1hPNThEWFh2eEFwSEFyQm5PT1VNUVdkbXc?oc=5",
+    "source": "International Labour Organization",
+    "published": "2026-12-02T20:32:58Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "d92d45acf04bb67b277eef",
     "title": "Regional Manufacturing sees gains in latest Creighton University survey",
     "summary": "",
@@ -8880,6 +9084,18 @@
     "image": ""
   },
   {
+    "id": "35546caa034d3c75a1348b",
+    "title": "Ethiopia: AfDB commits $135.6 million to drive economic transformation, private sector growth",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbzM2MThPWFRnV2VSd1k5UVlsTUhOYUlVZDB2YWl4Wm1KeVpmSkNaR1FyWGRmamRKcl9FU2tOWTNqVVp4elIydTFyblBmeHBlQ2hmZ1AwUVBuU1NnRVJ1V2NDLWFrVldlLTIzWk50ZzJkajJ0NmNWaldrd2hVQUFfdF9BMmVoMi1lU2xkcnktVUNFdndKNThxcmQ1U1NfdHhjUXZHZmgwbkRuTUFSNnFr?oc=5",
+    "source": "African Development Bank Group",
+    "published": "2026-12-02T09:04:24Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "a489734bf93de4aa99c2a0",
     "title": "UAE announces immediate withdrawal from Quad on Sudan",
     "summary": "",
@@ -9484,6 +9700,18 @@
     "title": "AI is reshaping how businesses value and store data",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcWFEbXRiYXhBcFBwNmJHaXJhTDFMdmlndmhsZmRuZFdRb3BzalVGNEFacVRHdDFxZHVmOU9hMmUtMXJtV1E0aHhkb0diVV9QZjBpdVBtRkZ3eUpSeEtyRTlheE5VdkdWQTRXWTJIOXBHdTNTbzZ6YVJ4SlJsazVFSGM0Nl80RzdyYnV0UGM0b00zYjltd2xpLU5hNUY5YWc?oc=5",
+    "source": "Gulf Business",
+    "published": "2026-12-02T04:02:05Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "a95cbe72cb7e06e418d21b",
+    "title": "AI is reshaping how businesses value and store data",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeHloWDNIdlRjajFYSms5cnZ0WHZIOHZkWnUyNlZrY0wyMVpiX1lHcFkybGhBQmdISTZ5VmF3Tk1XYm5TOUNYaXQwTG1RbTlJWHFWNHQ3V1RNUnJNWkRKUWZfa1g4eG40cGxuRW1NRDV4M28ycUpUOUkzb3BsWXBSLTg3Qm95OXlpN3NZS09sMkVKNnhwMmt6MFhOTzB1dw?oc=5",
     "source": "Gulf Business",
     "published": "2026-12-02T04:02:05Z",
     "category": "World",
