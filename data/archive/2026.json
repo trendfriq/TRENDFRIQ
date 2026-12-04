@@ -1,5 +1,221 @@
 [
   {
+    "id": "cdc426e6e30deda5bde352",
+    "title": "Supplement Shorts: Misinformation and launches",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOenlGYjVrTS15cHp0QzRpTDE1RzE5LUl4VlFlZWVwVjFsZFV2REZaUVdDS3YzWDZYSC0xNkdEamtkR3B2TTJsTzNHekdjMS1KOG9saV9haG1RWExyRElWYndCdjZyUVMwdEFsNloxSUYzUERscHJkVlRYR2d3V3NtNnNEOTc2WnUzdk0tUnZqeUpaWm84VVBRZGVtQ1lxZmRqZEF2MlJaZDk1Y3R2WXY0NC13SVF3dnVuRjlLYXlvSmZjdTZU?oc=5",
+    "source": "SupplySide Supplement Journal",
+    "published": "2026-12-04T14:17:09Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "a96dc7cd6ecaeb80a60240",
+    "title": "US unexpectedly sheds 6,000 jobs in November",
+    "summary": "Economists had expected the economy to add 90,000 in the month.",
+    "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-04T14:14:46Z",
+    "category": "Finance",
+    "topic": "BBC Business",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg"
+  },
+  {
+    "id": "27729823abe24643551d91",
+    "title": "Data centers and startups face big changes with new permitting bill",
+    "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
+    "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+    "source": "TechCrunch",
+    "published": "2026-12-04T14:14:01Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861"
+  },
+  {
+    "id": "70ced0257285185d1dfe52",
+    "title": "‘We see you, we feel you’: Barbados honours enslaved men, women and children",
+    "summary": "Rihanna and Ghana president at opening of ancestral memorial in Newton that PM hails part of country’s process of ‘self-repair’ Walking through the Newton memorial burial site in Barbados, the atmosphere was akin to that of a Caribbean funeral: lament for the dead, celebration of lives lived and a determination that those who had gone before should not be fo",
+    "url": "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation",
+    "source": "The Guardian",
+    "published": "2026-12-04T14:00:55Z",
+    "category": "World",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/d27da763e5e7de8ea3cfccb99464cadda0ac1a89/1110_0_10240_8192/master/10240.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1a2aa07e585bbec3289dec2d1a239b6d"
+  },
+  {
+    "id": "e85c737a4dfca7fb58362b",
+    "title": "Effective Warehouse Automation Requires Collaboration",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdkd5dTlPQ0otc1VEbGxSMHJvbnVIdTF1NE9CaFU5aXZDM1NIQmlzeVkzbXZudy1iZ0NVZkZSNFF4XzB1YVN0TTRlTTV3RzFQNXhzSzVxdGJTcFdWd2FELWRjenkxQ0xCZl8yUXhRVS1KZHJJUDluWklFZWttVF9RLWZRSEJERmRKN2xKX1hhOGV4RGZ6TE5PeEE0bEY?oc=5",
+    "source": "Mexico Business News",
+    "published": "2026-12-04T14:00:00Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "1d502caba8d4284471b63c",
+    "title": "The Kindle is finally a great gadget",
+    "summary": "I don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all. What is there to say? For so many years, Amazon's wildly successful e-readers have been relatively featureless rectangles. (Plus a keyboard, once upon a time.) [&#8230;]",
+    "url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
+    "source": "The Verge",
+    "published": "2026-12-04T14:00:00Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0031.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "c2b076fcd4c63414c92aa9",
+    "title": "DoorDash systems were hacked using ‘automated AI tools’",
+    "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. \"The user data impacted [&#8230;]",
+    "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "source": "The Verge",
+    "published": "2026-12-04T13:57:34Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "19f8bac901b97d2c70efa7",
+    "title": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
+    "summary": "President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an ‘act of truth’ France has returned the remains of six Indigenous people who died while on exhibit at a “human zoo” in 19th century Paris, in a move that Emmanuel Macron described as confronting “a dark chapter in France’s history”. On Thursday, afte",
+    "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
+    "source": "The Guardian",
+    "published": "2026-12-04T13:55:17Z",
+    "category": "World",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/f16e1dc4024dd7fee945db34b1fac81d267fb209/368_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=60eb78e64455c09754a4c7dbefd23f28"
+  },
+  {
+    "id": "bb7c772011af90a2ae02e8",
+    "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
+    "summary": "Labor department also revised down employment figures from past two months by a combined 78,000 fewer jobs than previously reported The US lost 6,000 jobs to the economy in November, though the unemployment rate ticked down slightly to 4.0%, according to new data published on Friday. The Labor department also revised down employment figures from the past two",
+    "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+    "source": "The Guardian",
+    "published": "2026-12-04T13:41:07Z",
+    "category": "Economy",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/37d838a51a55ba977c4aab6d121a7f3cc8cf0cc1/500_0_4998_3999/master/4998.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5979a0475998a3c13083d86b0fbef7b1"
+  },
+  {
+    "id": "1d117f868597a633b869c0",
+    "title": "More infant remains recovered at former mother-and-babies home",
+    "summary": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
+    "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-04T13:37:02Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6df/live/b7e4dd00-efe3-11f1-aa70-5520e578d71a.jpg"
+  },
+  {
+    "id": "a76cd6a562453256c17e3f",
+    "title": "RBC, CIBC, TD Bank, BMO, National Bank and Scotiabank: A breakdown of the big banks’ fourth-quarter earnings",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYXY0dzBWWGRCTW1vdjFyRVdOZ0ZWMzBMM1hzN1Q3bkd6VDlNQmI1a0JReUh0VjBIRlU1WWVILXhYa19XdGxGSEM1aE0xVzJTNVp2YlBZQjFoMkJ0WnlKN2ZNeGV6YnhRbG5vWHVSMDZ0dFJzUGlQbDVES3JDSkZVc21OTmR3M2dVaS1SbHFNX1BUTVA4RkFPUXltejNkaFZv?oc=5",
+    "source": "The Globe and Mail",
+    "published": "2026-12-04T13:32:29Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "1f56270e91c5f313cb5f21",
+    "title": "Alibaba's global launch of Bermuda AI system to expand Chinese AI's influence in scientific research: expert",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lVXN4SVhDT1d1aVVDUUFPWWgzaF9IXzVXcTZMZG9vWVhiNnVXdGM1S3NQTnZNM3NEUnJ5QmU4a2I1VG1IMllnRnREc19tVTg5bDM1YnhFVmgxQTNCd2Ryc3JB?oc=5",
+    "source": "Global Times",
+    "published": "2026-12-04T13:25:00Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "a18eac0eec43150bb7ec7c",
+    "title": "How Are Record Bookings Supporting Enerflex's (TSX:EFX) Dividend Increase?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSE96cFlSd1l0ZnE5U2t6Zm9BZmJLd0xGUldkSVo4VjRHZjVSdEhIbHJaUUZESXBSYjJvQ2VfRXA3c3N3YVNKQlBpWmlDR3RsLU9SZzFSb0Zval9TcVVHSHc2c01zVUhwUVdKSTJJbXNNVzBKenB3eGctRlBzVGY1RTZHT0JXTmY1SDRWU0U0VUZ1ZElFbVoxcV9Ia1lpWlcwVlR1d3lWNUpqS1hVMHc?oc=5",
+    "source": "kalkine.ca",
+    "published": "2026-12-04T13:24:00Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "7ba0c8739edc3c975b5890",
+    "title": "Stock market bubble analysis and corporate earnings growth in the US S&P 500 index valuations examined today safely now profit growth rates high future expectations trends continue expanding strong profits safely overall",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa2RXWVUzNGh5MWVNckQ2SnJ1X0xlZlpjd3JqMWczVTVHVzNaV1F5LUVvel9xX1RFN1RFTDlDQ2M3eFZmZnN6dWtxUkc5QlpzSEdkVnk1S2NpTTQtQVBySDlIdDh3VTctLXlFME5ORXFFQzVSVEVicTRxODRodWtELUEyTU1jamtlM0RXbFpPSmh3VEVhdWVEOXppTUQwMEJH?oc=5",
+    "source": "Funds Society",
+    "published": "2026-12-04T13:17:24Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "5be1d72e7c0eb145ee075f",
+    "title": "The biggest obstacle to runaway AI is paying for compute",
+    "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "source": "TechCrunch",
+    "published": "2026-12-04T13:00:00Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agent-bots-GettyImages-2243729307.jpg?resize=1200,800"
+  },
+  {
+    "id": "e18f41933b044b64842dc8",
+    "title": "Valve’s canceled indie showcase has left some developers scrambling",
+    "summary": "Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure. He planned to showcase the game during Steam's February Next Fest event, a virtual festival for titles coming to Valve's PC game store. \"Next Fest has always been the plan for [&#8230;]",
+    "url": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
+    "source": "The Verge",
+    "published": "2026-12-04T13:00:00Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_b932bafa13abb017ca4f82191ab5e56e0377e078.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "7298a01ce9fde9974931a5",
+    "title": "Signals from RBI: Buoyant economy, stubborn inflation",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM0piMUpGcEE4U0dPcUdhMEpYb1UzMEpRbXFValNVUk9SbTlWdnAwNGo3Y3h2ZHBVT0xZMzFZdWRmZm9TUnVObldrcFRMdmc3OUVGZ016dWxmWk55aG1udVp4V0hWRElKRzVXRzR2Y3FPWVVBRkZyR3AzLWhUSFlqVGo4ZVQwQmI2QmtGR1E0bTcwY3dlcmJUWGw2LUtvbGJiSDZhY3VqUWNQa0NwcUVJc005TVNSYXd1ZUZGX9IBwwFBVV95cUxQcndLaWM0a1BRY1AwbWhPZkVHVUlnUjd0ZE5NYVFha0FObmtfT25yU3BWcXdxbGJjd1hsbHF4SWpjdmM0OGNZQV9hV0E2cWRYWWFmTUdFVHZad2JWbWptZUVWUTRVRmMycFNfcnp5bmpnMWdVdEVNTFZOWHRFS0ZMQ3MxMHFHcjNWNndDelhzdFRrVzF2Z1pPLXFsRUpfVUJNcThIdUszM2ZhbDBERFd6ejBuak13OWxDM1JLYnhrMEJtNlE?oc=5",
+    "source": "The Indian Express",
+    "published": "2026-12-04T12:53:07Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "02b035ffe16f658908c402",
+    "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+    "summary": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South American country after more than two years exiled in Spain. The 77-year-old former diplomat fled to E",
+    "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+    "source": "The Guardian",
+    "published": "2026-12-04T12:43:24Z",
+    "category": "World",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/0b338470eff279d20abe4d5ce47c2a38769747c1/559_0_5160_4128/master/5160.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5206d79d76d6980367f8779d5ab2e918"
+  },
+  {
     "id": "cc7f860d4f430a89796e05",
     "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
     "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
@@ -24,6 +240,30 @@
     "image": ""
   },
   {
+    "id": "7ce99f3a3dc2968e26ea20",
+    "title": "AI bubble meets Iran war: OECD warns of double blow to global economy",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOLVpBdWVXZ09pRlE2c1pFb2xUbm5ULTRvcVBKaXRrTUNYclJ3MnFIMFRhZTRmMS1KYl9sTkdLUlVHUDhPbTNtdmtpRkFZVmhINkxDeHZSd3ZFbExpNGJqdWVGVHYwcHRpYWdiNTJzX3A5UkRKMklldEpxNkhPVWt5eEt0MWxzamgzY19pTFc1Q2plM001ZEJwcTg2dnlHMkYzUHNSYVplcUdYZE16M3lKOGRtVjktN0JrVHJSNWxkaHJzT2JFMlhfYTJmT2lBbGtmdjhyTlJhTlNITzBWQkRiZm03U1dfSWxfREpGbWtGa0NDdkZX0gH6AUFVX3lxTE1LVS11anJ1dmJYVVJKUmxuQXpDazVFbmNxNXg5aU1haFhfb1VDampaRndzU2xUVmhHRHlsdEEyeWF1N3ZYZl8tLUhocFNYS3E4Xy1EdFo0a2V6bFNjLTdMcEktQ0ktLUFpbXJoT3FNc1hLY1NOSlI1dDROeFM2Y3BOZmFZaU8xY1I3V0tCWXVPVmY1dDZsU0JJWnE2Q3hHRVphc3BqNmpCbkZKbk1ycHZfUWhoYmJFT2c3WHVta2RYZmdzdHdWdnZwYmRZcU9Rc2tMZDI3OHVyVi1ISVNTTHdrdmpQTGN1SFVWankyN1NCS25KUzVOanQ1b0E?oc=5",
+    "source": "The Times of India",
+    "published": "2026-12-04T12:38:00Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "b92c22536f07b25e961be7",
+    "title": "Designer Sir Paul Smith pledges estate to foundation",
+    "summary": "Smith, who launched his long career from a tiny shop in Nottingham, has long supported new talent.",
+    "url": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-04T12:37:44Z",
+    "category": "Finance",
+    "topic": "BBC Business",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e67/live/4e610cb0-efdd-11f1-a14b-41252eb5a417.jpg"
+  },
+  {
     "id": "64181ca2a0d332e5997a20",
     "title": "Hungarian minister backs wealth tax despite business concerns",
     "summary": "",
@@ -36,6 +276,18 @@
     "image": ""
   },
   {
+    "id": "641d755b99e7308fe77bbb",
+    "title": "Aliko Dangote Targets 2.8 Million Barrels Per Day in Refining Capacity With New North African Mega-Refinery",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWl9NSmJkRXN3VEZGVjlfYnBscXdqeUFEdnZ1NVRrUDZQMzNXQlRTRmh2RUNndzllaWttR1NWOU5KQ3ZNMXJJSUdmcThlOTBQc3dSS2Z3YlpEZDR6cnNPSi11WDFQS3R4YmxmamlJdWNva2xhN3lOVi1BQjdZbV93YnZNVW5JM1M4eDJVMnQ5cUNqd1B6WkwxWG5hWDlCS3RFNmZ6b3Y4ZXJIa1I1cG1hX1d1WW9HWHhsRy1fYlhIY1JJWmlvcnNpYVdEYjdiWVRhbnFIenJ2YnpFOElWcmJoUkJn?oc=5",
+    "source": "The Voice of Africa",
+    "published": "2026-12-04T12:33:49Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "9f52289c92cc3b78895965",
     "title": "Why More Nigerians Are Turning to Grenada’s $235,000 Citizenship-by-Investment Programme",
     "summary": "",
@@ -44,6 +296,42 @@
     "published": "2026-12-04T12:18:12Z",
     "category": "World",
     "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "4ab73dd992c85efd9ec6b2",
+    "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IV05ZV0ZYV2dLRzZGSGd6VE1FSGJmcmJVYV80Z1gtWDZoWTZzR3YzdDE3WUp1dDBaUy02RFY2aU1CM3VSbTh6VU05WXpDZmRtVUl6bWRneDlvNUE?oc=5",
+    "source": "BBC",
+    "published": "2026-12-04T12:17:21Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "d3d4be01f7a06afe6359b8",
+    "title": "Is Trump’s hold on the Federal Communications Commission cracking?",
+    "summary": "Republican senator blocked Trump’s commissioner pick as Democrat tells FCC chair to expect aggressive oversight by new Congress In a divided Congress , the Democratic senator Ben Ray Luján, of New Mexico, took pleasure that it was the retiring Republican senator Thom Tillis who placed the determinative hold on Donald Trump ’s pick to serve as the fourth Fede",
+    "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-federal-communications-commission",
+    "source": "The Guardian",
+    "published": "2026-12-04T12:00:51Z",
+    "category": "Brands",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/432b5f64e603c15a5c3f7b63cb69c27c11133033/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3042e579e0b170d7c655ade35dfe0081"
+  },
+  {
+    "id": "51fa29ac5b240d69371234",
+    "title": "How Cabbage Found Its Cool in the GLP-1 Era",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ25ZM0JmOXotNlJfaHFVd2ZZdXNkNGYyNmE0Vmg1ZTN6ZTVXZVQ4dFljc1J5V2FTTlRzUEVYbDhGTDFrZ0xmZTdrS2FBQUprTU4zdDBzeWxESEdDZ1ctVEZSZ1pIQUxhSEhJR0Uzcjl5b1J2Y3VyNXlQbGgzZXhWdm10VFAxUlVvTld2STVWVzh2bGpCcXRUeE1ONExrejhvWU1PMjZOb3d2enNlc0hFSmdLR2lZU3M?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-04T12:00:01Z",
+    "category": "World",
+    "topic": "Middle East",
     "country": "",
     "image": ""
   },
@@ -204,6 +492,18 @@
     "image": "https://i.guim.co.uk/img/media/2fa42d3d49a0c84545c4b794cb8078a9f6aaf6e1/501_0_4991_3995/master/4991.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=84c5a998a98e83e86aec444a33dae96b"
   },
   {
+    "id": "9f332aec9b36bf0748c3a3",
+    "title": "Zero-Waste Chemical Manufacturing Market Forecast (2026–2036)",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPczI2X2dJWTVHb3RFbXJuZWY1cjZTczZPSEs1S2l2Q1Vzc3NmQWVkVDl5YmdBNGlTSDd5QjhZVU1MOC1zNnJJbS05MkE5aE92VGNSd00ydmVUM3ZXRTVuS1lkQzlTRzhSYWEtR3hNZ0pvSnRqcEc1S1NQSzlBUUhNSnhqQ0NxWXJZZGdNSWlR?oc=5",
+    "source": "Future Market Insights",
+    "published": "2026-12-04T10:47:26Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "ba1649cc5e752e281ff493",
     "title": "South Africa takes investment and jobs agenda to Davos 2027",
     "summary": "",
@@ -212,6 +512,18 @@
     "published": "2026-12-04T10:44:58Z",
     "category": "World",
     "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "c02a4f2478c22e8958c292",
+    "title": "India's AI startup ecosystem is expanding. What does it take to stand out?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVzVYTjAwQmRGU1R0X0Q2TEVRdmdhUW1ZZWdqRXVDYTQ0Z0pXak0ya0lyZU1CLXk4WjRLYW5hdjhMV1RJUnlrckdvX0lPZzBCOEdNZFZZSzljQUpEQ0dmTVNHUVU0NmVPWjZEX1Y5VlpfVUNhZExrdldFUjJfRUVOeHE3S200LXlDcW9XZWh3SVFZT2UyT19WWUprandGejJpQzFJV2RfWUVOdkxQd0tHVGxoVVUxOUM0Z0hkaWV5cnZIdm5nQllQeFVENEZDY1JqdzV6U3pYNVFhejN4c29OQnhrSUFNeTRy0gHuAUFVX3lxTE82T0xzU04wSS1Zd0kxUk0zYkZkN3Y1clFOWk1icGJqcEt2TF9YWkJwem9fdXgxZk92TERTX1J6REx5RmJoN0tmZlN0TzN0MkdoUXFRWldxYXdKWHNTcndKb2pmcFhmMGNtbkdzVzRCVmhiWnJTSVNWdmRPWDBSZW5jYXBxalVKNFhmSkJIQ1NROWFIaFVwaWJxdVJ0WTNQVUVxamVUQWh4cmQ1aXRGMEZXNU9oblFuNzBwQTVYbGZ1REhMZU9KSTg2SzBJUEllRURKMHJ0anJkMXEzRzR5N2FyNDJEWDdBdnNIOVoyVWc?oc=5",
+    "source": "The Economic Times",
+    "published": "2026-12-04T10:43:16Z",
+    "category": "Technology",
+    "topic": "Technology",
     "country": "",
     "image": ""
   },
@@ -226,6 +538,30 @@
     "topic": "BBC Technology",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe1d/live/7b10b630-efc3-11f1-a716-1bf9cf1a0445.jpg"
+  },
+  {
+    "id": "558050bebc7f256f9036d9",
+    "title": "Call for Applications: DST NIDHI-iTBI Ignition Grant for Innovators (India)",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONHFubkJIamF4ay1hdkNaaUR1SE9lbmdZcDNPNlQ3bDBoT0ZNMHA5U00zS1VxNExIRkZyNmNwd3RDWlZZcXJmUnZkdHl0ZG0zUUhuZVNKd0dTVWFHdWFaQ25Nc0FpNWZZSEl2aDhpQVk2SDZTaEZqNnM5MTlkZU5jQkx4eGN0MVB3Tl9YeFdhS19nRTI4cksweHN1MjZudXNGV21nOU5UdHVQZUFQNnljdWY0ODFzNUd1dHFF0gG7AUFVX3lxTE40cW5uQkhqYXhrLWF2Q1ppRHVIT2VuZ1lwM082VDdsMGhPRk0wcDlTTTNLVXE0TEhGRnI2Y3B3dENaVllxcmZSdmR0eXRkbTNRSG5lU0p3R1NVYUd1YVpDbk1zQWk1ZllISXZoOGlBWTZINlNoRmo2czkxOWRlTmNCTHh4Y3QxUHdOX1h4V2FLX2dFMjhySzB4c3UyNm51c0ZXbWc5TlR0dVBlQVA2eWN1ZjQ4MXM1R3V0cUU?oc=5",
+    "source": "fundsforNGOs - Grants and Resources for Sustainability",
+    "published": "2026-12-04T10:30:39Z",
+    "category": "Technology",
+    "topic": "Technology",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "d1a61f22236c7d0cd4b854",
+    "title": "6 investing strategies for 2027 as markets exit a tumultuous year",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT2xpNGxwbkt0QXV6YU9VWVFBOWQtVU9XUTcxdms0RTBVU05peUQ2VVQzVlBKazFzVU9tWEhUdmlOQTZ3V3k0OUhfZlR6LWtxaUE1QnBrM3o5STg4d1VqcTViYmJNZFZtOExhY2dWUjVfd0ZHSkdtMm5Sa3J4NFdIVTBBalp0a0lZdkJNSw?oc=5",
+    "source": "Yahoo Finance UK",
+    "published": "2026-12-04T10:30:01Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
   },
   {
     "id": "6f4b233329049dbfa8faf3",
@@ -754,6 +1090,18 @@
     "topic": "The Guardian",
     "country": "",
     "image": "https://i.guim.co.uk/img/media/d84a6bf908db0c0abc5013ac73fb7b4a7918c7c2/385_0_4819_3854/master/4819.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=276b67e981416df49f061e5ff91e92ab"
+  },
+  {
+    "id": "6cabbfded5faa5e72686d7",
+    "title": "Trump seems more than willing to hand control to the Huang gang",
+    "summary": "The president has no problem with the Nvidia CEO – just another unelected billionaire with control over our future There were several weighty reasons for Donald Trump to demand the reinstatement of Jensen Huang as CEO of Nvidia after he was found to be having an affair with a potential Chinese asset. The simplest might be that Trump owns a bunch of Nvidia st",
+    "url": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
+    "source": "The Guardian",
+    "published": "2026-12-04T07:00:37Z",
+    "category": "Brands",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/2d3832750b4e0b3435ab9c1da113cb94cdd8b8cf/253_0_3293_2633/master/3293.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d64975921afcbd1d973edcb260661dd1"
   },
   {
     "id": "3ca1cbfe690ff7fa0cfdbe",
@@ -4200,6 +4548,18 @@
     "image": ""
   },
   {
+    "id": "633a96f8e2bc36b502d7cb",
+    "title": "Stop pricing Africa as a single risk market – Linda Quaynor tells global investors",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY3E3VnJnT1B4TTNBTWtxZzVsSktNcmdnblVsOTFlSUtyREZybkFIbUZwYVE1YkJfS1ZFMzgwZjlFUEw4dWFjREEwT2pHM3pXMUZvakhYWHo5V3E5U3ktWkVBTG9Vb1ZGSUw1X0ZmcHR4UUFjUDZYR1VadGxPUnFoOTlER1I5bzdvcUdjUXBVa2NEcXJTeUhIdWVobl9oeXpMMWliN1hPQjdlVW10YW9PdGRod01KazhWVUE?oc=5",
+    "source": "CitiNewsroom.com",
+    "published": "2026-12-03T08:00:00Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "dc9d983b55064a72e1a3d0",
     "title": "MyCEB secures 543 business events, driving RM9.95b economic impact for Malaysia",
     "summary": "",
@@ -4784,6 +5144,18 @@
     "published": "2026-12-03T03:32:24Z",
     "category": "Finance",
     "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "4eff56b03be4f0eafbbdf8",
+    "title": "RSI Bench: GPT-6.2 Astra leads AI self-improvement test",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUXo1djdlN3IwUEkyUDR1Y2FtZ1dRRmlmckN1Wl9WbVZlYWdyOHdjLTJNVS1QVmM5R1UtajBiWEg0LURpVWZjRm1rTDJCRE1ZX21xNlpWY21IOGc3eWpaYkgtUVlwNFhlQlNMUnFYNktnR2h2MlNMS0dhczhLWGlxbUloYTZMQlhwakxQbVotTzA1U2J0UUZtN2RvT2RhcGRNTThadlY0a0RwcExzbWR4SzU3ZlVCVG94N1podkhR?oc=5",
+    "source": "KarloBag.eu",
+    "published": "2026-12-03T03:29:49Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
     "country": "",
     "image": ""
   },
@@ -10016,6 +10388,18 @@
     "published": "2026-12-01T16:38:00Z",
     "category": "Finance",
     "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "dc072df14cad4990d23436",
+    "title": "Global Economic Outlook for Q4 2026: Growth Holds Up but Rests on a Narrow Base",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTGozN1FMZS1ZdF9uWHBhUE93YzMzVENOTi1zaHMxS05fclhaMGJxSktQSEFpRmwtemVvSXpCTU9rbTZiNlI4ZE9rRmJsYXZNbkNIcFA5VzZLQlQ0aWJzdEhuSmlJcS01RmVBRnBDeTN2NzZlZXhZcklEbGNNLXRNRWtNNUxCdmo3NmsycnFuOGF4SVM3UFhfRF85TlVTcWZLb1VmU1dINVg3cm5uTkZ1NlZzVEk?oc=5",
+    "source": "Euromonitor",
+    "published": "2026-12-01T16:28:27Z",
+    "category": "World",
+    "topic": "World affairs",
     "country": "",
     "image": ""
   },
