@@ -1,5 +1,65 @@
 [
   {
+    "id": "bd840e6a8d18171792f141",
+    "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+    "summary": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry spokesperson.",
+    "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+    "source": "NPR",
+    "published": "2026-12-04T16:21:45Z",
+    "category": "World",
+    "topic": "NPR",
+    "country": "",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F59%2F86%2Fb40dce1b4f1282e567c4e7be5a61%2Fgettyimages-2304153829.jpg"
+  },
+  {
+    "id": "47cbf070a623148ededdd2",
+    "title": "Sonos adds iPhone home screen widgets to its iOS app",
+    "summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you've recently enjoyed with a single tap, while Sonos [&#8230;]",
+    "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+    "source": "The Verge",
+    "published": "2026-12-04T16:00:12Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/sonos.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "ac32de6d783897be54cfba",
+    "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
+    "summary": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level of appreciation that only seems to have grown over time. This means that any new film [&#8230;]",
+    "url": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
+    "source": "The Verge",
+    "published": "2026-12-04T16:00:00Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ray_Gunn_n_01_38_38_00.png?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "3869dc328a30129002b4b8",
+    "title": "US job market shrinks as economy loses 6,000 jobs",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYUVQOFd3ajkwUlBNTmJPcFZXajdjckk3SHRUSWxXVkRrM2dJNWtDRkM1RkIySzZ5NVZHZkJGQ0VONUR0YmV2ZkR5aGtQbUpSLWh0NnRzSUdrRkk2WTlFM2JzM3VndTlGM21DbWFNTlNJbWY5RUlJblRmNmRnNURRR0xORTJQTlh3dHp0RUhPUmNBVDBETW1F0gGcAUFVX3lxTE5DWGEtSXR6SkVnNF9HWjdTdHE3R2VDa3NabUJ0UjlHTF9tWGVzLXhKYmtsY2JTVmJDamtQR1pNWEtqcFRYdmw2OVltY0ctcmgzR1hURzYzNmRYTEJkc29RYUtvUGRoYjVDeVlIaXJNd0RRYXJwQmNsZm5ZN0tMN1RHZFJWQ0tDTFhfcXFydnB2SmtEdS1qdGVKVTZiTg?oc=5",
+    "source": "Al Jazeera",
+    "published": "2026-12-04T15:45:00Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "2bdda575c7153d1711fc26",
+    "title": "Big 5 Advertising Agencies: Who Owns What After IPG",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZbUR6c1pjN0wzcDBhUHFWeGVXX0hBQkpSTDljaEdQamRaYXNIVHZzOGtLUFFvd2dMdFkzMlhZblZTSG9KMHUxbWtDSVY1bVdUa1phQUdsVFA4aDhsTVdZODFR?oc=5",
+    "source": "Everything-PR",
+    "published": "2026-12-04T15:30:00Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "a0c200bd362face4f73251",
     "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
     "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
@@ -60,6 +120,30 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ab/live/d07aeeb0-efe6-11f1-99a1-253766e7ad8b.jpg"
   },
   {
+    "id": "b46b6027ebb17a958a351a",
+    "title": "Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSjZpN1ByWmlVSnVLZThyZzhHQlFrdXE5R3NkMTBGSEwxYzU2Qml2TzJjeHRWUUtUQ2ZBc29fUWc5SlZZcUU4TlNfOGt5cG1ITmctem9fM0lndUJLa1pUb29ISE52LXpSNDEzVm85cnV4V2VWVXhIMW1ySVI1TUNhdWp6SG5TZmJGNGc?oc=5",
+    "source": "The New York Times",
+    "published": "2026-12-04T14:50:36Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "1709a78459e96b59b1796d",
+    "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
+    "summary": "As protests against the technology grow around the globe, here are some of the options for curbing its development Protesters will lead a “march against the machines” in London on Saturday as concerns mount over the impact of powerful AI systems . AI is a contentious political issue and voters are reacting to it, including rising up against the datacentres t",
+    "url": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
+    "source": "The Guardian",
+    "published": "2026-12-04T14:47:55Z",
+    "category": "Technology",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/526c6b45bf7f68f5930e4bb0f153ca40f4291cd3/560_0_4822_3857/master/4822.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e9ff24ff8a7527327f8886106824d78a"
+  },
+  {
     "id": "88316a8b955596fe4dc099",
     "title": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
     "summary": "",
@@ -82,6 +166,18 @@
     "topic": "TechCrunch",
     "country": "",
     "image": "https://techcrunch.com/wp-content/uploads/2024/12/49688202642_09fd5ccc38_k.jpg?resize=1200,800"
+  },
+  {
+    "id": "1e0de2b684df5d4e283bbc",
+    "title": "Nio Turns Adjusted Profit as Core Car Business Stalls and Q4 Outlook Dims",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13NUROZWxla0RJOXNKRWRJel9yN2g0cU1RV0RrUVVMcFFPUkExbm5NY3NGZlNwekxHRnMwOU9mdEJJeE40X0U1c3U5ZFBnLUpMMXA4UkNYXzVJc3duT05LOUExUlMzQkNkUUM3Zy10XzZ0U19IclE?oc=5",
+    "source": "BigGo Finance",
+    "published": "2026-12-04T14:25:00Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
   },
   {
     "id": "fc0294eddebdf98499dceb",
@@ -240,6 +336,18 @@
     "image": ""
   },
   {
+    "id": "270f2503c36147f274d78c",
+    "title": "Wall Street to launch all-night share trading",
+    "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
+    "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-04T13:26:00Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8123/live/5ebcbde0-efdb-11f1-a14b-41252eb5a417.jpg"
+  },
+  {
     "id": "1f56270e91c5f313cb5f21",
     "title": "Alibaba's global launch of Bermuda AI system to expand Chinese AI's influence in scientific research: expert",
     "summary": "",
@@ -346,6 +454,18 @@
     "topic": "The Verge",
     "country": "",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_b932bafa13abb017ca4f82191ab5e56e0377e078.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "e904cffd0cb4e563caac38",
+    "title": "India ETFs: A Growth Play Beyond AI or a Risky Bet Amid Rising Rates?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeHdJN0pOQ1V0aENaLXppbm14d01NZVJ0NGZDeU1YQi1GYmpPX3RfX1N5RExYZjktRWhDMmFGZW9XdVVrWVZkbnFQcUpYS1huc3hPLU1GTEt1Nmh6TVFSdWtieDE1bENveWh5aFNpRVJTMzdVWEx1UHFjQzZFVXo5VThkaWNpd1hSSEFpc0xSTDAwS0NDNHZ2Vzl0clJKZlpBRWctekM1YUo0SlU1cTFzS01uM0xUYUEwbFV6Vnd6ZU4?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-04T13:00:00Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
   },
   {
     "id": "7298a01ce9fde9974931a5",
@@ -564,6 +684,18 @@
     "image": ""
   },
   {
+    "id": "b3da1b591b289970aa6393",
+    "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+    "summary": "Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and \"did nothing about it.\"",
+    "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+    "source": "NPR",
+    "published": "2026-12-04T11:42:37Z",
+    "category": "World",
+    "topic": "NPR",
+    "country": "",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5112x3408+0+0/resize/5112x3408!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2F3e%2Fc5ae29784fd88e6c4a8b2e226241%2Fgettyimages-2307454220.jpg"
+  },
+  {
     "id": "87be3c35af338e4c15698b",
     "title": "Senators subpoena Nvidia's board. And, the Gulf war could expand after recent strikes",
     "summary": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
@@ -692,6 +824,18 @@
     "published": "2026-12-04T10:43:16Z",
     "category": "Technology",
     "topic": "Technology",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "2ccf06c4b433cc5f8851cc",
+    "title": "Blackhat Strategy Launches BHS Network to Expand Affiliate Marketing Opportunities for Grey-Area Brands",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNM2V0NEVEQjV1Z0VnM2RZUzV3THBHdmh5UHpiSVAyWFViZHdfV2s0ajdHSmxrTjMySkNQUHBZdDVFMndzcWloZDNSYnVzMDBoa3ItM2twOERZMVhmUk51aWpVYms0b3lPS1lfeHpCYXozdTdHLW03YVZoejhaRGV3SE1UazQ0Z3BYMlZQNE5sZFpCZ29OdTMtOGtkLVBOeHdxUlFRbXg0dWdfaWJST1dQOGNLRnE4UmhuNmZiX0g2WTl5enZYXzdiNVNIQngwbEcyNjVsbjNBMmlFbUh1TlVhcl9GQmRSN0JTcGFqNWMtVG15UHppcGxSZg?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-04T10:38:40Z",
+    "category": "Brands",
+    "topic": "Brands & business",
     "country": "",
     "image": ""
   },
@@ -896,6 +1040,18 @@
     "published": "2026-12-04T09:56:54Z",
     "category": "Finance",
     "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "f1a52918664d8e290a2adc",
+    "title": "American Outdoor Brands stock trades up, here is why",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQel9mYzR4YUJwUFhXaXAzcUZSd2xLeUtoUHppcjM2Ry1ZeVVJZ2VQQmRIbU1BS1NKUndWOE9KMW1WRjlieGhPZy1TYlNsb1RBVk1nbEpxZDEwRFltczZuSU5zSEhDMjV4VDRneHZoUzEyamZfLXdUM1Y3N2RadXlUcm03dGdTTTVVbWppby1sR0VWRzNOT3VzeUJMMXptVFVvTGpjNElVMkRoUVd0UEJQcjNvVQ?oc=5",
+    "source": "StockStory",
+    "published": "2026-12-04T09:56:27Z",
+    "category": "Finance",
+    "topic": "Corporate results",
     "country": "",
     "image": ""
   },
@@ -1444,6 +1600,18 @@
     "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84QnI5Wk9Rd0kxcUJEamJZS2JwWXFQRVZmRHFheTZnNHRKaXBXNUNEYURqS0diNW5zaVlydmlxSEdYZG5wMjRBci1oZWo0SkJVb25aRHJqU1BJNmY1SXAyYXgwdy1XbUk2eUxLbDJ1U21LWkN2Y2VGeXp3aE5aT2_SAYQBQVVfeXFMT0FMTGtfUUdFSndRSjFJNzQ1bG4zZ0hPQWd1WDM4bUFxNjFjZEp1YjU4ZWMxYmxfak9uSEpuSFNYZ0Q0OXEyY1NiX0VCZzF4T2E2NjdSUzVvTTFiNkVUdnZHSlFydjN3NUl3a05vV3FQVVhkMVVYYWhvZDNWZVpocXIzWDlp?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-04T05:50:43Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "5d0d8697105f693169313d",
+    "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQUxMa19RR0VKd1FKMUk3NDVsbjNnSE9BZ3VYMzhtQXE2MWNkSnViNThlYzFibF9qT25ISm5IU1hnRDQ5cTJjU2JfRUJnMXhPYTY2N1JTNW9NMWI2RVR2dkdKUXJ2M3c1SXdrTm9XcVBVWGQxVVhhaG9kM1ZlWmhxcjNYOWnSAYQBQVVfeXFMT0FMTGtfUUdFSndRSjFJNzQ1bG4zZ0hPQWd1WDM4bUFxNjFjZEp1YjU4ZWMxYmxfak9uSEpuSFNYZ0Q0OXEyY1NiX0VCZzF4T2E2NjdSUzVvTTFiNkVUdnZHSlFydjN3NUl3a05vV3FQVVhkMVVYYWhvZDNWZVpocXIzWDlp?oc=5",
     "source": "CNBC",
     "published": "2026-12-04T05:50:43Z",
     "category": "World",
@@ -2422,6 +2590,18 @@
     "topic": "TechCrunch",
     "country": "",
     "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004"
+  },
+  {
+    "id": "75e3e3534d06582220bd9b",
+    "title": "ServiceTitan Inc. (TTAN) Q3 Earnings and Revenues Top Estimates",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeEdRN29MTkE4WXItTFQwUFlrOEk0OG4zWFFCZk9zMjg2UUZwNU5LWXJyTU41ZVFoZjdEYlhXZ3E4dzJYam96Y1BQamZUZ1pjVE9rNEhjYy1sVWRQbVJnR3p3eC1kb1l6X0gyS3RaVWxmZkdIdUJxSVpHMUJpZkxaT0FlZV94amdISkE?oc=5",
+    "source": "Yahoo Finance Singapore",
+    "published": "2026-12-03T21:40:03Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
   },
   {
     "id": "d3f2307ddafc899f0d11af",
