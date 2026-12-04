@@ -1,6 +1,162 @@
 {
-  "last_updated": "2026-12-03T23:18:04.125794Z",
+  "last_updated": "2026-12-04T01:30:30.174823Z",
   "articles": [
+    {
+      "id": "03f34e8a2630c46f23fc8c",
+      "title": "Bridging Economies and Cultures: How APEC Connectivity Drives Asia-Pacific Integration",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWTc0dTRwSHN0M25zRjE1ZlJWb0VuM2ZmeGFpcHBBZno3YWs2T0dFeUp1OFktSEdyamZUUVpoSV9hZzVGOE02aFlMaHpENzZoLXhtLTA0OTdOb1FPbnhMN2paakNyWUNJU2g1aUxsc0VsVFp1QUVaWGJDelFqalZQWUhVRUhTekpwcG9UMU02QmNCX0JPZTlEeTNnem1SSUFNOFZTWHlzN3Z2N2N5ckpUbDNYekI?oc=5",
+      "source": "Alwihda Info",
+      "published": "2026-12-04T01:20:24Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "6d8900ea90e2e828c23445",
+      "title": "Veeva Systems Inc. Announces Fiscal 2027 Third Quarter Results",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWURMNnQ3WXlaMHVVcUZQaVREZzdvODVtcVlMNE1YUU5aSVpod2NxUmt0a2JrTFJHbk5GczBQMkR0cklJMnhlLXVKWk53RFlxajN1eWdSTl9HZnJyX05BWkNDQ3lKYzlFOS14V09BV0V1WkQwTm5zamtDVjA3dUFLcmlIeFZhMW9mOWQ4aDVWcFBieWFuT1lScw?oc=5",
+      "source": "Nasdaq",
+      "published": "2026-12-04T01:18:00Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "1810fbfb37b830e4fb35e6",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "source": "TechCrunch",
+      "published": "2026-12-04T00:38:56Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cash.jpg?resize=1200,923"
+    },
+    {
+      "id": "458d16cbba8b2a9d7539fe",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch",
+      "published": "2026-12-04T00:35:52Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024"
+    },
+    {
+      "id": "0ac5084823f82723144df1",
+      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+      "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
+      "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-04T00:22:08Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11fe/live/1b067cc0-ef78-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "id": "875743a342808f42c97743",
+      "title": "New York City to ban fast e-bikes after fatal crashes",
+      "summary": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-04T00:19:25Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0671/live/a9b7dad0-ef65-11f1-8d3a-df41663ad6e4.jpg"
+    },
+    {
+      "id": "0ee167329570a7e37c7167",
+      "title": "Why people see totally different social media comments",
+      "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-04T00:14:54Z",
+      "category": "Technology",
+      "topic": "BBC Technology",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "id": "e8cc8d69a1654c133c3bf1",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "source": "TechCrunch",
+      "published": "2026-12-04T00:14:12Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-Nvidia-hearings.png?resize=1200,731"
+    },
+    {
+      "id": "4c4c834d357c65f129e2d9",
+      "title": "Three pairs of scissors? How to win at Secret Santa gifting",
+      "summary": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
+      "url": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published": "2026-12-04T00:09:49Z",
+      "category": "Finance",
+      "topic": "BBC Business",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0d4/live/b9a386b0-eda3-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "id": "c51a92da80a9efaa421917",
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The reason they avoided the topic was clear from the get-go: Tesla said [&#8230;]",
+      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+      "source": "The Verge",
+      "published": "2026-12-04T00:06:25Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK022_ELON_MUSK_CVIRGINIA4_I.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "d6cdfddf3df8b6d68ee710",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "source": "TechCrunch",
+      "published": "2026-12-03T23:49:46Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2022/05/GettyImages-183583746.jpg?resize=1200,900"
+    },
+    {
+      "id": "bef5f309275aa7f12251ba",
+      "title": "The latest AI-powered martech news and releases",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBra2tjM1Z6R0tQZmxSUHdPTFNsNlczNWdlUjRLVFFMUEtBMHlTSnJxTnJ5dUNPMFNFeXFzdkxDV25pX0l1eWp3bXJSOTZyRzlORm9CaU05S25iMVUzdVMxTHZzeGc5eFNOTDVHRHpxZVkwY09hWEtn?oc=5",
+      "source": "MarTech",
+      "published": "2026-12-03T23:41:16Z",
+      "category": "Technology",
+      "topic": "Artificial intelligence",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "59be09ec3b7a5efcbb4edb",
+      "title": "2027 economic and market outlook",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazk1SWlkR0kxVUJrdThCMmhUVi12eXJ4ZS1haHNtbmdMelRQN3RwQkd4RlRlaVhxOEhjcUtYMVdMZU5KeEFiMFlPVVVCaUtJdVlXS2N2NGVMSEFxSml5djNGbnlXQVMwVnBZV3lDMmRuZDcyVUxRQ1F2VkVHZGFGX18xNDI3clQ2N011ZjlaOEs?oc=5",
+      "source": "Fidelity Investments",
+      "published": "2026-12-03T23:23:15Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
     {
       "id": "1d455940003fd12010d445",
       "title": "Silicon Valley, is this your king?",
@@ -38,6 +194,18 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
+      "id": "eb906ae892e3deb6a52ee3",
+      "title": "Financial Hype, European Rules and Ukrainian Exceptions",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcDQzUFJCYTdIbExMQ1NiY3hSLU16RTdzeEFiZXc5QndlRERzOWVpazJnYTJ6N2J5NWZqbERXa3o5bnJYYU04Vlk3YlFEWWFCSGROMVZqSHFhWFJTRkdmb3p0eFVXZFpXZW5zZ3NfMFVNeTRCdHNNQjRUNkd2aHE3bHlaaC0tbVVEX0E?oc=5",
+      "source": "UA.NEWS",
+      "published": "2026-12-03T22:57:18Z",
+      "category": "World",
+      "topic": "Europe",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "482ba5973853006486a0b7",
       "title": "The biggest revelations of Jensen Huang's week in Washington",
       "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
@@ -48,6 +216,18 @@
       "topic": "BBC Technology",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg"
+    },
+    {
+      "id": "767c506e033f4fc3e197dd",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GZXUxZlBzeDlVQUZqekVxWFUyWHN6REREcFBfNjdlSURoeHJvY0ZNd0lzQkZUWXJVNEU3aG5qZWNSMmcwaEtrai16S2RHZkY3aFBjc3YwRE9sejg?oc=5",
+      "source": "BBC",
+      "published": "2026-12-03T22:51:27Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
     },
     {
       "id": "71b773d07fe92f3628df56",
@@ -82,6 +262,18 @@
       "published": "2026-12-03T22:45:55Z",
       "category": "Technology",
       "topic": "Technology",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "6ff35f61571bc6c208e9fa",
+      "title": "AI Tracker: Study finds AI can flag critical patient messages",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0Zsbm5XcmxTU0JuTzczTC1fUF9FVzB3LTJ3X2hLYVRJUFl3ZXB6TEZoMldEOXlkTXBTOVp2amNpLXFVeWlBUUd4X2dZNzlvUnB2LUoybW9LRThOY2pjN18tbnB3S2NieGMwSm9fVVBuZHprWUFrTU50Wk91ZVREV3NDZ1hvQ3RxcW9zeEMxMGs?oc=5",
+      "source": "Modern Healthcare News",
+      "published": "2026-12-03T22:37:15Z",
+      "category": "Technology",
+      "topic": "Artificial intelligence",
       "country": "",
       "image": ""
     },
@@ -278,10 +470,34 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24202196/226408_Google_Nest_Wifi_Pro_JTuohy_0001.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
+      "id": "fc5695e0ef1e708a8e02d6",
+      "title": "5 Dividend Stocks to Double Up on Right Now",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPalJiN29NelNZRjBfV0R4c0gyYlY2X2F5SkgxeFJ4TlpxUkt0eF9Xa1dPU3hxZ0RIZG80QTd3Yk54WlZwYmhRWHNGeUhtWUdoeU11WWxJMndJVjE3RHNJcTh6V0VndE1JNXBaMXZyc2wxMUhzRDc2a3pkZW5DR2txbGxybw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "published": "2026-12-03T21:10:00Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "2919aed8681d1e0f2a64a2",
       "title": "Positioning Copper and Critical Minerals for USMCA Nearshoring",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZUNBaHhLSDkxVm1aNk54NVdmNlh2ZUFkX3AtZWotQl9CNUZvRWJ6N19uWk1NS0xHajhDX3E1ZFNlTEgxZW1IN2tQVHRXWXltbHA3NXlLb3U1VHI5M3dIODh6R3l3NUQ5Wmw2WWZzU3l0MS1IMTRneTlrNVdCcEZHa3FsTEpQVEk0TXMxaUxBTXZOZzhrWFlMdjgzQmdHY28?oc=5",
+      "source": "Mexico Business News",
+      "published": "2026-12-03T21:06:10Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "61c3a0ba65ac0b81330700",
+      "title": "Positioning Copper, Critical Minerals for USMCA Nearshoring",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcFVCUmNJV3hWX05GSU9tZEk5RmtWSWdmU0Z0QWpFUGhXN0JhZUg2aXdFVk9tWXFvZkw1NXdQM2xoM2E4Zlg2b0h3emo5SlhBUi1wLXdESXNVaGNscl9uUEc5OW1XUGJlNVlXRVRtZFJ3cm9oZ0M0LTdVLTlaZzJNbTVwT0dBdmMwcklKSTFYV2F5bW4ybGNOLS1R?oc=5",
       "source": "Mexico Business News",
       "published": "2026-12-03T21:06:10Z",
       "category": "World",
@@ -314,6 +530,18 @@
       "image": ""
     },
     {
+      "id": "f3215f6fc71c52251b5247",
+      "title": "Big Five banks leaning into AI while reporting higher Q4 profits",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSk5kWlQzbVJGdnN1UGZKekgzRWh4aGc4dEpEWU9ZRnRjNVhBTjVJemx3enBISVlJMFRNbTM5ZS03OUhtaFJmcGlmT3pFcl84TGJXaDc0emZ6LUN2TW03b2hwMl85Y1prR014cXloZVNxX3M1bW9RUGc2aGJHRzh3aDhVSHlaNFlXcWRFZWpjQktTc1Mzc2UxUlJoaXp3TG9rN1ZwM0F3WExtRzgtcy1ZQmF1ZU9kUjQ4YUx1NS05QUNiZw?oc=5",
+      "source": "BNN Bloomberg",
+      "published": "2026-12-03T20:52:40Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "fba176f7135f01a93cd8bb",
       "title": "2027 investment outlook: Beyond concentration",
       "summary": "",
@@ -336,18 +564,6 @@
       "topic": "The Verge",
       "country": "",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "59be09ec3b7a5efcbb4edb",
-      "title": "2027 economic and market outlook",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazk1SWlkR0kxVUJrdThCMmhUVi12eXJ4ZS1haHNtbmdMelRQN3RwQkd4RlRlaVhxOEhjcUtYMVdMZU5KeEFiMFlPVVVCaUtJdVlXS2N2NGVMSEFxSml5djNGbnlXQVMwVnBZV3lDMmRuZDcyVUxRQ1F2VkVHZGFGX18xNDI3clQ2N011ZjlaOEs?oc=5",
-      "source": "Fidelity Investments",
-      "published": "2026-12-03T20:20:35Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
     },
     {
       "id": "2e94a0cfc7be95d4042d84",
@@ -454,18 +670,6 @@
       "published": "2026-12-03T19:21:00Z",
       "category": "World",
       "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "bef5f309275aa7f12251ba",
-      "title": "The latest AI-powered martech news and releases",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBra2tjM1Z6R0tQZmxSUHdPTFNsNlczNWdlUjRLVFFMUEtBMHlTSnJxTnJ5dUNPMFNFeXFzdkxDV25pX0l1eWp3bXJSOTZyRzlORm9CaU05S25iMVUzdVMxTHZzeGc5eFNOTDVHRHpxZVkwY09hWEtn?oc=5",
-      "source": "MarTech",
-      "published": "2026-12-03T19:16:56Z",
-      "category": "Technology",
-      "topic": "Artificial intelligence",
       "country": "",
       "image": ""
     },
@@ -938,18 +1142,6 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024"
     },
     {
-      "id": "6ff35f61571bc6c208e9fa",
-      "title": "AI Tracker: Study finds AI can flag critical patient messages",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0Zsbm5XcmxTU0JuTzczTC1fUF9FVzB3LTJ3X2hLYVRJUFl3ZXB6TEZoMldEOXlkTXBTOVp2amNpLXFVeWlBUUd4X2dZNzlvUnB2LUoybW9LRThOY2pjN18tbnB3S2NieGMwSm9fVVBuZHprWUFrTU50Wk91ZVREV3NDZ1hvQ3RxcW9zeEMxMGs?oc=5",
-      "source": "Modern Healthcare",
-      "published": "2026-12-03T16:37:10Z",
-      "category": "Technology",
-      "topic": "Artificial intelligence",
-      "country": "",
-      "image": ""
-    },
-    {
       "id": "84c0f1c5bed17988500c40",
       "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
       "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
@@ -1044,6 +1236,18 @@
       "topic": "The Guardian",
       "country": "",
       "image": "https://i.guim.co.uk/img/media/2a6682c949a3c80adbbd33f86bab404e2efb6901/875_0_6250_5000/master/6250.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1501001f54e2d543da47364388260000"
+    },
+    {
+      "id": "059ea6d8ab19647c01b2d8",
+      "title": "Nigeria Unveils Seven-Sector Investment Portfolio with Support from UNDP and European Union to Accelerate Economic Transformation",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWEd5WTVucThPTkU1MkpQaTVkTkR3R1hFbjVtM09RbVJra3l2MkQ4bGVhdE93LXVvdk5jTzd2RC00SmVzczBpTzE4a2FuZkk1eEVTZ21DbkNwanVyVWtQZEQ1dzd0QTJaRFFhQ2J1Sy1oMTB5WGdiNVNGU1g5TzczQ2wtS0lpRWZ5WGhXRFRObVBEUnZxNTZhWk94dWFFUjV0XzJpZDQxbmo0RjJGdzhVTjBoVHQ5UEdCNklFQkhGTUxnLWE4ZXVSZUpuR1BFOWhYX29PZmd4ZkxZUi1UWDNOd1JJM0g?oc=5",
+      "source": "United Nations Development Programme",
+      "published": "2026-12-03T16:04:09Z",
+      "category": "World",
+      "topic": "Europe",
+      "country": "",
+      "image": ""
     },
     {
       "id": "5c3408ec5622cd80fccd75",
@@ -1236,210 +1440,6 @@
       "topic": "The Verge",
       "country": "",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/metroid.png?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "1e09a476ae1eea9e48c53d",
-      "title": "Dew’s new web browser is an Arc alternative with AI agents",
-      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-      "source": "TechCrunch",
-      "published": "2026-12-03T15:17:42Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/sitesearch-dark.jpeg?resize=1200,777"
-    },
-    {
-      "id": "ba70fe8a3d568fa4530bbb",
-      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-      "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000, the lowest since September 2024, as reported earlier by Reuters",
-      "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-      "source": "The Verge",
-      "published": "2026-12-03T15:16:24Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK428_CRYPTO_2_C.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "e91e6a0a73123cdd83d423",
-      "title": "Italia and the Arab world: beyond exports, the challenge of industrial and strategic partnerships",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWVJtSmdyS0t0X0JOMlpfRkN5cVMwdU8xSDVYdGhiZlVEMnNhZUtydU1vLWFMZnRkWW5ZM2VGZVU2REhwWEZqVTQ1WFBUTTdiX2hVM2wtVWtxM0pINGFxcTNpODJ6VGt3V2s4NG9xZmdCdWhSZmFjTmVoWnQxRVlOZS1YR3VjTzZlS05iNnd3cThNYXZrZDBSeWtlTGUyVEs2bVFLYjlWNUo1a1lvY2lreEJ1WTEwcjNKSndRQkt5ZkVCSEdTb3J3ai1NNHYtbWdt?oc=5",
-      "source": "Il Sole 24 ORE",
-      "published": "2026-12-03T15:14:24Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "9e71b7a060793c0b9f70cb",
-      "title": "UAE Central Bank finds anti-money laundering violations at United Bank",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQlgwZEU1b1FSUGt6LW5VN2tfMW92c3V4UTlqdkd2bGlKVDJieWNaSDUwUXFsVFY3a0k0LVN3Vk84LTA0eVlXV1otNlFva2c1ZVFjeGppSFlsNnpxVTFRR3FLd2lGZmpoU3hEVHQzMjExVTljNU02WXpNLUdKQ0tiVmVidi04cmRSVW1lNjJtaWdYVHVFQnczTnNQSzBSdGNqUlhlTWFkalNQVDFqTFk2RGhHVUo2VUxIU1dUNtIBzwFBVV95cUxOd3V2ZnNuOXJSc3NyTUJqUW45emhjUzR1a2lEZHV3UlctWXh4WXNlLVc3YndRaTNrOE1MRmQzWjJMaEwzNm9FV0dJY2Ztcy1LQzNsOEZmTUVHMVJsekRrbEdvRGN2VzZlRjBoNzdjWElfUVJVUjNpNGkwYzRwQXRQTHZ1OW56UDd1VldsWVJzcjllakdxUG5CNW1xc3V4NnZjT0lGX1RxdElvMG1qMUJWV0J4QkttRmg0ejNBMTNqeUwxMElwU1VkcDEwM2NGUWs?oc=5",
-      "source": "Gulf News",
-      "published": "2026-12-03T15:05:33Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "218ad927e753ddf336f454",
-      "title": "Optimove launches free accelerator connecting Israeli startups with global consumer brands",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CWm5Fa054dFhjdkJIREJiTngtQWtHal9GOW9MM28zSE1sN016YmlxbmZWXzhqRDVwNHRmV01rRU1hU25hZ2FfeTc0eG1kQklhZHowOXBTSGZKaHRtSWt2YVpR?oc=5",
-      "source": "Ynetnews",
-      "published": "2026-12-03T15:03:47Z",
-      "category": "Technology",
-      "topic": "Technology",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "413efc8dae239c3f63f7be",
-      "title": "International affairs scholars discuss diaspora communities’ role in countries of origin",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdnBMcVh5MW5HMWVCc1c3RDFsbHo4SlJOT2xOQ0lza2JsYUs4b2FtWm1PMUVVc0NnQlVNdjBINnFfblZUWXdISUV5U29JYkhCc1ZaRzZuVU9LSDZmaHJUVkRrUnAyZk1tY2FyaU5WSGlxOVVZeEt1Rnd4X25ERk54T0hWLVd1NUNSZDMycERpVlU4WTVjcTFRLW9xSkZVQWdHTDlUV3owOGhLVl9FNEhaSG0xUGtWYnk4X25HRDFR?oc=5",
-      "source": "The GW Hatchet",
-      "published": "2026-12-03T15:01:08Z",
-      "category": "World",
-      "topic": "World affairs",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "7753810c8e083fb3fcffd9",
-      "title": "The head of Zocdoc is preparing for a world without websites",
-      "summary": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced that conversation a [&#8230;]",
-      "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-      "source": "The Verge",
-      "published": "2026-12-03T15:00:00Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/DCD-Oliver-Kharraz.png?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "1d1aec768f84b47b5460b7",
-      "title": "British police fly to Grenada to investigate suspicious death of UK national",
-      "summary": "Met officers to spend a week on Caribbean island after campaign by family of Andrew Frederick, whose body was found in January Metropolitan police officers have flown to the Caribbean to investigate the suspicious death of a British man in Grenada after an almost year-long campaign by his family. Andrew Frederick’s body was found in a ransacked property in G",
-      "url": "https://www.theguardian.com/world/2026/dec/03/british-police-grenada-death-uk-national",
-      "source": "The Guardian",
-      "published": "2026-12-03T14:57:17Z",
-      "category": "World",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/30f28601732f499ce14bb1c4fac20a7700c2b751/128_0_1280_1024/master/1280.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=63098e24704946830dc9eb61fdea1a0c"
-    },
-    {
-      "id": "af55a975da928b2d44193f",
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "published": "2026-12-03T14:55:41Z",
-      "category": "Technology",
-      "topic": "BBC Technology",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "id": "826ef9426116b1d1d67b44",
-      "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
-      "summary": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month.",
-      "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-03T14:52:17Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/924d/live/b2527c00-ef23-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "id": "cf112c87a4ddb74f244c7f",
-      "title": "Experian plc (EXPGY) Stock Price, News, Quote & History",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mZUFqem5WWkZnMGhLeGxHRDc0bmlPZTc5Sm5GWVVKUzdHdWZKYVFkNG1EX1RkaG1OVEYxSExxT2M5Q3hKS055ekFHY2pzSTBjOGl3?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "published": "2026-12-03T14:44:13Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "f2961af5ea64aa8f4f4df2",
-      "title": "Backbone made a free PC game streaming app for phones and TVs, and it rules",
-      "summary": "Backbone's phone-gripping controllers are great, and its mobile app has long been a convenient way to stream console games on the go. Now Backbone is adding PC game streaming to the menu - and it's free even if you don't have one of the company's controllers. Launching alongside its new and feature-packed $99 PlayStation-branded Neo [&#8230;]",
-      "url": "https://www.theverge.com/tech/1048236/backbone-pc-remote-play-streaming-apple-tv-roku-hands-on",
-      "source": "The Verge",
-      "published": "2026-12-03T14:30:00Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/marathonbackbone.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "51db50f8f6e08f78c506f5",
-      "title": "Backbone’s PlayStation-friendly mobile controller now looks more like a DualShock",
-      "summary": "When Backbone debuted the PlayStation version of its clamp-on smartphone controller four years ago, it left some Sony fans confused with the company's decision to use an asymmetrical thumbstick layout commonly found on Xbox and Switch gamepads. An extensive redesign of the Backbone One's internals would have been needed to realign its thumbsticks in a [&#823",
-      "url": "https://www.theverge.com/tech/1048953/backbone-neo-playstation-mobile-controller-ios-android-pc-streaming",
-      "source": "The Verge",
-      "published": "2026-12-03T14:30:00Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/backbone1.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "9e934343e35eca572d474e",
-      "title": "BMW Group to Invest $288 Million in Brazil by 2029",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRGR3bEtmemNGNURSSHREVjBzcjJIa3RMNlBiNEd4UG45MWt6T2xOSDdPSjk0MzNmYVlTc01QNWtfMEtXanNrV0tQUmdwcGlYcXVzNjVBZWJ6R3k0V0puVVJYaHJ6VWIzQ2JRUHlnRktQUlVxYklEbml6SjJFYWFHNjhkek8tRHNf?oc=5",
-      "source": "Global Banking & Finance Review",
-      "published": "2026-12-03T14:29:32Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "7a5fa7ff499d751b146016",
-      "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
-      "summary": "The expansion ties to delimitation, potentially affecting representation between northern and southern states. Critics fear it could advantage Modi's strongholds, despite government assurances of fairness.",
-      "url": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
-      "source": "NPR",
-      "published": "2026-12-03T14:26:00Z",
-      "category": "World",
-      "topic": "NPR",
-      "country": "",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7688x5125+0+0/resize/7688x5125!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa4%2F83%2F3f4f13ff4bc0bc0e75c4c41eb23f%2Fap26337441754642.jpg"
-    },
-    {
-      "id": "daa37f39303bceb651d5f5",
-      "title": "Global markets await US interest rate amid pressure on Nvidia",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFAyZjI1THJQNjJGRExlQkFhTjlZM19NMjE3R294MFR5aDNiZzZJSVExcUd5alFMdV9QMVotaGtDSQ?oc=5",
-      "source": "jawlah.co",
-      "published": "2026-12-03T14:24:06Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "44550e8e1e6f24430aa99b",
-      "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
-      "summary": "Parliament also raised concern about the risk of counterfeit and substandard goods.",
-      "url": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-03T14:20:47Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3349/live/07d00520-eee9-11f1-af3f-872a6c69bb08.jpg"
     }
   ],
   "countries": [
