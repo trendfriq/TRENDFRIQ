@@ -1,6 +1,54 @@
 {
-  "last_updated": "2026-12-05T05:09:07.379913Z",
+  "last_updated": "2026-12-05T06:18:13.836913Z",
   "articles": [
+    {
+      "id": "bf7e44cba3785cad0ec756",
+      "title": "Anthropic investor calls for global AI regulations or risk extinction",
+      "summary": "Billionaire investor tells the BBC if governments do not act he expects \"human extinction in the next few years\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-05T06:01:17Z",
+      "category": "Technology",
+      "topic": "BBC Technology",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "id": "a3e97fb562c91757e58f0a",
+      "title": "Stagwell’s $74m deal for the trade reader",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZXY3TzVPenlXeThGMU5xZ3Bla2p5SjVmM25ySjY1TjhTT042WVlDUk1qWFRXTVN4c3NMejd3cXVtVDJ6aUhJRkJEbWgyNEdRS0JvbUM5Y2NGS2d3ODB6Z2NSbzdReGY3Zm91Ykh5NmpObGFBMzNjeFpwbjlTMGVVcUxZR040bGhjNzg3Rnd3eHpiT0NxVGRBbTA3SEExMGY1WnJn?oc=5",
+      "source": "Tomorrow's Publisher",
+      "published": "2026-12-05T05:27:52Z",
+      "category": "Brands",
+      "topic": "Brands & business",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "675640767e62450885585d",
+      "title": "South Africa's economic recovery: The good news, the bad news and the big question",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQkFrYmNzVkh3d0tYVVVLVnJMZEZ3bmpGVVU0cDlKQVhVbTRYSDBvcDRBV1B1OHBReGpmRUdpdWlDNGx0eDRKZ0g2d0pkU3V0OHJPNjJsajRMQVFlVFhTZmVYd3ROYWtydHN4NER4WkhwRlJvNXBZdkV5UGRUR2QwZGJMUktPbU5iXzdPUmplWkZ0STVnNUFMOURFa0lXS2F2anZJX0tVTERJMHlOOGRSNTlPT3RRNmVrOWY5MjZvNVh3OURi?oc=5",
+      "source": "IOL",
+      "published": "2026-12-05T05:00:00Z",
+      "category": "World",
+      "topic": "Africa",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "fdd464889981db4a39e865",
+      "title": "Foreign executives' concerns grow over China as US warns of risks",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaFQzc21OZWNQNzdUUUVWZTdTR0FuaDZFcUV3QkdCWjZmM0toYkdFaGI3N2Q2cmxMRnVfNXJuVTdRdkh5cERXczA3d1VmemVBb184cWdHQzVxLXFJYVgtbUxabjFDTFQ3SlpySmE0a094REVOa2ZlODV2aEZNUkVXZHZqaVRqWEZYM05tTkZGbmRvc3pMS0JXUGtFeVR2VWxHaV9z?oc=5",
+      "source": "CTPost",
+      "published": "2026-12-05T04:08:27Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
     {
       "id": "d4f9c1fae6a35b45410c13",
       "title": "Christine Lagarde elected as next World Economic Forum chair",
@@ -14,6 +62,18 @@
       "image": ""
     },
     {
+      "id": "796a49dbbd7043446f0b45",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-05T03:57:42Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg"
+    },
+    {
       "id": "766a1e9ebccb6c7d81746b",
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
       "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
@@ -24,6 +84,18 @@
       "topic": "BBC News",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg"
+    },
+    {
+      "id": "bfdb02c04794e9c2ead19a",
+      "title": "Huang said 'I do not recall' 138 times in closed-door testimony",
+      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-05T03:44:06Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg"
     },
     {
       "id": "a0c200bd362face4f73251",
@@ -60,6 +132,30 @@
       "topic": "Americas",
       "country": "",
       "image": ""
+    },
+    {
+      "id": "11e87ac1b360f3d479eb67",
+      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-05T02:00:24Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/08b9/live/5f07ea80-f045-11f1-bd18-4187ecd1a42d.jpg"
+    },
+    {
+      "id": "1e8c40fd83659f39aee193",
+      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+      "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
+      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-05T01:42:21Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a16e/live/14a79910-ee6d-11f1-b90e-97940d1d4fba.jpg"
     },
     {
       "id": "39c310c23ba3fb012435f7",
@@ -346,18 +442,6 @@
       "published": "2026-12-04T20:48:12Z",
       "category": "World",
       "topic": "Europe",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "f03ca6a27fb3bf656e9255",
-      "title": "Number of billionaires grows at highest rate for five years amid AI boom, banking giant says",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNQzRON3R5MzhQVm9wNkEyYWplYWJyaEZqbkYxMUNiZjJqZU9fZWdaNlNGOEgyLURXQjhsOW5GM183RUdFVWJXd3Jzcl96MjlIeXZsN3FIRmJ6c0RJUWF4aDFhbGt1LXVCNlkxWTJyRFN4SlBsMVQwRWxMaDV0NC1ONDZGeGlROGZXbTd5RkNsMmY4VnhNNmRRLUFHREtIbFpaM1NJazVFdXJtenFfV0FYeExGb3BPNEdKU2wwcUlVRFVWUVhZVUkzcEpfRnlOQWVPOU9lX2ZhRmlhemM2YzVKaTkzYXZTcS1OUFlFNHlTajAyVmVzY21tMW5TX3JsYzFVREE?oc=5",
-      "source": "WJRT ABC12",
-      "published": "2026-12-04T20:31:37Z",
-      "category": "World",
-      "topic": "Middle East",
       "country": "",
       "image": ""
     },
@@ -818,6 +902,18 @@
       "image": "https://i.guim.co.uk/img/media/43cd2c27bfe407c0fc63aad353b724a994d369a6/413_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8e0d4179d636e029f5baec885b876d45"
     },
     {
+      "id": "9a43202cc411b56842fce5",
+      "title": "Chris Hemsworth charged at by man at Avengers event",
+      "summary": "Australian police have charged a 27-year-old with causing public nuisance.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-04T17:17:58Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0af/live/ddecb8d0-f004-11f1-9c9e-5f99ba2fa060.jpg"
+    },
+    {
       "id": "c3e897fe33d74f410cc6e4",
       "title": "Turkey touts over $30 billion in incentives for AI, other high tech through 2030",
       "summary": "",
@@ -890,6 +986,18 @@
       "image": ""
     },
     {
+      "id": "f03ca6a27fb3bf656e9255",
+      "title": "Number of billionaires grows at highest rate for five years amid AI boom, banking giant says",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNQzRON3R5MzhQVm9wNkEyYWplYWJyaEZqbkYxMUNiZjJqZU9fZWdaNlNGOEgyLURXQjhsOW5GM183RUdFVWJXd3Jzcl96MjlIeXZsN3FIRmJ6c0RJUWF4aDFhbGt1LXVCNlkxWTJyRFN4SlBsMVQwRWxMaDV0NC1ONDZGeGlROGZXbTd5RkNsMmY4VnhNNmRRLUFHREtIbFpaM1NJazVFdXJtenFfV0FYeExGb3BPNEdKU2wwcUlVRFVWUVhZVUkzcEpfRnlOQWVPOU9lX2ZhRmlhemM2YzVKaTkzYXZTcS1OUFlFNHlTajAyVmVzY21tMW5TX3JsYzFVREE?oc=5",
+      "source": "WJRT ABC12",
+      "published": "2026-12-04T16:44:00Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "b5d84d72fb83d26eabdd8a",
       "title": "UK’s FTSE 100 share index hits record high; US economy sheds jobs in November – business live",
       "summary": "London’s blue-chip share index has hit a new peak, as investors seek out ‘old economy’ stocks London’s FTSE 100 breaks through 11,000-point barrier for first time World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns Carmakers sold a record share of electric vehicles in November, with overall new car sales passin",
@@ -922,6 +1030,18 @@
       "published": "2026-12-04T16:31:56Z",
       "category": "Finance",
       "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "a6cfaa81615696c50c5779",
+      "title": "Call for Applications: Qualcomm Make in Africa Startup Mentorship Programme",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSkhYbWtxNlRFMVplRUhRclh0UE56Z3B5TzhkbmRaYnY4bVZ1QkFZSVJTU1cxVGZiNVBKcDRaQ2xzSG9OOHlHdDlObWlNM1hPdGVOTXUtb1Y1SzFEV1hyQ21rVy1TaVZmOHZxZ1d6MGpxQ0o3ME15czhJV0lTbmsteXhpWE1CcVdVamU0UkJHbzQxOUFoQ0NJbE55RkJjc01DeVJycEtfNVR3SUhXWUVFU3cyVXVjT2g0X2tleFVLRkN6ZmZWb0xrMXF2ak1DSEVFQk94YVloOGtCeW5OYnl1U2cxWURnaEdPYTU1ZXpld0FBbXQwWlJfcVUxLVhsdw?oc=5",
+      "source": "MSME Africa",
+      "published": "2026-12-04T16:28:37Z",
+      "category": "Technology",
+      "topic": "Technology",
       "country": "",
       "image": ""
     },
@@ -1320,126 +1440,6 @@
       "topic": "TechCrunch",
       "country": "",
       "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861"
-    },
-    {
-      "id": "2823225c57f0c1d70ac6e2",
-      "title": "Second US judge blocks Trump's plan to build giant arch",
-      "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
-      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-04T14:05:34Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e12/live/3a464990-b4f8-11f1-947c-4906c0564be0.jpg"
-    },
-    {
-      "id": "807cd4b5b530547616b861",
-      "title": "Schulich School of Business Receives $2-Million Gift from Eva and Allen Lau to Help Build World-Class Deep-Tech Companies",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPOUtaYmZnTWVkeGlKYUJ1TEV2SFplNmZKRVlvMHdqbFJiM19Mc1FfLTdiT2pJdHBMVnQySGR5b0J5dmpEem0xdFFsWTFja1JfdF9TUzZTelRMWUdQYzJidWVMMmdUcFpBMmdOc1BjOXlMSkl3aXNwNEd4SzVyRmxHVTU3SlZHR3dvVkE3blNLR1ZvclBBS1R6NF82Q0Vrckt6T19oUm9UOXdDajV4T2FLY2QtMmxEVW9ZMUtwbG5VZ21pTGt2YjZBVnpKUUhLMzNFTFM2amVSOTgtS2dQc25Ka0lpZ0JmUzlieWxhZUdrMlBBRXd4Smxsc0ZNM0cxUWFWcFdtRDJoYklSVlAwSnhoUkE5bFB4RXRsVVJPTTBLc9IBpAJBVV95cUxOcXcxZjFjTnlQWkV0WlB1SmF3aHdYUXJYZXVEVEpWN1h6YnprYTVoQUZJLTVoZU5Ea29rb0NNTWZ2bjNLVm9oRHhIYlJfVU42LW9OUHp3MEVrQXR6bS1ZaWF1ZkE4cWo3ZGpVd3NJWkdsT3MtS0ZKblp6MDdubk1rSnRuQ2xIT1BpT0pxcVdVLXNxT2tLNnlHaGNfNlFCcXlPSk15TzJ0Q0Z6OVdGNVgzUkFmQ01HakhtWTZyeUNKTDhhY3gzVm5nZHJfcndMU0xhTFZjQWtyaHlld1c3Szk4TGVqbThDYzlPaEZoemRueHEtMWFUOTZobXVqYnVfLWNwNjRjUWE4MDNVZVRIUlFPZ3pScDk5dmE0NkpLSlZhLUljaURZ?oc=5",
-      "source": "The Manila Times",
-      "published": "2026-12-04T14:05:03Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "70ced0257285185d1dfe52",
-      "title": "‘We see you, we feel you’: Barbados honours enslaved men, women and children",
-      "summary": "Rihanna and Ghana president at opening of ancestral memorial in Newton that PM hails part of country’s process of ‘self-repair’ Walking through the Newton memorial burial site in Barbados, the atmosphere was akin to that of a Caribbean funeral: lament for the dead, celebration of lives lived and a determination that those who had gone before should not be fo",
-      "url": "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation",
-      "source": "The Guardian",
-      "published": "2026-12-04T14:00:55Z",
-      "category": "World",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/d27da763e5e7de8ea3cfccb99464cadda0ac1a89/1110_0_10240_8192/master/10240.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1a2aa07e585bbec3289dec2d1a239b6d"
-    },
-    {
-      "id": "e85c737a4dfca7fb58362b",
-      "title": "Effective Warehouse Automation Requires Collaboration",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdkd5dTlPQ0otc1VEbGxSMHJvbnVIdTF1NE9CaFU5aXZDM1NIQmlzeVkzbXZudy1iZ0NVZkZSNFF4XzB1YVN0TTRlTTV3RzFQNXhzSzVxdGJTcFdWd2FELWRjenkxQ0xCZl8yUXhRVS1KZHJJUDluWklFZWttVF9RLWZRSEJERmRKN2xKX1hhOGV4RGZ6TE5PeEE0bEY?oc=5",
-      "source": "Mexico Business News",
-      "published": "2026-12-04T14:00:00Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "1d502caba8d4284471b63c",
-      "title": "The Kindle is finally a great gadget",
-      "summary": "I don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all. What is there to say? For so many years, Amazon's wildly successful e-readers have been relatively featureless rectangles. (Plus a keyboard, once upon a time.) [&#8230;]",
-      "url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
-      "source": "The Verge",
-      "published": "2026-12-04T14:00:00Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0031.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "c2b076fcd4c63414c92aa9",
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted [&#8230;]",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "source": "The Verge",
-      "published": "2026-12-04T13:57:34Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "19f8bac901b97d2c70efa7",
-      "title": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
-      "summary": "President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an ‘act of truth’ France has returned the remains of six Indigenous people who died while on exhibit at a “human zoo” in 19th-century Paris, in a move that Emmanuel Macron described as confronting “a dark chapter in France’s history”. After 134 years i",
-      "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
-      "source": "The Guardian",
-      "published": "2026-12-04T13:55:17Z",
-      "category": "World",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/f16e1dc4024dd7fee945db34b1fac81d267fb209/368_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=60eb78e64455c09754a4c7dbefd23f28"
-    },
-    {
-      "id": "197335f810db5c2cad4625",
-      "title": "UK PMI points to faster growth and persistent inflation, but construction downturn deepens",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPWWJZaXhvRWJ6UmRUMWFDcDhTYkx3U2VuY2EwWUQ0TXZvMUNvdzNRV29qelJ4b3JnWXpwdUFUUTVpNDl2cGw4X3BrX0ZueFltUVN2cnpYWktxZGNoVmxjU3pERjlUSWZjWDhGeHZPOFBPa29qSTdyOF9OX1haWFVIX2lTMTN2cHBJUnVOSUhyTlIybVpnQVAtVGJTTWJiZmxvVW5WWkxKQVFFOE5fN2VwUTR3LUhZUkFBZTNhX05uWXp4WnF6NURINEhwQXRKV2trRDByRkJDY1BkdW5XdFpTTmhlaGhnbHVCcDd0NGhJemRacXNtTXlNNTNFS2w?oc=5",
-      "source": "S&P Global",
-      "published": "2026-12-04T13:53:04Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "a6cfaa81615696c50c5779",
-      "title": "Call for Applications: Qualcomm Make in Africa Startup Mentorship Programme",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSkhYbWtxNlRFMVplRUhRclh0UE56Z3B5TzhkbmRaYnY4bVZ1QkFZSVJTU1cxVGZiNVBKcDRaQ2xzSG9OOHlHdDlObWlNM1hPdGVOTXUtb1Y1SzFEV1hyQ21rVy1TaVZmOHZxZ1d6MGpxQ0o3ME15czhJV0lTbmsteXhpWE1CcVdVamU0UkJHbzQxOUFoQ0NJbE55RkJjc01DeVJycEtfNVR3SUhXWUVFU3cyVXVjT2g0X2tleFVLRkN6ZmZWb0xrMXF2ak1DSEVFQk94YVloOGtCeW5OYnl1U2cxWURnaEdPYTU1ZXpld0FBbXQwWlJfcVUxLVhsdw?oc=5",
-      "source": "MSME Africa",
-      "published": "2026-12-04T13:42:31Z",
-      "category": "Technology",
-      "topic": "Technology",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "d15568d3033e45d1506172",
-      "title": "Press briefings - Eurogroup meeting of 10 December and Economic and Financial Affairs Council of 11 December 2026",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZHc0a25PQjNBdHBhNE5PZ1MySDN6d0YtWkF3c3F5SjVGZl9faHd5SWtXWXlwWlNMRmc1ZG9ta3lIN2pRd0ZiSkJGSGVpU2F4MjNCT0xOcTM3eUpkWkl4UVR4Q2drQ2RhZE14VTdpNjU4a2dJNUZNY19oWkRnVXNJcGkzOGgyRFppdkFLWTZtbTYtY004V1VOdGJCNFlLZWlOc01obW9xVjBJNlpJeVMxbTFLM1VKOVdEWHVINktScVlGRERVVnpLaFRESjlWbWIwLVVEVjZQRHBXM25LemRrSG1JdzVrbEpRdHJ5bk1uOGJZbE5VdmZOV3hWbXpxSUxIckNWUWVpeVhobUk?oc=5",
-      "source": "Council, European Union",
-      "published": "2026-12-04T13:41:14Z",
-      "category": "World",
-      "topic": "Europe",
-      "country": "",
-      "image": ""
     }
   ],
   "countries": [
