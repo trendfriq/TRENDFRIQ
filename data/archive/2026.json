@@ -1,5 +1,257 @@
 [
   {
+    "id": "8107bcca25d9a173e6c80b",
+    "title": "Airline News in Brief 06 December 2026",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JekR4X1N5ekh1RFBHakZUTHB6RUdoZk9HMmQ1M2FibHl1NGFjeHNNY0hjenpDWVVKekZCSGY1RlN1T21Vd3dUeUVNT1FwRnJqZWdIcnJJbmZPLVFoVEVvQTF0cTE5SnNUU21hY1VhZ1lhdF9SMTFxTDZn?oc=5",
+    "source": "Asian Aviation",
+    "published": "2026-12-05T22:14:47Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "b957c5cd42e58a3e0c5c2b",
+    "title": "US military executes Fort Hood attacker by firing squad",
+    "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+    "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-05T21:48:29Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
+  },
+  {
+    "id": "96345447d4b1c3cf99410d",
+    "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+    "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+    "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Technology",
+    "published": "2026-12-05T20:56:26Z",
+    "category": "Technology",
+    "topic": "BBC Technology",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg"
+  },
+  {
+    "id": "3579eb256111758c6cbbba",
+    "title": "Yo, one of the most pointless apps ever, is back",
+    "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but [&#8230;]",
+    "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+    "source": "The Verge",
+    "published": "2026-12-05T20:55:57Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "2e96244ecf15393b53070d",
+    "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+    "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+    "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-05T20:46:13Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg"
+  },
+  {
+    "id": "46f61d842503b95b5745cb",
+    "title": "Fortnite launches its ‘next era’ with a new way to play",
+    "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a [&#8230;]",
+    "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+    "source": "The Verge",
+    "published": "2026-12-05T20:33:04Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "30dcb36e482c6904992c35",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "source": "TechCrunch",
+    "published": "2026-12-05T20:22:40Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686"
+  },
+  {
+    "id": "cf5f323ff80d2cc8c67eb9",
+    "title": "Greece tax site temporarily taken offline over cyber-attack",
+    "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+    "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-05T20:16:36Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg"
+  },
+  {
+    "id": "5eba77a44ffc04eb19c81b",
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "source": "The Verge",
+    "published": "2026-12-05T19:49:32Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "2060fa1cfd5b7cd24246b8",
+    "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+    "summary": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet. The move comes after the companies in",
+    "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+    "source": "The Guardian",
+    "published": "2026-12-05T19:15:21Z",
+    "category": "Technology",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/835735b9461d2b7effcd304dc24b0fb9eb65d8ea/301_0_2501_2001/master/2501.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6f65cecd1d49a67f055dcb66ccd79d0d"
+  },
+  {
+    "id": "f7b098b5b1cc32fd89ddf4",
+    "title": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-05T18:58:12Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "aca18c82d4e596387d6ade",
+    "title": "Hezbollah says it is launching political movement to defend its existence",
+    "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+    "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-05T18:55:01Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg"
+  },
+  {
+    "id": "5b5935909a68680576d4b6",
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "source": "TechCrunch",
+    "published": "2026-12-05T18:51:03Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800"
+  },
+  {
+    "id": "ec2cda206246690b201090",
+    "title": "France seeks stronger Africa-Europe ties through investment, cultural exchange",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN1lSYUNqQ3prSTVVWmlQc2NJOHZGS1EzdDJZTS1mdDFOYndOT1FJT3RjT0dKbk9DRU03dU5FeFluTDNaa3VBNG1uMTdOX1d2NjBFdjRVNXVnUERKTi1hdDlOV3VVNUFZZENFX3cxUzBqS3ZYOUxTVG1kMmN6Z0NDYlpnOUFVek5wTE0zcUxtcjF6MlMwUlFZUVJhUjlvT3haT05hbkhXOEg1bjJra3pkdFBhZlpwVmExamtBb3B0QQ?oc=5",
+    "source": "Business News Nigeria",
+    "published": "2026-12-05T17:16:12Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "edb3ee960680d0c83fd258",
+    "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
+    "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+    "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+    "source": "TechCrunch",
+    "published": "2026-12-05T17:00:00Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-3.13.39-PM.png?resize=1200,902"
+  },
+  {
+    "id": "1a983070dd1092b7e7b9eb",
+    "title": "Trump renames California forest after film star John Wayne",
+    "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+    "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-05T16:59:38Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90f7/live/7c867550-f0cb-11f1-9105-71ad8febac3b.jpg"
+  },
+  {
+    "id": "d713d88d2fef15b8559f3b",
+    "title": "Jensen Huang does not recall",
+    "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "source": "TechCrunch",
+    "published": "2026-12-05T16:45:11Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687"
+  },
+  {
+    "id": "e69008422ad0ebe7939365",
+    "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+    "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+    "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+    "source": "TechCrunch",
+    "published": "2026-12-05T16:15:00Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/10/Pebble-ring.jpg?resize=1200,675"
+  },
+  {
+    "id": "d5608eb2ec4f9b618fffb3",
+    "title": "Investing.com’s stocks to watch in the week ahead: December 7–11, 2026 By Investing.com",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMUkyR3ZvZndIUGtJcEN0bjZhejZlc2s1LXhsN1M4WFBJSG50ZkRLalZ1ZE9rLThnWnUyRDJjRnZraXItWGtkQ0JnemUzVGRtWVM3ZXctOWpHQTIwbFhnV1p0cHpWUGFaOUkwa1VTdUdaQ3lIWFhENTdEazBJR1F0TFZsRnRWRFFGV04xZVl3bUVrYVU0bWthR0tUTkRQZEJCR1ByaHlCZDVYOE9kc1A5N0l5QjZ3d2Nrc19hb0ZLQQ?oc=5",
+    "source": "Investing.com",
+    "published": "2026-12-05T16:09:38Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "500f01294e2558ec12f843",
+    "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+    "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of Telepathic Instruments, where he acts as CEO. Since launching [&#8230;]",
+    "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+    "source": "The Verge",
+    "published": "2026-12-05T16:00:00Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Charl-Laubscher-Co-founder-and-CEO-Telepathic-Instruments-Credit_-Adam-Katz-Sinding.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "e1ab076926b18b779eca7b",
+    "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+    "summary": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of &#8217;95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 has often discouraged me from picking it up. [&#8230;]",
+    "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+    "source": "The Verge",
+    "published": "2026-12-05T15:58:00Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/psornament.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
     "id": "29736c0cc5db0efa560527",
     "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
     "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
@@ -36,6 +288,18 @@
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/iphone-duo-GettyImages-2303814147.jpg?w=1024"
   },
   {
+    "id": "9196c04c406c1129477d46",
+    "title": "Why Israel Matters in America’s Artificial Intelligence Competition with China",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY0lxZ2xlaloyS2J2Rzhkek11YXZ5YkRyN0NYaVV4MTBNVjMzbU5FVnp3bWpHVHBsRTg4MjVVeWNFTlhLU1NwcTh5MzV4UkVWUjNkLUZOV09xejZVNEVCWUVTY1dzTm1teXRoQVk3UDVlWHozVmxBQmtrSDN3WnkzdWpEVmgtajFUc1czTVZpbmxBel8zWURpUGVwRWZWVWotUjl5SkFBelVxS1pPbVpuTVY1b3g?oc=5",
+    "source": "Middle East Forum",
+    "published": "2026-12-05T15:02:57Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "9f4c5b3a363371b36cb78a",
     "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
     "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving [&#8230;]",
@@ -48,6 +312,30 @@
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0,0,100,100"
   },
   {
+    "id": "98e42e86c2e37cd5c15906",
+    "title": "Earnings Scoreboard: 9 of 11 reporting firms beat EPS estimates and grow Y/Y profits",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTWk1eFdqSUplcnd6N3lJeVVqYU82d0l4clRXZFJqV0g1a3NjSUNZOFAxN2JSUnhnVkZPbEdlV2d6a1JWUUdVUUlxQmY2Qlg2ZXprd2x4d3BRQWY3d1N0eG1Ub05oMllEOXJ5NU11ejNmZ3FiOGNUYl9vMzZVZUlpVG5fMmREX19BVWlMUDNyOUQ1czlXOG1vVXF2blN1d05iUU1JWHlQU2laeHVvLWdOTi1fNl9oQ3E5d29LX2FvUGd2bVo4Z3ZTcHZLdmNDejBVZDd6X2F2UEFSNjFGNUVn?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-05T14:35:14Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "3b57eac35b437867ddf7b0",
+    "title": "Global Risks in 2027 That Could Reshape U.S. and World Agriculture",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTHVqOURqR3ctN25zT29yU0UzRC1vUXhDWTJNVkFqVHBwcVBDc21pRTZ6QTFNY2hfVmZ1ZXdSVmw1N3U5T18wbHBDTEtrdmdORzhpMjN5S2pIWUw3R0lXd3pvTlllaXlqT19lLVh5OGE0Q2tXVDZfMEJaTEpqTC1icWNGX0lvOEtoVTZv?oc=5",
+    "source": "AgroLatam",
+    "published": "2026-12-05T13:53:58Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "872b9412e49550e1a44e51",
     "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
     "summary": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks? The head of Britain’s foreign intelligence agency has warned of the “potentially catastrophic risks” of AI, including greater Russian use of cognitive warfare.",
@@ -58,6 +346,30 @@
     "topic": "The Guardian",
     "country": "",
     "image": "https://i.guim.co.uk/img/media/dddb780d086f8ced458540dae4da4ea28cda19bb/2113_142_5278_4224/master/5278.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9b61d89fd8f5420b87d8ec1b58ab3626"
+  },
+  {
+    "id": "b09c843528c584caa8699a",
+    "title": "Libya joins regional business forum launched in Tunisia",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObXB6Zlo3ZEl1MDdfYmtkZ05UXzdnaVBLdGxsTllTNnVaNEVvWlhzYWgzcHFRekJ1THRsREw2LTN6YURsYXVqNkxDNGdZbjloT2hoZHVqMWtLRFZoYWlwQzd4Ui1DRzJKZlRFWXlFVDdZNUQxbGIxYzhlbVNhTC1NSS1tQmFZbkQyR1VjOXRn?oc=5",
+    "source": "The Libya Observer",
+    "published": "2026-12-05T13:26:33Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "7ae8acaee934ae59f34bad",
+    "title": "European Business Group (EBG) Federation presents recommendations for India-EU FTA",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPaUhwSUJ1RjN5eE5RRzVKQ1VxaDQwNzN0NE9SVFlYdWNkbTZJdmxydV9aVnlsTmRPeFJaLXhLQlc2c1RrQk4wS01nU3VXMUhKU29mTFRmdlU3bDBPS2JJYnBfMHFJRmg1bU90ZEpXNUxUdXVzSjlkM3d3RnE5X09MVFlTdTBUclhIeXdQZ1p1RzBrY01nZTc2dVREc29sUi1DV2RTRVFpZ2tORnpBVktjYmtrMW1PaFpDYUlXTWk1Qjg4dFFOZjV5NmJFWC1vLW5SRy1iVGFXLWN4akRTV1lPXy14bkRITWRkeFVYZG14TmE5c2hmcDJieUJMZnNCbEHSAfgBQVVfeXFMTTh6N1V3VUhzcEVmckN3Q1JTSDI4cEhaWVVuYVRPdmVpWUV4UkI4dnZhZmNHcHFVRDVwSVNKUE1XMnRwbmpWTGVzZV9URWFtSDB0SHJCUmxoNDNxTlFnWFlRVV9FU3BYOU85MklMaXdkQmtSQ3pfeW03eVlyU0FlVjNQSmRxcFNpcktIMzZQQ0lYNjc0dmZ3WE94akpjWVVLNEVkSDgtbG5QQ0t1TFNYd3poSEdKVmpaOVRyMEpOM1FxbmVlSTNzZk90RWdaMmNtV0Nhcjg3c0VkclNocVJRSnY4bHpTQ1hwOHVTaEEwZ3BycjVtODlRRkY?oc=5",
+    "source": "The Economic Times",
+    "published": "2026-12-05T13:15:37Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
   },
   {
     "id": "b42f28c430613c5e085f01",
@@ -84,6 +396,54 @@
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/installer-154.jpg?quality=90&strip=all&crop=0,0,100,100"
   },
   {
+    "id": "3f0d89a40ce6146ae514be",
+    "title": "Populists Are Fighting the Wrong Economic Battle",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSnp0ZUk4di1qcWdENXc5d1VGTVB3ZDl4UWZJUDAxRXVoem9ub3Jac1UyQnR2N0loMWYtWlAyTEVTYXlmN3ZyNzN2dy12U2xyUV9mb3VaeGNiOG9XZmFCTW5hVWxrQ2VpdGxZZEhWZ2ljbmdwVndnMEk2ME9ydEJVVDQwakNodw?oc=5",
+    "source": "logos-pres.md",
+    "published": "2026-12-05T12:35:23Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "aa8b625f712220f0df9d04",
+    "title": "Aikido's USD 4 Billion Valuation Makes It Europe's Most Valuable Cybersecurity Startup",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdm54V1NPRjhDNWdsSkluUVc1MDMyZVJoYkVZLUE4WU9PSXFYV25HVWhtRTAwNWdoa0hueU5sdWI3bGdvX2poSi1sYzJ6dnNjcUZfQWpmNThwMzBzR296b29HaVl3Sy1paTV2UXA3Zm5MTGhFaFUwcUxpWTlsR0JJVWJ6ejJWVWVscVJwaTFDVGh2Wjl6TVVjUTBhNDdIMXB3TlRWaFRpSk1zSU9oZ0gybS1ETGJwd2tNa3hKaGk0SXY?oc=5",
+    "source": "Spherical Insights",
+    "published": "2026-12-05T12:35:05Z",
+    "category": "Technology",
+    "topic": "Technology",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "124b671c119d293856b84c",
+    "title": "Armenia elected vice-chair of the Kimberley Process",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkaXJ0dmg3bGJQeTBmUHVEY211V3VkM2UzM1RMRVlhelJIZVJpYWx6aC00dTFhZUFrOFZMT2RYcFEtVWRFUWpyOTdORjJLTHRiN2fSAVdBVV95cUxNNHpadkxuNWZsczRTT3dUcVVWSUpncC1Jc3dkelhpYTBDWnBwbEp6TEFvVks5Y0o0cE5hYWxBbDc1RWVpQXBRZG1zRmRfbzhWOVgzM3ZKa1E?oc=5",
+    "source": "Armenpress",
+    "published": "2026-12-05T12:23:00Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "690d173584d5cccb628738",
+    "title": "Why AI isn't the only reason young people are struggling to find jobs",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTjNjUXJWSlVJNHBRUnBuV250bzd2RloyMFEydmwtR1FHLXF4YmJBVm1wcE5XM1dpWmw5WDZ6TjlxS0Nqc3RKUVNrNHdIb0dTMGFFVWphazd1QWx3YkhoRHdUanVXN3UxSzBXbExXWmcyVHc1QXlkTXBqSzhmRFlEVFBzYjZJYnZKcWd4ZThjanhiRUNGQ0drTWMtSWQtVlNp0gGgAUFVX3lxTE1OM2NRclZKVUk0cFFScG5XbnRvN3ZGWjIwUTJ2bC1HUUctcXhiYkFWbXBwTlczV2labDlYNnpOOXFLQ2pzdEpRU2s0d0hvR1MwYUVVamFrN3VBbHdiSGhEd1RqdVc3dTFLMFdsTFdaZzJUdzVBeWRNcGpLOGZEWURUUHNiNklidkpxZ3hlOGNqeGJFQ0ZDR2tNYy1JZC1WU2k?oc=5",
+    "source": "DW.com",
+    "published": "2026-12-05T12:12:25Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "9469fee28cf0eda7c7a959",
     "title": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
     "summary": "That attractive and relatable nurse telling you about a must-have vitamin pill? She’s AI and I made her 20 minutes ago ‘I often recommend this to my patients,” says&nbsp;Dr&nbsp;Emma, offering me a jar of expensive-looking dietary supplements and smiling. “If&nbsp;you’re struggling, this could help.” Dr Emma looks great – middle-aged, like me, but, even wear",
@@ -106,6 +466,42 @@
     "topic": "NPR",
     "country": "",
     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F11%2F39%2Fd0d90aac4db09cd8eea4359bb512%2Fsimbarashe-steyn-kundizeza-credit-seth-avusuglo-2.JPG"
+  },
+  {
+    "id": "9c04f0a56ba4f6ad78c013",
+    "title": "OpenAI and Apollo Research Disagree on AI Evaluation Terms",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV1RvTTdUSC1YOTVJRFdZdkFQbTZsVXl4Mkd3b05lOUI0QjA5bFdfSTkzVjhaS0lFQ01ab0hlOHlqU3I5bnFrQ1JjTmVLbEVuWU81SlFGNXhfcF9sb3VYVXdlYlpPczV4Q0pEWmNtQ2VkT0MtN3BFX1F2YTZyQl92cDhJZ1BwNmlDaGc?oc=5",
+    "source": "ForkLog",
+    "published": "2026-12-05T11:56:44Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "871cad32e25f8b788e0c64",
+    "title": "MiPhi Semiconductors Takes India’s AI and Enterprise Storage Capabilities to the Global Stage at GITEX Global 2026",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMnVmckpVbnBqLWpNV3I4Yk1ycnExRkpMWGhRNTdlX2lWNDZYemhKaFg0N0loTk1XMjJiWlpwbm1wblVpaUNpakpOLTg3Z09zTU44UVNPYWw1RGhSZHo1ek5GTmxiRGtKYzFQb2N4MkdsR2cxVHdzSGk4ZkpaVnItR1hpRU5HakQ3c3RnVEdaS0VxcTZwelB5NkNhZ2RoVnJDYzlLUjdnNENaRll4WXhGVWVyOW83NGdZZkpXYzRIMDZ5U3NkRllKSnd6Q0xaN09tdlE?oc=5",
+    "source": "IT Voice Media",
+    "published": "2026-12-05T11:51:12Z",
+    "category": "Technology",
+    "topic": "Technology",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "a8cc6d64bd4cfd152d7fe7",
+    "title": "The Hidden Cost Of The Attention Economy: From Corporate Profits To Declining Focus",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYXplMDJlNUxaUVRqeHhVZmkxNHUyV0hwSnk5dkVXMzRsbWppNTR2TDJ2OVhKNDI4OERCSFdfLTA5VEdOYXc3aHI4WEVlUUtwUUc4SjJaVG9pbU5aZUFOTGZnUHhEbkRoTG1tNF9wNGlTelhJbkJqNDJYWk53TVdMbklwQWw0MFBEX25McGpadHVYMk9EWm9VRl9ITVhfb0owVWZlc0JHYjdGdGk4aDRGQUlGX25hZnJVVnY3RUpNMWJNelFBUHYtNA?oc=5",
+    "source": "Forbes Middle East",
+    "published": "2026-12-05T11:00:44Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
   },
   {
     "id": "d2ece94f5073a52365ee67",
@@ -144,6 +540,42 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg"
   },
   {
+    "id": "06f4410ac3aca3582056cb",
+    "title": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
+    "summary": "Men have long exploited women in Silicon Valley – but under Trump, they appear increasingly confident they can do so with no repercussions He had lost his black leather jacket but none of his swagger. When the artificial intelligence (AI) billionaire Jensen Huang made a surprise appearance this week at an Nvidia conference in Washington, he was sporting blue",
+    "url": "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
+    "source": "The Guardian",
+    "published": "2026-12-05T10:00:24Z",
+    "category": "Brands",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/81d759cd19583116cf4bf09391ef7a21e5d3a12c/1_0_2999_2400/master/2999.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d5ddf9a88c452df8adbc536245592312"
+  },
+  {
+    "id": "d398292ca742bdd98ef4f0",
+    "title": "Coding Bootcamp Market Forecast (2026–2036)",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YX3M4WVJfaUxpNjRaOF9pcXRhU1lqWllWd1l0a1Vjb1RWbGlib0lVZ3ZBYWVxVS1hNDlJX2FuMWlxSHBxT2llSXR2UTlpY2ZMYi1GRmFxZ3R4Y0FDYU14WldvWmdNY3MwS1RVWWVFS25TUTQ4R1E?oc=5",
+    "source": "Future Market Insights",
+    "published": "2026-12-05T09:43:41Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "6c7b0462dcd7f9bc52019d",
+    "title": "Global economy to see uneven growth, central banks may deliver more rate hikes: Report",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdjZYNHhPd21Pdzkxck8wZzlGQklKN2hhd2FoZGIxNVVhWEVrUFFzbmNGRU1RcWJFUER6SVlfYTVfakRRZ0h3SkV4VkNRaDFsSmtyREZxeWl0TG13bTJpcHVEVy1qaTRQc0tNTVo0ajNYQ3hfc0lSeDFfa1ltaHJPeGl6TXRISmp2bExwUXY3bFIzTkFtMF9SWXJpR3FQdGQ1d25DY2hkcEFXYmJneUNBbWpNQnRxNWVmS3Nkd2ZhUy1EZXRaWmJlUWplaFJJT0pMUEg4eEtRb2pfZ9IB2gFBVV95cUxQdjZYNHhPd21Pdzkxck8wZzlGQklKN2hhd2FoZGIxNVVhWEVrUFFzbmNGRU1RcWJFUER6SVlfYTVfakRRZ0h3SkV4VkNRaDFsSmtyREZxeWl0TG13bTJpcHVEVy1qaTRQc0tNTVo0ajNYQ3hfc0lSeDFfa1ltaHJPeGl6TXRISmp2bExwUXY3bFIzTkFtMF9SWXJpR3FQdGQ1d25DY2hkcEFXYmJneUNBbWpNQnRxNWVmS3Nkd2ZhUy1EZXRaWmJlUWplaFJJT0pMUEg4eEtRb2pfZw?oc=5",
+    "source": "Devdiscourse",
+    "published": "2026-12-05T09:42:48Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "e4b76c62bde271b9e3308d",
     "title": "Anthropic investor warns of 'human extinction' threat from AI",
     "summary": "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must take steps to regulate it.",
@@ -156,6 +588,18 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/83f0/live/aee783f0-f089-11f1-99b6-a35a62fa4264.jpg"
   },
   {
+    "id": "19c0fd265392709c65b47d",
+    "title": "IonQ Selected for UK ProQure Program to Build 256-Qubit System",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNZkpzcm0ydFVkbGtDcWkzYzlCQXZUQ2FCc3MyS2hxRW1NaFBuNnl3QkpIb3Q2bHN0Ul9tQXpidXRHT2xMZTlqZ2l3RmxrdTI5dnk0VEkwc0FtUlRLNS02VEFZMjR5amFUQUVSekVKbDhlSFp3NHVLX2xXbkdzUU51Nmx5dmY3VGpKUTFQQUpSNC1KanhtMDFRcDk5a1FlOUoyZE9mNTV4bExTLWVxUjNqWFh6UXowanAzQXF2R1JWekJaY09WTzA0TVhrQjZualcyZzZXSHBWLVpIRkR0TV9nWjBoNGNyQ1pVX0dDbFdONkd2MktPWUtJZ3V1amF0RVNCVTg2LVZncw?oc=5",
+    "source": "IonQ",
+    "published": "2026-12-05T09:05:41Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "f0a7745034d912d2b9ce65",
     "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
     "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
@@ -166,6 +610,18 @@
     "topic": "BBC News",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4297/live/e9293c20-f011-11f1-b798-c3540079c0bd.png"
+  },
+  {
+    "id": "bfedde3ed05193c5dc9aec",
+    "title": "Colgate-Palmolive Bets on Premium Products as North America Turnaround Could Take Years",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTFc2TXpEcTIyOHdXT3FpMnd5SlNUZ3l5UXBPeVJDQmhnY0tLZFAwLWFta29YbzcyYXluTUM4WHUwRTA0WUJxX0VPOUpIdmFzd2ZIdGJ5dXhvdFZTTEt2UDh6Zmcta2dJMEs0OW5ac1ZWWUsxN2VJb1F5VHl1WmQ5RTFaZWZKVGtQZkJOb3I1aDcwOGwwY0trNEhhMkI2aUZtR3o5b2JTNUE4bjVjdi1aSE4wVHRTV2Z2bkZCUDU4VmZwcjBpeUFmOTFTa0hVWWlBZ2pmeVN1UUVlWEZ4UWJFNWVB?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-05T08:12:10Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
   },
   {
     "id": "397bd2d99a7e2e704e0554",
@@ -190,6 +646,18 @@
     "topic": "The Guardian",
     "country": "",
     "image": "https://i.guim.co.uk/img/media/d41022a6a5bb72a54e083563f9ed0e7f4bb8471f/169_0_2917_2333/master/2917.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=f232e0a6b22562d9bab0504574848ab3"
+  },
+  {
+    "id": "49dc3216334ac832d6d55d",
+    "title": "U.S. Department of Energy Launches $20 Million Genesis Mission Platform R&D Partnerships Call Open to Quantum-AI and Modeling Teams",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYkEzTTJ2bGVrU0twQ29TYmItdWYwRWVNVnZ0WmZkSWstUE5mcWw3VXZETHltWlpGY0pWamxoQl9VbXR5ZG42MGdaZjdEMm1YM1BpUjBEekJvRnJIUFl6Qm1RcnU5QTBYbU1vc0ZxcHNac0JmTGVuZVJKYWRnald5WkNSZnQ5V19Zcl91QnFIY0cxRlRuX045dTRPWnVHVUY1M1BqUnNkQ25oWV9hR0tuWEEzejBFcDdlWkNCdUFnWnJPcWpOb293SkhyaXhucTZJMlBkVnFLWEh5Y1pzWUllMVJyTHlwYmZuXzRJTmx5QjRrTzFMWjY00gH8AUFVX3lxTE5iVUVnd21lLThXWEhYNkJERzlPM3d3SGJXOEJrNkl1djV4NzlsWnVFSDNmVV9qMkRCeE1xcmt6bUlMeGVYeGE4cHVIUXVvSW40NEYtdHJ0YjF5MjhSZUFoWHota2NPQ0pQRjlzQUJ0YXdaMG85dVMtcE1xRDJBVlFNQk0yME1FTE14d19fUjU3b2lJVlFvSUFISEx6OHBSU2Q1eGE0bWdENlZybHN1UmJLbEVwUXM3aWZCR3FnVFhWOTROS0FqTXRhYVFpSzB5UGJTRjlhYkxIMzVYSW5VRWFINFM3OUwtY2FOM1FnU0dSSWNkX2JNaVpnLWhicQ?oc=5",
+    "source": "Quantum Computing Report",
+    "published": "2026-12-05T06:45:56Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
   },
   {
     "id": "7f7d3abefac1bbdcb113bb",
@@ -228,6 +696,30 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg"
   },
   {
+    "id": "f5b27675ac8cbf67948eda",
+    "title": "Reaktor Group Oyj Financial Statements – OMXHEX:REAKTOR",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDWXFBUEFCTTQxdHc1aWFHNFRNdy1KX01KNzVPNGM4QjM1ZGN6dldPODZxVTloZW5VQzlDbHdBS1liQkc5YU9kS25lNjJlMGRWclJ5MWFBN1RNcVV3M1E5RjYtX3JJZE80U1A5WFhyUlR4VjJIeFRxTklMNA?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-05T05:42:08Z",
+    "category": "Technology",
+    "topic": "Technology",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "8c11c063c3f986ec1bd946",
+    "title": "German businesses lose over €100 billion to cyberattacks | Europe News",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLXdpVEZUdGFSX3NyRmNnei1Xb3pMSktmdmlVRzlTcUhqSjlFci00eTNqWnlacnJ6T1F1bUl0Mkx6bUE5VVhUT19zT3ZBMEdVNHRUX3BaZ3hYd21JMTNGRko2RlZ4dUt6WG5PaDctaVdCWW9temdpLUlIeVZmdjBVRS1uZDRobTZ4Rm9nMGJmc0J1bDBFMGpMVHF3?oc=5",
+    "source": "Yeni Şafak English",
+    "published": "2026-12-05T05:40:07Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "a3e97fb562c91757e58f0a",
     "title": "Stagwell’s $74m deal for the trade reader",
     "summary": "",
@@ -248,6 +740,30 @@
     "published": "2026-12-05T05:00:00Z",
     "category": "World",
     "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "fbff3f6de6af55b252fd15",
+    "title": "Jasper County, S.C., Weighs 860-Foot Runway Extension at Claude Dean Airport in Ridgeland",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GYVlqRlViLXNJSlU0ZzE0T2FTQmNIRVQyZUpMNmFkWkstdnRnbE8yb3pLb1p2NTlhMnN6OTgwcXIwdG01T3kwbFhfMXhvcXFjUUlZUmlPMFBlcGFZbkgtT28zdTJRaWVmZGd3Q1BRTGpnVEU?oc=5",
+    "source": "Avi-Go",
+    "published": "2026-12-05T04:41:09Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "30d1f30ee820df2d4e37c5",
+    "title": "International Drivers Gear Up for FIA Rallycross World Cup 2026 in Jakarta",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc3I0SXBlWHJQWFlPWDh2Q21QN1B2cDg3S0NVdnJvUjZYQWxtNEdnQS1KTHFiMzNQeE5PU0MyT1hidVA0S05tZWduc1BXdXFxUXpIU0pKUEwtbnRVdS13clVLcmdFaldJRzhnbUVPbzV5N2xEeU1wZmg4ZDNzS1FaU1BkUkdMd3pXNGMtY1lzSQ?oc=5",
+    "source": "Independent Observer",
+    "published": "2026-12-05T04:26:07Z",
+    "category": "World",
+    "topic": "World affairs",
     "country": "",
     "image": ""
   },
@@ -358,6 +874,18 @@
     "topic": "TechCrunch",
     "country": "",
     "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800"
+  },
+  {
+    "id": "402528bf9cd2e85d8c74dd",
+    "title": "STEAM Education: Growing Skills, Expanding Opportunity",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONFp6bDJHSU40YThqdUJxamtpTmZoWXJNNERTVE84TFFVaWpGbk5lTFI4RlFxU1BEM3d3QWJERnZPcGVSNDh3bnBKYWtYNHhjVXA3YVJvS19LU1VPRFZsYlo5SWR2ekFIVUtnd3NHSEZMa1hLMTBDSUJXYVBTam5PN3A3ZTRQa1NQd0otSkRNWFdHRnpoZEJmaDVvUXlDZnVhNmRUbVh5QnJCam1QMGVOMmRQckhOeGJ1SHFRZ3J1cjFEV1dsOUZINkYwVlE2bDZSVm56N0g5WkMyeXJ6U1E?oc=5",
+    "source": "Business Facilities",
+    "published": "2026-12-04T23:59:57Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
   },
   {
     "id": "a579d151a0f5b4593d7184",
@@ -624,6 +1152,18 @@
     "image": ""
   },
   {
+    "id": "6b33663542d495561803f4",
+    "title": "IBM Launches CoFrNets and Announces 30% to 50% Fewer Parameters",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSVRUanhsQVVHSmxvUjhVNlE0eHlTUHBiVHNzZGxwalRkclU2NGdPZURLUVJfenJJTkRUWm4xQWR3M21zM2d2c1FfSUttWnU5V0VHY1VwMEZ5SzhFZng2TEVZTXBldlJaUTlURUpFczZtRlJfRUtsaFJKMnJ6QVRNRnVvWHhyd3J4M1h5NjBvY3hmTmhqRTYyeTh4dw?oc=5",
+    "source": "Brief IA",
+    "published": "2026-12-04T20:11:10Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "4444078b7ed68e214fbaf1",
     "title": "Trump's total backing for Nvidia boss Jensen Huang comes with stark political risk",
     "summary": "",
@@ -632,6 +1172,18 @@
     "published": "2026-12-04T20:03:12Z",
     "category": "World",
     "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "9b516889d0091b234ab423",
+    "title": "Artera Receives Frost & Sullivan's 2026 North American AI-Powered Breast Cancer Stratification Technology Innovation Leadership Recognition for Excellence in AI-Enabled Precision Oncology",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOTjFCM25OM04tWEJ3YmlyV2JlRzVjT2VnMFhlQUF5c3FOODlianE0Wm1YZ1hGTDRnanAwTDNCRWV3R1Vib0tVdUMxY1daZ1ZwLW9HY3g4eEZkNGhiZEFhNGZnQmU5aEFpTi1Jb1BRQVhITXBnNER0dlJBSkZGQkpqUURaRmRqdUZneVdENHdWNHBQSHc2NlN6MEVHRWg4SzhvWkloY0ZwLUFXMk05Y0VScWtSUXREM3VpdHUzWW5vVmtYTFJhWWJQR3d6V2l4SkFnMTVqdDhqdjNtNXdCSXpwUDBxUVB5bC14ZkxHLUNTX0M5QUdaNzVha0FjR1g5ZWFyam51R203RXhrTmZwV3JhYkpXTl9Bc0xXeTVUeGUyeUlEMlMwcGZwQzZWYWk3Zk5fcml2M2Fn?oc=5",
+    "source": "Macau Business",
+    "published": "2026-12-04T20:00:27Z",
+    "category": "Technology",
+    "topic": "Technology",
     "country": "",
     "image": ""
   },
@@ -816,6 +1368,18 @@
     "image": ""
   },
   {
+    "id": "cd747ac85bc364ebcb1149",
+    "title": "Chandra Team Uses Machine Learning to Describe Cosmic Images Faster",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWkhrZzRtVGQ0VXZjSHZoMXgyNTE0eWtvZlQ0a2QwXzBmVkFWY3Q0XzZrdVJKUkNnSzU3ZXNIXy1PNFVDb0FudFpPbmROWUcyR015VFhFM3R5V0hjTHl6RGhQLXNSLXNna3JQRDk5T2l3RXY0TjV0WXEwN0diaDh3VUZIbTZoNkZ6WFZBNUR5a3RIczQ5T2Z5TXRXZ0pEckVJZ09nN0tMbTVRWnZXTWhCREtLSVluckQ2?oc=5",
+    "source": "HPCwire",
+    "published": "2026-12-04T18:23:49Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "12572c348715bd7beccdb6",
     "title": "Christine Lagarde Lands a New Job Running the Davos Forum",
     "summary": "",
@@ -824,6 +1388,18 @@
     "published": "2026-12-04T18:17:50Z",
     "category": "World",
     "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "d8c898493ea44ec937e138",
+    "title": "Outgoing ECB chief Lagarde named World Economic Forum chief",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY1d1bVBicFhxTXFBbUxsQ3NESlFhUUc5RnpQNTA3aERxbU1Gcmh0NGZ1SDJfcEFranpQSnJvWmZ1UVNDYmsyT1Y3LVNnNGFHOFo0cDVaQXlqalZIV0VqMVI3MVNfQ3VLODJhdExlV2VodWgzcVpUbnVsQnJZYU9yUllkZjhURzl3SzNvWUtnRGktcGtUZ3VVSERVdVZBT2QzcnhDcnNPNFBlUQ?oc=5",
+    "source": "France 24",
+    "published": "2026-12-04T18:17:21Z",
+    "category": "World",
+    "topic": "World affairs",
     "country": "",
     "image": ""
   },
@@ -992,6 +1568,18 @@
     "published": "2026-12-04T17:45:00Z",
     "category": "World",
     "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "8b1e9bdce8cef77a2ac9fc",
+    "title": "Bitget launches Quantum-Resilient Research Lab to guard against post-quantum threats",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wNG16aTBHdDZPQjQydXk0ZTgzVUt4M3p0czFNcExJeE1vQlQwY1FDejZrT3M2MkRkU3Y1TnBxcWt0clVyOFRzSWZuRmN6YlEwaVlCSlVOS3hYZTRBUkNsVTZsOF82dnFaaG0zWmhMeHMzRkU?oc=5",
+    "source": "Crypto Briefing",
+    "published": "2026-12-04T17:38:04Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
     "country": "",
     "image": ""
   },
@@ -1270,6 +1858,18 @@
     "topic": "BBC News",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg"
+  },
+  {
+    "id": "277dce43523218a0fa92e7",
+    "title": "South Africa tax service to take legal action against KPMG",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTnRjU2lkTEdKbF9tblNvd0g1YW9IQm80SXdXc3UyQXZ4dnZfdWdNaGNDWng0bEd5WGVrbFduUHBBZGYwZGxRREZCOUtFQmFSNi00eWFsU3lwdU9CYWRid0hqZXRreXpYNDc1UGZQMk82YmNiNlpVWlNqTndWVUEyNjR0blQ4bV9xQ1pyZEJkQVBFWjVpSUZmVlJ6dlYzSzlm?oc=5",
+    "source": "Yeni Şafak English",
+    "published": "2026-12-04T15:07:13Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
   },
   {
     "id": "c586337142b87893e1bab2",
@@ -2376,6 +2976,18 @@
     "image": ""
   },
   {
+    "id": "9fe5b4ab3a4f0388771ad1",
+    "title": "Future sells B2B division and Meta to launch new social app in 2027: Latest industry moves",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUzk5aTVSazVUbWkxa1kwTXZqZ1pmSUtwR0tYb0dmZkpkdGdkeUNqNkM5b0o1ZHRxR1FrNnBkYzlDN1U3T3VQcHZNVkdvRzRER1VYaVFQeVdnYmpKbm93RlJjaEZqUVg0SXNIZU5VZDFRM1VBUEhUQ0tsbW1ZNFZLMmVJRVdJa0ZZcmVORGthaG01cDZKaUVHWjJXLUZ4bm5icjNJMHVDLUJCOUtsRE42V0F4d2w3eVJGOWVaRDZZei0zYXlheExlU05raDJkT0x4SC1F?oc=5",
+    "source": "Performance Marketing World",
+    "published": "2026-12-04T10:04:27Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "eb46cb3e428c8d6877da71",
     "title": "UK growth forecast upgraded for next year by OECD",
     "summary": "",
@@ -2660,6 +3272,18 @@
     "published": "2026-12-04T08:22:44Z",
     "category": "World",
     "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "e6c92029df88c59debf0e2",
+    "title": "NativeAI, NeverTwice, Querano and Pilae awarded FIT Digital Grants",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX1hmX3EyQ3hPTXRGUm13NzZtUTFPckpCZXZ1T0Y2NFk0QVVPNVZFczJZamtZLW1Yd0UzZXdPd01ULTVqdzNfNzduMWx6SVg5UUxaYWhTUjEwNjhPYTFwcjJJZW10Y0ZlS195SHJ5QXpqdVpsWmFudG93NjY1OTZ4SEtQSUY1bVVWd2ZaMksyQ0JnVy1OV21LNzJ0VmdLTm1SODBF?oc=5",
+    "source": "Startupticker.ch",
+    "published": "2026-12-04T08:15:54Z",
+    "category": "Technology",
+    "topic": "Technology",
     "country": "",
     "image": ""
   },
@@ -4152,6 +4776,18 @@
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24202196/226408_Google_Nest_Wifi_Pro_JTuohy_0001.jpg?quality=90&strip=all&crop=0,0,100,100"
   },
   {
+    "id": "bb76b1dfc5efc996290cf2",
+    "title": "Guidewire Software (GWRE) Q1 Earnings and Revenues Top Estimates",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeGN0RkZmOVRQYzhhY2RDd3RPeFNzSXhlQ1RIRDBLRWs1STIyZ1dHNVNETVI0NW1wUHVlRXdKWTlJSVp6QjUwV1B0Y2Y0cksyOVQ1czRWNklHSEtxU3ZwUjViWWdhNzZfNEFnMnF0RE9ORGxINkk3azcxSkx5Y2hURi0ybEltajB6c2pxLUw1TnVEb3Q2Vlo5RzdzaG9BbWNfLUE?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-03T21:20:02Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "45661b8941e1b12706b6f6",
     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
     "summary": "The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns.",
@@ -4582,6 +5218,18 @@
     "topic": "The Verge",
     "country": "",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/Aura-Carver-Mat-Lifestyle-Image.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "978032b37eec888a901372",
+    "title": "Jensen Huang Testimony: The Geopolitical Stakes of the US-China AI Rivalry",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53azllYXNZYkoySm8xWWVaTzlGXzlRX0hqMmJ0Z3NkQ3hLQnlKUWxfblVLM3EzZkJZUGZvSG4tSS1xN3V1WmRTUHNyWldvTFg0LURNME5OaEdaa21udXVNMDBDMXktbmIyTTdz?oc=5",
+    "source": "Diplomacy and Law",
+    "published": "2026-12-03T17:28:14Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
   },
   {
     "id": "5996779c57f43276eecc2d",
@@ -7186,6 +7834,18 @@
     "topic": "The Verge",
     "country": "",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307294439.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "d144a3e5ad8eec97923090",
+    "title": "“An Economy Built on Sand Without Security”: Middle East Reels From Contraction Shock as War Disrupts Oil Exports and Foreign Investment",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4ySVJoZWFuV0dHYlpfWERDOVFjQ0Q4WnZIazdhcE1SQjJYRTAzLV9ES0szaWRkV0dXdG1rSV9OMWE5VmVMSjVXYWhCa1NFQkFFRHJhdkJBVQ?oc=5",
+    "source": "Economy.ac",
+    "published": "2026-12-03T02:26:04Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
   },
   {
     "id": "98225834297b63c08789bc",
