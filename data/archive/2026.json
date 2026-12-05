@@ -1,5 +1,29 @@
 [
   {
+    "id": "8070e13f8298167de8bf94",
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "source": "TechCrunch",
+    "published": "2026-12-05T00:14:47Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800"
+  },
+  {
+    "id": "c8b185903fcb431976686d",
+    "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+    "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to [&#8230;]",
+    "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+    "source": "The Verge",
+    "published": "2026-12-04T23:32:35Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
     "id": "c21b56bdd1e5afc7200bc1",
     "title": "See Inside Cal Poly’s New Home in Downtown San Luis Obispo",
     "summary": "",
@@ -10,6 +34,18 @@
     "topic": "Technology",
     "country": "",
     "image": ""
+  },
+  {
+    "id": "08809e1e302bd2692fbce8",
+    "title": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
+    "summary": "AI chipmaker’s shares fall 2% in extended trading following 8% decline during market hours Nvidia said on Friday that it would delay filing its quarterly report with the US securities regulator by the prescribed deadline, citing the ongoing board investigation into its CEO, Jensen Huang, and potential export-control violations. The AI chipmaker said ⁠it coul",
+    "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
+    "source": "The Guardian",
+    "published": "2026-12-04T22:58:14Z",
+    "category": "Brands",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/ced1126bd99ccc743ee24406fa476721767fa645/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=80e55ef9c23e4467413159dce89b4516"
   },
   {
     "id": "17eb56105b51698a464e16",
@@ -190,6 +226,18 @@
     "topic": "TechCrunch",
     "country": "",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/parliament-house-india-GettyImages-1257871032.jpg?w=1024"
+  },
+  {
+    "id": "2422b8f8e2d466d02ca525",
+    "title": "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNXc4b0Y3czZ0eHY5bTdsOTRUUHpYZ2VyTkRFRm81S182bzJCWDhyMzRycmlLVTUyQlpkbTNSSkhyYTNoVGszd2M1QkJsdW1wWEJmR2pxeVR4bmVtZUtNekthM2taZmpFd1ZrS3p0TVRzOWFCbkZOZ0xLaWdweGwtdHVMenU2bXpxZWhEenF5UmVWaFFUdm0wNnlJOFdTYW1kcmp3MjVHeGFlSHNDVVo0Z1I2SjNOcXIwSlE2a3NudlJEbG9sZDRORWdUVFdZWGV4cTJCRndtcTU0Qi1QLWFCenJYTFNyOUU1clF3ZzNwV2w?oc=5",
+    "source": "BNN Bloomberg",
+    "published": "2026-12-04T20:48:12Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
   },
   {
     "id": "f03ca6a27fb3bf656e9255",
@@ -384,6 +432,18 @@
     "image": "https://i.guim.co.uk/img/media/ebebc565ec82a1c289e6608173daf90e18ebd4cf/884_0_6688_5350/master/6688.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c3249f6f47df4ab4ad3822b9480eaade"
   },
   {
+    "id": "f59ddced5672fada6e31d2",
+    "title": "World chess president hit with US fraud suit during $2.5m title match his company sponsors",
+    "summary": "SEC sues Timur Turlov and Freedom Holding for fraud Freedom is major sponsor of World Chess Championship Conglomerate denies claims over nearly $4bn in shares Timur Turlov, the 39-year-old president of chess’s world governing body (Fide), was sued for securities fraud by US regulators on Friday as the $2.5m world championship match between India’s Gukesh Dom",
+    "url": "https://www.theguardian.com/sport/2026/dec/04/timur-turlov-world-chess-president-sec-fraud-lawsuit-freedom-holding",
+    "source": "The Guardian",
+    "published": "2026-12-04T18:34:33Z",
+    "category": "Brands",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/3ec4e1d25ad55e233ba6ea4cb4539c62c8059c59/434_0_3867_3094/master/3867.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=35b59f296b206053992c969f6967f6ce"
+  },
+  {
     "id": "985fc2d49763c301fb581e",
     "title": "National Bank sets ‘ambitious’ new profitability targets for 2029",
     "summary": "",
@@ -485,6 +545,18 @@
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQMVE2SlRZTGppb0VzVWstRnd0cUE1VGJiWWppZDFFMTBYYXRabklCN0pvT3lNR3k4SmpGanFvNmowUHlMUEVYMHZ3NWpEdzBSM01uRUdkUG91R005dWJVa1o2Y2VCa0NFbDV1czExUHgtOXhzcEVzb3lGWmRKcmRpVnBlS3kybUNtdWt0dXRzbmR1c3V5VzdsdGdmSHhoZ3ZfZ1BhTnNjVk5OTnViWnVUYWliaFYyaVVUX211XzFKRi0tb3ZFM0FfcWwxb3hpWWZnclNKV1N6R1FMWTI5MnhwVm1IQm1qcFJ3Y09lTTNpc01qZ05ianNSNFhmbkdCcURDZ1BHMzktS296OUJPbEtncS1ZNTZvWHNLY0w1ampfZENVUkJUamxwUHhOZjFRYjIzNkNmcg?oc=5",
     "source": "WFMZ.com",
+    "published": "2026-12-04T17:49:27Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "dbf6234846190bd77ebffe",
+    "title": "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQ1dTMzJjVU9FZ1h5NDdyNHJhSmxGcVpLWTl1d1J4eHZqRGlvQ1VicEhxcnhCV3c3Y3FQVUQ1dlFlRHB3MUZ6dnpNWHZjVmNKaXREaWU2N2lva1k3MmNDRE5kMm1qa013akMwMUU5eUp4RlFzQUV4SkY1elI2THA2YTE1bW1DS3ZHNFhyWWRBZWNwZlJxeGdHWWlYdEtqV3RRa2NCQkItNC14Q1cxSkZycG42UXM1QnpEQmhTTEh4QlN3ZW1pakhwX0czQ09NMG9Nc2dXY3JzYmFZd1RTRVhWbk9IbU5kb3FRb2pQVnI4R0REa01IR3p6U3hCMlLSAYICQVVfeXFMT25WaHlVU1NLc1hTNEtzVXBHcTd2QTFJSTlPYTZmTXNUNm9DNXVkOTJXRVAwMnVwazV3TUNFdW5FWEJBeVpfWktLZ3ZEcG94NUx1T05YSWs5SWxSdi1wNHVjYjFVbjQza2F1eDIwbFoxYlRRQ0ZXTDJhXzZxd3pjczA0Um5qblktYUZkVmhiczV4cVIzQ215QXBKa2VjTEFoYndHa3pxVGVEUWluN2Q1RHdCX2loZ01HZldSUk5CX19YdV92b285R2VVeVVPRTVHMEF4MGxfbHJFQzltbzNFVzg4TWJLekdIa3ZRY2xxSDJ5dy11YWp6akZwVkNnZm8zT3JB?oc=5",
+    "source": "KWKT - FOX 44",
     "published": "2026-12-04T17:49:27Z",
     "category": "World",
     "topic": "Europe",
@@ -656,6 +728,18 @@
     "published": "2026-12-04T16:45:00Z",
     "category": "World",
     "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "d271d6d08e1acb5a7fb662",
+    "title": "WATCH: Trump speaks at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUUJaaGIyNVhrSFZydWh6OXZHMGtvWGdjdlZzUjdwZHFmSWVVd09VeGVfVHdFcEo4cDdraDltcXpGVTlldWZVRTUzQi1kTkVRR1FnUVFPc3VxWmhWVFhDWTJQVHBTS3BSbGgyNTVvTEFIczJoS1hzZFBDMlN3NmViWFRVSmRZcUFETVVIMjlteENrZjBxVkcybEhiV3prZmR4dkFYc1dGWlNHaTQ1c1VDQ0JjNldJdDZTYkVlekVwNkNaV1h1MHdZMUN3SVhzLXctM2fSAdcBQVVfeXFMT0JWaEo4VU9XcjdTdXpCenVlRXV3T1FlVmk0ZnE0TUVZLXAtVF9GQmhvR3Q0NENBd2tjT0YwTmM5a2FUdzd5SkYyX2t4aVkxb2RtNzNtcUNoY2pESDlmYkRfbWc1QjZIZGZsc0RiTThraWZaazJyeThpa2hfMGsyTDVzb3hPY2x0SXFqR1hxOC04RmpYNm5LQ2pTTEhPbUlqT0dvenN3eEcxTzhEZHlReHJRU1p0ZjZUYWtqX0dtbEZJaklnUjRETC1iMXExSTRZQ0tSLW14TGM?oc=5",
+    "source": "PBS",
+    "published": "2026-12-04T16:35:06Z",
+    "category": "World",
+    "topic": "Americas",
     "country": "",
     "image": ""
   },
@@ -1400,6 +1484,18 @@
     "published": "2026-12-04T12:33:49Z",
     "category": "World",
     "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "a6cfaa81615696c50c5779",
+    "title": "Call for Applications: Qualcomm Make in Africa Startup Mentorship Programme",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSkhYbWtxNlRFMVplRUhRclh0UE56Z3B5TzhkbmRaYnY4bVZ1QkFZSVJTU1cxVGZiNVBKcDRaQ2xzSG9OOHlHdDlObWlNM1hPdGVOTXUtb1Y1SzFEV1hyQ21rVy1TaVZmOHZxZ1d6MGpxQ0o3ME15czhJV0lTbmsteXhpWE1CcVdVamU0UkJHbzQxOUFoQ0NJbE55RkJjc01DeVJycEtfNVR3SUhXWUVFU3cyVXVjT2g0X2tleFVLRkN6ZmZWb0xrMXF2ak1DSEVFQk94YVloOGtCeW5OYnl1U2cxWURnaEdPYTU1ZXpld0FBbXQwWlJfcVUxLVhsdw?oc=5",
+    "source": "MSME Africa",
+    "published": "2026-12-04T12:28:19Z",
+    "category": "Technology",
+    "topic": "Technology",
     "country": "",
     "image": ""
   },
@@ -9348,6 +9444,18 @@
     "image": ""
   },
   {
+    "id": "1c4019d85a52923cbfe0bc",
+    "title": "Future Forward Middle East Summit 2027 to explore how AI can reshape work around people",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSC0tM1MtQ1QzNm5yaHFEclAtQXR3MzZ2M3NqUndQRS1zUkNrS0txN3ZWVTZNOG4zNGRiVHVVZlNvcmxwQkgwcFNSaXB1Z1lJX1ZCZUZsc2UycWt6MTUtUHFLOXZZUnlZS2lvWm9sWDZjTlFQMTJvTXpHZF9RRHRHTlJ0WVgzeVhSZEZfa3FfbUVOREZZTE9ySnlVR3g5d2o2RUQ1Qm0xT2ZHQ0FhT01VUjRGWDdQV2VuaE05bGNtXzhzTzhzd0xCV0tSLWRfZ2pYd0lnVFdpdVZuYlF2R080aU9ndDVTd1Vf0gHuAUFVX3lxTFBKbF9wZ3VWYkx0Z21CVi0wYmpiN1lfV0xmU2lJenpjVDZNTUlvSFM0N2dSOE1aR01ISm9kUjZlMjQycXZ2dnp6RDlBaU5vSjBlaF90V3huWE1WcUxUdVFETllDSUJPbGRVSEw5NlBwRy1sdTFxbjczVkdtTTljVS0wNUpoalRsVlY0ZUdabF9lWjJTSmlDdDBBVUVmbkNqbkR2UnBwaE96U2xGS2VxRmxwTXNLUXJ6UnBnaEFMNDBRc19kMHdobWZPdm1EbHg4RGd6VFg5dVB2WWQ5LUhIOHNPTHdoTWxoTkYwdlkyVlE?oc=5",
+    "source": "hrme.economictimes.indiatimes.com",
+    "published": "2026-12-02T10:17:33Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "1e8c5af187322f38931eaa",
     "title": "Orange Egypt Wins Forbes Middle East’s Building the Future Award",
     "summary": "",
@@ -9652,6 +9760,18 @@
     "title": "Grab Holdings (NasdaqGS:GRAB) Stock Forecast & Analyst Predictions",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcVczVVlNYzlLQS1aa1ZadG93YWRrSTRVQlFlNnZZeGp2U0hTUVRRei1LTzFsUWNNQzdycThEUHV1UVJRdnpzZmJ4MUgyQnNxYTE4cWZJZE5RWTBVQTk0VFl3dU5FenJ3TVFTMlREcWxCQlJicFlPWV9OSUZ6d2UzNTE3SlpUdw?oc=5",
+    "source": "Simply Wall St",
+    "published": "2026-12-02T08:00:00Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "7072134a5ae425202e1c21",
+    "title": "Southwest Airlines (NYSE:LUV) Stock Forecast & Analyst Predictions",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMElMRXZ4dkpNUWVRakxOa0x6dk1uM3I0b29NTjRGRkt4czh1T0pMQW9falJUTEY2UUx0TXNnM2dzdzN0TjJzaF90Rnp5RGwzbFVxLXNDM2UtZXhfVkcxZVBuSngxUmVEODFsVi1abWliNkJXb3hLM2ROTTlnTzg0Y3Q0NTZENjFu?oc=5",
     "source": "Simply Wall St",
     "published": "2026-12-02T08:00:00Z",
     "category": "Finance",
@@ -10208,6 +10328,18 @@
     "published": "2026-12-02T03:53:46Z",
     "category": "World",
     "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "53c6fc4490bd9d3c7fbda1",
+    "title": "Google launches CellGemma AI model to predict cell response to drugs, aid cancer research",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPYnRrMWFPbkFYSm5VRzg1NnNPQS12TERzcHZTMUFKS0MtVVJjRlpJZU11VmNZSFoxSEZ5MVdBaFVLSXFGU3B0TnNRNUp3Q2lYSEh0OFlXaDduQUxnc1M4dG5PSENmaERmWTJoYUZUa2xyTk94R1hiaUVXdzdyUXZ5WFpJa25mRE1MZ1NHLWVyZE5ncV90QmF5bENDUEVDdzNsQ0FBQTk2dUtkMnhpb3pUWV9Pby0yQk9xZ3FTY3QtVm9EOHR2U3pvZUlYQ21fV0lIVDQzemJLR2N6OFZLclpDa05QMzZwM0xPYmFJdk95amlUbmxFSGFwa0NuV3h2bmJKT3I3bVNVcUJDQ0hxWmfSAZMCQVVfeXFMUElxa0drUmRMS3F5R2thYS1IRkxGSHNBZHBIZjRVWXl3REVhYWtGRUlQaGYzY3cwandra2tUN0g0bERET0tDa3JrQ056Uy1PbEpoWk02RUFVMlBySkRLb2toZGhUYzdZNHZmeC1mdDU4aXlqRGNfazVpdWM1aUVlaG4wcHlwX3hPdDVaV3FYaHRhdl9adzN2UURseGh5NVI2ZkZxZXl5MFF6UTl3Y3E4eEc0UkRCVzlTZ1c1YjAzeVlNV1RHUDBiQ0dEQXEyT3VmdG5TSEtOZ01uZWIxOVh3OGVMa0haVFJGMGZGZkpZRHN3Q2tUNmpBQl9CRllieVl2bzNfY2VsQnNfLTR0MmNwMjcyMUE?oc=5",
+    "source": "The Economic Times",
+    "published": "2026-12-02T03:24:10Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
     "country": "",
     "image": ""
   },
