@@ -1,5 +1,245 @@
 [
   {
+    "id": "a3442e871461726fdd00d9",
+    "title": "Hamas military chief killed in overnight Gaza strike",
+    "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+    "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-06T12:17:02Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://static.files.bbci.co.uk/core/website/assets/static/news/images/metadata/poster-1024x576.5f404a8b8b.png"
+  },
+  {
+    "id": "a77bafeba14f6b47ce63a8",
+    "title": "Chicago Med star Marlyne Barrett dies aged 48",
+    "summary": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
+    "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-06T12:09:52Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82c2/live/22857360-f168-11f1-b77b-cf755c7e0b43.jpg"
+  },
+  {
+    "id": "cbd82fe3dad257bbc972a4",
+    "title": "Authentic Brands Lines Up Banks for $30B New York IPO: Report",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbU9SaFZKMDR5bTM1a3RSWU9MQjVRanJqWkgtRlNfZWxhQUVtR0tKWXA1TDhEOUpvOXJyLU0xbHZsUHgtQWp5bVJOT3NXRFRMTE54OHN4c2tKS1lqOXNVTTRSTWxqQzJ2enFlcXRzTkxYc3RaSUNBdjV4RmszYm9wRWJOQ01nUktBR2NueTh1RFF5UUdCN0FhcVln?oc=5",
+    "source": "Global Banking & Finance Review",
+    "published": "2026-12-06T11:57:03Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "5a85df9b200eb19976654c",
+    "title": "Business secretary warns against laws to slow AI development",
+    "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+    "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-06T11:56:35Z",
+    "category": "Finance",
+    "topic": "BBC Business",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+    "id": "393e97937b9bf149a2edc8",
+    "title": "Türkiye Hits $415B In Exports, Outlines 2027 Economic Reforms At Palandöken Economic Forum",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeGVaWXU4Sy11UDQ2bURmXzQ0RTFHbEVJeW9vYXlqTmxZaHI4YVBYX3Y1WTlQRGVfWVBvX2tNSGVnOHY4dUFDT0NnZW5falpLZE5VSThJbGl6bGdSOXR4VzN6aGt2MHdoTU5yOHBrVzlkRzYyQ29RMURzaFNPRFd4WHhCVlJDSXBaaUtFSU9RTDNmUE1UYUVNUUxrM0hWYTBSNzBSM09ldHRBQUJYcTdYWllOM0RFbVd0VFozNjczdmxPZFgyODQ4MUpaOA?oc=5",
+    "source": "Forbes Middle East",
+    "published": "2026-12-06T11:11:02Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "a18e9b2f9841394bcebb8c",
+    "title": "Two British men freed after 18 years in Dubai prison",
+    "summary": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
+    "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-06T11:04:08Z",
+    "category": "Finance",
+    "topic": "BBC Business",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfd2/live/38632200-f14e-11f1-9170-c12af563799c.jpg"
+  },
+  {
+    "id": "01e7f5ae70206ba27de96e",
+    "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+    "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+    "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-06T10:51:18Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c88/live/2eb74670-f165-11f1-8477-69f8b8f099c0.jpg"
+  },
+  {
+    "id": "49bafcd74f2a11b823e40e",
+    "title": "UK business secretary rejects calls for new law to regulate AI",
+    "summary": "Jonathan Reynolds says move would put British access to cutting-edge technology being developed abroad at risk The business secretary has rejected calls for a new law to regulate artificial intelligence after a series of warnings about the pace at which the technology is developing. Jonathan Reynolds said on Sunday that enacting a new AI law would be counter",
+    "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+    "source": "The Guardian",
+    "published": "2026-12-06T10:28:41Z",
+    "category": "Technology",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/23d440c41f62b110eefae39e00526b8ced544ac4/224_0_2551_2040/master/2551.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b7001f26ac072fd3c4958c426ef55210"
+  },
+  {
+    "id": "fd79d75af2dbf2ef71df4a",
+    "title": "India ranks 2nd to the US in capital markets, so what about South Africa?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMXFiSkNnS0NobFVPYmxGdlJnQzBfNGhHenVYTExYSTBwY2Vkb2I0aXdYTmFTZlNxaWVlbDlJalM5Wkl0cThucUs0dlQ4VzJvSU4yRlRrcXdjc3hpbUVLbTZWbDF5bHVXaGRNQllWcUpmc3dDRTducDhLeHNqcDRrNU81S05lemo4ZzYwOGluVGJKMkk0NmMyc0VuTFlQc0lrWTh2MUpiSjh0MzYyUXNGNlFwSEE2bjVYRks3RGd4Zw?oc=5",
+    "source": "IOL",
+    "published": "2026-12-06T09:23:59Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "0c1adf6c6995e181553d9d",
+    "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+    "summary": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
+    "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+    "source": "NPR",
+    "published": "2026-12-06T09:20:25Z",
+    "category": "World",
+    "topic": "NPR",
+    "country": "",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3444x2296+0+0/resize/3444x2296!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2Fe8%2Fb447aa4548c781eb79e51c77af74%2Fap26339326546461.jpg"
+  },
+  {
+    "id": "74473c21e14e9b9d5e34ac",
+    "title": "Week Ahead: FOMC, BoC, RBA, RBNZ, SNB and BCB Rate Decisions; U.S. and China Inflation Reports; U.S. Federal Funding Deadline; ADB Outlook; IEA Montly Report",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPaFloQlZBZlh6VGpENm1lN081U1lUZlVZT2VWVlVIZmtjZDFXZ3Y2NlZ0cXVhWmM2cDRUYlpwdEtmUm1TZ0dlNXhZc1Nmel8tNUlNekJVcUVndURFRnlWVHRwbHk0SG9qQ3FhUzlHRGptQ1U4YU1tNC1JUW9NWWNEajhCeGRaZW1mazhXcE5NdDFscFJmNy1QZmw3RjFZdlF3UXlfdUhDdklydWdPcmtsOUUweVIxcVd1SVgzSlJ3eWpUcEtxRENKX2dnQko5TmlMd2tNS1dTcEN1a01jLTFtTmhXcEtPM2tnMXpwQzNRQWEzb2NEc0pNWU9qcXluRXhQSmNfYUhLa2t2a1p4V2Jj?oc=5",
+    "source": "www.christophe-barraud.com",
+    "published": "2026-12-06T09:10:40Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "cc96f4e0924db41373b6af",
+    "title": "'Cutting contact with my family was devastating, but I found peace'",
+    "summary": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+    "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-06T08:58:29Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea33/live/50c52980-efdf-11f1-a14b-41252eb5a417.jpg"
+  },
+  {
+    "id": "0fd4a653b5cb089ee18d7c",
+    "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+    "summary": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
+    "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+    "source": "NPR",
+    "published": "2026-12-06T08:53:14Z",
+    "category": "World",
+    "topic": "NPR",
+    "country": "",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3547x2364+0+0/resize/3547x2364!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F3a%2Ffd451eab4565afab28d61068fe83%2Fap26340224314247.jpg"
+  },
+  {
+    "id": "ada7d2fe2214143ed28f25",
+    "title": "Saudi Arabia says it could join forces with Indonesia to form $3 trillion economic powerhouse",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00ZGN2VUphVTdHN1FKLUdjZ2tvbFp1QlZxTURfcWc3LWdVVUhPQkJUd1hzTWJEZEloNFVMbG5IVU80MmFQQThzLXg2NV9xRVFnOUg2cFBwTkhhRHB0T1VJeWk2OXQzSjd4WWVxYg?oc=5",
+    "source": "The Jerusalem Post",
+    "published": "2026-12-06T08:45:00Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "c2e6a677a535bb21c0b7e1",
+    "title": "Why stock selection and diversification matter more for South African investors",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSWNRRnRabEw3bk5jVEw0dU8wRDRkRXhZTDdNSmlSM3Z3eWlwS0syZHRIRmFsT2hzMjVxQ1lSOUM5WDFTN0RBa3F0R2gxeFItZmdDWkxNMzhObUh5WHpEdUxkNFlNdXdVQjVxNVVXcldPTlhlbEFMaTFFWjZWQVh4VDVpRHJEb0Q4R3I2cE5Waks1bmhrb21ITUVZYmY1Nk95SlJqbEtUX2ZjX2oyRFdkYkMyRXFyNFJ1YmgwYUlHUzBzc1E?oc=5",
+    "source": "thenational.co.za",
+    "published": "2026-12-06T07:00:00Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "42493345ea243272604a3c",
+    "title": "DW News. . While Donald Trump is putting up trade barriers, India is busy expanding its trade partnerships. From Europe and the US to the Gulf region and Latin America, New Delhi is looking for new markets, investment, e",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMjRWajRyT2h3amtwSmpJSVFUazhaRkx3WXVTYV9DOEkyamVMNDNMVnFxaFlEcnBienRxbXptbW5pMUVMWWUtc05heko1T19jNE8yWjEwbmtOUWEwTnE1WDBkQ1A1NE9xMEdWekRhYVJXdFU5UEV0OG5KTWxGYXllUnJMeG9hUmZVQzdDcHFWeHVJWVVzeENjN0tka2FLMWgxVU9kNXN3UFNyWmxVQ3NPeVhGcw?oc=5",
+    "source": "Facebook",
+    "published": "2026-12-06T06:55:08Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "aedcb89c0ee25b571a5f40",
+    "title": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris",
+    "summary": "In a tiny village in Fife, the prospect of these electricity-sucking leviathans has prompted palpable fear – but also a defiance that will be replicated elsewhere Auchtertool is a tiny village in Fife, about four miles from Gordon Brown’s old turf of Kirkcaldy. Its estimated population is 635, and it has its own primary school. Though a recently closed chemi",
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+    "source": "The Guardian",
+    "published": "2026-12-06T06:00:48Z",
+    "category": "Technology",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/0065990be3e657372339ed63867291dca320bb5b/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=5a63ef3fbb3cb93b9a8b52a042c3a34f"
+  },
+  {
+    "id": "9fe0892e1afbac1be4844b",
+    "title": "Franklin Global Allocation Fund Q3 2026 Commentary",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX2dJOU1lU1J3dHA4U1ZKRzEyX1dCYkl1LWF0MC02RHNZeks0dm9IX3c5SHRyNjRxLWgzaFFLNG1XMnhfS3hLcFZlLWRiMmktMVNGVExMcTR4blRRNjIzS1lkQkN5RmdreDNmQl9FTndicDBHMWlHUlAyaThwRVpacFdQZVF4NnZ0Y1locHJQUERlek5GVmc?oc=5",
+    "source": "Seeking Alpha",
+    "published": "2026-12-06T05:36:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "9d250f0c64fef8b3e11473",
+    "title": "Surfer dies in shark attack in eastern Australia",
+    "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+    "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-06T03:04:45Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg"
+  },
+  {
+    "id": "aa6548aaf9e7cccae57c02",
+    "title": "The anatomy of a European innovation hub",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR3p5ZjdRWGozQnhzdnB4bFo3aVpIcWluM2w1VDdTUTNfbVBRRE5UcEdoTDlYaktlZVFwQkZVbFprR2pSTV9sM1pOUzJKSW1oeWozMGNrSDZvRjhOTmxHVHVYc056QTMydDczbkd2dUhyb1FUM19IbHJtLXBNb0dWbnV6akdERzJGbnp0d3RCQmRXT0p10gGUAUFVX3lxTFBHenlmN1FYajNCeHN2cHhsWjdpWkhxaW4zbDVUN1NRM19tUFFETlRwR2hMOVhqS2VlUXBCRlVsWmtHalJNX2wzWk5TMkpJbWh5ajMwY2tINm9GOE5ObEdUdVhzTnpBMzJ0NzNuR3Z1SHJvUVQzX0hscm0tcE1vR1ZudXpqR0RHMkZuenR3dEJCZFdPSnU?oc=5",
+    "source": "The Korea Times",
+    "published": "2026-12-06T02:00:04Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "a33776faef652085e95693",
     "title": "MedGemma 2: Google's 27B Open Medical AI Calls Tools",
     "summary": "",
@@ -12,6 +252,30 @@
     "image": ""
   },
   {
+    "id": "6706288ddad515d334dce7",
+    "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+    "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+    "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-06T01:04:36Z",
+    "category": "Finance",
+    "topic": "BBC Business",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d53/live/7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+    "id": "24b1467680a609e671e604",
+    "title": "Do you need a back-up bank account? Why millions of people already have one",
+    "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+    "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-06T00:57:49Z",
+    "category": "Finance",
+    "topic": "BBC Business",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23c0/live/a4fd8d00-efe7-11f1-a094-5fdc692f3e33.jpg"
+  },
+  {
     "id": "854ff28b59ce9c279318f1",
     "title": "Hits, misses and hidden gems - the games that made 2026",
     "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
@@ -22,6 +286,54 @@
     "topic": "BBC Technology",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg"
+  },
+  {
+    "id": "c1ea44039f4cbebe895797",
+    "title": "Eric Trump Pursues $200 Million Fund Leveraging Presidential Connections",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVHlDQzNDM0ZnbEh6Zkl3eDNKT242SUplbEZGWmwzc1Q2ZzJJcndmUXJ1M090ZUhsZUgxNkE4LTF2LU83OXJGZDM5V2JlODZqY0JHcndDNWZFLWhtM1YzNVRTN3d3eEZ1OGJyYXFKLVZNeGNhSlAyQ1d4b3BlOW5tSGgwcmo?oc=5",
+    "source": "조선일보",
+    "published": "2026-12-06T00:25:50Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "9b40bf163df57419b012e9",
+    "title": "Mozambique: Prime Minister attends US–Africa Business Summit in Mauritius",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRl8zYVhhSmdFZmRkYW0xVWotRWppdWlvN1dzWXVJUHIxbmRwRmVWQTVPOGJ6ZjJFUzVkQ1FFZ0xCOWNpaGR0cmRSb3VGZzhuRzJXQmNJeERVSTZRb2l2bWJiWF9KSmxMNHYtS20wYzhOM1hXVGJpNGl6TUlpa3NYZTZiLVNrYzM1ZGZNLWVpYVBJdlZpVlgzWF94aU5kY2FNaWtHeGh1NWY2Um8?oc=5",
+    "source": "Club of Mozambique",
+    "published": "2026-12-05T23:49:22Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "18fd4fdfc6ef5b99719d29",
+    "title": "AI spending faces a global reckoning",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByTlJsVXBDU3BtNlNXbVJBSWJTcjVIVk1TbmcybV8wYmxPSFRUYUkzX1JSNFpXTTJXUGdhbFNRSV9HejFncnktTnFRUDUyM0dfdmVlUlNaWTJwYXM?oc=5",
+    "source": "Aju Press",
+    "published": "2026-12-05T23:21:53Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "4cb7c25cca3c3a8097c50f",
+    "title": "Türkiye banks on institutional trust to attract global capital",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lRWdVVjdfZ1VDenlCLW8ybnN6UUh5Z05uU0VkT0R4SDVrYWJZLWFGbWhXR00tcGJHZER5YzB1TVduVWo3WjhaN3RZVlFYTmVOcWk3eE1wMmxUZEU?oc=5",
+    "source": "Aju Press",
+    "published": "2026-12-05T23:10:05Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
   },
   {
     "id": "e1bb2685ccbf84803c2f5f",
@@ -384,6 +696,18 @@
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0,0,100,100"
   },
   {
+    "id": "5d167f506381623bbdd64d",
+    "title": "Is Europe’s Greatest Competitive Advantage Hidden in Its Wasted Talent?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbERWdUd1RzJ2c2xEakUtQ0VQUF82UzRJUGZsZTN6Vmh6b1MzTjRXNkY2cWJOTEtCM3VVcXBKRjdXQ3h2UVdGMkxmMnNENlUtMFVlYlNyRDNiMGRjQmlWdnc5MUNvNnVsSkUxY1FaYmhfcUtvVzNXU2hhWVBXZzVucnBhZnhnQzhTX2JEY3lYVmFHblVvNVRFd0ltOUE0SUlaNWlyN053Mmp3WjJ1RkE?oc=5",
+    "source": "The European Business Review",
+    "published": "2026-12-05T14:46:19Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "98e42e86c2e37cd5c15906",
     "title": "Earnings Scoreboard: 9 of 11 reporting firms beat EPS estimates and grow Y/Y profits",
     "summary": "",
@@ -708,6 +1032,18 @@
     "image": ""
   },
   {
+    "id": "f916bc5c080332a4d203ba",
+    "title": "IonQ Selected for UK ProQure Program to Build 256-Qubit System",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPMWp0UklSQjEyRFpxNmowTENpSFhpQlkzVjZnU0xjYWw5WURUUWx5a1V0ZFo5cFVnOW1KeEJVMTJiMUNubG9mV3hCWjFBenJLMTV2czBfX0JaUzYwVGtCbVh4R2dkeGVUWnF5RFNDaDROaTZhRWcybDU4aHZ6b0FPR1FhQW9kZTNYVlJTSGl3a2Q2STJuOTNBdWVtSjRQZmZCRDNrZ05sMUI5UllaZW1qS0NsazFueVMxaHJhZkdJcmdzZWVLUS0zamVPenBqMjFxTEkxNkliMVpCMk50R2NsYmk2STFWSG5wZjYyZGFtTDJwY2tDWV9COG5CV3Q0Q1NLdDBKTklOeVpBMlF3?oc=5",
+    "source": "IonQ",
+    "published": "2026-12-05T09:05:41Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "f0a7745034d912d2b9ce65",
     "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
     "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
@@ -742,6 +1078,30 @@
     "topic": "BBC Technology",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41c1/live/5e5bbc70-f07b-11f1-a094-5fdc692f3e33.png"
+  },
+  {
+    "id": "50c91cdf8410cbb1bf9269",
+    "title": "South Africa To Promote Investment Opportunities At Davos Under ‘Stability To Scale’ Theme",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQk5SZ2Nxc3JQWFVIY3Nyd2pzNFFMVTlUVlFUMFVtTlRFX2hvbjZsQ01KM2hPc3MyTXhyNFZVd3pVd3RBc2l3U2Z2UDhfdFNZSmNZY2czbldVTE5UQUNFOWtIbHpyYVp4Q0VUXzRZOENvbEpSSXZMTmZ0VTJDLXZjdkhHbno1alVJNDhZbmVpNE1sVmZSbW52VTRQNTM3UmJWNU9aVEtNNnZJY1RmTjBtVW1yR2dld9IBvgFBVV95cUxONGE1T0w2OWtrdHcxbnpWQ1ZpM01jZVdBRFhXYm91aW8zYlNIRUhCeVdnTmZ1RFR4ZDBsRW51S2lwZkpqVGJMSk13Nkw4aWg0ZExHNVV2UVdWdnRGZjhnVFM4eG5mWTh5Mi1hdENzSk0zMWFBNEhlU0U3TGRodVBDdXQtVU9RbEdOZXF6Rkw5S3c3Sjc4SjZhME9DVWZMZHV2endDUHhDeTVTZFZ1dkFWaDFDcC1RTHdTMUFzM01n?oc=5",
+    "source": "Trendsnafrica",
+    "published": "2026-12-05T07:37:56Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "0fa1e83401319db7467e1c",
+    "title": "What Christine Lagarde’s World Economic Forum Appointment Means for Business",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa0tCOHI3MWx3azlKMkVSQ2tRMHZSaHJEbTJLTjVrR0RDdjhUbm0xc1RJbjlXZU12SEhnLXNKMU9LQ3YwTFhnUEdwTlZrSjhaS0cwOVdqcHZ0V09mN1ljbF8xSlF3T3R3Z0RNSWFkMUxRWXNCcUdvVDZweG96bUlmbDVETkRUaXFtT0lPcWtKeEVRM3VNeEJqTnd2alFGdHl0Y3BiOEctbWVHZE55?oc=5",
+    "source": "CEOWORLD magazine",
+    "published": "2026-12-05T07:13:24Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
   },
   {
     "id": "5a0ca7742041b5d2a0cd43",
@@ -888,6 +1248,18 @@
     "image": ""
   },
   {
+    "id": "d618421a76a2ffce98fbf7",
+    "title": "Foreign executives' concerns grow over China as US warns of risks",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU2d4Zmo1blBnWlFmNjRUdnA0ckhnZWRZWFJPWnhJVDl4NXY1b3FmTTk2VHJkOVlndEZVNDAwQ1Q4dkdDMFBRM0tibjJsMmh3R3dYZHZCSV8xaC1mSHdubDZtVWxXYmRRcFdNWGJ1V0xhbXdFWmduUHlMZmRxWUpUdm53cTRodlJyenFLYXItZGJkUXlJSThHZ1lEYWpjUjZWdmc?oc=5",
+    "source": "WRAL",
+    "published": "2026-12-05T04:05:24Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "796a49dbbd7043446f0b45",
     "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
     "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
@@ -910,6 +1282,18 @@
     "topic": "BBC News",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg"
+  },
+  {
+    "id": "b34116183b8cfb70313d42",
+    "title": "Minister Zheenbek Kulubaev to Participate in the 24th Doha Forum",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52blZJRGpJRTNFVWFrNHl6OGRaSXgtUVIySEJSdUs2QW5icTFtV0cyOTdxV3RySGQ5Sk93LU9Ca0ROMWZBaVlvZkpaUnVudWtWZzdXMjlYNzhoN3RYWnlwN19MZw?oc=5",
+    "source": "EGOV.KG",
+    "published": "2026-12-05T03:18:39Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
   },
   {
     "id": "c7d2519daf7d1c477f8a7d",
@@ -958,6 +1342,18 @@
     "topic": "The Guardian",
     "country": "",
     "image": "https://i.guim.co.uk/img/media/186f61dd87e42e247e37bc9b394eb23fb9bbd663/339_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2ad9d198b05ecfc7cbd066a831093f3b"
+  },
+  {
+    "id": "e34e03f9591091d8dca6fb",
+    "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+    "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+    "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-05T01:32:28Z",
+    "category": "Finance",
+    "topic": "BBC Business",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3fc/live/9fe6d8b0-eff8-11f1-94e8-f5fc2bd6120d.jpg"
   },
   {
     "id": "39c310c23ba3fb012435f7",
@@ -1500,6 +1896,18 @@
     "image": ""
   },
   {
+    "id": "9127417d9b07d308a9d7b0",
+    "title": "National Bank sets ‘ambitious’ new profitability targets for 2029",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONFZ0bXZIcHEyS3k5VTFZS0tBMFdGUEM0VGJkOWhINWdZN3hrRjZrZXpYRkl0N29pcUh2bDlFZmZBZGZhcDdIYWRRYjdGSmU4RklJR3RrNWxNOU4tZFM4YV9Lc0R1UzQ5M3BwWktoeE1ZcmJ3TEJKdVY5bDFkODllV3JNUlo0Tm0tM09VODVBMl9aS3B5SE9xV0drcGk0T0lrbF9jTEhvQWtFQVJxTzczNzBwR1pqSW5DRDBjRkNxdUhwRUlLajVhUkY4dU1pUmp0S2VyQw?oc=5",
+    "source": "BNN Bloomberg",
+    "published": "2026-12-04T18:28:28Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "cd747ac85bc364ebcb1149",
     "title": "Chandra Team Uses Machine Learning to Describe Cosmic Images Faster",
     "summary": "",
@@ -1824,6 +2232,18 @@
     "image": ""
   },
   {
+    "id": "e1e5c59fb1e02e53c0b9be",
+    "title": "NATO’s Indo-Pacific partners are a strategic asset in countering ‘CRINK’",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb1ZIZ3NJQVdnQ21HeEFJdUx5SlBOcnM2d1pHbVRjc01OeGhTTEhKTm40NHhFbGpUc2NjYkljYVRwSU53bXB4cjNTUWVTYjBIcGNLTkdQUzZJaEVoNXlGNGotQ05QTGp6cG41aHdHbmh4SGdPd193Vml0SHZCaFZ3RFRDbDJHaHBVX1M4Z00zTklHWWVFYlFLNVZadlFtYk5FNDF0R0pvVk51RTdvbzZxS3BoOA?oc=5",
+    "source": "Atlantic Council",
+    "published": "2026-12-04T17:02:31Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "4e61f0147b23a2a06fb86a",
     "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
     "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
@@ -2026,6 +2446,18 @@
     "topic": "BBC News",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg"
+  },
+  {
+    "id": "2829e2bebdce5145da8e9b",
+    "title": "Shots fired as US-China tariffs take effect in deepening trade row",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ0xtVkpwRFV2Q3Z2N3l3ekFNLWZtOTh4ZzVkY2t6TGRtNy0tWVZ3VnRWN2JuYXVHQzlmY2VGbkJQekNNMXpGdzhyOXVpZ2NYZUY3aGpXdVdXOUQ2Yk9mVlVLSWZwQ3FPRE43cm9ReTJMZDZpVUVZSW5sclZzQjBXQ3FuRTd2RHQ2a0V5SlFWdGVMckhDZDBwS3U4OHh1QnV6ZUg2d0VlaDhPS0E?oc=5",
+    "source": "Yeni Şafak English",
+    "published": "2026-12-04T15:07:30Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
   },
   {
     "id": "277dce43523218a0fa92e7",
@@ -2456,6 +2888,18 @@
     "published": "2026-12-04T13:24:00Z",
     "category": "World",
     "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "a26934731c3b463249f6a4",
+    "title": "Indian Startups Must Capitalise on India’s Advantage in Physical AI and Develop Indigenous Robotics Technologies, Says S. Krishnan at TiEcon Delhi-NCR 2026",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNUXRiaTZUUWdLVXVzMW1TLU4xZ1VGbTl5bWtGZEtjdlk1YnpOTEI0WlZsbTE4czcwOExtNGZQSXVVa1VJQzgwZDJuM2JQZmhQM25ONFJFWkw0Q21NWmJhNEFDNUhkTjBIU216MF9SS3VhTm5mWlh4N1o3enFZem1EdFVKM1NTdHk3VmZfMHBjREdnS1JJY3d5U01NR09KZGkycmJ0aHZ1anBsazVFdlJLUGJWcXY2cTBrZ1ExSVR0VnZNWDZZbVJSdERIMFl5OXlCMkNQZVlCRnI1S0tWQ05zOE5Tc05tWW1QMjMzZllQei1GMnV1Q1hYOU42b0s4TEhoMzZETXo3d2MwY0N2ZEV2ZTBLLThjeWRDdlh0bEhR?oc=5",
+    "source": "Indian Startup Times",
+    "published": "2026-12-04T13:22:51Z",
+    "category": "Technology",
+    "topic": "Technology",
     "country": "",
     "image": ""
   },
@@ -2984,6 +3428,18 @@
     "published": "2026-12-04T10:43:16Z",
     "category": "Technology",
     "topic": "Technology",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "f8dcd0ff6c2a8186ee40c8",
+    "title": "HONEYWELL TECHNOLOGIES CDR CIBC (HON.NE) Q2 FY2026 earnings call transcript",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb29UQ3BEVlNyX0xPWEhDSVZTMjU5eVZ4Q2NyOTNLMDlFX2VnT3pwdXpCcHFYVjVISmp1R0hQVHdUa3RfSGtxOEo5bXNGRlQtcnJuM0dlWkpSbDZSdnVVTmtBTFVpS3JNWE5fakN2REdQMkdldEpMNWJYTDd4dWNaUEdXeEVWb3RxX2NSai1IRnBPdGs?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-04T10:41:15Z",
+    "category": "World",
+    "topic": "Middle East",
     "country": "",
     "image": ""
   },
@@ -3536,6 +3992,42 @@
     "published": "2026-12-04T08:00:00Z",
     "category": "World",
     "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "e1f0ce675398d6cce9ec8d",
+    "title": "Who Is Warren Buffett? How Did He Make His Fortune?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOV9xZzBWZ3BKbGJZejBtNFJScXgxcXdGNHZaOGJFWC1BSDVFV25XbVF1aERRRTZjWXFaS2RweUhzbHBzTnBRX2dhS1J5U2dfYjJfWm4wQ1BJa21wVFJhZnpuWjFBQVI3RTI5cG9sUGRVVUZvalFEblZsWWxiX0RLLTVQNEZoNldHeUxPeUZB?oc=5",
+    "source": "Investopedia",
+    "published": "2026-12-04T08:00:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "3602ed9ffdfb6cbce5dae0",
+    "title": "Neighborhood Intelligence (Nasdaq:NXH) - Stock Analysis",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZmlrSXV5ZWVxcDZYMS1Lbkd3QVotdFA3a05vanZLOGJVZGV3WmVaOWJ2Z0NSTUFGaFo5cjZkWC1wNVRRbkZwVXl6T29YZHFERmk1VFNkdDdfd3ZFSWNHMktEYjJNU3RUdFQwWTVURXpTNjJjRGZzQjhVemI0c3VIOA?oc=5",
+    "source": "Simply Wall St",
+    "published": "2026-12-04T08:00:00Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "abfe659d2619ec3f7254d0",
+    "title": "Pardee Center Launches AI Governance Initiative: 3 Pillars",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLVQxUHJJWFdONkRERXJhb2ZBNmh4aFBhWDdXaXVIaThrM2wtc2MydFpkcE1SMGtKd19sT09TanUxb1JzSDJqdksydTg0c25NVzk2ODJLRUJ1T3JrNFNVQ095SjBoaGtPaUR5RXJCZVJUVUZUdnk2SkVKc0pYWWlCbnRfeVZ1VHQ1M0NZUUFR?oc=5",
+    "source": "shattered.io",
+    "published": "2026-12-04T08:00:00Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
     "country": "",
     "image": ""
   },
@@ -4176,6 +4668,18 @@
     "image": ""
   },
   {
+    "id": "06b8e31a903cfdf88aeff7",
+    "title": "Overseas M&A Pursued as Breakthroughs Yield Mixed Results",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd3BjTGdYUGJIZHlQd2NGbGZlN2tocWhIUExaVnQ4ZVJZMUxSYmlualpuWl9ySlRFdU53Z1p0NlBxdHFGWFdNYi1ERC13eUpCdDhWUk52MzFrMHJJbjVYVXprRFVfd3ktRFcxc21mMFpXXzdBLVRuSktqcTBpeGV5SlBEZkthWnliNEppSWdUOWRrUTdsUVBveW5sdHBjcGZk?oc=5",
+    "source": "Inven Global",
+    "published": "2026-12-04T04:07:11Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "5ff55e59d11052a933907d",
     "title": "BrandPal and Nativex Announce Strategic Partnership to Help Global Brands Enter and Grow in the U.S. Market",
     "summary": "",
@@ -4390,6 +4894,18 @@
     "topic": "BBC News",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13f2/live/8c8ff0b0-ef7d-11f1-9a02-21b7fa3f7630.jpg"
+  },
+  {
+    "id": "6498434d1490d49ae02d75",
+    "title": "China Proposes Rules to Prevent People from Developing Romantic Attachments to Humanoid Robots",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5URVZkMWZiVTk1cVhGa3BacVdkZ1dCcVVfRFRpRk1waU5veHNEcGFrelhKZlhyTFd1cWlPcVZSYU93ODEyeWdYdVNUdk83U1lpMHVyZV9rZUdZa0pjbFdzcFhfTDZsa1FoejhVNlZhbXJVaU5ucUJZZg?oc=5",
+    "source": "TechPana",
+    "published": "2026-12-04T01:48:46Z",
+    "category": "Technology",
+    "topic": "Technology",
+    "country": "",
+    "image": ""
   },
   {
     "id": "c3f25b25ff2284383a218a",
@@ -4980,6 +5496,18 @@
     "image": ""
   },
   {
+    "id": "cb9f151e12c0e664d741f6",
+    "title": "CooperCompanies Announces Fourth Quarter and Full Year 2026 Results",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdVBNTUpuNkdYS0FLVHg1RHFxS1pPWVdzQ3BZNHNJaW43cGVIaS10YVk5cHVQMEV3ZjEzMVFMTXdNbHREdXZKcno1bzZUV3ZUNkZaWHA2a3dzQnNlYVhiS1BobDZLOWNBd3RfRHR6RGx2M0cySGZKNlpHa2tNT3QwMC16QVpIVl9YaXNDRlJDNG1zMmJWdDRrWUxpdTV5NWJzd3ZvbEpNa2toazY5TXNJ?oc=5",
+    "source": "Quantisnow",
+    "published": "2026-12-03T21:19:20Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "45661b8941e1b12706b6f6",
     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
     "summary": "The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns.",
@@ -5158,6 +5686,18 @@
     "topic": "TechCrunch",
     "country": "",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756"
+  },
+  {
+    "id": "5ecacc235b7586298e1ffd",
+    "title": "Zeta Global’s Shopping Spree Continues With Tealium",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQkVoMFd6dWF4alpnWHdzelB2cV8tZ1kzMHoxd1hLZGpLc09pVVZMSVB6LWwwTXZ5VXZmTVFlZTJHZHZiUV9TSWNySVMyb3pBelBGMEwtTlUtNzBOQkFQTGdGM05DY3lzOTAyQzFJU3Jzc0xXMGJHak1wbHRiNWg5M1FTS3NPc1ZNSnpfNFMxOUo0Y1k?oc=5",
+    "source": "AdExchanger",
+    "published": "2026-12-03T19:51:07Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
   },
   {
     "id": "cff775014d547d433c8f27",
