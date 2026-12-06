@@ -1,5 +1,53 @@
 [
   {
+    "id": "a33776faef652085e95693",
+    "title": "MedGemma 2: Google's 27B Open Medical AI Calls Tools",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYzczX1dVTE9YeFlqT0h3YjhXWFRHbUFnNkl4bEQzX0hzRHJZanJBWm5DRUZJY2hpTFFnWldsYTdVbk1TQzFhVVd6M2NlYkJBeUFJTTN0T3A0UjJIWG5GejF6ZzltdFpNWldiX0FDbXJ1N25aWnpENXZSZU1BOEpsN1lDbGNsLWhXdnYwZC13?oc=5",
+    "source": "shattered.io",
+    "published": "2026-12-06T01:50:36Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "854ff28b59ce9c279318f1",
+    "title": "Hits, misses and hidden gems - the games that made 2026",
+    "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+    "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Technology",
+    "published": "2026-12-06T00:37:46Z",
+    "category": "Technology",
+    "topic": "BBC Technology",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg"
+  },
+  {
+    "id": "e1bb2685ccbf84803c2f5f",
+    "title": "Young Nigerians going off campus and getting online as social media industry booms",
+    "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
+    "url": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+    "source": "NPR",
+    "published": "2026-12-05T22:48:43Z",
+    "category": "World",
+    "topic": "NPR",
+    "country": "",
+    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
+    "id": "ea1ea82aff364a7e6d64e5",
+    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+    "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard [&#8230;]",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+    "source": "The Verge",
+    "published": "2026-12-05T22:46:47Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
     "id": "8107bcca25d9a173e6c80b",
     "title": "Airline News in Brief 06 December 2026",
     "summary": "",
@@ -22,6 +70,18 @@
     "topic": "BBC News",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
+  },
+  {
+    "id": "e142814df505666086c270",
+    "title": "Stakeholders seek investment partnerships, economic diversification to unlock Nigeria’s productive potential",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMTU5a1cxbkUxU1prZ1JKcDJzOTJYQW1CYUpyQXZEbEFhdHVYdXVodmF4Z25tX2ljaVoxTWJibVd2VjZQRi1sTkFvUnBTRVIxd3Q1UHhqZks3UXRYLWZobVp5dXZjUlZ6eHRsYi1PbV9iM2k5ZXN6d0dOUnQtT19uY3B3empBLTN4QWFvdEwyUUJoTUNzQWVyaWZzc01qQnF2SEdXajNWN05WcVBRMUZpcUZIZ2EydU9yNm9najN3ZXN2dVBx?oc=5",
+    "source": "News Agency of Nigeria",
+    "published": "2026-12-05T21:31:14Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
   },
   {
     "id": "96345447d4b1c3cf99410d",
@@ -58,6 +118,18 @@
     "topic": "BBC News",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg"
+  },
+  {
+    "id": "a3fdc2cac9d561abae56da",
+    "title": "Could Saudi Arabia and Indonesia Become the World’s Next $3 Trillion Economic Powerhouse?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLXotckRGX0UxTVJxb0hzQ1R3WDhkSW9mR3J1eHl5dTg0WU43a3ZUUTVnVEg5VEh3aDFzVmU2VkpXbzRQejMyRTRFUlZCQV9RNW1IOF9SWXkxSzVsWmVEMlVTWDJsSGYzMlFSem1wbDlGbXp3MURhSkJ0bWs4cmc2X0dKUHRIOGFKUzFvajdNWU94cFEzWTdjX0hFa3hGRXFzTEptd3VNVFQ5bGxNQXZRNDNlQXBiWUctV0oyM2o1emc0QQ?oc=5",
+    "source": "The Media Line",
+    "published": "2026-12-05T20:36:07Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
   },
   {
     "id": "46f61d842503b95b5745cb",
@@ -528,6 +600,30 @@
     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1200x792+0+0/resize/1200x792!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F03%2Feccf3ad4432e80fa608e26efb1d1%2Fap26310488159492.jpg"
   },
   {
+    "id": "625b281092952d8ace72e1",
+    "title": "The EU and Mauritania Reach an Agreement on a New Fisheries Protocol",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYTR4cDNBM2tLYmQ0Y2VUaFFVMm1aMTJqR181WE1kZTlhRFJCWC1yV0VHR1BCQk5aN1BqU0kwU0JOd1hIV3p3YTBvNmVONWZKdUlTSWNzV0JVZUJmZ2NrRjVpZ0c1N0xzWm5GMDNtY2ZlUWwxZGhoTmw3SkkyQVJDdW56Rnhsc3huRUphWElWSmdiOVJCZGxZaDFGQW5DU3VNSzYtVDMzUjlCWFRmclgzUDRnTnJRM1YyeWxwVmdoa2prNmNJY2NiMTdzNzd4QlQyR0wwUEtDQ3Q?oc=5",
+    "source": "Atalayar",
+    "published": "2026-12-05T10:20:00Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "d679d97d7d89a814f498e6",
+    "title": "GBP USD in focus ahead of UK jobs inflation report GDP",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOC1nY0htZnlIaUlvSE5oZU01c1Blc1VLOG9sVlZ3bE53ekdpTUNFOXhKTEEtMUlzUzlDbHAwY2w3VnlKOWtIa1lTQVRYbU1yNWpOZ1owWXBQZTZUckYxQmNCYmxrMWN5ZkM3bHZCUUUzRmJncVo4LW5pdEJQeDQtWWFTWXM5S2pZZGRESk1Rd0pKaEZZcGVsTlZkQjNCSlE?oc=5",
+    "source": "FOREX.com",
+    "published": "2026-12-05T10:16:19Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "4148ddd94ea90e07e13591",
     "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
     "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
@@ -572,6 +668,18 @@
     "published": "2026-12-05T09:42:48Z",
     "category": "Economy",
     "topic": "Global economy",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "07e23787071df326e91074",
+    "title": "El Salvador’s economy takes off",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOekthbmhtTFJBeVpwMXBxNkIteC1vU0lMQ0h0R1o3NG5LcTJsZ2thRnBFRjNDcFdZb1hWN1BNeTZIZnZpY2o5WXppYTF3VFdFa29jTGdrbXhEeUFyVUJlVXdGVGxIdE93SmdjVFBxb2ZpQmpiNzZ4SF9OTE95bmppN2xiNHBUdw?oc=5",
+    "source": "The Arkansas Democrat-Gazette",
+    "published": "2026-12-05T09:22:00Z",
+    "category": "World",
+    "topic": "Americas",
     "country": "",
     "image": ""
   },
@@ -802,6 +910,18 @@
     "topic": "BBC News",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg"
+  },
+  {
+    "id": "c7d2519daf7d1c477f8a7d",
+    "title": "Brazil's worst recession ever deepens in late 2016",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRTlCbXg3UHlCaVhERDZUOFFZLVZPV2tnMGR1NXRqZVd2N0R2SHVlSlhESVF1dlJwakwxR1dwWlF3Si1OWFZPaDZ3bUNpOTFZRk45S3dtcHp2UFMxSHJzNmd5YVRybUdfZDRpSTc3cDVJSzV0WWI3TzAwbnZXR2Y2ZDZKaTNuUDg3SFE2TGIxd0FuelIt?oc=5",
+    "source": "Yeni Şafak English",
+    "published": "2026-12-05T02:52:17Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
   },
   {
     "id": "11e87ac1b360f3d479eb67",
@@ -1188,6 +1308,18 @@
     "image": ""
   },
   {
+    "id": "2563dfe476da9f51d7ca57",
+    "title": "Polytechnic lab in Indianapolis launches detection platform, continues deepfake detector research with industry partner",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTTZ0YmZLS1JOczJyWWFOU0hybHZHZHlNOXBIYXRtb1NWRzRfLVB3VExUSGJESi1yMkl1dGVnYy1RZGg3cllfZV83MkVidC1BZmJrZTZ0NmplQXlJYUEzYnE0SWlqY2RJR0hPbkJoTkpXTF9BTm1rd3pQNzB2Q19ZNlBSS0tfVUcxbTJJVEdBYmRwSUtZbjJvM1QtaXJsdm5LTVNQMS1uNm9qTlRwMERPMGFlTEpuZktuMmZGSVRIS1p2QQ?oc=5",
+    "source": "Purdue Polytechnic",
+    "published": "2026-12-04T19:44:12Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "4f0f474d74a68aea258438",
     "title": "Capitalizing on the Middle-Power Moment: Three Areas for Closer Australia–Canada Economic-Security Co-operation",
     "summary": "",
@@ -1414,6 +1546,18 @@
     "topic": "The Guardian",
     "country": "",
     "image": "https://i.guim.co.uk/img/media/541b66888482d2ba7776b1e614fbfb69c39fe645/593_89_3552_2841/master/3552.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6664c00191dcc73f77e42dd90e5e4bc2"
+  },
+  {
+    "id": "6d52aa691e1144014ade62",
+    "title": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjdhblhqd3RBRHpSTTBlNGlCcW9XSnFSSVdQeFVta2p1MXRhdTZqQ0hybWtKN3JFT1F0eXNuNFp3c3ZWNmNLTjNyUWNTLXJuUVpWQTZmYnJIN0hiZllKVUxjaDZ0QUtEOV9wM1NxWFUzQkZWSk1PaXVaLXRHb05sZVFuNUY2R213bjdGaExnaUxic2JnTFhVaFE2LWNuZDZmVVl2aXd0dS1FSDM2Z0VjeQ?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-04T17:58:46Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
   },
   {
     "id": "61789b5a21dffc55555167",
@@ -1656,6 +1800,18 @@
     "image": "https://i.guim.co.uk/img/media/0479c38bf4febcfb1e54381c0f744217fd1635e6/377_0_3776_3020/master/3776.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=966eef395d1a5fe6943aaa572626c6c3"
   },
   {
+    "id": "c59d4cdeb0b86ab6c0d0b6",
+    "title": "DCS Scholar Helps Launch Flagship Master’s Program at Cambridge University",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaFJmYWh5RFUzZWM5ZmJ2SDZyLURmZzV3UC0xRWVzZFVVOXFhVVoyRVJyX3I3OXBnTXhsREhhUmdmODE5SGt0Vmo5UGVnWDVTT3N1d2EtUlVzdjdWeEV6NEFJUi1uWG9ia2hNaVRtOE5JcVNCeGNCTlNDZlloLWoxZzU0cGhjcy01dExLZThlYlUza09JeGZkU2J2emZxTkJpR0Q2dUxkSlM0RDJBWXlwUklPNE1rUQ?oc=5",
+    "source": "Bowdoin College",
+    "published": "2026-12-04T17:12:05Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "c7bdccc4a724bbe1077703",
     "title": "Mexico's GDP to Grow 2% Through 2028 Amid Trade Risks: OECD",
     "summary": "",
@@ -1844,6 +2000,18 @@
     "published": "2026-12-04T15:18:41Z",
     "category": "World",
     "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "565b7f0ab3e50688fd2ac8",
+    "title": "Hershey's Roster Moves Put BUILT Agency on Watch After $2.8B Deal",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTkRBc2t0YW1UTC16NTlTc0NITDltak1kSlZDYlIzZWNIa3Y4RzBXX2ViNENvaEpmYlJranBVd0d5LXh2VnExU0s0Q2dUTGI1N2pzc2ZLQkxGcUVjUXNCMEd5SGFNc2NlUWRKd1JPNk9OZG1sYV9xN1B0SkpYMzF5ejlzbC1LcmZq?oc=5",
+    "source": "DesignRush",
+    "published": "2026-12-04T15:18:15Z",
+    "category": "Brands",
+    "topic": "Brands & business",
     "country": "",
     "image": ""
   },
@@ -2056,6 +2224,18 @@
     "title": "Week Ahead: Fed Decision, US CPI and Central Bank Outlook",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT2tBOVFzQXJjS3RYaGNWbk1mX3I1b2dUV3MwYWUzT3BBekE0SXRvVGtXT1g2V0FOakhTelhoU1JxdnZWcTEyY0U2NDB5ZXRZeExva3BQVkFYZF9LenhaeXFzWWl4UmpYWEVaM21tTTRIdU5jd1ZmQW41VWZ3VEdvT1RlYkJ5OFc0RUFKdmNTTVQ0S1lMRDhLcHNYT3JPQ3JlSVIzVXRScw?oc=5",
+    "source": "www.equiti.com",
+    "published": "2026-12-04T14:22:08Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "c61fbc4d27c688ef594b3e",
+    "title": "Week Ahead: Fed Decision, US CPI and Central Bank Outlook",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOUdWR3VXM2RqcXJ6U1lKd0JwbDZyeHduTEl5QkJ6MlFWWGhydzNwWlJHeUlNOGlZaE4wNGZGOVFzbWNEdlIza0JJYVY4LUctQjRpQmotaG1YN3paRktydTd1QTVoNW1DOU8xV3BPVVB2RW10NlFsYkRQOXZfazQ1SE84eWdQNkJjLTdBQmZmMnYxT0UyMmFxRDMzZHRJWThrSUQya25KQQ?oc=5",
     "source": "www.equiti.com",
     "published": "2026-12-04T14:22:08Z",
     "category": "Economy",
@@ -2758,6 +2938,18 @@
     "topic": "The Guardian",
     "country": "",
     "image": "https://i.guim.co.uk/img/media/2fa42d3d49a0c84545c4b794cb8078a9f6aaf6e1/501_0_4991_3995/master/4991.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=84c5a998a98e83e86aec444a33dae96b"
+  },
+  {
+    "id": "95fdc31ad2f0718aa6e5fd",
+    "title": "Google unveils MedGemma 2 to power AI agents in healthcare",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS3c2Y2JYNV9ZcTlPZ3dKWlRUY0N4ZUxUNzVMU2NUSkZuSDg4MXBhSWNrZ256dEtzWmJFUzRzalhMVDB4UTVDY1hCdV9YM3N1VWFBaDJRWDBJd0V6bFRoXzYzTHJ2M1g1cWN5bFkwLVcxWmpSSmp1VTQxcFZOdXExUzB3bVlrU3lkTGdtQ3A5dlpIRFV4RmN3elhnNA?oc=5",
+    "source": "SiliconANGLE",
+    "published": "2026-12-04T10:49:00Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
   },
   {
     "id": "9f332aec9b36bf0748c3a3",

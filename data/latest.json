@@ -1,6 +1,78 @@
 {
-  "last_updated": "2026-12-05T22:29:36.686256Z",
+  "last_updated": "2026-12-06T03:27:02.733559Z",
   "articles": [
+    {
+      "id": "29736c0cc5db0efa560527",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-06T03:21:21Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
+    },
+    {
+      "id": "a33776faef652085e95693",
+      "title": "MedGemma 2: Google's 27B Open Medical AI Calls Tools",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYzczX1dVTE9YeFlqT0h3YjhXWFRHbUFnNkl4bEQzX0hzRHJZanJBWm5DRUZJY2hpTFFnWldsYTdVbk1TQzFhVVd6M2NlYkJBeUFJTTN0T3A0UjJIWG5GejF6ZzltdFpNWldiX0FDbXJ1N25aWnpENXZSZU1BOEpsN1lDbGNsLWhXdnYwZC13?oc=5",
+      "source": "shattered.io",
+      "published": "2026-12-06T01:50:36Z",
+      "category": "Technology",
+      "topic": "Artificial intelligence",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "854ff28b59ce9c279318f1",
+      "title": "Hits, misses and hidden gems - the games that made 2026",
+      "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-06T00:37:46Z",
+      "category": "Technology",
+      "topic": "BBC Technology",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg"
+    },
+    {
+      "id": "68a6c4275035d5f4fbaa47",
+      "title": "Why the NSA and Big Tech are pushing for new encryption, and fast",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wV0N6QWFMeHk4Q0ZrZHVUOHZoUnBibW9PRGg0TGlTTHlTemoxb1F5dHUzRmx3dGpTYWU3a3UzT1FoZ0dJMWRwNW9Odk9rUHZs?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-06T00:25:18Z",
+      "category": "World",
+      "topic": "Europe",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "e1bb2685ccbf84803c2f5f",
+      "title": "Young Nigerians going off campus and getting online as social media industry booms",
+      "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+      "source": "NPR",
+      "published": "2026-12-05T22:48:43Z",
+      "category": "World",
+      "topic": "NPR",
+      "country": "",
+      "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+    },
+    {
+      "id": "ea1ea82aff364a7e6d64e5",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard [&#8230;]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge",
+      "published": "2026-12-05T22:46:47Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0,0,100,100"
+    },
     {
       "id": "8107bcca25d9a173e6c80b",
       "title": "Airline News in Brief 06 December 2026",
@@ -14,18 +86,6 @@
       "image": ""
     },
     {
-      "id": "29736c0cc5db0efa560527",
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-05T22:02:07Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
-    },
-    {
       "id": "b957c5cd42e58a3e0c5c2b",
       "title": "US military executes Fort Hood attacker by firing squad",
       "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
@@ -36,6 +96,18 @@
       "topic": "BBC News",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
+    },
+    {
+      "id": "e142814df505666086c270",
+      "title": "Stakeholders seek investment partnerships, economic diversification to unlock Nigeria’s productive potential",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMTU5a1cxbkUxU1prZ1JKcDJzOTJYQW1CYUpyQXZEbEFhdHVYdXVodmF4Z25tX2ljaVoxTWJibVd2VjZQRi1sTkFvUnBTRVIxd3Q1UHhqZks3UXRYLWZobVp5dXZjUlZ6eHRsYi1PbV9iM2k5ZXN6d0dOUnQtT19uY3B3empBLTN4QWFvdEwyUUJoTUNzQWVyaWZzc01qQnF2SEdXajNWN05WcVBRMUZpcUZIZ2EydU9yNm9najN3ZXN2dVBx?oc=5",
+      "source": "News Agency of Nigeria",
+      "published": "2026-12-05T21:31:14Z",
+      "category": "World",
+      "topic": "Africa",
+      "country": "",
+      "image": ""
     },
     {
       "id": "96345447d4b1c3cf99410d",
@@ -63,7 +135,7 @@
     },
     {
       "id": "2e96244ecf15393b53070d",
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
       "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
       "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -72,6 +144,18 @@
       "topic": "BBC News",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg"
+    },
+    {
+      "id": "a3fdc2cac9d561abae56da",
+      "title": "Could Saudi Arabia and Indonesia Become the World’s Next $3 Trillion Economic Powerhouse?",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLXotckRGX0UxTVJxb0hzQ1R3WDhkSW9mR3J1eHl5dTg0WU43a3ZUUTVnVEg5VEh3aDFzVmU2VkpXbzRQejMyRTRFUlZCQV9RNW1IOF9SWXkxSzVsWmVEMlVTWDJsSGYzMlFSem1wbDlGbXp3MURhSkJ0bWs4cmc2X0dKUHRIOGFKUzFvajdNWU94cFEzWTdjX0hFa3hGRXFzTEptd3VNVFQ5bGxNQXZRNDNlQXBiWUctV0oyM2o1emc0QQ?oc=5",
+      "source": "The Media Line",
+      "published": "2026-12-05T20:36:07Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
     },
     {
       "id": "8c823d15eb8a6f724399bb",
@@ -122,6 +206,18 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg"
     },
     {
+      "id": "4a66ce764d83e8af93c5d5",
+      "title": "【US Pre-Market】Google, Marvell Both Fall Over 11%, Lumentum Rises Over 6%; Amazon, Intel to Report Earnings After the Close",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNUJoc3lxVk9sN2tOdS1TVTRtdUJTZHNjaFVqZGlZdVBUR0trcy1mTXFCUHpoVFdlTm1TQmtXTjk5cWtyNjRrNDR4UzNIX3ptRFNzUEZaOUhzMUEwSDVxaktiWVpMS3NKNUxKR2hNVGc4Smp6VjBlREdFSmVTTUhlc1hFYmpIUDIwemZLOWFQalc3TklISDI2UnNjbHVocjczVjNVRnNIVEdLN0JkN3RMaUxRVU55VkJ0blJJZy1YS0d1LTkwdEstcjBDaUM?oc=5",
+      "source": "TradingKey",
+      "published": "2026-12-05T19:56:02Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "5eba77a44ffc04eb19c81b",
       "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
       "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier",
@@ -132,6 +228,18 @@
       "topic": "The Verge",
       "country": "",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "ec2cda206246690b201090",
+      "title": "France seeks stronger Africa-Europe ties through investment, cultural exchange",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN1lSYUNqQ3prSTVVWmlQc2NJOHZGS1EzdDJZTS1mdDFOYndOT1FJT3RjT0dKbk9DRU03dU5FeFluTDNaa3VBNG1uMTdOX1d2NjBFdjRVNXVnUERKTi1hdDlOV3VVNUFZZENFX3cxUzBqS3ZYOUxTVG1kMmN6Z0NDYlpnOUFVek5wTE0zcUxtcjF6MlMwUlFZUVJhUjlvT3haT05hbkhXOEg1bjJra3pkdFBhZlpwVmExamtBb3B0QQ?oc=5",
+      "source": "Business News Nigeria",
+      "published": "2026-12-05T19:41:25Z",
+      "category": "World",
+      "topic": "Africa",
+      "country": "",
+      "image": ""
     },
     {
       "id": "2060fa1cfd5b7cd24246b8",
@@ -156,18 +264,6 @@
       "topic": "BBC News",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg"
-    },
-    {
-      "id": "f7b098b5b1cc32fd89ddf4",
-      "title": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-05T18:58:12Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
     },
     {
       "id": "aca18c82d4e596387d6ade",
@@ -200,18 +296,6 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaDN2OUllRHFlX2ZCMmpnX2RMWHA3NEtHRHNuVlRrMHBXYVRJOGFCQTB6Z2RwN18wZ1BEekxBMERRQ1Z4NkJPR0JKMUVhQTNGRExzQzdZNWFyS3dTZHYwU0dCdEpqTW5CYUk2X2xhRzNHQTNWSjJ3NktyR2ZFV1Mteko0ZHVPdE91WHFSbmt1T1BzV0U?oc=5",
       "source": "Africa News Agency",
       "published": "2026-12-05T18:40:24Z",
-      "category": "World",
-      "topic": "Africa",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "ec2cda206246690b201090",
-      "title": "France seeks stronger Africa-Europe ties through investment, cultural exchange",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN1lSYUNqQ3prSTVVWmlQc2NJOHZGS1EzdDJZTS1mdDFOYndOT1FJT3RjT0dKbk9DRU03dU5FeFluTDNaa3VBNG1uMTdOX1d2NjBFdjRVNXVnUERKTi1hdDlOV3VVNUFZZENFX3cxUzBqS3ZYOUxTVG1kMmN6Z0NDYlpnOUFVek5wTE0zcUxtcjF6MlMwUlFZUVJhUjlvT3haT05hbkhXOEg1bjJra3pkdFBhZlpwVmExamtBb3B0QQ?oc=5",
-      "source": "Business News Nigeria",
-      "published": "2026-12-05T17:16:12Z",
       "category": "World",
       "topic": "Africa",
       "country": "",
@@ -626,14 +710,26 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1200x792+0+0/resize/1200x792!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F03%2Feccf3ad4432e80fa608e26efb1d1%2Fap26310488159492.jpg"
     },
     {
-      "id": "a6cfaa81615696c50c5779",
-      "title": "Call for Applications: Qualcomm Make in Africa Startup Mentorship Programme",
+      "id": "625b281092952d8ace72e1",
+      "title": "The EU and Mauritania Reach an Agreement on a New Fisheries Protocol",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSkhYbWtxNlRFMVplRUhRclh0UE56Z3B5TzhkbmRaYnY4bVZ1QkFZSVJTU1cxVGZiNVBKcDRaQ2xzSG9OOHlHdDlObWlNM1hPdGVOTXUtb1Y1SzFEV1hyQ21rVy1TaVZmOHZxZ1d6MGpxQ0o3ME15czhJV0lTbmsteXhpWE1CcVdVamU0UkJHbzQxOUFoQ0NJbE55RkJjc01DeVJycEtfNVR3SUhXWUVFU3cyVXVjT2g0X2tleFVLRkN6ZmZWb0xrMXF2ak1DSEVFQk94YVloOGtCeW5OYnl1U2cxWURnaEdPYTU1ZXpld0FBbXQwWlJfcVUxLVhsdw?oc=5",
-      "source": "MSME Africa",
-      "published": "2026-12-05T10:07:43Z",
-      "category": "Technology",
-      "topic": "Technology",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYTR4cDNBM2tLYmQ0Y2VUaFFVMm1aMTJqR181WE1kZTlhRFJCWC1yV0VHR1BCQk5aN1BqU0kwU0JOd1hIV3p3YTBvNmVONWZKdUlTSWNzV0JVZUJmZ2NrRjVpZ0c1N0xzWm5GMDNtY2ZlUWwxZGhoTmw3SkkyQVJDdW56Rnhsc3huRUphWElWSmdiOVJCZGxZaDFGQW5DU3VNSzYtVDMzUjlCWFRmclgzUDRnTnJRM1YyeWxwVmdoa2prNmNJY2NiMTdzNzd4QlQyR0wwUEtDQ3Q?oc=5",
+      "source": "Atalayar",
+      "published": "2026-12-05T10:20:00Z",
+      "category": "World",
+      "topic": "Europe",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "d679d97d7d89a814f498e6",
+      "title": "GBP USD in focus ahead of UK jobs inflation report GDP",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOC1nY0htZnlIaUlvSE5oZU01c1Blc1VLOG9sVlZ3bE53ekdpTUNFOXhKTEEtMUlzUzlDbHAwY2w3VnlKOWtIa1lTQVRYbU1yNWpOZ1owWXBQZTZUckYxQmNCYmxrMWN5ZkM3bHZCUUUzRmJncVo4LW5pdEJQeDQtWWFTWXM5S2pZZGRESk1Rd0pKaEZZcGVsTlZkQjNCSlE?oc=5",
+      "source": "FOREX.com",
+      "published": "2026-12-05T10:16:19Z",
+      "category": "Economy",
+      "topic": "Global economy",
       "country": "",
       "image": ""
     },
@@ -682,6 +778,18 @@
       "published": "2026-12-05T09:42:48Z",
       "category": "Economy",
       "topic": "Global economy",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "07e23787071df326e91074",
+      "title": "El Salvador’s economy takes off",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOekthbmhtTFJBeVpwMXBxNkIteC1vU0lMQ0h0R1o3NG5LcTJsZ2thRnBFRjNDcFdZb1hWN1BNeTZIZnZpY2o5WXppYTF3VFdFa29jTGdrbXhEeUFyVUJlVXdGVGxIdE93SmdjVFBxb2ZpQmpiNzZ4SF9OTE95bmppN2xiNHBUdw?oc=5",
+      "source": "The Arkansas Democrat-Gazette",
+      "published": "2026-12-05T09:22:00Z",
+      "category": "World",
+      "topic": "Americas",
       "country": "",
       "image": ""
     },
@@ -926,6 +1034,18 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg"
     },
     {
+      "id": "c7d2519daf7d1c477f8a7d",
+      "title": "Brazil's worst recession ever deepens in late 2016",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRTlCbXg3UHlCaVhERDZUOFFZLVZPV2tnMGR1NXRqZVd2N0R2SHVlSlhESVF1dlJwakwxR1dwWlF3Si1OWFZPaDZ3bUNpOTFZRk45S3dtcHp2UFMxSHJzNmd5YVRybUdfZDRpSTc3cDVJSzV0WWI3TzAwbnZXR2Y2ZDZKaTNuUDg3SFE2TGIxd0FuelIt?oc=5",
+      "source": "Yeni Şafak English",
+      "published": "2026-12-05T02:52:17Z",
+      "category": "World",
+      "topic": "Europe",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "a0c200bd362face4f73251",
       "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
       "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
@@ -958,6 +1078,18 @@
       "published": "2026-12-05T02:08:26Z",
       "category": "World",
       "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "3416e0be6c4d2accba6373",
+      "title": "S&P Global Inc. (SPGI) Stock Price, News, Quote & History",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCaGh1Q1JpNlFzZWd2OE5Wb3BPOGFkRzF5T2NRVVRzODk3T0xqY1NKR2o1dGlJald5dXdmalRKdzVGVVJnZF9EN0hLZVhidkJsNWc?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "published": "2026-12-05T01:55:10Z",
+      "category": "Finance",
+      "topic": "Global finance",
       "country": "",
       "image": ""
     },
@@ -1190,6 +1322,18 @@
       "image": ""
     },
     {
+      "id": "f7b098b5b1cc32fd89ddf4",
+      "title": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-04T21:26:00Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "dfb791cd66c2e07e08adf4",
       "title": "Russia’s war has transformed Ukraine into Europe’s newest middle power",
       "summary": "",
@@ -1262,30 +1406,6 @@
       "image": ""
     },
     {
-      "id": "3416e0be6c4d2accba6373",
-      "title": "S&P Global Inc. (SPGI) Stock Price, News, Quote & History",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCaGh1Q1JpNlFzZWd2OE5Wb3BPOGFkRzF5T2NRVVRzODk3T0xqY1NKR2o1dGlJald5dXdmalRKdzVGVVJnZF9EN0hLZVhidkJsNWc?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "published": "2026-12-04T20:46:23Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "68a6c4275035d5f4fbaa47",
-      "title": "US economy unexpectedly loses jobs; unemployment falls to 4.0%",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wV0N6QWFMeHk4Q0ZrZHVUOHZoUnBibW9PRGg0TGlTTHlTemoxb1F5dHUzRmx3dGpTYWU3a3UzT1FoZ0dJMWRwNW9Odk9rUHZs?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-04T20:26:10Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
       "id": "8fbfbb479a0c1da601263c",
       "title": "Outgoing ECB President Lagarde picked to head World Economic Forum",
       "summary": "",
@@ -1316,126 +1436,6 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwMlh3NXdKWnZNV2dYa2ZvcTUyQmpFUE9HM0NyOWozLVlkaThVcWM0Z1JzZG5nU0dGWjhPeVVqcTE1aTFPcUY3ZXEwdFlZb1gteEhaaE1HYlgzbU0?oc=5",
       "source": "BBC",
       "published": "2026-12-04T20:03:12Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "9b516889d0091b234ab423",
-      "title": "Artera Receives Frost & Sullivan's 2026 North American AI-Powered Breast Cancer Stratification Technology Innovation Leadership Recognition for Excellence in AI-Enabled Precision Oncology",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOTjFCM25OM04tWEJ3YmlyV2JlRzVjT2VnMFhlQUF5c3FOODlianE0Wm1YZ1hGTDRnanAwTDNCRWV3R1Vib0tVdUMxY1daZ1ZwLW9HY3g4eEZkNGhiZEFhNGZnQmU5aEFpTi1Jb1BRQVhITXBnNER0dlJBSkZGQkpqUURaRmRqdUZneVdENHdWNHBQSHc2NlN6MEVHRWg4SzhvWkloY0ZwLUFXMk05Y0VScWtSUXREM3VpdHUzWW5vVmtYTFJhWWJQR3d6V2l4SkFnMTVqdDhqdjNtNXdCSXpwUDBxUVB5bC14ZkxHLUNTX0M5QUdaNzVha0FjR1g5ZWFyam51R203RXhrTmZwV3JhYkpXTl9Bc0xXeTVUeGUyeUlEMlMwcGZwQzZWYWk3Zk5fcml2M2Fn?oc=5",
-      "source": "Macau Business",
-      "published": "2026-12-04T20:00:27Z",
-      "category": "Technology",
-      "topic": "Technology",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "4f0f474d74a68aea258438",
-      "title": "Capitalizing on the Middle-Power Moment: Three Areas for Closer Australia–Canada Economic-Security Co-operation",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYTQ5MGpDQXNtdzRScjZnSVFBeWlyclhTeXRyUHZJa3R5eDBQZXh6V212RU5sUGxmT1ZYRTNqWlhXNVpRdVRJdGNDaHBWUlBwVlVoLWpUVUpMS05NRVFVMVQ2ZkVwcHl2N2w3WGxYOFBXV2FDYmZZaGhQUTFtZmVCRVdZZW50V1JYcFpwRmVfTEN6T3FQWXZXT1BmMFJEVEdUZ0RwcQ?oc=5",
-      "source": "Asia Pacific Foundation of Canada",
-      "published": "2026-12-04T19:38:14Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "a41b47309b24b5ddd2a1be",
-      "title": "State pension and child maintenance sites back online after cyber-attack",
-      "summary": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "published": "2026-12-04T19:29:18Z",
-      "category": "Finance",
-      "topic": "BBC Business",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/19bca950-f015-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "id": "b8bb9b15845ecf137424a2",
-      "title": "The Verge’s 2026 holiday gift guide",
-      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. [&#8230;]",
-      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "source": "The Verge",
-      "published": "2026-12-04T19:27:07Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "5b6efdf1035fdf849ecba6",
-      "title": "RPI Computer Scientists Create ‘Reinforcement Learning’ Model to Prevent Network Failures",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOR2pDWnlRRC00dHRaaFFvSzRwVzlzdVhqTkE3R21tNUZUM0lLN0F6X1VpN21sY2htNFAzbTFleXREZ0Q2OGtYZENPWVdGRzNfTV9mN0Fla250LXE0VGRKYmRUd3ZlazcyQjBCcElsWXVTdFdMai1KVWRZQTI1TS1LcmhjeU1uMHZaSlNTN0tVemowSlExWWlfY2h1aFZHV3dDdzVzbjAzZHhsbjRrM255Um13aHBEeUxGb2xDSlFaM0Jfby1DOS1CVkRmekl6THBScTh3?oc=5",
-      "source": "HPCwire",
-      "published": "2026-12-04T19:23:49Z",
-      "category": "Technology",
-      "topic": "Artificial intelligence",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "262096ea2b697f2acf4590",
-      "title": "Outgoing ECB chief Lagarde named World Economic Forum chief",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVnBNcndVOWd1alA2YktiTXdDYlE0Z2RadnNZLXhWRXZnUUdOUlViX244TFg0UTZpcV9FN2lGMFhGWFV0SDhkSGx6X3ZzVXdmNmpHQnAzU2VlYkc3LTlkWXJ1LVl1RzJZMUVUVFYtZXR5OFJvV1E4M1g0UnZhNXR5WjM0dmNrMXZxU2c?oc=5",
-      "source": "AFP.com",
-      "published": "2026-12-04T19:20:56Z",
-      "category": "World",
-      "topic": "World affairs",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "f8ae1f91426af5a1941b16",
-      "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSEhVRVhaYy12YjNwakljZGRDNVNGNXE5ekxRRGNrRGh4TkZvUHc0Nk05X2ROZXFTUllRcEIwY3VWLWtvTk1vVjZ6UUloanVQc1lfenRYOTBSUzZVeE9SMDJva0pVa3VMS0NSQU5qaXhrTFluU1VlX1hHYUNHZHU5Z3dsTDNfS01zTmYwMVRKeFBfczN3TklFUEdIOA?oc=5",
-      "source": "The Guardian",
-      "published": "2026-12-04T19:14:00Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "ab463d637616ae26995f94",
-      "title": "Chinese EVs Shift to Local Mexico Plants",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQzFyX2tOR0lLUUlaQmtxZU9LTTh4QktUVF9XLW16Nl8wYjFvVVJUZS1TMmZENzZHWjFWUzhfeC1nQUgtbjJES1lLUXcxRll1ZDNBbEVhU2RjbWpjVHljSmN3TGN4Tng2UUNMdzk1ZnpwckZiWTROSWFTM1FNN2x2X0F3a0VkRThFbjlndEQzQ285aWUweFE?oc=5",
-      "source": "Mexico Business News",
-      "published": "2026-12-04T19:08:15Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "649a3d584339ab30e0e322",
-      "title": "Christine Lagarde picked to head World Economic Forum, host of Davos summit",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOTZjZ2dyV0RDWmI2bmFEak5ZX0dxTjJYTmFFalRwaVpNVU1SRkNncXBDUTZBLVFqdFN3ZWFVVEVJYk1RazItRFRiV3NCV3RsRlowY0JuMTMyMUlYMUQyZ3p0Rk5BMkx6SEFnNTBXMDB5VnlQZDF3TjJSU0FjbTFXbXdwTjQyY09yZ2tGUTVyUENHRGh4blotQXFxNFpiVHR1c2pudjIxRHluYjBV?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-04T19:07:44Z",
-      "category": "World",
-      "topic": "World affairs",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "8ddf9e3124c00b883198d2",
-      "title": "Six charts that show how the US and Mexican auto industries are interconnected",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOakhua3J3MDJvYUFLbGNJbmZEY1B6UkxOWkpRN3BRRWdjNWxrLUZxemhOVjFGaTNrcUpDMFZpM0R4Zl9SZWJULWQ0Sk1fT3I2QVhPXzRCbUZDcHQ4V2M5WVZyT3lVcWFqNV9jTmk0V3plVm1YcVJhc2cyN0ktdHpIVElHUW55OEpab1BtbHcxSS1wclZHOUpYeFFRQTdWcVBJaFRyMXI2ZGQ5NWtOQ2RSZGhaR1hrTXpIc1U1ZzdYQQ?oc=5",
-      "source": "Atlantic Council",
-      "published": "2026-12-04T19:05:32Z",
       "category": "World",
       "topic": "Americas",
       "country": "",
