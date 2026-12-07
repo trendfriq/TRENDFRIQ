@@ -1,5 +1,509 @@
 [
   {
+    "id": "42a8fc713a3debf2df9203",
+    "title": "UK housing market ‘subdued’ despite first monthly rise since June – business live",
+    "summary": "Rolling coverage of the latest economic and financial news, as Lloyds reports a small rise in UK house prices last month The new 23-hour trading window for US stocks is proving painful for Nvidia. Shares in the chipmaking giant are down 1.3% at $136.98, as the initial rally following the reappointment of CEO Jensen Huang continues to unwind “We have taken ur",
+    "url": "https://www.theguardian.com/business/live/2026/dec/07/uk-housing-market-subdued-prices-rise-lloyds-stock-markets-ftse-pound-latest-news-updates",
+    "source": "The Guardian",
+    "published": "2026-12-07T12:01:13Z",
+    "category": "Economy",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/15e06b9508d812bb2c362369b969501d7ca43d54/64_0_2500_2000/master/2500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=16de41d2400e9ef32817f6f0643297ad"
+  },
+  {
+    "id": "459e60ac114881a5e82fec",
+    "title": "OpenAI brings Dots always-on agents to ChatGPT Plus and Europe; Enterprise billing starts January 14",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ0ZhcGhzSWJlVktCaGJqa05FaXdveXJRa0tYN05OUUsxTDAteUtGaTRpOWJ4dmp4TFRrVG92eUtVSmpTcEI0YWNIR2QzWmlLM3ktbnN0SWRYQ2diXzhaWURMVllmc0hyV21WZ3JCUHZqY1hTdXA1aEdGbWFnTEthNTVDTnpQMkJ6MGV1UUpEOGJVVmc?oc=5",
+    "source": "CEO Economy",
+    "published": "2026-12-07T11:59:47Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "423c82f667c90a750c7378",
+    "title": "New 23-hour-a-day Wall Street trading kicks off",
+    "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+    "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-07T11:56:44Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png"
+  },
+  {
+    "id": "92991a560988e4e425c4db",
+    "title": "Markets React to 23/5 Nasdaq Trading, Nvidia, and AI Investment Risks",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdy1uNWx2TFJINDBNam5uZzFIS3FyREV6UUdHOWdUTE8ydUNKN1NuaUU0eXVHSlNlUl9xTDN6ZHctNVUxOHRIdUhrbWtMRXhSSE8ySWlIT1ZpWGVmUEpWb3Z1b2loU0dKQ1pOczNxeXQ5bnRyMkVWN2RaVVZxakowakE3em5RZw?oc=5",
+    "source": "Global Banking & Finance Review",
+    "published": "2026-12-07T11:52:27Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "2dafd6881bd60fba5b0375",
+    "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+    "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+    "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-07T11:46:54Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/738e/live/7d65a6e0-f22d-11f1-9783-c7064e7ae82a.jpg"
+  },
+  {
+    "id": "a0a9a4d2aae2346fad188d",
+    "title": "Zelensky warns UK that Russia 'hates you'",
+    "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+    "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-07T11:38:45Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac89/live/a600a3c0-f219-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+    "id": "3c7582be2090d38c671458",
+    "title": "AI is only as trustworthy as the data it can access",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaGd1LWFscGJqdjBvRk00T3BDX1dHYmxpYTB1d1ROdTJVaWw1dU1RbXJadE5VdVRnZndfakhvNk04c0NmTmNuZ3hDSHlZTTZtWXFvZHhBMlFXWjBtS0ZSU0tiTTlYTzJ2YklfZDdjVUxVZkRmLWRKTUNoNk16Y1V0QmUtb1pQaTNtNmdVRlpXTG5JVTAxQ0ZtdVZjQUQydw?oc=5",
+    "source": "Intelligent CIO",
+    "published": "2026-12-07T11:34:09Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "034e4f7e8237a590ada25a",
+    "title": "South-east Asia tops businesses’ overseas growth plans: UOB survey",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUHNya0t2VGRhb2w4RGJUY3BZc3hIbFhiam0tTUVhSXBpYnd3Z0sxTHVMcEhhX2pRWm0tWGYzbHlpZnZ5T2pXa1dvcjNmVVUtVklQd1BTOXdPSENPU083UVpYNjR6T1lubjZSRWFiVkhDdnJWOFNmSk5kb0w3VkJZc2dhVTJzbTMwZVJ0ZjBXU1hYUHZXdnluYWZqdHdHdnlaVjRQVTJnek9nc0hOQncwZ052VlRMLXpL?oc=5",
+    "source": "The Business Times",
+    "published": "2026-12-07T11:34:00Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "9b7db093b94dd45fc350fc",
+    "title": "Shenzhen Outlook sets new direction for Asia-Pacific trade and economic integration-INP",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPS3lXTmQyaVBxdUNjMXgwVUR5eHVwY1MyZjlxdWFyV0ZGODhrWmdFQmx4R2lPTHRXeEwyUTVvZ2lRTDR0amRreGxmMlJOdWZ3ekY0U0taLXF4b0l0MU9IRGRmUkJjY0hOakpCMkFHcm5mU0otVjVDUnVUTndvc2xOU1N0ZkJ0Wm0zby1iOGRJSjdPZHBKbUdlQWxOTHZfb09YMFl2R293SWV1U0JjWFFLaVd6VkNKUWJwd3k3djZsbVA4ZFVZQXRyTy1OT0tfUFE?oc=5",
+    "source": "Independent News Pakistan",
+    "published": "2026-12-07T11:32:35Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "bfca73366898d1f7f361b4",
+    "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+    "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+    "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-07T11:28:46Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c3d/live/d0809f00-f1de-11f1-be28-a7c392c6bd17.jpg"
+  },
+  {
+    "id": "a5bfca08671fdec7725ed6",
+    "title": "One of last WW2 Navajo Code Talkers dies",
+    "summary": "Thomas Begay was one of hundreds of Navajo men who used their language to create and deploy a code the Japanese could not crack.",
+    "url": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-07T11:16:10Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4846/live/16c41320-f220-11f1-805c-8fbfca3a3de6.jpg"
+  },
+  {
+    "id": "26e9b9e5c33e851c74414c",
+    "title": "Mubadala, Aldar To Start $16.3B Al Maryah Expansion In 2027",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR3VpNzVsdlJlcms1VUhXQm9WRzZYUVFnNW1JUHpiY1RINzhlbVpVMGx5NjAycld0cXBuYzQxWGFNREFDMHc1YlZYaWdQa1BfQ18ySGI2ZE5TYktCQ18tQnlXeDJJcldQbFNJN0JEVDNuLUcxaFBEcWpKc1phRmZkWk56dUFjNERJTG1oUXJwOFRzNlk1c3daVFlDZjRjM0xid3JLeVQ4SWoxb1JzeGFMLUUyQXpmZXM?oc=5",
+    "source": "Forbes Middle East",
+    "published": "2026-12-07T11:01:18Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "6f2f647adf296704b9c305",
+    "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
+    "summary": "Online platform lays out in detail how white people tend to have better access to jobs and infrastructure The bestselling author Bárbara Carine, 39, lives with her husband and their two children overlooking Copacabana beach in Rio de Janeiro, in one of the city’s most expensive areas. They are one of only two Black families in the 20-flat building. Continue ",
+    "url": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
+    "source": "The Guardian",
+    "published": "2026-12-07T11:00:24Z",
+    "category": "World",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/5aba4d8e7606d18d8d06519ce540afb50895ad28/720_0_4419_3536/master/4419.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=268f1002ccf6696d2d6ac463bcc2a42e"
+  },
+  {
+    "id": "2b00370c3357b0e9b5bd07",
+    "title": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
+    "summary": "Young people ‘still connecting’ despite tightening budgets as more choose low-cost dates over high-end extravagance A walk through the park instead of a trip to a winery, drinks from the corner store instead of lavish meals, crafts handmade at home instead of new gifts. Courtship in the time of high inflation looks a lot different from what it used to, and t",
+    "url": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation",
+    "source": "The Guardian",
+    "published": "2026-12-07T11:00:23Z",
+    "category": "Economy",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/52769c3afe0962e9cae48b130ebec1d0f564611e/779_0_3516_2814/master/3516.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4f89a28a2e842702d4c77730c0c4fc77"
+  },
+  {
+    "id": "1aa0712a85eb8ebd2722cb",
+    "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+    "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+    "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-07T10:47:52Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f7a/live/3e0916c0-f229-11f1-9783-c7064e7ae82a.jpg"
+  },
+  {
+    "id": "840299feb21b9b596eb725",
+    "title": "Exeter included in FT European Business Schools ranking",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZGdzUTcwcXJfVUVrRFRUSUItUi1mbEw3OThaYXgzQ2J4eVVPNERsSGhCWEh6NWlYWWN2VkpNYUR3YnVxN3BOam5sQm5ULTBNSUhPbjRjNnZzUU51VVZNTnQ2U1h2d090RzBVRS1qSXZRbXdiUGJNb2FWd2t0S1VEcXdUTFBUaHp4bkc3WFc3V1ptWWhlMHZNay1fVFlQYW5Ma3pmWmpadEZGc3o2SkxqZmdNNWxldzhUbXMzZ08yVUw1WWg0a0FteWdGOS05OXdaZU83TUsxMTJ4c2QxYzN3bXN1enN6LU9NZV9CYWk2Sjh0QnFr?oc=5",
+    "source": "University of Exeter News",
+    "published": "2026-12-07T10:45:35Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "9c04ca760baa5cc89d166f",
+    "title": "Türkiye to complete chip production investments in 2027, minister says",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbE5ibnBtdkQ2UWh2RlpuVHR5VUpmenlLZU5YdWpRWFlqTVNjZVpoYlk1MVplcUZUN19JbUh6dUxta3otS2Y4TkNIUXU1alRBZDJUeW5wS3ZOZHlyT3ViWkJ3d0xlOTlqUUd5SHBSN1FTbzc1SXktSTdIQUFnVU9oTTJUcGdlazVHeVJJWFpTWHVnS1RIT0FEcjRFeWlTVllGR0o2aF9BRXdZTm51UXUw?oc=5",
+    "source": "Yeni Şafak English",
+    "published": "2026-12-07T10:23:46Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "9fffa1bb134ebb5ff3a28e",
+    "title": "Investment banking & brokerage stocks Q3 highlights: LPL Financial",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ2NzeFZvRFNjdnp0VGUtZEg0cmU3ZUJGMTFQZVpWbndzVEdtcXNsRTlqWXFJeWE0OHM0X1VlVGc1NHZQcENDX3BnZTEyNU1ERXdHeEttTllINVZLZEtnZl9iTWdiS0NITFB0V1FuOXc5a3dRd1hUQU90Ym05dUUySm8ySGl0cF82emItTzVSR1BrLWViYnhjY1p0VmtLbF9hY3pxWVpnTDNKbWpBaGFBaUNoVmxfNmNteDlsdm9QRUlPa0hu?oc=5",
+    "source": "StockStory",
+    "published": "2026-12-07T10:15:54Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "2c780541dfb01e4f9364a5",
+    "title": "AI boom could mint new geopolitical power players, Goldman Sachs says",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YV1VTNzZxbVp2eER2UEtVRVUtc0FGWE5PMVlGVThTNlNtQlVqR241VTFvSEg5dnpTekFDX0JLUGhYSjdRdW5XbC16eEpweVhPNzZoZGNfQUxKYXNjR1hOZ05vYl8yeXNRNEFGU0w5ZmtXdFQyT2NwYw?oc=5",
+    "source": "Axios",
+    "published": "2026-12-07T10:03:47Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "a45a805ea4e197fcac11ac",
+    "title": "Asia-Pacific to see more sports, athleisure brands’ expansion in 2027, CBRE says",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS3dHVUdxcndZUGFqbDFoVlFzZnpzLUtEbWlyQTVqV3FqM08ya0U1RkZ1NGwySXpuU2tLWGdSemFmYV91SEh3a0x0b29lbHQ4aU5VbzE1Y0dlb01qWHVoNHlpYlFnWGpzUktNcGVXZXFqdDBWV3hXV2pNTmlHM1U4SXkteXZVWkZaaXFCMzdjRnRGcE56cUZOSFRiY0N4MEJwUkstWXFOU0FmYkh0Y2k4RFR4X05sbk9hN2FTVG5XZ2xEZ9IBwgFBVV95cUxPczQ0YkZfOUV3QVRObFFhRm94d1FvLTRBYjgxcl94NGlIX1RBWVNWWXo4NDh2UXQwWTBIUWJTdnV1TEp2cnN6Ty1ubDEzZERMbWpjM3VadGdBeDF4eWVJOG1heDRlTkdHZF9zejRhUmo3NzhibVE3U1JWX0E4YklENVBuR2NVbGR2emdGMVNSQlRUZ0dTQlhUUTZrQkRWeUIxRjdydWxJZkZFNENJd2Q1WFFhM1pUTUZuNzc1ZkdtbjdZdw?oc=5",
+    "source": "South China Morning Post",
+    "published": "2026-12-07T10:00:13Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "95145f8eaf147d5ed0a3dd",
+    "title": "These rising leaders are helping Northeast Ohioans and the greater economic region",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQnVTeTk5d00xSUV2ci03Mnlsc3J4R0Q5eWtJRHRBVy11YldqMFQwYi0yREhDSFo1bVdxY0JiTjlJU1JrUmI2ZWdTb0tnUG1CaEZjVUc5NWdwcmZrcW9wVjFBdkVLb0NEQWw2VTltNmxjdkFydmhicUI5VlZGLTNJVmp3bE1KRWlYM2tTeGhkOG0wbGdMV1gxS2JwLWRFcWtLNFAwWmdDLXNCMzFBdmRWMC1nRFQ4ZGplSnJsVW9reDY5ZDJyRHQzVmQ2ZUJfZzRGSUNzbkNITQ?oc=5",
+    "source": "Ideastream",
+    "published": "2026-12-07T10:00:00Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "fa813f16e3fc8220279c8d",
+    "title": "BuyBuyCart Aims to Open 100 Grocery and Cafe Stores by 2027",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1pBd056NWRvWV9WeHNKbWl1c3NhMGxwNmVHdUZIUzhUUE4yMXZXRGZhMlgyeU45dllHazhOTTlLX216bjMxZF9LYlpJZ2s1RS04QlhoUF9KaEsyd3c0Z2NLaTNVWkZRc1VnZk1wY29rMU9yS05sREtfaVZBY24wYWhKVGVIRTh3MVdDclJsdmdtN2c?oc=5",
+    "source": "Indian Retailer",
+    "published": "2026-12-07T09:52:12Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "cc59718e45340739a15a9d",
+    "title": "Biggest UK Employers Warn of Jobs Market Slowdown amid Concerns over Economy",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd0w0aWU5S3RJdC1ZbzNEbjVxLVN2dnpReDh1NnpxQ3VFUEdudElPanR0VlVlUkxrQjREclNrR2ZwU2I4UHA3V3pMbVkxNTBEZ0FIMUdpTkU1THQwMF95MzhmLTYzSmIzWHdzSVVnZGJ4UFVpLW56UjczMTNQR2NNVDFXQVhhQlh3OG9HVEJWR1pFbE5hZV9ISVhVQjJYYk9Zd0tTZWFWcDZHZGQ4R214TDVnaDFGbFM1Mmo0dUVCcHgwcmFneS04YUVHTks0Z9IBzgFBVV95cUxPd0w0aWU5S3RJdC1ZbzNEbjVxLVN2dnpReDh1NnpxQ3VFUEdudElPanR0VlVlUkxrQjREclNrR2ZwU2I4UHA3V3pMbVkxNTBEZ0FIMUdpTkU1THQwMF95MzhmLTYzSmIzWHdzSVVnZGJ4UFVpLW56UjczMTNQR2NNVDFXQVhhQlh3OG9HVEJWR1pFbE5hZV9ISVhVQjJYYk9Zd0tTZWFWcDZHZGQ4R214TDVnaDFGbFM1Mmo0dUVCcHgwcmFneS04YUVHTks0Zw?oc=5",
+    "source": "Tasnim",
+    "published": "2026-12-07T09:41:34Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "8a70d44a7f72eaa9fff80c",
+    "title": "Deal on new EU energy infrastructure rules to lower energy prices",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX2tVaFJMRDNNT09DcFRKUEsxOWZzWlFxcFVxbUdES3lPZW1XMmxZNDZmdk1laDM4d0NNTVVUcm1PMjZNSVRfWDc4NnhCajdYZkJSTUY5a2t1b0pTZ3BjSExDOWZIQ3RGYWdaZUNaVUFtZDNDVUw1a2hpSW9nNUk3TlVDR3k2dzBpcWhMMkhwYnVMUjVGSHNRdV9UV0VHV1BNSnRuc2ZR?oc=5",
+    "source": "The European Sting",
+    "published": "2026-12-07T09:32:08Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "76fb74b8697dec5c447156",
+    "title": "Distilleries say tax rises forcing them to change how they work",
+    "summary": "Two Warwickshire distillers speak as the duty paid on a bottle of gin will rise again in February.",
+    "url": "https://www.bbc.co.uk/news/articles/ckn801pp80g4o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-07T09:30:42Z",
+    "category": "Finance",
+    "topic": "BBC Business",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9be9/live/640655f0-f223-11f1-a094-5fdc692f3e33.png"
+  },
+  {
+    "id": "3d8308121b092d76651d3f",
+    "title": "Extended Trading Hours",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTkJESUpRNERoWFZVYmRjNWZlVVJsbElqSTVsTXUyb1lPbjh2TnBEcFVhSnhqaWd3Z0g3SlBudHFQWC1VVEROQnhyVGk1YzdFLUZQT3ZzMUI5QWw1R3h0N2NFQkVUbzRlYUhpM3FKVlZxeS1hTXZlcVBDRlJWcXJLTEtLUmcySThWcF9JZUo1blpvUUNMTXFEeTQxZDBhUQ?oc=5",
+    "source": "Saxo",
+    "published": "2026-12-07T09:20:52Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "5c1842ceb6c90534dc661d",
+    "title": "BBC News names Nick Marsh as new Middle East Business Correspondent",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeVlKb1NZNW52QnUzU0M2SEZ3NDN1cWJ6YVA4TzlUZDRLb2txTW5CYjdFRV9IbjZFWHdtdnUtMmZZOXhFS2JXenRpTklENFVtTXBFcWp0R3d3V0wzTU1ZVTBNTUtvZTFBVzdvT05JSkQxVG52c1lCMzlDX2x2ZEo4RUsxV0dMdnZLR0JGQ2RQSk81bGxjOVlPTjdtREo1UEEwVkNTVkxnSGY3Y0Q0YUt0YU00cTlyYXRyeXJLdXZkUFBSaVdSczNqNg?oc=5",
+    "source": "Zawya",
+    "published": "2026-12-07T09:20:00Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "197d7851d0bf87f6da3a70",
+    "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
+    "summary": "The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's more interested in what happens when Miles Morales meets himself. The trailer follows a teaser the other day, and has been playing in front of the re-release of the live-action Spider-Man: Brand New [&#8230;]",
+    "url": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero",
+    "source": "The Verge",
+    "published": "2026-12-07T09:00:02Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/spider-man-beyond-the-spider-verse.jpeg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "1ff635f0935ab2493b4e42",
+    "title": "All signs point to Bank of Canada raising interest rates this week",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeXJCbENPRmJ5bm9TOHVmajlsV1BobVp6UkNhdE9vUXBEU1QxbG90am9Fd2hxN3dIb1dTc2g1cWtxWkxoc2dCTjRBSnMtLVYwS3JBVWthMG1XUEFlaFJnMFpqT1FRc29xU1I3WFEtUllYaHQzcDRDTHhwR2NZVk9XdVZmUFpPOEU?oc=5",
+    "source": "CBC",
+    "published": "2026-12-07T09:00:00Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "f03a6ea1158c04af1b05d6",
+    "title": "South Africa's ports face fresh disruption after cyber threat",
+    "summary": "The threat has been contained but it will likely add more pressure to a struggling port network.",
+    "url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-07T08:37:10Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30e2/live/97c73750-f210-11f1-aa37-a9310bdd8731.jpg"
+  },
+  {
+    "id": "9122b3fc1fe3aeac9b0228",
+    "title": "GITEX GLOBAL 2026 to bring AI leaders, investors and policymakers to Dubai",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ2luX0UwaXE5c04zUTlIZzhVN2tNUVF1Y0tFSUhrWlI1b2hUWEFLTXNJeXIyTWt6M01qc2pKNDhDdDNwX3JWTVdMQmNDM0VDWnNiVWtQUVJPY3ZPUXhsZVhZVUwyNmhBMmZuNzh6UVYtNFdRYlVacGpEcGRPRFhCU05ydHpmdmY0bVBObGdnZzUzelE1di1INTFEenZEVXJzRVh5M3gzRVY?oc=5",
+    "source": "Fast Company Middle East",
+    "published": "2026-12-07T08:04:13Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "e2617067863b3953e677f7",
+    "title": "Dollar holds near year-to-date highs as Fed rate bets put Asian currencies under pressure",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWjNtRV9CcVpreUlEdzBsZkFnWHNWYy1VRnVKMDYwWFNBOUFJSkJySV95b3dFMXd5UWUzYV93TENBTWxNZlFfYUNkaEN1dmYwaXBhRkpnSklUVW1WX0JoNElzcFpmUDJIaXdteGFocUlBOWM4SllJeWxRU3ZQdnFiYzZ1RG1UUDdRYzlsVk0tQnBINkE0UUwxNlJicndoUEdadEp2eW1yVzhGdTJ4cThIUlJWZjZBMXdq?oc=5",
+    "source": "Businessamlive",
+    "published": "2026-12-07T07:34:04Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "e3a4213379b7de8ba9f255",
+    "title": "Tiger Brokers (HK) Launches South Korean Stock Trading Services",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUVFXMTQtV2tFWEZXT1IxUnhYUld6N1ZwckQ0MWRpZ1ExWFNwS3VpdW5GMU9MZFBuUW1wVFBoVWgxWk9yMTlZWkNxRlIyaVhVT1dHMHNXUTZQSVduamNGalBWd0tkTFdNN09lSVR0WUFZUGZsSFplQVl6c1pSTUlLZVoyeWRPS05McGdIVFZGUnpCSHhkUjBWLXMyX3phQUFobHc4Vk93bzZ5b29mOXlOS1JnRVNlUkstWUNuakxYRQ?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-07T07:30:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "e871eec744686580b6a7e8",
+    "title": "Markets Brief: Vanguard’s Take on AI Risk in Stock Portfolios",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWTdobVh2WmRQR0I3TlhzU1hxemVmSm5KU1hkekkzTGlFdmhUc3labnNOUlc3X0RhVDN1RGx1d01ROEFKc0U2dVhUeWx1WGczVEIyaWVSM19KSDBiRHltdVlEZjlJcWc4REJ3YktXc1hJRnlVcWJSbGU4c21jcDlxck5zdDRtUWxGM0UweEtVVjZMWnM?oc=5",
+    "source": "Morningstar",
+    "published": "2026-12-07T07:00:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "4ebd4768e53189b6480aa8",
+    "title": "Germany Introduces New Foreign Investment Screening Framework: Stricter Rules Could Reshape International M&A Activity",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWmZIS2NNck93ZDBtNmg3Z3hHSTdJVmlLUFFrc25NaktNbmNibHNFSlcxOHFTWW1BZEY0SW83eGxKeXdjS0dlX0p2dkdJaEdJMlNtODg5SVktRHNfVll2am5mUUhDNDRYcFJLakNNcjVXU0JBWWs1cUI0Y1NieEJLTEJMZGU1bHR6Y1h4QTV2MDBveERhX1dFWmZEX2VaRXlreF90UXRLX2RpNzR4WkdiRkhOM2s2TWNfQjJ2VmpVYTNGMVNHNVhRajNuQUhVU1BnZmRrMjVROUFpWFpqbk9BWE5tVE8xWWd2WU1VWQ?oc=5",
+    "source": "Spherical Insights",
+    "published": "2026-12-07T05:21:11Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "24eb0288508f073b973267",
+    "title": "Macron AI Audit Body: 3 Pillars, 0 Powers Defined",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSzMyX1Q4Y2p4WUxxM2FyUGZnOGhOV2NMS0F0aVc2b0Yxa2dsZE80d01aRml1RVlhX0J0SXVYdVloVVFDTXBpelhtT0hRem1hbDR5Q0ZHdkotenN6M3NINWd6M2MtRlRaM2lrS2c5Znp3QUd2dXpfcFllNWFsY183QkhQVnU5WEttUWJZTVRiajdjeTZx?oc=5",
+    "source": "shattered.io",
+    "published": "2026-12-07T05:14:24Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "6e0fe3c6dae29d90e86e4d",
+    "title": "Korea’s science AI push faces budget squeeze amid global AI race",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MMHRDTHJ1Skx2aHZJb29YLTVQUldiWHY2MWFidUgtSnBNQlQzak5mbjhqVXVfZTZHZHpPSUU1b2d2MnM5ZDhwOHZSZlhKNkNfczU2UnFWaw?oc=5",
+    "source": "매일경제",
+    "published": "2026-12-07T05:11:21Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "6e1029c09a18020101964d",
+    "title": "Biggest UK employers warn of jobs market slowdown amid concerns over economy",
+    "summary": "Temporary recruitment fell at steepest rate in over a year last month, alongside a modest drop in permanent hiring Britain’s largest employers are warning of a slowdown in the jobs market amid growing concerns over the economy. Against a volatile backdrop amid fears over AI and the Iran war, the Recruitment and Employment Confederation (REC) and the accounta",
+    "url": "https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy",
+    "source": "The Guardian",
+    "published": "2026-12-07T05:00:16Z",
+    "category": "Economy",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/eb571e383876b53e363c61d32126c18ee01617f1/1046_0_7212_5773/master/7212.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a8d73d7332f77bf7f93b55f4b61cef72"
+  },
+  {
+    "id": "55385444310aefd504effc",
+    "title": "Biggest UK employers warn of jobs market slowdown amid concerns over economy",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLU16cUd4eVF1a3NQZXVhbE9QNV83NTg4NzZHRHRKZW9VTGtjZXdVS0hMbmNISWpndVU0UWRNdHpTem9rcXVLaVdyQzBQaFpCbm1TTU5Wc3FpUF8wTks3eTg2MU1DOHNDVnZpanZaZGNONUFNcmVxVUVTNmVsMVNUeFBNOXh0V0ZlYk9ZNTRwQnZSbEFXX254VGtaUTJibGtoTy01VnJTNnpoWW8?oc=5",
+    "source": "The Guardian",
+    "published": "2026-12-07T05:00:00Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "a258dc8609facc7b5be96e",
+    "title": "Strongest El Niño on record could cost global economy up to $7 trillion, economists say",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUEhoUFM0VC1SMElPWENUQjVLTTNYN3c2YW5jVVZVQV9rNWZWbkkxS3NBV184UF9BRlBPUFRNbFJjZW50aFpObUNHdTQ0N0JoWTN5RDZEQ3FiWmwyTXN4cEc0V0R4V09jLUNhQlF6MEpPQUE2VzRoeHZoRFdBck1HT1loamZ6VVh0U0hDa1pidEdzbm1B0gGaAUFVX3lxTE5vRmxOSWZjenpJM19BVTloU1NveDZfMW9fNVhfN2xDSHFnN2QtVHBDbUdnWDc4Zy1hT04yQkVxd3lDSTJYaHptdURuMjBZX19PMnRBVzhFVlltT3p4ZUY4eWFyZWZZb0huNnEwa1JFQWlDUG51X0lWblRZUksxZGtmd2wyQmx6ZmJPMWUzMXhSeXk0UnFTc2l3ZUE?oc=5",
+    "source": "NewsNation",
+    "published": "2026-12-07T04:36:22Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "a0a71e8d0e55039d0ec6b7",
+    "title": "Steve Madden partners with Gully Labs for limited-edition sneaker collection",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMjNoNG9EU1E2Wkw0dzBJamVpb1hpNmxuX280SkJTbHoybjZDNWRKYjZxUGR1LUxVSmVpT1loV3UzLVhwb2g3aU9YUURMUnpzbC1fNHc3MlFhTVdYd2YycXU1QWt1MlljRUVnLWFhLVg1ZG93SmlCdlVlV21odENqTUtqNTFWUy1oZl9vbW1RZnVlSjB3VmVHdldHR0VWMktzbF9jQkJvaVhFTzJqRDZMNWROT0ZxRWJCMHRwSkhLYlp2VW51Sm9DTDdGZ2pIRV81alF30gHYAUFVX3lxTFAxeUV0VmJ1M25LVk9rZ242M3NBMDVqVEdUemU3UWFBbWdaX1JwWHZKcTBNanduOHpqcWdMSWlOU0k2ZFJYS1R2Ykk1QTFvelJUVDNpbUdoeWpGX1JjNllMdDdFOFMydUx5T0g0YzJOM1pkVm5lN0ZPMmdLdGhySHlzVXJlRVpmc0JMTkFKU3MtSjFuaXFSNW5DTjN6WUFYVkdXQ3dYVHV6S1JOOTVrRm5uVnRMUm5INXM0QU1XdWxGaDFPWXFVRVZBQjJqUUFJak1PcWNMazdSZQ?oc=5",
+    "source": "Storyboard18",
+    "published": "2026-12-07T04:05:36Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "6856f6937ed62c8cd69773",
+    "title": "UK billionaire Shravin Bharti Mittal on why his firm Unbound is bullish about UAE base",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRjE0LTVDTU1sUFBmMUFCdl9qS3lEd2Zxb08yZUdnckp0RzZwbWNBUWhTWEUtZWR5ZU5IaGpBM2wtRVpqYjI0VWpJYnRFeFdEblFidFU5M3hKamhvckM5TlBhR3BOR2VIUk5UMUZMT2trMzl5eTRlYTNKSVBOUkxDWV8xLXlqYngtd1NLemp6aHZpSDhxTTBEZGFZSTNRRnAyV3BHWkI1QTM3Wm16VkpMbzd6WTFKOU1Pc2czanA1dk5TYUptT3M2SWgxOC1nRW9ocnBtUGVvQzRyVjF4ZldvQQ?oc=5",
+    "source": "The National",
+    "published": "2026-12-07T03:22:57Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "3533f1e67a43aa15b1686a",
     "title": "US Stock Market Goes 23/5: What Changes For Investors In India And Beyond",
     "summary": "",
@@ -8,6 +512,18 @@
     "published": "2026-12-07T02:18:08Z",
     "category": "Finance",
     "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "5c1f8ea3e5d0402d4a0e95",
+    "title": "Towards Data Science publishes guide on six enterprise AI architecture patterns",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRVo0ZFNlWmYxeHh0XzR4bUV1Vm83V3h1Q1QySmNZUXA5d2x4d2ZEdU1IWE5veERPbERGTXpLeU5YYk1ROEhKcmZKQUFmcEtSZHpxYzZPU3FCb29BeUNqNnhvZS1JaUIzTFNCcmhWQTg5T1pCaG41SUd6QlpsbnlOZnM5OWhtYk50TEk1UnNiSng3MjIxUlQwejlITXM4N2treS16SmlReHlhV0s4SzhyZW1JUUs4MUxY0gG-AUFVX3lxTFA3OVU0VWoxeEVGZXJlNUNJVFlFTjkybGoxWFFraXlGei1WektKZUVKWDNvRXJXanVTeG9TbnVXdW1jWE1iRWZveWU2VXVVSmM2NnRkMTV0Q2ZTdlIzcXo5ZFRXRnNqYk5ZX3RJcTU2NF9UR2pTN2dRdGlsMEFhZTZKNzhuS3NTWmFrdWczSGZfUW5VcjlKUmFZcThwdUZvNWpEbngzMVF0OEVENnh1Sms3ZHpUTUlfR05vSExrUlE?oc=5",
+    "source": "TechGig",
+    "published": "2026-12-07T02:17:22Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
     "country": "",
     "image": ""
   },
@@ -80,6 +596,18 @@
     "published": "2026-12-07T00:58:41Z",
     "category": "World",
     "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "da36080029d3ff6240caa1",
+    "title": "Global Market Today: Asian stocks erase early gains as investors assess AI bubble fears, Fed outlook",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdmJSMXFrbFlBVU44VXppQ0lFTkJhX3dnX21iM2pra25jaW9fWmlleTg4U2pNNWNPSGZ0TXptUjF0Yzl4aWx4R2p5bktRUmZORXg0UjRqUEhKRFBJQTZoOUdQSGFWQl9tU2Y0d3FOMnUtUE1jZ1YyOEMtTVFRRVl0b2tPWV95a2RtRXEycEh4eGg0aGdDZk5jczY2SXJfTEtxOXVJQ1h4RTRkRDZMRjRCUlJMeTJzblNweHZkem5lYmNpZnBBeUExRUV3WHNfWlhPajlwQ3lWb3BSU2dmZjVxMWh5bTJrQVJYYnM5Wjl5bFpwUE5n0gH6AUFVX3lxTE1zT1lzNGx1eUhsaDh6bE0xWmViV0R5Ql9IS01qTll0RTJVajc5bk1DSnh4enMzTUR4TDJ4THhqTzJGZDc4dW9jVDdKX2c1ekVQcWRUMFdkYUFIVDRVYV9TUFV2ZmVESlVpa2tnc3kxeFctamRXVUl1SkV5MzZ1WWtXSENYZmw3bkFsaVhhQjEzTjFFVzRmVWhKYzRiSllhZ1BEbXRhcHB6OWJpUk1uV2t6aTBzdHpEY0I3Zy1DTUY3cHVJNzBKUkJXYWh1OE5HY09UTkVPUFNaeF9VeWxxWDZTOHd1SHRJSjBPalRhcnV3dEwwSFNneDdwbUE?oc=5",
+    "source": "The Economic Times",
+    "published": "2026-12-07T00:55:52Z",
+    "category": "World",
+    "topic": "Asia Pacific",
     "country": "",
     "image": ""
   },
@@ -178,6 +706,18 @@
     "topic": "NPR",
     "country": "",
     "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
+    "id": "f100186ca9428e388eabf0",
+    "title": "S&P 500 weekly drop history: Biggest losses and 2027 Wall Street forecasts",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLWE4dHlWeW01VTBfOU1RNHQzMXBSeC1Bdm9XbVZxd0lacnpGbEZHbjQ0UmYwR2NWeVc0blZ6YU1JU0ktQUQ5dzh2M0oyZzFvcmJWQmpfTk91QWhkWGh4Tk5qNGZXMXBic1VsVmI4SzBMdTZXVllGYWktV0FhSk5fRVh6SnN6aUtBc1BsWFhrV3FHZDg?oc=5",
+    "source": "Beinsure",
+    "published": "2026-12-06T22:46:50Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
   },
   {
     "id": "a0befc5ed2fbcb892d49c0",
@@ -322,6 +862,18 @@
     "topic": "The Verge",
     "country": "",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/DSCF1155-EDIT.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "50357276d7a4f3b241a17e",
+    "title": "The stock market has become impossible to value",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdjBiYmhOSElMS2tsVjhCekt5UHh2NExtWmpPR1V2N3VkNTBRaVI4LUY3OTdVejY2WTRiZG1va2QtazNrcklHQUhDOF9JcmRreWQyUjM5aUJwQzZ6cTZPc3diZXNxOTRuUGU2dGJxSm4tejRmUm9zZlliUG9lYVNhcHJnNGpzY3NrN1pJa3FtOWdCLUwxc2xWTlN2TWNzOUFBS2FENzZPcEFqdw?oc=5",
+    "source": "The Economist",
+    "published": "2026-12-06T18:19:02Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
   },
   {
     "id": "d9d7ff00c41bd3a34bb31d",
@@ -552,6 +1104,18 @@
     "image": ""
   },
   {
+    "id": "8f91ce2a906f3e6c4025b2",
+    "title": "The RBA’s inflation obsession: Ideology in lieu of evidence",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWURFWGJXTE1mbE14MDQ0NXdJUy0wbU44enZLOWgxcThyM2F6YUpQcHgzcVc2Slk4c3BPbXpEdEk1VjY3b0lGcXNLNzg3Vk5MUjdIOTNINnEtV1dha2R3YXBSTmhOSjhyTmZhZHNudU00eEtpLXVtQ1ltSnkzMXVrY3J1bkpyWmNIMFRrTHlxYXhvM3VPZ3ZVYkY4dEloUQ?oc=5",
+    "source": "https://thepoint.com.au/",
+    "published": "2026-12-06T14:03:59Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "b1e95c059f8c69ce709212",
     "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
     "summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time hard-selling you on Microsoft services, [&#8230;]",
@@ -574,6 +1138,18 @@
     "topic": "BBC News",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e2d/live/0d7dc120-f17c-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+    "id": "a91a173e5daa5cd698cb82",
+    "title": "Bedfordshire datacentre plan faces legal challenge over carbon emissions",
+    "summary": "Exclusive: Campaigners claim local council erred by failing to carry out environmental impact assessment Plans for a major datacentre near the M1 in Bedfordshire are facing a legal challenge from campaigners who claim it could blow a large hole in Britain’s carbon dioxide budget. Consent for the Houghton Regis datacentre was granted in October and the facili",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use",
+    "source": "The Guardian",
+    "published": "2026-12-06T13:00:55Z",
+    "category": "Technology",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/2536364d4f623b18cff4c8743f69a586d98abc82/397_0_3973_3179/master/3973.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fbeb45a4f179e3fd7ffada90b2af553a"
   },
   {
     "id": "070c60c7599b03f5f4fa08",
@@ -840,6 +1416,18 @@
     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3547x2364+0+0/resize/3547x2364!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F3a%2Ffd451eab4565afab28d61068fe83%2Fap26340224314247.jpg"
   },
   {
+    "id": "bdcc68107971e9f903d9ba",
+    "title": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
+    "summary": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
+    "url": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack",
+    "source": "NPR",
+    "published": "2026-12-06T08:53:14Z",
+    "category": "World",
+    "topic": "NPR",
+    "country": "",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3547x2364+0+0/resize/3547x2364!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F3a%2Ffd451eab4565afab28d61068fe83%2Fap26340224314247.jpg"
+  },
+  {
     "id": "ada7d2fe2214143ed28f25",
     "title": "Saudi Arabia says it could join forces with Indonesia to form $3 trillion economic powerhouse",
     "summary": "",
@@ -872,6 +1460,18 @@
     "published": "2026-12-06T06:55:08Z",
     "category": "World",
     "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "8399b86ad908694e6e15fe",
+    "title": "Why Tata Consumer Became a Market Favourite",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbG1kdkZ4aDItekg4b0dtNmRKN1hsdW40cUQwODNramdkWHkzNTEwc3lIRXVlLTN4cnJWLWNiVldqNEMxQTJSdm1sejNUZnNvdk5lamdJNTJqYnVIcHdkMnFPU19xTjA5RHRrSGtTTlhpNGRRXzdaaHBSc3JLaXRKSU0wMXY5LTNNeFZiRjYycjl5UE1USGc?oc=5",
+    "source": "HDFC Sky",
+    "published": "2026-12-06T06:31:27Z",
+    "category": "Brands",
+    "topic": "Brands & business",
     "country": "",
     "image": ""
   },
@@ -1104,6 +1704,30 @@
     "image": ""
   },
   {
+    "id": "69ea027918b5f909a6634b",
+    "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2V5ZHdiV1YyUmNjdzllZ1l0LXExMEc5djlWQ0EzRmVtTTlVQno3NzBTdkpMX05Nd0NGWGU3TUVRVTF5MTlmNWdidkxvTk5HYnQ0b1RJeWVienRPYWVnOThRSkItZzJURS1EcjRST0ZURVhBMERVdi1mbWZ0UVVTQzFuNXp2WkN6aXpwTl80TVRBRjNzSVZlQmUyMVQ4UW02OWNUUVBYVlktSEM5SW5QYkFfQldWRTBLTUVPd3dENmRDSDAwWHdTcGxTalZNZw?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-05T21:00:00Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "38eedce506225a74c0596d",
+    "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2bzdDSmJGZ1JfRzU0MnNQZEVPc3pyZThZLXl2WUVZLTNRVHJueEFBWGtuTmhkTXpnSW5QTW9YTVU4QnhQS3R3eWFYTTZna1U4TXkxTHZ2VF9wRG40SXR4UkpqQXNQdXRjamZUY1ZVek1KQdIBd0FVX3lxTE1wd1RXWEtPUGFEQXlwS1hkWEh3R2hYdk9BZ1hVWUZ1azY1X1JzZjZ5aDduNkFudWM0TnMxTzgxdFJLVVdBZ0ZiMndMZEV4d28tb1BiZ2g5by1BNG1FV1Y4dmM1bU5JUGdQd1luSzFuVlM0RWpvWlNn?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-05T20:57:40Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "96345447d4b1c3cf99410d",
     "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
     "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
@@ -1308,6 +1932,18 @@
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687"
   },
   {
+    "id": "6259e30187c30d5a13bb4a",
+    "title": "Why Western sanctions are struggling to curb Russia’s war economy",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbEpqTFFjSUNoMnNOU2pnWHhnblpBM3dzbVM2eHU5Z25pMDZab091OFVFdHE4c1BLOW14eDR0b2lXZVlxdmVWcXZrT1hMU01RQTg2MTg1VGxVcFROVE5kRTVzRzBUR0JpVnNQOFV4RzhFbjBtaWV5TGpVRUhkWGJ3TjZ4bWdNVm1tVGd6NjBhNDZEN2FIZ0FjVWFJMmptRHdJSGd4SlNienowaEY3ZHJoN3B5VVlYNTRxcGRuUl95TU9Od9IBuwFBVV95cUxOUlZ2YzMxTHlITzdUZFJxQVA3TE9lWUVQTS1KVW5qTzlPeFEzX2JVRnYzM3J3aHVrTWg0RG5hNWZnMkpoMWRlZXF4RE1vR1NFV1AwTFJBWHg5TU83MVpWM0FEbzk2czJaSHlrelZvM2o1NVhpN3V4bi1sX1duTWxNV0xzNTliX3JDM1dFdFJzNWFNUzhsdTd5Zkt0MXl2OEhkVW9FSXBLMDJMTXdraEVZLUJwZWU1OS1Oa1Iw?oc=5",
+    "source": "The New Voice of Ukraine",
+    "published": "2026-12-05T16:17:00Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "e69008422ad0ebe7939365",
     "title": "Pebble’s $75 ring puts AI agents at your fingertips",
     "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
@@ -1448,6 +2084,18 @@
     "published": "2026-12-05T13:53:58Z",
     "category": "World",
     "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "ec9831f8cab3a7aee24bce",
+    "title": "Trend-Following Funds Could Buy $143 Billion in Global Stocks During Strong Market Rally, Goldman Sachs Estimates",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORmNtNVp4MDZpX19BTTI1cmdoaXU0a0kxT1BycHVyS1UtR1hUM2RURExpWnBRME9OTXhZRkdENGxHOGlwd3ZiY3FXS2UxSFcxSVBSVTJHQjZNTFUzR2VIYXRDdzVJLXh3Y2dDVEM0X0hneDdKeHF5NWVzWDdNTHdHZ1diRzVRSHM?oc=5",
+    "source": "Yahoo Finance UK",
+    "published": "2026-12-05T13:50:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
     "country": "",
     "image": ""
   },
@@ -1740,6 +2388,18 @@
     "image": ""
   },
   {
+    "id": "bf2b47dda73c0602551fc1",
+    "title": "A New Telecom Giant Just Emerged in Pakistan: e& Pakistan",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ2NCX2s4ZE55T2FsZGw0T0Z1X0VRX283d1RfRGxlMjlnQ0FUTHNGWThQRjVJSDlwckh0bUVUWXpUQnFRbGNEdlNWanRIQklRbG4wbXBHN3hkXzI0TDIyZmpWRVZJQy1ya0JiWF9ZRDExdXEwbUtiNTJ1Qy1JSkZmZUxKTGJsUndtc1N0bA?oc=5",
+    "source": "TechJuice",
+    "published": "2026-12-05T09:23:46Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "07e23787071df326e91074",
     "title": "El Salvador’s economy takes off",
     "summary": "",
@@ -1896,6 +2556,18 @@
     "image": "https://i.guim.co.uk/img/media/d41022a6a5bb72a54e083563f9ed0e7f4bb8471f/169_0_2917_2333/master/2917.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=f232e0a6b22562d9bab0504574848ab3"
   },
   {
+    "id": "ae830fdd4e8137ce6dc68c",
+    "title": "European Stocks - 04-12-26",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIM0lVVUZRSGd2eDRjUkxNaHFsY2lpNFpfTUNCN1VabkRNSEZNT25jZExiazk5VWs0WDhjaVFxZHNETncxTHYtOVRsVUU0X3FlSGfSAVdBVV95cUxOZHhLVDRqVGVfUDkyOFhPaUtTTDk2aFFsLWZOcVJyTTFaMmxEb05scjdhUWhkaTZMWnZJaTFMZjd2MTlUUERrc2lrT3JRWHZ1RkhPbV9lRkU?oc=5",
+    "source": "Armenpress",
+    "published": "2026-12-05T06:59:00Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "49dc3216334ac832d6d55d",
     "title": "U.S. Department of Energy Launches $20 Million Genesis Mission Platform R&D Partnerships Call Open to Quantum-AI and Modeling Teams",
     "summary": "",
@@ -1930,6 +2602,18 @@
     "topic": "BBC News",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg"
+  },
+  {
+    "id": "94edae6deca40756541641",
+    "title": "Global Cosmetics News – Weekly Review | Week 49, December 2026",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOHVEOHE4cVNkRTZQSlVxMmh4bXFLUWxBOFNiWkwteU0ySm1QWUhHMThBT0xyTDNKNHh1Wk5hZ1EwQ3F1Nzk2Y2o2Q1QwQXp6Zl8wT3V4dHJBNWZPMlRPSzBTMFkzVU5iZTN6VDhaNW1hcndkMl91dWN6eG9Rb2xGWVlOUDlXc2I4d1pIb25rRU8tTzdkY25PMENn?oc=5",
+    "source": "Global Cosmetics News",
+    "published": "2026-12-05T06:02:35Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
   },
   {
     "id": "bf7e44cba3785cad0ec756",
@@ -2052,6 +2736,18 @@
     "image": ""
   },
   {
+    "id": "82eebf28aa10fc4803fd33",
+    "title": "Foreign executives’ concerns grow over China as US warns of risks",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXg0bGprQ2pLdVF3U01CeDZIbWRkQ2dVMTZrYWhmN0hocjZaTUtkNGVLeUV2UFE3dGVNOVBrM0FpcFlyVGpzLUJPOWNtUkdBVndxNDM1RXUwR0wwZ09tNk00M2lKRGE0cjU5VktqWHhQa0tjRUN5dGdmdFFqWVU3R1lVUXgyMzk5ZUJpNWhHUE1uR3RUSk8tZFQ0aw?oc=5",
+    "source": "AP News",
+    "published": "2026-12-05T04:00:00Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "796a49dbbd7043446f0b45",
     "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
     "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
@@ -2096,6 +2792,18 @@
     "published": "2026-12-05T02:52:17Z",
     "category": "World",
     "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "b07a0c6c033e525ddd2f4f",
+    "title": "BrandPal and Nativex Announce Strategic Partnership to Help Global Brands Enter and Grow in the U.S. Market",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRlJTcXh1M3MzYjFoaHkzYV9pR3RKTkhWckVub0tiT3J3TXpPMlc0aGVEeTIzREZmQWNMLVdoUVNOazRCUjZySlNIMlF4VWRvaHVfOXVlR1ZEOUNudnhMaExzSnVXZFZpcnY2Q0RGMURNTml3TC1JOHh2NGM3SVRicFhuM2ZLNlNVdkVyQzJyUEZ3WUtOSVZKWkNsLXNwaUxJbk43S05BVG1TdlpCXzN4VTNRcE03aFpUYVRndVNmVXdSc0Y1U0YxN3p0WFY?oc=5",
+    "source": "Asia News Network",
+    "published": "2026-12-05T02:27:42Z",
+    "category": "Brands",
+    "topic": "Brands & business",
     "country": "",
     "image": ""
   },
@@ -2182,6 +2890,30 @@
     "topic": "TechCrunch",
     "country": "",
     "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800"
+  },
+  {
+    "id": "dd87e7266631ef91266492",
+    "title": "How do Americans see China? A survey of US attitudes",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYU5uU2hDOXpjVExSZmI2aGM3eU9IV3BxUVlSam4tWEc4RWNfVWUzanlSWEdjMmhjOW9odzJTZXRESUd3a254VWxPVG14VkZxUjJ0ZjZlWnozczIzRlY4c01NMHhDbVJWT2FlYldPc2RPNXJiNWhPUDFYdzd4Q0hnZTFOejFPWDdzanlGQmt6VlY?oc=5",
+    "source": "Brookings",
+    "published": "2026-12-05T00:12:25Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "a1bada3a1a4fdd8be979db",
+    "title": "Oil prices down over adjourned OPEC meeting",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdUNUZHQwQ0ZLS3FEX0lHY0VlR3FGYm5SdWpBUGJjMkk3dmZOQW93T0g2QmY4b0hkc3NDSjVDYzQyMDhSRk1XeW1pQV9vS1JmVnE0Qk5KLWVualRFQVI2aDJWZU10SzZ3eTVHcEtSVzMyUE1sVTBSSzAtVk43aGE3UngwOVFvOWl2YWxGeg?oc=5",
+    "source": "Yeni Şafak English",
+    "published": "2026-12-05T00:03:31Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
   },
   {
     "id": "402528bf9cd2e85d8c74dd",
@@ -2444,6 +3176,18 @@
     "published": "2026-12-04T20:48:12Z",
     "category": "World",
     "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "7fe28080a1476502bd4009",
+    "title": "CTERA Research Reveals Just 4.4% of Enterprise Storage Is Actively Used",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS0czRjFrcF9udTJlVDlsWXd2OHZUTXRxVzJaZzdENzJUTXNDU25YT083eXBqUFBaSHBfaUZxZWYxdVJjVlFjMEpMQ0lkY2Y3XzlyRzR2Zk5vdDRvUjl3M0tLQkx5TzZyRl9PbU9kUHZ2Q1lIRTQwSTFDbXNiQXFNZ0oyUEpFR3lORzFtQU43aG01eTVvUHluUzltd1AtZ2JpeFg3cnpiOEoyTFlJTGVqZWtFOUtEOUI3U0hHQw?oc=5",
+    "source": "HPCwire",
+    "published": "2026-12-04T20:38:12Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
     "country": "",
     "image": ""
   },
@@ -2768,6 +3512,18 @@
     "published": "2026-12-04T18:17:21Z",
     "category": "World",
     "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "11b09ae77ee7564ef2918b",
+    "title": "Week Ahead for FX, Bonds: Fed to Lead Busy Week of Central Bank Decisions",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRElVQ0x1VzNaQUp1TEMxOXQxX2hWQzJ0TE9zMWxRdWswSkxrREJKaFZoUXpCemU2bEFLazdSX2Uxb19VQ2VhdTZmUjV6UXpXNjNBc1FObkhNZlJkZWlaRUROUmZnZUsxaGY3R2RUdlhsVWVKRVkyZTVBU2JMUDlwSzNTMXBsSTYtcHBtZzFIMDBBQnRjWGdfMWI5ZERTbTZka05lU0pQc3MxM0hC?oc=5",
+    "source": "WSJ",
+    "published": "2026-12-04T18:17:00Z",
+    "category": "Economy",
+    "topic": "Global economy",
     "country": "",
     "image": ""
   },
@@ -3216,6 +3972,18 @@
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ray_Gunn_n_01_38_38_00.png?quality=90&strip=all&crop=0,0,100,100"
   },
   {
+    "id": "224fc7573f6aab75f57689",
+    "title": "Restoring macroeconomic stability after crisis: Ghana’s ongoing journey",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQno3R0hHQUdob0JUbUNuNlJkMmNVUmhiRFlQUGtlMFQ5SFZlSDZ0M0Z1VDAxMzd5eGI2UE9PYWVDeGlRcjRueDNodFhtaUJsSy02YkpDbW40RnZMV1FJczJSelk0NU91SW1GdElaQW1oejNJNEFpSjMtU0tKbmo4aHo5OVRJVktQOVRONzJabTR3U29iUE5QQ3JwMnVncDQ?oc=5",
+    "source": "ODI: Think change",
+    "published": "2026-12-04T15:48:16Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "3869dc328a30129002b4b8",
     "title": "US job market shrinks as economy loses 6,000 jobs",
     "summary": "",
@@ -3548,6 +4316,18 @@
     "published": "2026-12-04T14:17:09Z",
     "category": "Brands",
     "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "fd5a4b8a4e4c79f1297293",
+    "title": "India central bank hikes policy rate to 6.00% on inflation risks",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZUtIY19EMVFyNDhZcDRrVy1XaVpSc282aUdocVpUcE1vSlEzd0NfNHp6OFRtM3BuWGRNOVZ5UEdFRHptMFZfeHUtX09KR2E4amU1LXFWWW9sZnpNWVRNdDFZNlowc0w2elBGeV9uclp2Q0FIeXpvemp2RkJsYWRYdnh5TWZnN1JjeUJsMFlnMG5pVWRIUWcwR2gxNTRDcC1YY0d6RlRQM3dnRUI0SFZ1dU9DRmJhaHpLRkZSS3ppalF2V2kyR3c?oc=5",
+    "source": "ICIS",
+    "published": "2026-12-04T14:15:29Z",
+    "category": "Economy",
+    "topic": "Global economy",
     "country": "",
     "image": ""
   },
@@ -3893,6 +4673,18 @@
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeHdJN0pOQ1V0aENaLXppbm14d01NZVJ0NGZDeU1YQi1GYmpPX3RfX1N5RExYZjktRWhDMmFGZW9XdVVrWVZkbnFQcUpYS1huc3hPLU1GTEt1Nmh6TVFSdWtieDE1bENveWh5aFNpRVJTMzdVWEx1UHFjQzZFVXo5VThkaWNpd1hSSEFpc0xSTDAwS0NDNHZ2Vzl0clJKZlpBRWctekM1YUo0SlU1cTFzS01uM0xUYUEwbFV6Vnd6ZU4?oc=5",
     "source": "TradingView",
+    "published": "2026-12-04T13:00:00Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "a238d83ffcbc5199a4fba7",
+    "title": "India ETFs: A Growth Play Beyond AI or a Risky Bet Amid Rising Rates?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSmJvMUJtc2ZDUl82QnUyNE5PVkZ1V0l2NkktcTIydm5yUFIxci1zX2Zydko3TGlIa09zdGI4QnlyRzk3SmN0cGpaa3E0Q0toVE5TNUFJUGN2WmR2VWVvRVlYdHQzUXBzbmJhR2xZWFhETVJ5SW5FVVVuVEttWU9oTFh6MHJkSldqWWJodVFxcXBXY0U4OUV4azdqZDY0cjZpTGFuS2pxZ1NaY2F4RVgtTG5HU1FjZW9RckpScnpRLV9nYzl1VWVacUR2OEV3Ym04S3R6OURRSXNXUlpwaVE1OFd0MA?oc=5",
+    "source": "Eastern Progress",
     "published": "2026-12-04T13:00:00Z",
     "category": "Economy",
     "topic": "Global economy",
