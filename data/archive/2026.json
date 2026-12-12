@@ -1,5 +1,377 @@
 [
   {
+    "id": "70be810e0cd1a0e9436e6f",
+    "title": "IMF unlocks $2.3B for Egypt after completing final loan reviews",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU0w1ZXZ2TkJzc2N5QkJwVjZfN1lJaTJ0VUZjTnY2eVJRNlk1SnRaMGFwSTRSSlZOQW5mY19oYy1fYjlfLU0xYmhxQjZ5RUI5dF9tZy1vSjRPUUxTNFVCTy11UDdLdmxxUVJRM0NYclhZcUR0emwtUE9aQXVUeEpQbU0xZEZCeDFmbFRrbU5VaWhPdVBMTWltems1R3dtWWM?oc=5",
+    "source": "Egypt Today",
+    "published": "2026-12-12T10:12:00Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "ba3e226cba6ab6d4cfdadd",
+    "title": "Charting the Global Economy: Fed Signals More Rate Hikes in 2027",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbVdKTzNZME4wZWxGeVBKREh0WnJTN2R2bzdHajNVREZyUjJLb0ZOMVVWSG5WMG5fU3ZxUE5LSEhnV3Y4MTFJQlFIRUs4b2c5Q3E3TnRfS1pfdnBrOEtxcU5CRWJDcjZTSnh5R0lTS0xMVnYydEZTRWp6QWM1S1FvanZXdHpodXR1Mk8xMU5NWkl0aUNrLW5ES2FCa0tTU0lQXzdaWm5lT182dEstZHQwMWJEQ0oxZkJRenM3VElYNXRDREN3?oc=5",
+    "source": "Bloomberg",
+    "published": "2026-12-12T10:00:00Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "72aab9186a0ac9b5e9baef",
+    "title": "Big on paper, thin on ground: GDP rebasing fails to ease East Africans’ economic pain",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPclY3XzN5X2lRZTczUzl3WWJYeUhqU0hUdnE0SHJJc21YYnRWdV9OX1BKaFRlbVRZcVF6TVNLS250dnRGSnVGX1JEUG9GUnhaMVl5WGdVc00xNEpjNkYxdFB3SEFwbDhsc2g4SnZydm4yQ2FWQ0xNTmU5MlJzUWpwY0VDVGc3bkoxQUV1Vkx5M2J6a0pmdlN2VXhIRlN0UWFwSmZlbmZCdm5ia0tQOWg0NXZrMGk?oc=5",
+    "source": "The EastAfrican",
+    "published": "2026-12-12T10:00:00Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "9fc9160fae33ade0078a78",
+    "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+    "summary": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated profession, women are among the early adaptors.",
+    "url": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
+    "source": "NPR",
+    "published": "2026-12-12T10:00:00Z",
+    "category": "World",
+    "topic": "NPR",
+    "country": "",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2048x1366+0+0/resize/2048x1366!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd8%2F33%2F4cbdd5b44e6c9d1f3a2f066beaa6%2F55657724578-ca1d11a658-k.jpg"
+  },
+  {
+    "id": "7bc0cb1cc3ef20fb4c2ce7",
+    "title": "India remains New Jersey’s top global economic partner for third consecutive year, report finds",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd094bC1yQm92SXJFQU5EWFVYX0pxMXRLcjFhQkVOU1FlMlMxeGtlOEY4VFlPak40RDFxdGc4ekVta1lSWUZmNEpFc3poMmpuOWJpUmJMMHVHTERlNHN3cGZVV1ZYME9SMjF0UlpmNWhwT2VPeklUNkR0cDlZLU9pOEoxWTVzdnd1UVZvRG1waHNaWGRtTkhySTI1WVh6cXBGVzcyYWFSVUlzRTRPaGZjeG9IUmZPODQ?oc=5",
+    "source": "WRNJ Radio",
+    "published": "2026-12-12T09:39:12Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "53d2177048c89928ac8914",
+    "title": "OpenAI launches new model amid growing calls to slow AI race",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NX1NBN0I4eVFJTEpXUkNmUTVLRzVGNTdKX21sMzh1dGMwV3QwaTRIWHRGUHR0b2UxTGpWZGFsVWc2a25RWGZXQ2lBM3pfZVZvVUpUNDJRM2hWUmxkNm9j?oc=5",
+    "source": "Tech Xplore",
+    "published": "2026-12-12T09:25:49Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "2e2fea1f80d6c5d2012ddd",
+    "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+    "summary": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured hundreds, damaged houses and forced evacuations.",
+    "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+    "source": "NPR",
+    "published": "2026-12-12T09:18:01Z",
+    "category": "World",
+    "topic": "NPR",
+    "country": "",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7000x4667+0+0/resize/7000x4667!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc8%2F5b%2F17d519194361b6e25c072bb72b54%2Fap26346283460442.jpg"
+  },
+  {
+    "id": "be2c12ada6b9e73f5ec2c6",
+    "title": "China’s Top Trade Negotiator on Record Surplus: “We Want to Buy, but They Won’t Sell”",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPemxNcWNtMlI5U0tUTGhleDduR1RGNUdGdU5yenlEYXU4c2g1Sm56YVR6SGxNbmlHVFVQLUJ3UG9reHZiZ2NhN1lYbXllNk9wbU51RE5FcTU4VjFzYVh2T3dkVEY4N25WN0NnNS1fdFFwSElZMU5IX3VOREhhNFlncldZU0NmRmVUWDF5LTZfWGdZTlE?oc=5",
+    "source": "The China-Global South Project",
+    "published": "2026-12-12T08:43:50Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "3dc512f6ed40f90206f521",
+    "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+    "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-12T07:42:08Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6220/live/84d6cd00-f5ed-11f1-8981-cf290249d81b.jpg"
+  },
+  {
+    "id": "2656565e2176864d083aa3",
+    "title": "Torsten Slok’s : The Year Ahead in 13 Sparks",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OOUpqQTF4SDYxTzdMZ0pQc2NXeVhwTW4yNTVxUHFyTGxOdmZhWG9ZZlVNaV9SbzVQNUVjVDRCemJ2Z21oaGY2c29GaGo3TWdCY01ZcTFLUUpBZ0NOMkRKVVNxLTRtWlpMNkhNOXRJYkducS03dER1elAybw?oc=5",
+    "source": "The Dark Side Of The Boom",
+    "published": "2026-12-12T07:30:51Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "d09bce3ae2642e2f596ac7",
+    "title": "Airline Profits to Fall 68.7 Percent by 2027 as Costs Outrun Record Revenue",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeDAxQmZ6cXRudFV5YUxjZDVxc29iMmx3UXVPOVRZdE5KXzEwUDZBMUlQWHowSGxWQzQtXzlFTHRoLXNhdGtfYUNVMG9mSm4wSnNCU3VJVzVYOWM2MWkwWHJubGU2WVZqUkc3Tk1DOU1MSE9JTVF2emFmSFF5Rlhwb1JRcDBrbE80dXpjbmkydWt5R0tPekh2ZzZqNkFYOS03bGxxR25xMVNSeDR5?oc=5",
+    "source": "CEOWORLD magazine",
+    "published": "2026-12-12T07:07:34Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "ec19603e89f86c61327140",
+    "title": "Riyadh-Miami chamber eyes new investment corridor linking Saudi Arabia and the Americas",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTWxRdENIZzloMmREZmd3c3gzM3Q5MWlxckRFbVZLQTFlaGpfM3k0anNtOFdfSXNmYVROVGgwQTNjTzVnWldtME9zNHoyVnNpSXlSTnQ5amdrT2p2RE1UaXlzNkhsbHNLOHZxODhkNWlhUk93RkNFMmoxRkZjRXZ4OTI0d3pDTWtLMHZhRjBfa2c5VTVmeWtYV2xtYnplMnpieUlFREVUWTFHRFVZZXFnY0VaUTViRktDQzh0QjBuUndyejBEWkl1dg?oc=5",
+    "source": "Arab News",
+    "published": "2026-12-12T06:54:29Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "7a52610d4cfbb8f3f12bd1",
+    "title": "Franklin Rising Dividends SMA Q3 2026 Commentary (FRDPX)",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU2VielI5UXdQV3hpVGFTanVtTGUyeGk0bnc1X3JNWmZlcGpJVHp2LXozNy1qT2JnVnRuNGlqdEM2SWlQVlh3cUFINlJFS0Nfb1E4TkdXd1dCemlpaDlZdHBJa2xWSElaZ1NYMWlWZXg3UlVqQXRDTzZIS29kckZIaW14SHZSY1d6eGp3WXRjRW1nSjg?oc=5",
+    "source": "Seeking Alpha",
+    "published": "2026-12-12T06:50:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "6f60da043da5e8d8dc37f0",
+    "title": "[Global Markets Calendar: Week of Dec. 14] Oracle and Micron Earnings, Plus Rate Decisions From Three Central Banks",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15Uy1WTjR4UDJackl3NUFUdzBEcG1HRFVhQXFDTktjbGo0d2dhc1dkWlRVMTBNVlVBMk1Wc2preFBQY3ZrV0R0RDc4UDUyMlZ4NnZFMkNuTWRVbEVLQjhPZQ?oc=5",
+    "source": "www.theconnectmoney.com",
+    "published": "2026-12-12T06:48:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "a3a2e2408f296a0adc6f13",
+    "title": "Cra international officer sells over $531,000 in company stock",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN0JqUzRWVmhPaktlM3ZKWmpvN1hKcGJmNUhCQThpUTd6d1B5MHNtSkUwWUI0SlN2SnFwZllmM0tCVTBELXJVeEVpc0J4SUI3d2pwVzVKQnczNjFGdS1lQmxaUWNMLU9vTEJMQXRvVncyZFIyY1hsUTNIVjlfY01NbWRWLUtlNXdwOWtaTXF3LUE5V0ZjYmVYSkN1a2FBQ0tmdW5mc3BWNmJmYXVmNjdKNzgwTkhTbzFGN3JlLXpXLTVRbWM?oc=5",
+    "source": "Investing.com",
+    "published": "2026-12-12T06:44:37Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "50366b7f7c561a56dc8463",
+    "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+    "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+    "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-12T06:02:14Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg"
+  },
+  {
+    "id": "ca87558896d427adb8536c",
+    "title": "Senate passes funding bill to avert US government shutdown",
+    "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+    "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-12T03:54:14Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg"
+  },
+  {
+    "id": "74795f291eda55adc14105",
+    "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+    "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days. Moore, a Democrat, became the first governor to issue an e",
+    "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+    "source": "The Guardian",
+    "published": "2026-12-12T03:13:27Z",
+    "category": "Technology",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2f22eca456281d6088b05ae9dcba8100"
+  },
+  {
+    "id": "d7213b5d495b7d6af41709",
+    "title": "Developing an innovative startup ecosystem.",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE43S3diRFpKOXZQVkxiZ0JnNU5OVXZBYS11eFJYYjIwb0xJQmlDY3pRRjhxNU5Pd2FPSXRQQXg2VmRLMVVBaXZuYThEa1NUel9UYXd4TW1ZWnNfNUl3SHhZWDUxaVZoMFR5Vjl6TGszeXRMay10NDdqSW5R?oc=5",
+    "source": "Vietnam.vn",
+    "published": "2026-12-12T02:55:15Z",
+    "category": "Technology",
+    "topic": "Technology",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "79658f36efaaa66c5c4a26",
+    "title": "Weslaco's Mid Valley Airport Generates $17 Million in Annual Economic Activity, Supports 100 Jobs, State Study Finds",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwdVczXzFaMlhGTUw0emlfc0dsRF9Fbl9sYVlJclhWaVdXMVZkODhEcnYweEI3MFB0ZXhkTXpTdWRVMGY3VGN2aTNyNnp0TUV2WjRkUnJhYi1QRENfN0F1NUVPMi1EY2JaMUpiNEY2dUM0em8?oc=5",
+    "source": "Avi-Go",
+    "published": "2026-12-12T02:38:41Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "df05d0eab28d87d7c457a4",
+    "title": "OpenAI Delays Consumer Hardware Reveal to 2027, Fortune Reports",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcndwbjEydlhlVTIwQjRtdmNudjU4TEt6S1dkRDlqSlVhS3RRZ3VFODRWaHR0d1RoVE85TTF5X0NpZlZpYkhtRkZ6djJ3VzRuNGRrOGUyQ202eGd6dHJXX0N4ZmFVSjhlY3EwbE5vRERzWUQ2R1FxcDAxeEtMWXdpcVVWcjZDUE5wTmFpRzNsdjV0VlFlTEdiQUlWbkt3Wjly?oc=5",
+    "source": "Global Banking & Finance Review",
+    "published": "2026-12-12T02:27:37Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "a96e6e179fa2365c7ecf99",
+    "title": "Lie-flat beds are coming to Cathay Pacific’s regional business class",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdGw2WXUyMG9HcXEyNWpsZEx3V09qbm9zSUtNeU84S1RyQXhNY0NoLUE1ZFBISEIwMU9KYzNYTnNiUWZicjVZRWt1c256bFFoU2FKaS10eUx1Mmc3OEpMWkJ4b1hmS0FyY3NxVjZNZzFtYWhPQU1FVk84RzI5Sl82V0tpZEx3bEdHaTFMVVF0WTJITjVkMzdSVlAxUURxWi1LbmtzWE85WkNxZkxlUnNFV1RFbkZoaHdqMkJaeDRDRTFTLXMw?oc=5",
+    "source": "Travel Weekly Asia",
+    "published": "2026-12-12T01:26:59Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "965922785f88724e1a57ce",
+    "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+    "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+    "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-12T01:25:30Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg"
+  },
+  {
+    "id": "6913132630c2d33749086e",
+    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+    "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+    "source": "TechCrunch",
+    "published": "2026-12-12T00:11:21Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200,675"
+  },
+  {
+    "id": "2f0994d87590ddb3af2d83",
+    "title": "Brazil’s Congress approves another fiscal package by Lula to curb spending",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVFltSTAwVHBEX09jbFY2RVQ0RmR6UTNQSWF4azNicm9NdWlZQXpoVmUtV3ljekRZcU5POXBpb09zWlF5Z0YwdUI5NEZnd3ZwZ0R3Y3lBTUUyaUt3NTRXRXJ1SURZRHRMSVo0VGpnQ1JUT3dmSHQtUFpsbEphYl9PbG1JLW9xTVlycDJTdUx6V1NmTVNHOWJ6X29MUExuUQ?oc=5",
+    "source": "Audacy",
+    "published": "2026-12-11T23:48:00Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "24de12483964a664bd3ffc",
+    "title": "Xi puts AI job risks on China’s economic agenda for first time",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWGNYbUh5dW1FdHhObnlkX3o4SThfbUVxdWFoLU81YzB2OERWS3ktaUZuckdEbE9CZ3hTS3Y2MGE1QUZ1OFl0WGVpM253d0pfR25QbWQ1TmZoTFphQjkzQXl3M2I4OW92S3pZcmd0VTRFc3NpVWl5Rm9Od3hwV2dvQmx4MGhsZw?oc=5",
+    "source": "The Japan Times",
+    "published": "2026-12-11T23:43:00Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "23d416d9ffbb290c1c06b9",
+    "title": "Bluemeteor Launches Autonera to Automate Product Data Management",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVEhqcmN6dkNiZUdaeHJpVW8yMGFwUnBlUzJINmR2dnplbUgzVm5ITWxIUmJ2SFpvbElYVTFVU25kX3YtaTRIak9EeWhJTE9lcnNqT3c0cHhHVjd6LTlNY2FCVWJxYms4cVdua1NCTkJORzlXQWk5ejhxRVFORHMyWGR5WkJDcEdFQV90N2E3LURqeEwtalYwZUNiZ1VOR1Iyb0RaT1dtdlBVcG50R3FkbExDNWM?oc=5",
+    "source": "HPCwire",
+    "published": "2026-12-11T23:19:43Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "bf81f85f80fb0163437bf6",
+    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+    "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including [&#8230;]",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "source": "The Verge",
+    "published": "2026-12-11T23:13:05Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "e1e8fe515de75a3064c0bb",
+    "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+    "summary": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead.",
+    "url": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
+    "source": "NPR",
+    "published": "2026-12-11T22:05:31Z",
+    "category": "World",
+    "topic": "NPR",
+    "country": "",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7892x5261+0+0/resize/7892x5261!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Ff3%2F545cf03b433cba69004895810640%2Fgettyimages-2308807486.jpg"
+  },
+  {
+    "id": "d37307f71a2ad6b0dce7ca",
+    "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+    "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+    "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-11T21:49:15Z",
+    "category": "Finance",
+    "topic": "BBC Business",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg"
+  },
+  {
+    "id": "27f4c2a978b7c78c933f3e",
+    "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+    "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express cards are significantly faster. They advertise a 4.4x increase [&#8230;]",
+    "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+    "source": "The Verge",
+    "published": "2026-12-11T21:30:00Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/microsdexpress.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
     "id": "d3d12ce9908fa365c220fe",
     "title": "Ryanair reports data breach, affecting half a million passengers",
     "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
@@ -46,6 +418,18 @@
     "topic": "NPR",
     "country": "",
     "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
+    "id": "23b974c6e66a1161813ccb",
+    "title": "NASA Launches Foundation Model to Support Medical Research",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdGVpekhQMEgxQndGZWhiejhPWWNiNnZlR2ZkWXdCZTllVTY4NjN1a1BVblJkOFNYeHNUYjE0UENnWE1TOUpkVHU2dVRkdXl1Y2pWWHVyOVZLRmh2T00yMkY1bHNLemJNUWFna1RvTkRhNGFuMWpOSEhOTmwtcjRfNWNMUTdCYnJIVW13eXM0ZGZVVTZxWGNtVkd1bWJ5Z1JCTXpJ?oc=5",
+    "source": "HPCwire",
+    "published": "2026-12-11T20:51:05Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
   },
   {
     "id": "b9607d8d5cb242be04a1c3",
@@ -118,6 +502,30 @@
     "topic": "Artificial intelligence",
     "country": "",
     "image": ""
+  },
+  {
+    "id": "16a823a6c55d23eaad88e6",
+    "title": "City Council to vote on revised Lufthansa flight funding deal",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcHlLVEFQUUNOZzZ1azFhREE4SWhqSUtQcmFpbjRSZE42X29qbndCLXVPSjFtRlg5Sm9kYXJxNFpoeHJndXZQMEZjbHNSNi1faTE0MUltUG5rUm9EMHJ4T3ZVdXJ1WVZkMW95X0RYeEplaXBPUjNMN1R2THlxU1hSbTRrbThPYTZnekNJSVJubU9tamVlcnozQTdkaW53aFFUeEt4TkZCcnQ?oc=5",
+    "source": "WSYX",
+    "published": "2026-12-11T19:37:05Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "494d059b2ae15664f35f2c",
+    "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+    "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
+    "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-11T19:32:10Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/717e/live/440bc720-f599-11f1-8f17-fd95af60f585.jpg"
   },
   {
     "id": "b09249df9fe648011131d4",
@@ -204,6 +612,18 @@
     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8066x5377+0+0/resize/8066x5377!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F70%2Fe4%2F11db280343ecbc5933637d148bb5%2Fap26345480003586.jpg"
   },
   {
+    "id": "98d4fdf8140fd2bdebfa5e",
+    "title": "Goodfin Opens Private Market Platform to External AI Agents via Model Context Protocol",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU185aTRaMFBYeUd6a2ZHVHctVHVsSkJyV1lab3dKR3JYMllwZ0tnb2xTSGNrR1M0by1wbEc0cERqWnZUS1REOEhlYi1aNWNOVC12ZnJ0cnBLV1UyX2VVblJiTHJuVUFCWVRrdHNQNUtheFFVVzc5NVlrY2lJM09sM1ZJbk1vMVFHZkhjVFZiZkhhUy1hemZINGVFczB4Y1dNVUFXclI1Q25xNTJSMVY1bDUyVQ?oc=5",
+    "source": "FF News",
+    "published": "2026-12-11T18:22:39Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "dd1ee5a58556f0008cad31",
     "title": "Strengthening bilateral economic cooperation and preparing businesses for EU membership",
     "summary": "",
@@ -264,6 +684,18 @@
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308381214.jpg?quality=90&strip=all&crop=0,0,100,100"
   },
   {
+    "id": "a710a1e8b6ad0c57f471a9",
+    "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
+    "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
+    "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-11T17:48:41Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c88/live/eb652920-f545-11f1-a11e-7d1d67700488.jpg"
+  },
+  {
     "id": "275f890031b60c847cde28",
     "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
     "summary": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
@@ -288,6 +720,18 @@
     "image": ""
   },
   {
+    "id": "8b162f9beb874a5326283b",
+    "title": "Hawaii's economy shrinks in 2026 as storms and federal job cuts take a toll - Pacific Business News",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOalRFWVI1Z3BmRTAyb0YzMmpTWjhLcWs3TU13bWQxWDFuVk9tWHp6NVpWaHBaRUxtRjB4UG8wUVFzVVRfNkh2cUdTTTBzYlhaTkRTdmNvQ0o2M1MyZE1GV3V4aHlSaHhnRV95YzN0cENpV2ZZUnZ6YjFzMjM4UlE1cWUxTm5JLU82cnJIUHRDcnc5cmVob3ZBZXFn?oc=5",
+    "source": "The Business Journals",
+    "published": "2026-12-11T17:28:00Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "1f1a73720ae5f5932d2eb7",
     "title": "OceanFirst Financial (OCFC) Trades Below Tangible Book Value Despite Strong Post-Merger Capital",
     "summary": "",
@@ -296,6 +740,18 @@
     "published": "2026-12-11T17:19:09Z",
     "category": "Finance",
     "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "fdbdbb8e797ebc60ff9983",
+    "title": "UW Winter Commencement Dec. 19",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5neTFnbk1JUFNrNjlqUC0zeUFTUGV2QlVKQkJYUXNvUGZwbF9oM0UtcjdmYnNLcVhPVTU3NGJoM3p5M2dKalowdmd2TkxNbmhwRmpjbXU5TnNRZmMzZlVDWGRhYTdTT1pjMDVTZFV3aEpzX25aZFBj?oc=5",
+    "source": "University of Wyoming",
+    "published": "2026-12-11T17:11:27Z",
+    "category": "World",
+    "topic": "Americas",
     "country": "",
     "image": ""
   },
@@ -348,6 +804,18 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d18/live/83573150-f57e-11f1-9aeb-93c1e64a38f2.png"
   },
   {
+    "id": "9081e9662c6341b2d3adff",
+    "title": "3 Dividend Stocks That Make Money When Companies Borrow and Investors Buy ETFs",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZGRJSU1oZ2Z1S0hqOVhkRWJ3ZjNXZzlQcThSQUlRZzh5RmdWYUt3N1V4aTFqQTJaUlBfWGhYaDRERUIyR2NheEVGVHdtLVE3cE1JR25xbDdvUWNSOHdoX3BWMlVGbTh0N1ZKaUN4eVFqbGhmQjBaUXdSR1RIZzdpQzR4ZkNGVWRKell6bk5MSmYyWjVWOTBMdFJ1Ny1ocVh1RUFXSXBYZWNMRU45OUdoOFBsWnMzZU5yZ3IxUEp2Zw?oc=5",
+    "source": "24/7 Wall St.",
+    "published": "2026-12-11T16:17:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "b827c50a7456b365e039a8",
     "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
     "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
@@ -382,6 +850,18 @@
     "topic": "TechCrunch",
     "country": "",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1158432130.jpg?w=1024"
+  },
+  {
+    "id": "5b978a3946afac03a5613b",
+    "title": "2026 U.S.-Africa Business Summit Concludes in Mauritius, Advancing Trade, Investment and Strategic Partnerships",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90dkFlb1lTR2xTMGxDZUI4TmtONTF6Um95NDduQnJLeUtXLVU5UkVjcnlsTWN5Z3JLYVBaeUU2VlZFTXhrSzIxRXVGZ3JJa2g4bFpxeHptalhzZXc?oc=5",
+    "source": "allAfrica.com",
+    "published": "2026-12-11T16:04:23Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
   },
   {
     "id": "c1722b12c9f656b276b04c",
@@ -456,6 +936,18 @@
     "image": ""
   },
   {
+    "id": "4a36e39a2f45a68a9e24f9",
+    "title": "Remaining Bullish on AI Stocks: NVDA, VRT, AVGO",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcDVwZjVlOVJETnkyTDV5RlpKZnBJbHhiNFNqSlBvX29hcTAzVmxnVTVPUXlWSWRtU1ctN0V4YmF6NkstRXdUeUNTQkplaFZnSVcyU1hQTVhEVGgyakRsWi1fcDJBb0ZKUTNPUTlFSTJLb2J6YU9sMDl5UmgzLUZDMzhqZ1pIalRwMDNXQUR3VHNkM3NxMmVmLWYwRDI5a0NoN0E?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-11T15:15:00Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "35284842b33da97c95fae3",
     "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
     "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
@@ -480,6 +972,18 @@
     "image": ""
   },
   {
+    "id": "e1366500b32f43a650b66e",
+    "title": "Velnexoria Capital Accelerates AI Strategy, Plans Early 2027 Launch of Nextrix Intelligent Financial Research Platform",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPUTVmbUs3OU1hMXRXQzRDVjNRNnBHMFAxT20ydWI0N2V4Qmo4c1NZUGhyUTdfaWhxbFlKU0ZFY3hGR0VxTlNKbWlCemE2UUdUREFQUXRhdF8wemNpSUJxdnJRUmZKckJQc0FGUS16U2JvT29uZldSRU9ScGE5dExaNlUtSFpQb1p3YnMwUWRxU3c5UDdzYVhELWJMdEh0ZlBYWHRQaUQtNkNnVmNwT0dVQWV6SmxqYk9SWlVHYUhMaEJWdGNWSHdlblY3b2JoRklLN1d3SFd3blVRaThwdlJJMFg1Q3ItVDZoWkxpMVAxSjZEMVhkSzExYkFXbDdfUQ?oc=5",
+    "source": "USA Today",
+    "published": "2026-12-11T14:55:02Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "d7aaaf0ca260d63b0e3daa",
     "title": "AFC and AFC Capital Partners to Invest US$306 million in Gridworks to accelerate electrification across Africa",
     "summary": "",
@@ -488,6 +992,30 @@
     "published": "2026-12-11T14:47:36Z",
     "category": "World",
     "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "059272ceb3dd8aca3d5fe5",
+    "title": "China’s growing retaliatory toolkit",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42dUVDaS1GMTVFZFRJY014QlI4QVdRdnMyM3ZvSlF0SEUybXF0OHRZNFVCV0hoZ0ZibURzeFJ4UGN0Y1h0N2xlNjBfM3VyWXJ0VkhGWkRISnZITXN6UUpsSFduc2pUaE1MUHhlUWxWeFUzNVRaMnhNRmpR?oc=5",
+    "source": "Brookings",
+    "published": "2026-12-11T14:46:45Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "f1b3dc7eeda0751e806729",
+    "title": "Stitch Fix shares surge after first-quarter earnings beat and upbeat revenue outlook",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPclBFeDVXVXRDRVhuSVJwOVpKVEdOZ19nRS1qeWNCdGMxY0xmbkRJdTRsSDVWMzVXSXdKa3VrQURkV2IxejBGcTBKSmpTYUhBUEIzRmFJaW5vTXVuQlNFWlc5VWlsTno2VGVWdnk5WnNrVEJNSHhmdzMwaFN4Nkh2dEF1UFJFVVZRWEtWVVUteVhIekhydHVySXRjaTg4WVdYYU91WjBRemRSZEJTbG5aQjF4WEk2RTNhVjdfdnRHUlVIMVMwMGM4TUJzZDVZalBHZHdjUW5SVjQwNFlJYlBYckFYWExreWZSNUZF?oc=5",
+    "source": "Proactive financial news",
+    "published": "2026-12-11T14:45:00Z",
+    "category": "Finance",
+    "topic": "Corporate results",
     "country": "",
     "image": ""
   },
@@ -524,6 +1052,18 @@
     "published": "2026-12-11T14:03:53Z",
     "category": "Technology",
     "topic": "Technology",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "0e939bb695eb4996403559",
+    "title": "Africa Newsletter",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWVpKNEVZX0lsZWNfZEZjeENCZXlfbmtZMHViZ2tES29QOHlDai1HZUlCTG9zdEc5eGhYZS0xMFNua1RCNnNsRDVjcWU0S2p2N2NqSEJsQ2RmSllmaUhieUN3QWh1b0RYV2RrVjdMWTlSWHI4YjhTOFB0elhRNUV0LWNHZjI1T3JyWm5NQmxYS1FMNm8?oc=5",
+    "source": "Milken Institute",
+    "published": "2026-12-11T14:02:59Z",
+    "category": "World",
+    "topic": "Africa",
     "country": "",
     "image": ""
   },
@@ -588,6 +1128,18 @@
     "image": ""
   },
   {
+    "id": "705315cc9571eff5b4edee",
+    "title": "Building together: Getting tax right in Middle East joint ventures",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObEd1anVZSkkya0pPT21yQWpOVGdmYUJlanctTlVsbUxzOHY2TzFKY2Q4cElqU2xHbHdNYmIxVVhVc2htSVg2ODVpbVNPc3AwS01WSmhWYWpfNXk4VXhLUUVaMTB1UGxHSk1kaS1uMlFnYnNBOWxvWGRHdmJHUHNqY3ZWMmpZb1lwZjJXdkdEWlUzNktOMncyLXJ2WnVhYVlqaUxIRjFvckJLaTV1NGp1d2dTNVRTcjFzbUxXQnlSU2ZEVVlzSjlZVGpLZw?oc=5",
+    "source": "Deloitte",
+    "published": "2026-12-11T13:28:46Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "f9622d2e9db789b068d1f5",
     "title": "Real Chemistry acquires FIFTH ELEMENT",
     "summary": "",
@@ -632,6 +1184,18 @@
     "published": "2026-12-11T12:55:03Z",
     "category": "Finance",
     "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "f3c302f1b6f9d105f7c732",
+    "title": "Week in Review: Meta Loses EU Data Challenge, TAK Launches to Bring Up-To-Date TV Data to AI Tools, and RTL AdAlliance Signs Up CANAL+",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRjF6MUJLLUIxYjRNTlVFeHV5ZUNCRXNLMVdRbmJmRWlkM1NzY0wzeHplZ0l5cGQtOVRzd0Nubnd3YVE2b0Qxd1lRc1RLUVJDSTk5NkxBWUkwR2pHaTlFbTNNeWQxdHM1NklOYjNQQWRuU0dKYW9qWEl2Y2dwMmdMZHYzYUp6RGRCZDE5ZjNBNkV2N1pZcWc5R0xaY0ZUM0pROUJUU1NfNUtodUV4ZjZYeU9GSzh2SEM1bHRrdEh4VlFZTEVvQk4wNkpSWF94LVdkanIwSDRYOXZSd2ZHVEFqZm1YTS0zUUNydFpxbzlqU1BycGdZOU1z?oc=5",
+    "source": "VideoWeek",
+    "published": "2026-12-11T12:47:37Z",
+    "category": "Brands",
+    "topic": "Brands & business",
     "country": "",
     "image": ""
   },
@@ -948,6 +1512,18 @@
     "image": ""
   },
   {
+    "id": "fbcd958ef0133e38efb692",
+    "title": "Courtesy call on Foreign Minister MOTEGI by Mr. INAGAKI Seiji, Chair of the Business at OECD (BIAC)",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2NHhQbk02eXJ5Y0o3dThvM3NpaG9oSWY2QTVyNVA5Uk5EZHhVY0N2Y2ZEazVuRVpyVHJ3MVRWWDZSMFVFd3lhNERVU3hxdGtQc1VLU2xObHpmQVNrNThGX2ZsRHB5bGJyclprRTdyZ2M?oc=5",
+    "source": "Ministry of Foreign Affairs of Japan",
+    "published": "2026-12-11T09:19:07Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "03924a6d8d581a599b751a",
     "title": "36Kr Global Middle East | China-Qatar Economic and Trade Cooperation Dialogue Convened in Doha: Unlocking Lucrative Opportunities in Automotive, Technology, Logistics and Finance Sectors",
     "summary": "",
@@ -980,6 +1556,18 @@
     "published": "2026-12-11T08:15:38Z",
     "category": "Technology",
     "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "939ef7662d830af2ac46bd",
+    "title": "Honda Names Mahito Shikama as Next CEO Amid EV Losses and Strategy Shift",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxbFpJMzFIZTVqUmszUEJ6NVhCeDcybjRfdmFpSVpQY056ZzZvZl9RNkZEeFpyS0M5ejg2Z21Ia0dKZ2x1enROSWFaSlluUERGVjhhT2JlUGZtLXc0WkZ6YXhzLXlsUQ?oc=5",
+    "source": "TechPana",
+    "published": "2026-12-11T08:11:46Z",
+    "category": "Technology",
+    "topic": "Technology",
     "country": "",
     "image": ""
   },
@@ -2196,6 +2784,18 @@
     "image": ""
   },
   {
+    "id": "767d574de1d32e2aeebc36",
+    "title": "Watch CNBC's full interview with Goldman Sachs president of global affairs Jared Cohen",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYkQtcmp6bXBqQkxDblJma3hOTjFoRzhBeGc4N2RsOW9HRFlkZDB3S1BFYU5MYi1NXzRhRHQxVU53RXIxTzU1dktoeVQ5RXFhazJVeG5XSldXSG9maDlTT1J3bnJHSFN4WWkyQnhoYUw0UU80RDhaYy13Vm1ZX0hLWHFfdEJydm5wOE12RkFyZ2Q4bWc2Q2hyenkwMllscUg2UkNsaDVvT01oNHY2Y2laNTcyV0RVbXFGdlJUSFpZb3FQc0YzX25n?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-10T13:40:00Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "417295d05db2ba2007e845",
     "title": "SNPS Stock Rises 9% Post Q4 Results: Should You Buy, Sell or Hold?",
     "summary": "",
@@ -2218,6 +2818,18 @@
     "topic": "BBC Business",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3a9/live/b75a9070-f49b-11f1-9cf6-916ee17e48f6.jpg"
+  },
+  {
+    "id": "4672adcb7aa6adf908ce3a",
+    "title": "Togo Set to Make History as First Country to Seek Sovereign Credit Rating From Africa's AfCRA",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdfVlcwRlk5eXhrWG83REVVTTlWZ0t4MklqaXhVZkZMZlhQcUUtWHpsWlM2N3V3MnBwYWlULVRFd1lkcUNWQXhEeFlnc0hoVnN6Q0g5VHN0RXhGQUkyajhpR21HcTZWTHlkY0tDeVc0RHp0RUNtd0tWVmtQWUlZSTJlZGNLYWd6MzlhOHJCZmhNaVRPeUJrRUxBQW1sRElpdC1BWG9FNlJLWTBxancxT3lDa1JydzlXNXB0XzQzcHlhb3d5OG1BWTlsWmpVdw?oc=5",
+    "source": "The Voice of Africa",
+    "published": "2026-12-10T13:24:57Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
   },
   {
     "id": "411a6f3bd658d10f9b4597",
@@ -3156,6 +3768,18 @@
     "image": ""
   },
   {
+    "id": "4ad231bd10224c1de78a22",
+    "title": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWnVYY3NWQ054Y2x4SUo4c0pPYjNULWdWeG52cHhNXzFSaEQ0aWVRM0lmQWlBMEc4MF9fX1NtTEhJNWQxLXJoR3RQeWlpelZoa3JnY3VKb1FIaS1FbXhlZlN3bU9CWTMwVzlOdVJwc1NSemYtY3BMZHpuMlJCZFpuRTJrZTFWT1ppMU1EWGl3?oc=5",
+    "source": "WSJ",
+    "published": "2026-12-10T02:20:00Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "25770a92abe6820f74621b",
     "title": "AI attacks targeted at least 17 US states’ unemployment systems",
     "summary": "At least seven took their websites offline after spikes in claims by deceased people and changes to claimants’ details Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, the Washington Post and the Associated Press reported Wednesday. An official in an aff",
@@ -3178,6 +3802,18 @@
     "topic": "TechCrunch",
     "country": "",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/11_16x9.jpg?resize=1200,675"
+  },
+  {
+    "id": "c852686812dcbba88ff42c",
+    "title": "Asia Pacific poised for resilient growth, but gains remain uneven: Mastercard Economics Institute 2027 Outlo..",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQLWZXRjJ4QXR1VlNVR1l6bHh5QjNBTV96TG5HcHJ0ckVNZkxiOHVwODcxVHFaVzhKQjkyNWZ4Vk43Y0J2eTI4MWxidk1TaVFOT2VQZ18xcjdybTJ3OUlOblZRRDdkVndqQjFhQjZwWlhOOG0zRHNvZ2htWnJTT3ZrbWNuQkhsVXI5ZWpCeW0wNDVxVWFRWV9nNzBfV1c0dnpKRGRlWDM1dWdETnR2WVNiTThlX3QwZnUtbjlkR0h4blNPaHZKbkhyRTNGVFktbmpoZzRtNVNIRThpZVBFRFExLUtRV3NVQXo1S0NQZnpyYndCcTI0OVF3UENFTEvSAfwBQVVfeXFMUC1mV0YyeEF0dVZTVUdZemx4eUIzQU1fekxuR3BydHJFTWZMYjh1cDg3MVRxWlc4SkI5MjVmeFZON2NCdnkyODFsYnZNU2lRTk9lUGdfMXI3cm0ydzlJTm5WUUQ3ZFZ3akIxYUI2cFpYTjhtM0Rzb2dobVpyU092a21jbkJIbFVyOWVqQnltMDQ1cVVhUVlfZzcwX1dXNHZ6SkRkZVgzNXVnRE50dllTYk04ZV90MGZ1LW45ZEdIeG5TT2h2Sm5IckUzRlRZLW5qaGc0bTVTSEU4aWVQRURRMS1LUVdzVUF6NUtDUGZ6cmJ3QnEyNDlRd1BDRUxL?oc=5",
+    "source": "ETCFO.com",
+    "published": "2026-12-10T01:43:04Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
   },
   {
     "id": "cc387e175644d3b4468d8e",
