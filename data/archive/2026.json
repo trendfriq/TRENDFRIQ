@@ -1,5 +1,185 @@
 [
   {
+    "id": "c3b3de301092ad17d3c01b",
+    "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+    "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+    "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-18T02:02:10Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb7/live/38baabd0-b7fe-11f1-bc1f-3f186ca4140c.jpg"
+  },
+  {
+    "id": "ed8a5757601367526572be",
+    "title": "Asian Stocks Rise After US Tech Rally, Yen Weak Ahead of BOJ Decision",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeHBLczY4dWdOU3RPc2xuZ0pMQzFha3MzcURJdWpOSUJzOFU5dHVfUHFFY3BYZEZXb0V0R0xzeHJXYWJLZG5nb1lCWUhubTNEN2RyQUVUUHNoYks4RFRYYWpFV21kc2Q2ZkIyRmtFd3NjOW1sdFdhT3pfWW5ROGlwQ0dHV2VYNWNjZElQUU9abw?oc=5",
+    "source": "Global Banking & Finance Review",
+    "published": "2026-12-18T01:56:51Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "7746de6878ba81a6a938a0",
+    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "source": "TechCrunch",
+    "published": "2026-12-18T01:32:25Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800"
+  },
+  {
+    "id": "19a6b5fb8cba925f38d18a",
+    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+    "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "source": "TechCrunch",
+    "published": "2026-12-18T01:02:00Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675"
+  },
+  {
+    "id": "28a32fd889d8252ff6b23f",
+    "title": "US Under Secretary of State Jacob Helberg announces resignation, cites 'Pax Silica' as proudest achievement",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa3RWZ0dILUpqN1EwU1BEZkJBOXhTZ2YwUmxiU0pUMXNkTmVkM3N3SGJUV3gwSVFvR0Jrd3RDQnpKVjhyb1F6UVVWN0M0U1lPc3VkTmhOMllGSkFrSHlrQTAzWmI4a0wzRGlvTjlJX3BHaDFRbmhNRzBKTXBBS09ab0pjQ0hsckkxOG1nVmFnaG1ZNHFqSHhkNkVQVnk5d0tLcm1ZNmVrbnNoRGU4dU1CVmIwSkJxbTdFY1lCVldVRy05eW1yeEhCTUJ2Rk1KeEdNMDdXb211WWNVZU9sdmFvTXlBbDlBN2w4Q0RnQQ?oc=5",
+    "source": "ANI News",
+    "published": "2026-12-18T00:40:00Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "e53cf84bf1adf7cdec04c2",
+    "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+    "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+    "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-18T00:32:48Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg"
+  },
+  {
+    "id": "431e360ddb81651528dda3",
+    "title": "Africa and the Caribbean get down to business",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWUJZb0Q0OER2bjJLdFNXRDhlY2xqcGdHY2JYY1hYQ3NZUFhTaS13YjJrTkZwZVNHTkhaT2hCT0xhQ3h2eG9LTUFFQkNpTGdFSl8tTFRSLXl6N29MX1VQcDE3UlVrd2NVeDZncHdKY09Pa1ZfMDlLY195ZkV0SGRyNmZYWjluaWp6b3ZQeklUYmM3NGlHY3M5NU1lS1NjdC1GUk5kVg?oc=5",
+    "source": "Mail & Guardian",
+    "published": "2026-12-18T00:13:33Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "9b4a4d981623ed2d37e37b",
+    "title": "The Zacks Analyst Blog Highlights Barclays, UBS Group, ING Group, Banco Santander and Deutsche Bank",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOT2VuQmxVRG11N3l1S09BNHJVa09ENmJ4eE5ldEh4MTduWEVjaV9Nang2THFDQXBpbGJtUFQwR0t2ZXpBSFI3MGRZTllKbHUzOERYcVB3VW9hdy1fOGtjTHg1SmZqTGMxbzBVV1lYWmVpeHR5U2dwNzNxaU1vekp4SjQ4M2xhQnpNR0JEU2xDeS1SbU5LZHhJS2xYM2tzZzBMaW0yeUN2ZTdvbVpXWlBsWUI4OUdldEZnRzMwdVVMWm1McHlUeTFzMmZtWk11UkNnb0lreXluWHpVV1c4YnZPdlV1ZVktQ2RhVGJ0TE42NFlwaWRGb0t1dlFiSWRvZXRSei1YZGZKSVZLcFNkV21N?oc=5",
+    "source": "The Globe and Mail",
+    "published": "2026-12-18T00:10:29Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "01e3cb4434992eb609d1bc",
+    "title": "Amazon versus Walmart – the race for faster delivery",
+    "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+    "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-18T00:02:50Z",
+    "category": "Finance",
+    "topic": "BBC Business",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg"
+  },
+  {
+    "id": "4d8bb0f52ba8242cf826d6",
+    "title": "Why some cyclists run red lights - and what could stop them",
+    "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+    "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-18T00:01:55Z",
+    "category": "Finance",
+    "topic": "BBC Business",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e86/live/80c0f6b0-fa0b-11f1-83aa-1be806eb3ef7.jpg"
+  },
+  {
+    "id": "c8544cdd83d950cfe5dae9",
+    "title": "Lutnick Takes Direct Aim at Bessent Over Export Control Blame, Exposing Rift in Trump Cabinet",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VTHZLbmFGMnlnNFFJZzNyRVlpTWRxWGlZTVlQVDV4QkNybUdHa1phWnRldGZ6eTR3bmYzTG5LRWtuUmxFUXVBRlRQN2I3QWExTnZZYzRUYkh5UUdUTWxyRzRnVnY?oc=5",
+    "source": "아시아경제",
+    "published": "2026-12-17T23:57:38Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "f112fb3b211856ecd4d298",
+    "title": "AWS for Software Companies AI Day - Leonardo.AI",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nekxKa1FNZ0RQQ3llc0IwNjRsOHlRMEhQUGY1NWJkSUZaUXY3MlFYN0tYdG54UXJNeUtSSWNyYXFIQUxUSUk2LWpwdXcwUFowM0V2Qkxzd3B2ZDRCay00?oc=5",
+    "source": "Amazon Web Services",
+    "published": "2026-12-17T23:07:40Z",
+    "category": "Technology",
+    "topic": "Technology",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "12dee5560a34cf2c0e9e88",
+    "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+    "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance [&#8230;]",
+    "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+    "source": "The Verge",
+    "published": "2026-12-17T23:05:35Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "ddd84a515280649b2e06ae",
+    "title": "Netflix will stream the World Cup in 2030 and 2034",
+    "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on [&#8230;]",
+    "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+    "source": "The Verge",
+    "published": "2026-12-17T23:04:20Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "b8d4eae197285160b80ebd",
+    "title": "Turkish business elite warns of national decline as confidence in Erdogan’s policies falters",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaG9ac2hUMk53cE9va2NtNXVWdnBaWkR1Ty12bWpyOEhaMUoxaW9oVkgwMEIwUnlWUktNRmg1Sk9BekNfSUR0QXB4RGdLd2p3cHVDSG9paFJjNFQxcTJHZmpFMW5RXzBzcHhNNU5sTnRCbkg4dkhMZXFjN1hpYm1sMFRpS3lDdS14anNsd1lMX3pERXR4M0V5N3AwdjNmRDVsSkgyQ1VseFVYLWVVNXh0a0QtU0VTR180cDlrY09faEtnb25D?oc=5",
+    "source": "Nordic Monitor",
+    "published": "2026-12-17T23:01:01Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "92a3a67a6a2dcc051846e9",
     "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
     "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
@@ -120,6 +300,42 @@
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0,0,100,100"
   },
   {
+    "id": "756de6601ab326bf636385",
+    "title": "Cboe Global Markets Announces Date of Fourth-Quarter 2026 Earnings Release and Conference Call",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNUZjS3FDSUVWX0tZZTUzcVNEYUhQZU9OUkJjazJ6X1B4Q1JGbTRrdE05el9VMmhBUnBwSHNvdHR4R2F6bk9mM25KcVh2bWxxNTZjRk5mNDVpSXpnc2QwbFc1VDM0eDNYWGktb1J3V0kycVdCVlByRW9rYWZFdjZzc1h0dTVfakZxUnVfTEpHOFNnenNkYmNRQ3RocG1rbWlmZ2hhczEyRHVtTGNoMUJTZExYbWZ4NkxaMFlpS1ZKdnhJS1BRSnBxYWVZcnllSWxIZEtaa0JSN21JUmhiZTFpNml0Q0lncEFOTEt3?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-17T21:30:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "77bf92bdd90310b9416e08",
+    "title": "Miles Davis Archive Acquired by NY Public Library & More Music Deals",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObm1VVTRFbklmMDRTWENzYzZtZXhuMDg4VDFnY3lIUW9XTFkxZ3YxendwMC01dmN5Z0NlbzhaMWxYT0ZQdG9oaGRqVDQ1Z1V6MjEwU1RGYVlkbmNhQ25GUEZjZ3N1ZmFIY21OaTZENnN3bmFNMTM1R3BscHMwOGVUVllaSF92aGo0Rmk4eVVjVVZmbzVZd1E?oc=5",
+    "source": "Billboard",
+    "published": "2026-12-17T21:28:54Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "a9c00dcc7aad7ac4889cb2",
+    "title": "Nike misses quarterly revenue estimates as China weakness drags turnaround",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSGwwYk5vTnBCcGo0YjFQa0gzWW9PZE95eDRmQ29qdkxyQzZCd1ozQTFndXAwMk1iLXV3VFJfTFZBcWg1WWJTeGl3YW05bUVwU3ktZDdoSzQzZVluc1NOXzdsWlZSNFJnUHNBdDJPX1lncWVrZzN5TEllYmtHM2NHbWZ0Rmh3bnVmZ3JzVEJPb05DMlBuZF9uYXRRRXNNRXZ0OVAw?oc=5",
+    "source": "Global Banking & Finance Review",
+    "published": "2026-12-17T21:22:23Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "8b76c9ab02743720f7e053",
     "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
     "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
@@ -204,6 +420,18 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/275d/live/79c77e30-fa54-11f1-8842-a7f17367fb32.jpg"
   },
   {
+    "id": "07b6deed93a6acafc4ab5e",
+    "title": "What to Watch in Canada–Asia Relations in 2027",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQjJ3eTlxakNCcFdXZXpSOGl3eW9kazNQcFhuNGxvWENNWTcxWE5qSVpNUmcwcG45OVV5ZjMwcDRKd1Uza1JJM0VrUGdhdWlWNW01WmFiaWp4NnBhN2dsZHJyTThZZEZxZGVuUkN2Y1dORFZDM0l3ZXphdWRUOGRYS2Zn?oc=5",
+    "source": "Asia Pacific Foundation of Canada",
+    "published": "2026-12-17T20:48:50Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "564842a5091a9dcd093c5b",
     "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
     "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
@@ -252,6 +480,18 @@
     "image": ""
   },
   {
+    "id": "4dfea2aefcb0ac397022e2",
+    "title": "Alabama's Manufacturing Sector Gets $900M Boost",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQXlmd0xfUVdHNGphdHgxODVQdjQ2WUpMZE5UUjJrTUdvcHVtem5YV3ZNY2p3SmUxVzdhb0pORDZnVC1tdEh0SWVNU2V5UDRHMjRsWk9NSXd4SGRvdXJ2R1h5TXkyZEM0SXZpdVQwSjZBU1AzS1FDRkhFYl95MTdVMWsyWllZRkNWWC1mcEZYQ0RrSlAzVDlfVGZZOEhXZ1BLUmp3YjZGUnNzcWpGMVgwUjBncU5nVlpRUmp5SkVnTXpKTHNuNUNiVlhjTWpFUQ?oc=5",
+    "source": "Business Facilities",
+    "published": "2026-12-17T20:06:34Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "a4b671a4dff51c5c75ce5a",
     "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
     "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
@@ -262,6 +502,18 @@
     "topic": "TechCrunch",
     "country": "",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763"
+  },
+  {
+    "id": "12652ce4685bae106868e9",
+    "title": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOakthSUVDZVR5QWxLVHJBU0xxUXhsUjJIbk1LWHhwMVY3T25WMkpvemF0WmFlNnZMTDhaSnIzckZSYnJqUkhVT2tUVHd6eDZJQUxXTHhOdmdkLW9MTmh0MlZ2c08tRHVZQW81dUdpS1hkRXVob3J6N19hdVRRN1pIbi1VQ2ljZUtrZjhaT3VpS0R6cl9YYW1hMHA5OE9GTjV0bkpEdWNnMnBockhvamZiaEtEbzBFX3F4MldOallmTkhCaDUzeURVU0ZUNHk4ZmtVTUR1ODE1dTVVOUdZbzJ4TF93eGJOVjBUYU00ZUhyRnoyVFFnOVlCUldubktpWVNw?oc=5",
+    "source": "Rocket Lab",
+    "published": "2026-12-17T19:54:35Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
   },
   {
     "id": "63d8af9cb5af2e2712dac4",
@@ -312,6 +564,18 @@
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0002.jpg?quality=90&strip=all&crop=0,0,100,100"
   },
   {
+    "id": "3e3de4cc962c91e91f6095",
+    "title": "CME vs. S&P Global: Which Financial Data Powerhouse Has Better Revenue Trends?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRTJETDFKc2tqbGlJeTJhWlpQUkY5M1FjQnFqNmVlY296LTJKSXY2X25mb0JTalVqbGlpS0tJeEF4bkJSNUN2TFJPSjdVZ3AxY2l6UGpKZE1Bbnl3aU5iRlBaTURSZHFURHI0ZU1SNEpWQ25HMUExbFRQWEdLZlhZdG5IS1lWVm9nQUhVbW9wNXh2ZVZGNVJxMnpUdENoNjJnWEVXQy1VX1VtZw?oc=5",
+    "source": "Nasdaq",
+    "published": "2026-12-17T19:15:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "3f8b95418299c18c11c753",
     "title": "The Middle East’s hidden cancer epidemic is a gendered crisis",
     "summary": "",
@@ -334,6 +598,18 @@
     "topic": "TechCrunch",
     "country": "",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-1.47.23-PM.png?resize=1200,632"
+  },
+  {
+    "id": "52f27785d72962f23570eb",
+    "title": "CME vs. S&P Global: Which Financial Data Powerhouse Has Better Revenue Trends?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSnRCQnBDOHg1NkRaUTJJVkl3aXRNNzNYVlZWNXN3aEFSU2xoN1BKMjVwVzhiVnZ3elFWdW9lSE44MjNVMWVuRFJwMlBKWFVkYnJFVmRUYnlhc2xRa0R4WjN2RnpqTWpuM2R5dkEtYjk4TEstM3ZYRHZKQWY3VGFhWURkSzdHR0JIem5pY0l1dDVjTExkdXBDMlhlOFNCaF9HcHZGTXh0LXhENVJoQ3ZVWVlfS2lGQzE0NG5xYVRCaTlQZ1RzcWg4?oc=5",
+    "source": "The Motley Fool",
+    "published": "2026-12-17T18:55:01Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
   },
   {
     "id": "5b22c120811876226d9e1e",
@@ -528,6 +804,18 @@
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Suno_Spin_Presskit_Hero.jpg?resize=1200,675"
   },
   {
+    "id": "c6116ec522483c0ca2071a",
+    "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+    "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
+    "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-17T17:26:57Z",
+    "category": "Finance",
+    "topic": "BBC Business",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b4/live/1214fc30-fa32-11f1-b7e9-fba478f7680d.jpg"
+  },
+  {
     "id": "0a51283cdcc6c016d8c36d",
     "title": "BP Trading Arm Drives Significant Earnings and Reduces Debt",
     "summary": "",
@@ -536,6 +824,18 @@
     "published": "2026-12-17T17:11:51Z",
     "category": "Finance",
     "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "c3afc7de8ef649aa878192",
+    "title": "Rocket Lab completes $8B acquisition of Iridium",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WVXp0UngwNG9CbHpIal83c3dsbmNvTGphbTJxQWpSbkt6M3R2RXdmR051ZktuMVMzNjVPMTlCSDhwYnk3SVJUdUlqb05qTUhFRDJpS2ZEYVZQcm5ybWozN1YyTHY2c2VtYm1rZzNvcHpyQmo1STBYLXdJRFZRdw?oc=5",
+    "source": "Virginia Business",
+    "published": "2026-12-17T17:08:04Z",
+    "category": "Brands",
+    "topic": "Brands & business",
     "country": "",
     "image": ""
   },
@@ -588,6 +888,18 @@
     "image": ""
   },
   {
+    "id": "f01b211f30e0af1c077275",
+    "title": "Oxa Welcomes Specialist Growth Investor Verdane as Shareholder as It Continues Rapid Commercial Expansion",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQURpYVhic1pGbE1pRFpzYWZPVDgyWEdtWFhTaWZhWTFCWFpDNWlPeFVodGVOTWRGYW1JX0ZKWEttbU4ydXdvWDFaemQtOWlqcUxEX0lQN2h3V1RqaEExMmJ4clBWUm9YS1RsNktFMno5RkpmZVZ4cEY2YTl5QWJwZ1ZxOURiOWxmckFBSGRDU2ZUTEdVNWY2T29qaXdpOFNMMnc?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-17T16:42:00Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "1ebfb561c4b70e101b5876",
     "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
     "summary": "Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decision Mark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite company. The opposition leader called the penalty a “slap on the wrist”. On Wednesday, the conflict o",
@@ -634,6 +946,18 @@
     "topic": "BBC Business",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg"
+  },
+  {
+    "id": "01227cc1cae62dd526be70",
+    "title": "WATCH | What will shape South Africa’s economic fortunes in 2027?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb3phb0Y2UVJ4RzE3LTVDTkljd1gzYW9PNV9KeFc0SVBsVEcyR3UyOU5MMUZET1pSN25Za04tWjdwN0pDc0VDcnNfbEgtN1FKbHRGZlhoVVJuODNnVWloTjZ2eTVwdVl4WHB1RmJ4Y3l2NXJaRjRSQTBHR1NKRDJOSkVMNXZrUDFFSGhZclBXb21ZamY2VG1sTnBVNGw5aTZ6a1ZGQWc5RnBLVlVE?oc=5",
+    "source": "Business Day",
+    "published": "2026-12-17T16:29:35Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
   },
   {
     "id": "420d8676b423d56ee79dad",
@@ -714,6 +1038,30 @@
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZDI0N1ViY1ZiOHliM1hVWkNjcjFuNkxTS2VmRzk4QkdnODJjQlNZa3ptSmpSRll1UzNTb1JsbWNDWl9EVVlUM09rMm01NkZ1NFFPakFMVTZoVVRVZWlIQXVKR2lZTEpNT2J1Q2NkaWJnM3ZxZGs3VXQwOF9tbklUTHNDc2FCRWl4OUhtenhMRTljLWQxTnd4LTc0UmZmT3ozX3doZHgzSERZT20wSVAyb0QzUTM3RjEtTmJkLXg1b0EyYzRhZVdNcVJmY2dsZk0?oc=5",
     "source": "StreetInsider",
     "published": "2026-12-17T15:29:12Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "16c59cd2907bc6d0320487",
+    "title": "Team.blue Acquires Majority Stake in OtterlyAI to Expand AI Search Tools",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYlgtLWM0Q3BfX2NhTFhBRzc3cmtFT1JrOUxUbXBYeW55eklod2E2X0NKNXhEWG1JVE1nSW9UVGNTRDZIcmRhOVBISzhpX0VJYW1kclJHekxqeHRfaDhZRUtFdTJPU09qZXZ4cll6V0s1T1l1NVI0aWpGdHp3NGZEekhvVlY5RWxCS2Zxczl2cG1qZk5IeHdLMTRR?oc=5",
+    "source": "Unite.AI",
+    "published": "2026-12-17T15:28:09Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "816dac41db868ce285c1aa",
+    "title": "What Netflix’s World Cup win means for the TV upfronts",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX1ZCVWVYWHh6X0U4eUx2eE9JbVNWem9pVmNFbkVTdTE0Wjh5TV92OFRmdHFwS3dMcXZyNUR1SUZidjM0aGt1dTZ2UG5LUWt2NWUxd3I5OFVUQTZFVHM2eThVeDBYaFdFNml0cFFtbWZaTEFKQ3prU2FVSjlQcElpX1oybDMwcEpub2p1YzRnQmNpem9qSEJJ?oc=5",
+    "source": "Ad Age",
+    "published": "2026-12-17T15:09:00Z",
     "category": "Brands",
     "topic": "Brands & business",
     "country": "",
@@ -910,6 +1258,18 @@
     "topic": "The Verge",
     "country": "",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/1a24c08044126-screenshotUrl.jpeg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "e3992707b9fa7d2d091d30",
+    "title": "Google launches Gemini Titanium for advanced cybersecurity defense",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTEhMbWdEcWthRHBsaFVjUkpjdkNWd2dVUF9VUHFiN25wYUI5X0w0bk5qRVdrejFhYno5MV9ObkVhTzlQcE5OTUlzalBvUjVCV1RBN3VpX2VoUkV3aGYxUWNUVE9IeHRTVDg2MU0wcEtNZHpOeVZxWlpnUkg2ZjBCMjR2S3BJMEFIajRmRzVydFNER2loVXY3R21qQ1g?oc=5",
+    "source": "SC Media",
+    "published": "2026-12-17T13:59:37Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
   },
   {
     "id": "909e314e3fcfb573a6fa90",
@@ -1116,6 +1476,18 @@
     "image": ""
   },
   {
+    "id": "0a69ddd724a32e26630819",
+    "title": "European Central Bank raises rates by a quarter point to contain inflation from Iran war",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcGpOTmhtRU0waXU1SXZaVEZCNXVYcjdXMENxa0xxc0ozeTRPSTE3SW9JejljdEd3dTVIOWpLM0ozR3I1N3VZblA4WktxcGNIZkgzQ2hQY0RQcU1IMUp3cWcwazVTSm5PZ3IwTEptaFFmSTFCU0tfUkxIXzJPRHhfSW0wWjVuWWl6NldlMEZzTjU0bU1vbUJkZF94enFtcEdJVjVRdVBCQTY1bDRKdEdiWS1XM1o?oc=5",
+    "source": "Audacy",
+    "published": "2026-12-17T13:18:00Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "2e4d7e40a4f249324240b3",
     "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
     "summary": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users Business live – latest updates The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to make changes to its app. The EU executive body said the Chinese-owned platform had neg",
@@ -1256,6 +1628,18 @@
     "published": "2026-12-17T12:33:45Z",
     "category": "World",
     "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "995c69a966271be8a8b437",
+    "title": "META_TITLE_SECTORS",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVXl4WVhBc1hMUmpMLU1lRVhTV2JweWxHLVgxZ2hTY0dUMmVJcU9zTTQ2bWdJLWgwR1g2d0ZwQUkzYkdidzhXLUlBYWhPMVpXd1RBM1hvWFFlclNfel9wSjVTekN0ZkNRSG5Wa29XZkE5akJlV2w1UkFFRndGTHN4RGpXMVc2d29mQUxReQ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-17T12:23:53Z",
+    "category": "Finance",
+    "topic": "Global finance",
     "country": "",
     "image": ""
   },
@@ -1428,6 +1812,18 @@
     "image": ""
   },
   {
+    "id": "0fbef1f4b49ee427950720",
+    "title": "India-EU trade deal: European leaders hail 'mother of all deals' as Macron, Meloni, Frederiksen, others welcome ‘historic’ pact",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMW9NclZEYTNFQXFZclV1a3k1TGtiTTFmNGt3OGpRSVd5SjF5ZXZTWFhjM196bGVqcXZNbFVCdWNqUl9xN192VnFGRnczbmpldTJvMGppQXdfS2p3QUNrakFVeWYyeVVBdmROVV9sMk9tbGU4UEc4bkVNWFdMOGRxaHFLMUVsNklzSTI2SGVBcXdkc3NnSElteTFtd2pKdXBWcUVuSGlGSVZNWHhZRVBfMXdKblJ4TFBva0JiNG5Ra1ZWdk5xVTdQd1hCWmtJMmRET241Y1Q3Y1lYUTQ0T2IwTC13NV9tbHZOdmxOcWdUeUttUHB6QlYyRFZJOGZ5dHc?oc=5",
+    "source": "The Economic Times",
+    "published": "2026-12-17T11:43:57Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "0f5e40b76ebddcc7915927",
     "title": "Taiwan hikes benchmark interest rate to curb inflation for first time in three years",
     "summary": "",
@@ -1448,6 +1844,18 @@
     "published": "2026-12-17T11:32:58Z",
     "category": "World",
     "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "f5128265b5a95c06db5970",
+    "title": "APAC Transaction Banking Outpaces Global Growth",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qQl9rM3JIT3hkZHFlM3hWdFdCN3pwX1p1WU9PWkF4VFhBNW1NWjlJRFBLSUhVLUZRQV9EZFJYdVhSbUNmX2RNYVRIOG9VUXlmZl9fN2ZtZWhpSnZTZjlrdWVOZjZaYlk2Y1lGTGR0VktCbG9JZFhieXg4RzRBZw?oc=5",
+    "source": "FF News",
+    "published": "2026-12-17T11:30:00Z",
+    "category": "World",
+    "topic": "Asia Pacific",
     "country": "",
     "image": ""
   },
@@ -1498,6 +1906,18 @@
     "topic": "BBC News",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/409a/live/1c8687d0-fa12-11f1-83aa-1be806eb3ef7.jpg"
+  },
+  {
+    "id": "1092cb96f54d22644c322e",
+    "title": "Biodiversity: Can Africa Turn Its Natural Wealth into Economic Power? [Business Africa]",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQzdQc0dSY3NIZjFpSmY5VmtjWUtVbDVKUTFGelN5XzB0M0NiWTFFZVU4ZzV1aHk1MjVTZFVwOGtwRlQ1MnpNZGlUWXRPVjBpOXMxWkstZGRHai1jV0lMWEgwbEFFaE1CUVd2WnpROXhlcFZINmNiRjMwa1l4ZVVZZUFDTEZUNU9QWFY5VVlqVG5wSHh6NDlhbmVUS2V1SXNrSW1VQUlzY2hEVUdvWVVyMkI1a3htWWxRTkNqb2h3a9IBxAFBVV95cUxNWkoxSWE2RFR6cFFoWnpxeEpDejBvTG9ZMVh3eUdidmZKaDczTUd4MDRGR09CSG5oUVpIRVlsazkwZ2MySFlxTVJSTDB5X1VqRHpEbk1sRlJ3amZQQzQtTzVlTmVqQV83U0VBT09EbVZLenZ1WEphaHZidV9TUmRZOEVJWVZSSzN5SGRkYXRqYV9ZSmxRNEpoMXl3d0ctR1RtemV2TmRZSi1WY3lhWF85WXhBenJYS0dhMUFtOXBrMnBpY1NZ?oc=5",
+    "source": "Africanews",
+    "published": "2026-12-17T11:14:44Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
   },
   {
     "id": "bf9366b9f695abf5f59496",
@@ -1558,6 +1978,18 @@
     "topic": "The Guardian",
     "country": "",
     "image": "https://i.guim.co.uk/img/media/b88e2831b2f292773e136fbee85a4675dd921a1b/1362_0_6829_5463/master/6829.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ff49b049bdfe3ab96fc941dc05ba393f"
+  },
+  {
+    "id": "0c1b5fe86b5edeb1f8e605",
+    "title": "team.blue buys OtterlyAI to bring AI search tracking to 5.6M websites",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42MWZ0VExUaERseF9fR1JfQWZUOTNYanV1R1pMQUhPV3Z1Z1ZtU2pXSGVJZUxkdXpPTjJnRUlFVEp4LXBiblR5YTgyZEk4cnJieGlrT2g1WVpRVTBIeTZyRHozRlM5YmJycWNfUDE1QWoxRlAyZHVadQ?oc=5",
+    "source": "The Next Web",
+    "published": "2026-12-17T10:59:05Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
   },
   {
     "id": "63cfa04e8668d9c8ebcb47",
@@ -1668,6 +2100,18 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee45/live/ffa83c90-f9f7-11f1-8fa1-a54610e984de.jpg"
   },
   {
+    "id": "8f744d9e5ccb06b742e49d",
+    "title": "2026 in review: The sports business year in deals",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdURMM3hzZUNwRHR6SThnQTVkem9rZmh1YXlKNHVVWkpUeHpYdVJpMmNmblRKb3BWT3RJX25tX216dFJ6WGs4OThGZFpWT0VmSWJjRlpGSWRqUGN4YVZTWjFrbGh6NzNRSzhyU1MyWDhCS3N3cFZWM09OR18zbEpfT1JHOGRZbjRYN2xHbXVRTDZsQzFUaHFVLTZfSWdJNF9vdzZjRWlKYmNpczI0YzZ3cFFueHhHNDBhSl8zaVI4cUd6RWdoQ1JxclBXQkY5eGhFMlFybDlDTm1UNm8?oc=5",
+    "source": "SportsPro",
+    "published": "2026-12-17T10:08:58Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "114f877197fa559c2b988c",
     "title": "A company has been hacked and my data has been stolen - what should I do?",
     "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
@@ -1774,6 +2218,18 @@
     "topic": "NPR",
     "country": "",
     "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
+    "id": "42678f6a394adb85b60710",
+    "title": "Is Cuba next? Trump ramps up pressure on Havana",
+    "summary": "As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.",
+    "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio",
+    "source": "NPR",
+    "published": "2026-12-17T09:21:11Z",
+    "category": "World",
+    "topic": "NPR",
+    "country": "",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7640x5093+0+0/resize/7640x5093!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2F93%2F81ef1d0441ebabade33bc4a2cee5%2Fgettyimages-2276690657.jpg"
   },
   {
     "id": "0acd46aa86f19c31a3f9d2",
@@ -1962,6 +2418,18 @@
     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNbWhhc3hMNnhqRngydmVsSUpRVi1NVm16NnNWM1VSUUgzYXFneWdfamtzOXZveHY3aTBQOXFrcDNVOUd3blgxdi00STJKWXdOajQweHV0ekVkdzdlM21LTUFqNDNmSXgxLVNPWnhPckY0eFk3dllXbjBFZlpNbFlRRW85TFR3bVplaHQ2Qmt1YkdtU3l1eHpVZnpaMFNNMFJTVDh6NGRqTkpENktJV0t0cnNBTVF4U3phTGtvSi1wVXllTmdyRGZQZXRjd203d09PWEE4VWhqZXFQRFk3M2psNTlDMjB1VmFZbXhaa2lPR0psblRqMUZzOW4zQUZCazBtdXJ5NEpzbTZidUQySzBKS9IBlgJBVV95cUxOLUs1bWJoZnVPcENfYkh6ZGFUbmFwS2I3WVRBQXhZOTI5SkNSMWhmemh0cTg5ODZ6c1RFS1VjS2xsNW1GODlkZFNBT0x5Tm9TdjhLd2JwWXF4eDlvNk1KUGxaNmRhX2c3eVBMYmtxbEdlR3pzTER4ZExnV0lRT3J5eXlGNGN0elF3S2dHcFNXVFp4WWZ1SVd3R0RsZTVwWXJDbS1JQVY1cVlkM1BFVTFOSlBsZG01cWtyMEZheENiekt2VUVhcHpsc0hLdGwwd184NUxBS1FNc2hzRzVCb2Q4Y1RodTFpZVlRU000eWljNTMyWGg3Nzdua0hMcFdtLXFiT1o3T0ktQm1OMWo3VjdFTHdZcHVOZw?oc=5",
     "source": "The Manila Times",
     "published": "2026-12-17T07:21:24Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "30333cb7a22d1e74e81a5b",
+    "title": "AppLovin makes $1.5bn bid for Criteo to accelerate e-commerce push in Europe",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdmJJRjU2U3BWdS05emtPN0UzWEppWFA5bUFpWkFyaGxHT1ltRUVnYUM1QUFMMUhwdGVzV2NKZ21JRTBIUHEta3l1ZG1RSjM0M1lqZm5JN0laU3Y5bmhaSGFLOXZyTlI0eG1UdzFLUTZXd1FaanJLLWVIdkdtSGlFQS1NRmJLT1pnRkFZTGdnLXVRN0V4M3ZyLUNxclJqR2hVenhVSXZzaVRyR1FvWU5PZDNKNG9peEtiUzJlQ2E1QQ?oc=5",
+    "source": "Performance Marketing World",
+    "published": "2026-12-17T07:18:19Z",
     "category": "Brands",
     "topic": "Brands & business",
     "country": "",
@@ -3384,6 +3852,18 @@
     "image": "https://techcrunch.com/wp-content/uploads/2025/12/fervo-geothermal-site-at-night.jpg?resize=1200,675"
   },
   {
+    "id": "32de0819cc948f49022d91",
+    "title": "ECLAC cuts Latin America 2026 growth forecast to 1.9%, sees 2.4% in 2027",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRkwyaWFYVTVRNGJTMjgxTHVzOEhwbjI4akhaeG1xNkwzUkVmMkJYc043aVdfU1pXa0xuci1vOVB1NEg4ZldzRWhpOUFYaFRGMHRlS2V6cWpIeDZUNnlyM2FoaTlUQi01cDBESlBCWFpSX21sSnlwS0ZmMHdOcUtsaTBWek9XM080VjVEcDB1Sm05TTMzX1lMREh1RjExcnc?oc=5",
+    "source": "IntelliNews",
+    "published": "2026-12-16T17:11:50Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "4ec609543ac0102acebe51",
     "title": "EU Unveils Circular Economy Act to Boost Recycling",
     "summary": "",
@@ -3540,6 +4020,18 @@
     "image": ""
   },
   {
+    "id": "8f9be7f80c5b7d4b8028c5",
+    "title": "India-EU FTA: Who gets what from the 'mother of all deals'?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNXhfeHNJYlZQemRCVTlkYlBUMzVmTXBUTDRCbVU2a25NZ3ppUERKbkp6N1JCUy1QejU4LUpNekQ5enFqY2h4WHlRNkpKcG01amFjdjNWV0hsdmlWUjdlWXNDX3BpUFFjYnk0bHNDZ1FjSTJpYWVJMS1oRGRRd0Q2eEY5NlZMQ3AwdEpxbkVUbUcyMklGbmxjMUM2Z1BTNmJvQzVwVTVlcDVPZ0lob1JOSjhGbW55WjdQUlNFSUZtRdIBxAFBVV95cUxNcFUyY3pCbG9QcFVQcFQzMDJzYXg2THFxNjBPWmEwUHJydmhxLTRlcGg1TGl3VGdhdHlMRFlFN20xTDhaU3RwM2M1dmdIT2lzZEJBN2lEbEtiY2p2ejhWNGZKRDdlblhUUkdLZFdzOVA4cDVUa3gzX3U3OFhrTTJlOVJrdWwtRktjLTJUanNZRjZuZW9veWZ6QmtUNWR1TXE5VGNrZ3dxVWNwUHNVWDBEVWlsT2VCcjB6cmlvaXpYOHhvNUZN?oc=5",
+    "source": "Business Standard",
+    "published": "2026-12-16T16:07:50Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "c3ed8950af2c64d5ea5675",
     "title": "Coforge Positioned as a Leader in Everest Group’s Software Product Engineering Services for Hi-tech PEAK Matrix® Assessment 2026 | EquityBulls",
     "summary": "",
@@ -3548,6 +4040,18 @@
     "published": "2026-12-16T16:07:45Z",
     "category": "Technology",
     "topic": "Technology",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "13f1dfe90c8599ef89a505",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZmhyV1dhYW4wa2RHLWwxUnZJNDUwT1N6bzBRbi1fOUpFcTNYcEFDdWk0enVOdjVMd0E5MmVFQml0NDVwZmhmRTJyR19HN1h3WmJlc201aWhMZVktaHAya1JuREpJX3pvMFktVTNHdmU1UUQ3OVB5SVRYZjNiUl9yeGd0ZEcxWkt5dzNVZWZwV2xBT2JuQWhIQW5DMzRGcFhCejZzQjlwcjA5ZnVFSUVSVA?oc=5",
+    "source": "blog.google",
+    "published": "2026-12-16T16:04:25Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
     "country": "",
     "image": ""
   },
@@ -4632,6 +5136,18 @@
     "image": "https://i.guim.co.uk/img/media/afa236bfe8a45f18d8ca6433ecba4efe1cf87f62/1388_228_3268_2616/master/3268.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=80f1118538245b487a93463da73c2238"
   },
   {
+    "id": "80e2548cbac9dca6dd3b0d",
+    "title": "Economy Watch Asia: December Update",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVlJkZHNCY0N2OUVTSnVRX1BUR1FYZ0JDVkVmV3FCWjZPWVR6NHlndlRPZDUwVDBOdEFiSElTdVA4WkRZLXRISjRGV1dxZ2VsajRVY0ZzN2JaOUh0SkVYb2pMZU91RGdIeDloRWI3c3c0NVRHVDNyLVM0dngweFFBRHVPZ28wNE9PU3NKaQ?oc=5",
+    "source": "The Conference Board",
+    "published": "2026-12-16T08:00:00Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "4c6f6af70b5ac954e6332e",
     "title": "Tesco plans grocery deliveries by drone",
     "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
@@ -5158,6 +5674,18 @@
     "topic": "TechCrunch",
     "country": "",
     "image": "https://techcrunch.com/wp-content/uploads/2026/04/Craig-Piggott_Halter-CEO.jpg?w=1200"
+  },
+  {
+    "id": "d1cec0ea9500bb8b4d7cbf",
+    "title": "756 Million Jobs Across Asia-Pacific Face High Exposure to El Niño Climate Risks, ILO Warns",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdTQzbzkxQ1hiS0tOQzdYVmR0Y0R6LWQ5VmRNaDZXVTl3OFpzLUF6bS16dmdDd2l4Z1JhM2VScWowQnZwY0ZFZWFSQ1hfWDJaaXFVd2gxUl9IcV9ncTFiWEFLMWp1S2dBVnlPcWo2SjUtekdaeDgtM0tpZ3JuMG5Ha05peGE4cGFfWE9WUFNycHAxVnZSRGNZSVNpeWVvMDE2d1dWS1d4elgzR0gwNlEtYWhYT052QW5LRDg1cmxqRVE2bnp6azBMRlN6YmY?oc=5",
+    "source": "Fair Play Talks",
+    "published": "2026-12-16T00:17:27Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
   },
   {
     "id": "210921403214c304211690",
@@ -6216,6 +6744,18 @@
     "image": ""
   },
   {
+    "id": "7a82961558b7acc211e126",
+    "title": "McKinsey appoints Slava Byrka as Managing Partner for Ukraine",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb2tBa21OS2NUQlBWeUtTRXF1RnRNdzQzWVRLNlp1Y1FaNE1ab04xTTIzeUh3Q194ZndwQW9rR1U4RVhSU2tSQy16WExiZkZlZ0k1TjJLbDcyUXMtdFNRbmk2TktISzhuNnlhcExGU0t4VC1LUFEwUC1GY2tnX2dxdlpwTnZMZ2p2a2JGWC1QLWx4YnNJR2ZkZ1ZLMkNoUl900gGmAUFVX3lxTFBuM0FsdEl4ZkRqRUNmZ29Eb0Y5b1F3MGNPbUtZQVRWc3QtZFNiSnZYZ0Q1eE1NeHdlNVcyZS1tUGJRckxUZi1hb2dpRWdKVnRCc0h0R2VJdzdPcUd5djhzT05nZ2hOU0pBTW5NVHJjaEI2MTNEd0Nwcnc0X0ExVDVUTnZfRExCZnBUbkR0S1pmMXBTdzRsd3BGUWdGdWxySC00T1p5WWc?oc=5",
+    "source": "Consultancy.eu",
+    "published": "2026-12-15T14:11:37Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "2f833277792ac8b79f3d21",
     "title": "Tesla's self-driving system approved for whole of EU",
     "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
@@ -6924,6 +7464,30 @@
     "image": ""
   },
   {
+    "id": "371198229db3491b8f1b9e",
+    "title": "Global Self Storage (Nasdaq:SELF) - Stock Analysis",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQTJhamJOYzllTTNlQUlwd3plaDhjUUk5WHduVm5seFRoN0NxTUJHekpGUzh6YnpfSlVYeTVVN0k3T25XUkVFeFdRS2V5WTVGZk5XT3JoeWt3dGo2YUIwNnBSV2hVR2dSa0dkRlQ3YkZ2NmgteFE4SjZucjU5dTdqQw?oc=5",
+    "source": "Simply Wall St",
+    "published": "2026-12-15T08:00:00Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "ed91918f5b257c7df00f84",
+    "title": "JBT Marel (NYSE:JBTM) Stock Forecast & Analyst Predictions",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WYjhTbHkzTFVTdmZLS2NNMm1iOEwtVlp2V0hMaXc3U2ZzX0sxYzEtN04yY2pMNGFfLTlUVWwyVFR0UUlrNlhQRXozUzNTUXphLVYwOEhVaTE3N2hYcm83cHlCYTdyQUJxQ013alN3NVBhYzY2b2FRR3A2WFo?oc=5",
+    "source": "Simply Wall St",
+    "published": "2026-12-15T08:00:00Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "328397db9bcc8b05d5a8ee",
     "title": "Burnham plans to embed AI across UK public services and economy",
     "summary": "NHS, schools and councils would use technology more widely under 10-year plan that also seeks to ensure human oversight Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’ AI must be embedded in every part of the UK’s public services and economy, Andy Burnham’s 10-year plan will say, describing the technology as a",
@@ -7032,6 +7596,18 @@
     "image": ""
   },
   {
+    "id": "bdbf2346ef2054049e8606",
+    "title": "Oracle Just Crushed Earnings. So Why Isn't the Stock Higher?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkVwVjJFOHVBTW04b3ZrVGNVX1hXamFZYlpGWWx2ZU5mOFFEVWdiNERlc252X3NzWjhSRmpzM1B3bUNDQzE2bk5GQ0RsRU1YbzZKaV8wYndQdEZtb1Q1OTNNbGpSTWw5Z0dCOUNTLVI4Mk93WUFFV1NqUEtaSjcxZVI1d1czRjVPTDU3ZlNB?oc=5",
+    "source": "Nasdaq",
+    "published": "2026-12-15T05:20:00Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "a591c79fa47d340a832257",
     "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
     "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods, shooting dead one of Adele’s friends who refused to walk any furthe",
@@ -7124,6 +7700,18 @@
     "published": "2026-12-15T03:35:51Z",
     "category": "World",
     "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "38d7fb5e6f799ea922fb3f",
+    "title": "Indian Inflation, Record Trade Deficit Keep RBI Under Pressure",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQjVnTDZjel9jN0ZjUHBFVG5WWFZJQXpqVHVUR2tqLWRxRVB2bVhaMW9uVk9iU19YYUtmZ2pPWVdPSDEzLTl0NzJFQ29mUVhVME91dzZ1RV9KUkFhbENCVDY3eXdGYkxPclYzUlRFQmlXR0xtVl85WU5hUFZORFlOTVhNeTNsdnV5WC1uUFQ4SjNVVFhNcEpUUzJMaUlmVUpqNE9QcHZqU3NnVm9yRFUwSjZn?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-15T03:31:00Z",
+    "category": "Economy",
+    "topic": "Global economy",
     "country": "",
     "image": ""
   },
