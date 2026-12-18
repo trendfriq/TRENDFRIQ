@@ -1,5 +1,209 @@
 [
   {
+    "id": "a6e5a764e5dc6f4a235d5d",
+    "title": "ChatGPT’s Skydive voice control is now on Windows",
+    "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [&#8230;]",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "source": "The Verge",
+    "published": "2026-12-18T23:04:08Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "aec9b3356666164c21e036",
+    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+    "summary": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
+    "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-18T22:41:40Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg"
+  },
+  {
+    "id": "459b9f1e320ff2ad340c5e",
+    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported [&#8230;]",
+    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "source": "The Verge",
+    "published": "2026-12-18T22:37:33Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "e13f37a123aeebc79f811e",
+    "title": "Tether AI Research Launches QVAC Grid: High-Performance Open-Source AI Inference Engine",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRmc4MU9neXhnWU9OQ1hJbkhTSG1tS2tnUGo1MlZod3BpeTY1b2p3N2FkRDJ2VzFvM0ZyVnNvOGNBdW91UzFmVndyQjkzZmQ2R2tQNVU2eG5hb2xSS1FWRmJKOGlQamhqSEJfNmVpTk5ZSlNxNXJCOVI1c1JzZmRLRExXdWJXaWg2Uzc3dGhud1ViZHdQM25lMHdMTFN5aVZSNG44QzFwdEU3TWJMRHlHU1dDRQ?oc=5",
+    "source": "FF News",
+    "published": "2026-12-18T22:31:45Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "d8616a9e6f8ca6203f6d81",
+    "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+    "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+    "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+    "source": "TechCrunch",
+    "published": "2026-12-18T22:30:13Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2024/07/GettyImages-1957635505.jpg?resize=1200,675"
+  },
+  {
+    "id": "5600f3c41c060f453b48dd",
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "source": "TechCrunch",
+    "published": "2026-12-18T22:19:44Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644"
+  },
+  {
+    "id": "79ec5dcd8c9bf25fb6b4a2",
+    "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+    "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+    "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-18T21:18:24Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png"
+  },
+  {
+    "id": "325a81a5387b8e98c9f664",
+    "title": "How the American South out-studied Hawaiʻi on Japan",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVW4ySnF1amxXN3l3a1BYd2pIcE1uVUFkcXFBQVJ3WGozQTJYcDQ4a0gxQ3J3WS1pay1TbE5oN3hVQVhqRlVHdXFNTkhyd0ZOUy11Q2ljWDQyaDdzV0c3S0xzRHd5ci1PclAwUlhRbEF2NGdEazhuLW12Tkg5UHJiNWEyN1JMTkF0TUVMUUMzTWxOenU5?oc=5",
+    "source": "Aloha State Daily",
+    "published": "2026-12-18T21:00:00Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "f7a0e2eee2b39cf8f707fb",
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "source": "TechCrunch",
+    "published": "2026-12-18T20:48:26Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801"
+  },
+  {
+    "id": "c629a0fcb6a1042f9054c0",
+    "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+    "summary": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Angeles at the age of 84. “With heavy hearts, we say goodbye to our belov",
+    "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+    "source": "The Guardian",
+    "published": "2026-12-18T20:48:02Z",
+    "category": "World",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/2b3fd70b82927bc37728029a9d62c1993e630769/20_0_4788_3832/master/4788.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7c7f62465e29fcb2092a57160e50fef8"
+  },
+  {
+    "id": "d619d6ea6e9cee14bc421f",
+    "title": "Fast 50: Empowering people and strengthening the tech innovation ecosystem",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVl83MWNWR1pDMWRBVkFid1ZZTURqZktKSmdjLWdlQkFCVThNVnplakc2QlZsQ09KWkdadjB2WXNYNEd3MFpVbVJVeFNrY2NxTXFKXzVHUkRkbnlVUUZITjZPYXNNN1liTi1JTVI4aWFseUpWM1RuRE1VTUhJMU9WU09HRGd5MzNhUUhGZ1RwNEtVOGh1MGtMNGNrMWFSdTJxbGE1QWxQUWI3RlBoS3FBaUZQRkp3aTBRRGRnSE8yU3F3OFNQaXJLUUstaF8zYldqaGtqVThfblh6OS1Na0w1dkJ5eVhHWFE?oc=5",
+    "source": "Deloitte",
+    "published": "2026-12-18T20:46:20Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "ce4f5c93d251e836ddd159",
+    "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+    "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+    "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-18T20:23:54Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg"
+  },
+  {
+    "id": "bb837a35126961f1805986",
+    "title": "Why Congress should approve the IMF quota increase",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa2tHOHBMYU5rd2lRMnU1dnRFbzd6WEtYUlFmNnNiUS0zSTJWODBjUHVmOGNsVVotdFpma0pzcjRZMHdSbHNqMktaU1hLeTJwbkNfVWxNeHg3cmlxRnBHMGJfcTBpRGdtQk1SaWJLSkhEZkg4WHFsMzhzcXZscEh5RzJ3US1WZS1YR3laUkJ3TnpBaFBPdG93bUdDYm5wMW0yV3pGRGJn?oc=5",
+    "source": "Atlantic Council",
+    "published": "2026-12-18T20:19:00Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "623a0d4b79c15b000ffd6d",
+    "title": "IMF Completes Sixth Gambia ECF Review, Third RSF Review",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ2tEcVJOWjl2UjBudmhZOHdDTTNwZ2FRUHkzdTlIQUNCd3FuT0EyTV9HZlpkOXp1Q3F2OVV0UjlwUXZ0THh5S2FPOEZIeG9oUEZXV1ZhbEQ2MF9uTVJwc2pfejVyQVg4NEktQk1fSjRhazJmeWRCOFc2NzVLQW1nMUc5ZTJVbzlpenVV?oc=5",
+    "source": "Mirage News",
+    "published": "2026-12-18T20:17:00Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "edf81b5f95d8019d8f8d54",
+    "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+    "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday. The development comes despite a US judge ruling he could not be s",
+    "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+    "source": "The Guardian",
+    "published": "2026-12-18T20:06:26Z",
+    "category": "World",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/7ed364a2f3e83f4e855b77a14807ebc4f3a06742/336_0_3363_2691/master/3363.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c93a60be167dc5e78f8539e9fdc03d36"
+  },
+  {
+    "id": "112950f810608be6647445",
+    "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+    "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+    "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-18T19:57:35Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddbe/live/feea8d00-fb17-11f1-ba4c-1bc97b323afe.jpg"
+  },
+  {
+    "id": "2c631a0759f50e9a1a8f45",
+    "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+    "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+    "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-18T19:55:02Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg"
+  },
+  {
     "id": "3c014d1d3749c75a4aa3c1",
     "title": "Nike Inc. Latest Results: Revenue falls 11% to $11.02 billion, net income drops 31%",
     "summary": "",
@@ -60,6 +264,18 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b91/live/e2ad5c60-fb00-11f1-ab45-c5c33df3b5a5.jpg"
   },
   {
+    "id": "df640b3d3cd7f63cd8cf6a",
+    "title": "Micron reports record earnings, big profit, stock buyback — and its stock drops",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLTVKTjdKekVfLWdJU2hycEstVGVkR09xQnBBUVhFUmNuM29lMXRadE13M1BtamJPRmkzNFdhbUc5UVFtVjEyWktfcHpuSDZNQjBvVUV6MGJNS09WZ3U0LVRMWER3anlkeWRUWVd6Y3I2VHFUck9rX2pDWnREMHh2elBTQkZRS2poVlFTUUR0VnlXdUhyY3FBVDV2MUdlMjVmbFVnXzhMMTB0VGd4bEhJdHNXQQ?oc=5",
+    "source": "BoiseDev",
+    "published": "2026-12-18T19:06:33Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "97937c25bcc9366830b646",
     "title": "US-Brazil trade has more potential than tariffs suggest",
     "summary": "",
@@ -68,6 +284,18 @@
     "published": "2026-12-18T19:05:39Z",
     "category": "World",
     "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "981e8d15566322cff75d4a",
+    "title": "Sportico Transactions: Moves and Mergers Roundup for Dec. 18",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM0NadnJCMFBGR3pRbEJ5NFh2dDVkYzlvMVZOd1ZtaGpIWG9UekVDSlFRSjJQMURHc1FtUl9weGY4NEJQU1VucXlyZDFWdFJQR0VEUExCUXZMOHFUWGQtTllwaVZGT3dCQzJuUkl2UU9Zcm9zWXF6dlJtVXJqcldGdmpXRTRleHZ4U05DVldvM2p3MEI4eDlreFEzS3lIdkd3MXljam5CTF9venpGS3JvT3AtWjd0SjVWV05xd3J3?oc=5",
+    "source": "Sportico.com",
+    "published": "2026-12-18T19:02:53Z",
+    "category": "Brands",
+    "topic": "Brands & business",
     "country": "",
     "image": ""
   },
@@ -116,6 +344,30 @@
     "published": "2026-12-18T18:24:07Z",
     "category": "Economy",
     "topic": "Global economy",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "b92c9735a684ca898d998f",
+    "title": "Japan Launches ¥32 Billion AI-for-Science Flagship Program, 31 Projects to Build Foundational Scientific Models",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mUmd6Z0NTbk5WUHo0RnN1OGQzeDBYUW5uUUd2c3YxaE81cnY0eS0xWFhnNXRLbExxWW1TSmdsMTE1dnBKRVlyT0NUSFNaQjRPOXRuZnZlaVZXR1lFZ1Zubkt3TTZhaktVTnJYUmltdmtIQlIzNmc?oc=5",
+    "source": "BigGo Finance",
+    "published": "2026-12-18T18:16:00Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "ed33134e5e5fb2a3709dd5",
+    "title": "Aftab becomes Asia Pacific General Insurance chair",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBleFJSZ3lvcm5HSzhfd3VNN0JqRmJoWEgtUmQtVHN0amctcUFRQk1XRjlSMkZGZF9aRFBHWHk4THJUNUlJdlVPczI3d0NTd01tZmRENmc4RmxZTEp3c1BtaGszVHlkU28?oc=5",
+    "source": "New Age BD",
+    "published": "2026-12-18T18:00:00Z",
+    "category": "World",
+    "topic": "Asia Pacific",
     "country": "",
     "image": ""
   },
@@ -346,6 +598,18 @@
     "topic": "Americas",
     "country": "",
     "image": ""
+  },
+  {
+    "id": "bc36e9e554bbbfe01d907f",
+    "title": "Anthropic paid UK staff £1.2m on average last year",
+    "summary": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the AI developer spent on staff pay in the UK the year before, when the average package was £560,000. C",
+    "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+    "source": "The Guardian",
+    "published": "2026-12-18T14:57:29Z",
+    "category": "Technology",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/67f42190b143c9d90cc3711e7cdaa019b4359603/359_0_3335_2668/master/3335.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=cd96519ce53747e6a200c426c726f4ef"
   },
   {
     "id": "c0a0c578d6ed0803fe7eeb",
@@ -932,6 +1196,30 @@
     "published": "2026-12-18T10:22:56Z",
     "category": "World",
     "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "86c8f7e83e5ab9ebc56068",
+    "title": "2 Unstoppable Growth Stocks to Buy in December's Market Sell-Off",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUl95TlplZ0pyd1g2aWZPZ1MtQkF0ZkdsN3FFMUxERDZQcHN2RlZ6Z1g4SGNlTklhVWRBQk1fZ25xUldwTHROSkFpT3NvWFdXRFpNckpiQUR6UWdYQWUzVzM2QlFjYjBSUHNpUXpob2FPRXNySHlJWlVyYmJJNVR4dnBfek1McGRtQTBoNVd3?oc=5",
+    "source": "Nasdaq",
+    "published": "2026-12-18T10:22:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "926747c79ede3ca9c0e72b",
+    "title": "Opinion | The Corroding Foundations of American Capitalism",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdG5WMzRJWnhfWEJGYTQ4akZ3RmF1RXlBOWhWalJBaE5DbVl0OVlBUjZ5eGlYTWotNUkzUTdsUVM4WWY5d3FaVGV4X05QQ1hTMFNJVERmXzItSmQwQkVoeW5KTUZvd1Z4T3VtMENfTmo2LVV4NDlzVGVyeDVDNG1VQ3dOQUwzNUhFdTV5YU1R?oc=5",
+    "source": "The New York Times",
+    "published": "2026-12-18T10:02:21Z",
+    "category": "World",
+    "topic": "World affairs",
     "country": "",
     "image": ""
   },
@@ -2172,6 +2460,18 @@
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/CN9A0173.jpg?resize=1200,800"
   },
   {
+    "id": "b48d5c09002ed7555834e5",
+    "title": "CME vs. S&P Global: Which Financial Data Powerhouse Has Better Revenue Trends?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcFNuMFpnRW50OHZRR2VRZjc4QWNNQ2ZtZk9UV1RmWDRwVGNWVGtoeVk0d0lpR19Ec0sxYXVqNUNhb1VJdENmdlJpRDg1RzUwVVJ3cmhIM3oydV9STzBibGlBYVRVQjBfcVlCdjh1YVRnVFpNWW9SU2Y1NXB5UXpkVmJuVU9WaW9DZXQwdVpqQnNlM1lsRWNYQkZMYTBRRU1fU2dUNHhDNjBjTGtWLTFJY01hNThNaWlqUVlreldQbEFQWHRlUXFZeVE1eWg4czNra1l1NEpBaUQ5ei1QU3cxRnpXN29sNlM1djNWUDdZTktDTU0?oc=5",
+    "source": "The Globe and Mail",
+    "published": "2026-12-17T19:22:23Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "4deb7071c24537144ae35c",
     "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
     "summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly committed as part of a plan to “eradicate opposition” under the regime of the dictato",
@@ -2482,6 +2782,18 @@
     "topic": "BBC Business",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b4/live/1214fc30-fa32-11f1-b7e9-fba478f7680d.jpg"
+  },
+  {
+    "id": "c7789359f8301f75eaaa43",
+    "title": "Infinity announces Ignition: a universal model compiler for any AI chip",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNDVWNEpKMnJqT0NUSXFPTk14N1k1TmlaQm12ZWVWQ09ZUFZQOF8xa0RjWGV4M0hseUtmNXcxajNWUFprQXpVbEpNcDk4VDg2RHJ4S3ZRZ0xiajkzSktiREhOdi1JYVdiNmdHRjFSWTRDVlZJemtVYXNjUnNUYUF0UUltOXBSWmw1aW1iUFQwRmNPWHo1UDl4QUF3bEd6eFZmcXpKMC1YN3k5eW8?oc=5",
+    "source": "SiliconANGLE",
+    "published": "2026-12-17T17:15:00Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
   },
   {
     "id": "0a51283cdcc6c016d8c36d",
@@ -7100,6 +7412,18 @@
     "published": "2026-12-16T08:00:00Z",
     "category": "Technology",
     "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "6f89f696f534f02d1af9e0",
+    "title": "28 Tech Business Ideas to Launch in 2027",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFb0NZcVNQUjU1VWZSZnIxV0w3eWQzcGZBT2J3RDVOSTZBZTFiMm5YY3hDZVIzWFZqTklkSmgyMktwb2dsVUEtYTdBWHJULVhBUHlOWWczY0M0a2xT?oc=5",
+    "source": "Shopify",
+    "published": "2026-12-16T08:00:00Z",
+    "category": "Technology",
+    "topic": "Technology",
     "country": "",
     "image": ""
   },
