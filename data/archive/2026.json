@@ -1,5 +1,101 @@
 [
   {
+    "id": "65fe5a468b57983eb6a5c4",
+    "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+    "summary": "NYC passed a separate ban on December 12.",
+    "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+    "source": "TechCrunch",
+    "published": "2026-12-19T21:26:42Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-1234626394.jpg?resize=1200,800"
+  },
+  {
+    "id": "331fe04b35ff6b52889970",
+    "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEhmNDlQY1pEd2xBelRNYkxqSmFuTE91ZU9fVFFlcTNYd3FrNlkxaXNSd0Z4MFpPU3B2ZWlWb1RCcUtFUDBWbklKOVYxNHluVGVQMlR1REowVkxVNEkwZXU5aUNFU0Z6MFF4SExMdERYWUpTNHpUUHd1cG1IbTVodmMyLWxvMVU5emlxSm1CMDFSY1JoajZvTGFJQWJTTHhQWld1c0pJNlZsZ0NXS1E?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-19T21:00:00Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "eea2e5520836a5ecc388f6",
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "source": "TechCrunch",
+    "published": "2026-12-19T20:43:28Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024"
+  },
+  {
+    "id": "231f0c25082d262625e2cf",
+    "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+    "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+    "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-19T20:38:17Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg"
+  },
+  {
+    "id": "dee0a60b25195ed253e2c2",
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "source": "TechCrunch",
+    "published": "2026-12-19T20:05:57Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
+  },
+  {
+    "id": "863b5ae581e82e8f7a4119",
+    "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+    "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+    "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-19T19:12:38Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg"
+  },
+  {
+    "id": "2e74b245d747babd5174ff",
+    "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+    "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+    "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-19T19:07:20Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg"
+  },
+  {
+    "id": "b0a93ed2b760c1e9e8e4fb",
+    "title": "Bangladesh wins 12 awards at Asia-Pacific ICT competition",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPenlNUU9WM2JYMmN2TUY0cnJpWHdNQjNiSVVNOW1iNnlSQXROMkxXZzVLaUItc21OUmp1UXR3eXVxVW84bGdobjg3XzBlNVlxeF9UUVdGTFZuMlFFOXVIbFJwTE9RNWZyVi1QV1JhTDZyMzQwQ3hHbEE5czhMSGFXZmhzaGZBSTRJZWVlUWhub2hLLXg1OUcxU0drWnU3RFp0bVJvSW0zT0RJSzYzN2RSN2pDOA?oc=5",
+    "source": "The Daily Star",
+    "published": "2026-12-19T18:38:02Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "812b19e6255fe14e8cf858",
     "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
     "summary": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño , Ecuador’s president, Daniel Noboa, has said. At least nine people died on Friday in San Vicente, i",
@@ -22,6 +118,18 @@
     "topic": "TechCrunch",
     "country": "",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/x4-classic-doggy-wallpaper.jpeg?resize=1200,675"
+  },
+  {
+    "id": "fa47e16fcacb48fa498326",
+    "title": "BMO Viewpoint: While You Were Out Doing Some Last-Minute Holiday Shopping",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYmFhcV9KQld2NXJfdGQ2aXhVenR2WUpvVTJnRXk3RDlwV0IwS2xBNUJMV3g1cjRkU2dFU2RXSG83QXN1bjd0ZXZ2alYwcnd1ay1kLVoybkFiRkZ1QnRTUEVUUDlFaFBRYWphdmNMdEtpS2xqU0dxSEhPTzNIN2dyMFpn?oc=5",
+    "source": "The Dark Side Of The Boom",
+    "published": "2026-12-19T17:30:43Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
   },
   {
     "id": "146442813d8136eca6efa1",
@@ -312,6 +420,18 @@
     "image": ""
   },
   {
+    "id": "63c56bf7a166eb9ec34ea8",
+    "title": "Moldova is studying Montenegro’s experience in preparing for EU accession",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaEx4MnhJZFNIajV3YUN0WkV6amI1NGdsRU5tWWJoMWpjR1hZUDhWNERZWG84ZkF6cUs4czlrOG8tQmZjYnA5b3JVRHZOdG5IdGYzRkRDQVFsb3R5cjZVSG01LWgtUFBYdXh4YVFwWnVKU2VaTDBXbFNldmZPZHJ1VG1yX3lfdUJ0blBjS2prVWpNald1TDhrSUE0LXZVSE1LZXhsbUlR?oc=5",
+    "source": "logos-pres",
+    "published": "2026-12-19T11:16:33Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "6a4859d0d851ddfd8bb5b4",
     "title": "Anthropic To Restrict Claude From Assisting With Advanced AI Research – News Mobile",
     "summary": "",
@@ -416,6 +536,18 @@
     "published": "2026-12-19T08:47:00Z",
     "category": "World",
     "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "b010dabc322f0cd5e8d2c9",
+    "title": "International Business Travel Arrivals Set to Grow 11% in 2027 as Global Demand Accelerates",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcnlkTnJvY2QwOXdYcnpZSGN3clBkTHhWRk5tbHJ6SjV6bTVLWGZRbmpBbGVFazR6Y0NmRjV0VUxpR1A0ZHFHR2FCeVQ2aTloM05Jb09nTFM4VV9DNV80dktka3RqZlZ4UnBqelVhN2Z5M0FySkoyd1I0blRoLUkyVXM1VVFCRFVRMW1xS1I4YUZOcVBfSkE2b24tNHZjVTFxWV9TS3FITVppZEZ4ZFRwNXN6V2Q3NUFLLVctTHhOdmR4dw?oc=5",
+    "source": "Breaking Travel News",
+    "published": "2026-12-19T08:43:45Z",
+    "category": "World",
+    "topic": "World affairs",
     "country": "",
     "image": ""
   },
@@ -804,6 +936,18 @@
     "image": ""
   },
   {
+    "id": "ae0adce0c16ede2ee0dd6c",
+    "title": "Trump threatens to pull US troops from South Korea unless the two countries reach a deal on trade",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ2M2NGk4dFhMTS05NllkUTJoOTJjRWlZQXlIR3BuTDlzVUJsT2c3ZDRqMFoxdW80SmFGOWRqdlBaaEpZQlAwSzVUSWtHRnNpWXBOOG1lbnpOVnNDNFY0RWVvOWF3QzU3VXktWjk0S2YxMG5haHcxOGJhaGh5TWFGVHBIQQ?oc=5",
+    "source": "The Business Journal",
+    "published": "2026-12-18T23:12:38Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "a6e5a764e5dc6f4a235d5d",
     "title": "ChatGPT’s Skydive voice control is now on Windows",
     "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [&#8230;]",
@@ -960,6 +1104,18 @@
     "image": ""
   },
   {
+    "id": "2113fc381fddfed9734b20",
+    "title": "Coinbase Global vs. Morningstar: Which Stock Is a Better Buy for 2027?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSy1ickpWR3BIYWMxOThPTnkxa19tU0g4TER5ZUFoajhJdXZlOFJIbEY1QXhaWnROMUo5NUc4N21saUJXOUdxUi02LWxpTmpra2l3d3l6WmdFQTZBTU9IX1ZzR2ExR2pIVGhHODdRLUhSZG5wRUxGNmUxSE9JT2RTTzVmT1lrVF9QR3FGeUlCamxKbFJT?oc=5",
+    "source": "Nasdaq",
+    "published": "2026-12-18T20:58:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "b000301c19ea632827e27f",
     "title": "Kiran Timsina appointed as Executive Director of the Software Development and Operation Center",
     "summary": "",
@@ -1002,6 +1158,18 @@
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMGhITUdNVXVtYmJnSTA0YW54SHlHVlBjTXRpekdyRVN2VnotVlczSGZabC1Tc0ZpUTFtcTYzcm1nMEd3MHNxV2RwUThPUUF2VmpPMDhkYjRPU1hTWVl1blpDNmFVOEZfZ3VaTTM1Y0lEMWE0SWhtc3dsTzFQZ1hNV1lTNUc0Q1RzX1V1bHlLTEpBekFSUG1vVFk4SkM1aUE?oc=5",
     "source": "Anadolu Ajansı",
     "published": "2026-12-18T20:47:36Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "0ac895214e905b7243e4a3",
+    "title": "Turkish business leaders warn 'Made in EU' risks hurting Europe",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOWtHbFRNX01UT1U0VktEdHNGeWgyUDNOYnd2RE0xcUdxQzI1WEp5OFRwRVZ0Umw0ZEMzWFlfOXNyUmhybXNkS29UYk1RTGVxV3B6ekVYZ2xxcnd4SkdvY0IxSW4wZDVyVDlvUWJkMTdoc2xQYUo4M1UtRHdHWmlXdzEzR0dnT3RXRW82bWNxVEVmU0tpYUR2am5OSmNsbE1KQVJMSQ?oc=5",
+    "source": "Anadolu Ajansı",
+    "published": "2026-12-18T20:47:26Z",
     "category": "World",
     "topic": "Europe",
     "country": "",
@@ -1882,6 +2050,18 @@
     "topic": "The Verge",
     "country": "",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_505522.png?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "57fd7a2bae49d64ddf9ba2",
+    "title": "Beyond the Attention Economy: Personal AI Agents and Trust",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcm1wNENKZVUwS2VabkpWMU4yaUJYVzdXVGVjMWdKUTZDanV3ZHM4aEM0TjJNc3RYNmtoS0ZRLVBmODRrWkd4eFlYbWY1azN3QUpBUEtYSVNrUnJZMlJ0RUx1SXB5MmVmbXFaRF81bTRDbk9Ob0djdlB4QjNYdVR5Q2FlVTJDaVdTcThFNC1lNGgzNWVNeFIyWEhrRTNjZzJwQW5KMHA4UHFSTUx1?oc=5",
+    "source": "Mexico Business News",
+    "published": "2026-12-18T14:00:00Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
   },
   {
     "id": "f2a3929bd65d397f5380e8",
@@ -4044,6 +4224,18 @@
     "image": ""
   },
   {
+    "id": "92e40db8856aa8ab5d0999",
+    "title": "Vanguard releases 2027 outlook",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nNWY0REZDcHJhc042T3I0Zk9rX1djLU9hLTlKeFZaVmFVSVR1Rkl2S3J2RVEyeHVPTWpCUWhtOFZGOEZqcXdWNFhlTDBUZ3hILXdQMHBLYUJGb1JFR2VucU11NGRVX21aaU83aw?oc=5",
+    "source": "Financial Regulation News",
+    "published": "2026-12-17T17:36:34Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "712da9e2bae801c362f6b2",
     "title": "Bank Holds Rate At 4% But Says Increase Could Happen ‘As Soon As February’",
     "summary": "",
@@ -4416,6 +4608,18 @@
     "image": ""
   },
   {
+    "id": "eb34cb49f884162a11e398",
+    "title": "Cintas Corporation Announces Fiscal 2027 Second Quarter Results",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPREMwSV9IM2VQYzYxbTBUamxXUjFhelJVeG0zajBnYWRYcHliTm9mMk1YaE5QZWRVYVUwaFAzdUNEeGl1RWliemxYTmY2Q2hPSWdrb0duNnNzX1UxVUlTUDNveUliNG9OZWNuSjlsSEdFM2YtWmpQSEhaRHo2ZlNCcFFJdFVSTE5la04yQS1GWVJpeG5vcTVpcUNkdw?oc=5",
+    "source": "Nasdaq",
+    "published": "2026-12-17T15:28:00Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "1b46893e25507b71c27749",
     "title": "Cintas Shares Rise After Second-Quarter Results Top Estimates and Annual Guidance Increases",
     "summary": "",
@@ -4652,6 +4856,18 @@
     "published": "2026-12-17T14:00:00Z",
     "category": "World",
     "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "335ab65e56f9c08fe63bf1",
+    "title": "Webull Expands Partnership With X, Bringing Real-Time Market Conversation Into Trading Platform",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRE1qTERObGhfSms0VTRveWtoZTl5VUJPY0RYQ0p1QWhVc0FleHZxOFJ1MmMxcXZMTXA4cG9udGxaWEc4R19oWl9sV3NWc2pzXzhzMzZSMG1Jbk8yUmxKTDlxd2hrQUtWcDdtNWpSYVlIcGxRbUtnVjUyLTdfcTVPekluemlGVDZWN21PUG8ycGpsZmZzUjREOUNFOENpNi1meVgyek5wdGhRMG1NUDh1MVByb3d2UjF6U3owY21IRHptSUZHZXFPVUVoR3Bsems2RE5PZmEwcEZaS0NQY1dqQlZGY0NwX1R4VnFZ?oc=5",
+    "source": "Morningstar",
+    "published": "2026-12-17T14:00:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
     "country": "",
     "image": ""
   },
@@ -5734,6 +5950,18 @@
     "topic": "NPR",
     "country": "",
     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7640x5093+0+0/resize/7640x5093!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2F93%2F81ef1d0441ebabade33bc4a2cee5%2Fgettyimages-2276690657.jpg"
+  },
+  {
+    "id": "9a0702f0eaf7852e6f85c7",
+    "title": "German Business Outlook Dips With Economic Revival Proving Rocky",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYmhtQUxJemVyY203WXdKMG10QUpFNjVnRlBvRElJT2pYX1pQMjRhbEdJVENicE1xN0FjNFN6c29NQmZTQno5NXRBemw3X2dPbWZOOWdrMi1OM0RtVHFuVnFUVTdnT2c3WEpTUTV2S2duRUJPX2hRaTNKc2FiZ1NkOTBrZUtTcDlmdWlYWjVvUkRMdEtJUG44cjlHMXgwX0J6Rk9wQ0FWanJDaUhTS1BOT1hzdmpMdw?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-17T09:07:01Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
   },
   {
     "id": "0acd46aa86f19c31a3f9d2",
