@@ -1,5 +1,77 @@
 [
   {
+    "id": "804d6958c587a6628166a0",
+    "title": "Expanding our safeguards on AI research",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+    "source": "Anthropic",
+    "published": "2026-12-19T01:45:19Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "3dc5165d151c1d7d15c8a4",
+    "title": "What Colossal didn’t say about its dire wolves",
+    "summary": "The dire wolf story is coming apart.",
+    "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+    "source": "TechCrunch",
+    "published": "2026-12-19T01:10:18Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/04/BenLamm_DW.jpg?resize=1200,903"
+  },
+  {
+    "id": "da1a2bfb0891841bf69b77",
+    "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+    "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+    "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-19T00:12:39Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg"
+  },
+  {
+    "id": "3d091fb072595fc749fd91",
+    "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
+    "summary": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
+    "url": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
+    "source": "NPR",
+    "published": "2026-12-18T23:51:57Z",
+    "category": "World",
+    "topic": "NPR",
+    "country": "",
+    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
+    "id": "1169268bea83ed9d7ca3a0",
+    "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+    "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option [&#8230;",
+    "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+    "source": "The Verge",
+    "published": "2026-12-18T23:47:42Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "d28fc1877bc1c49fc87a1a",
+    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "source": "TechCrunch",
+    "published": "2026-12-18T23:43:27Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800"
+  },
+  {
     "id": "a6e5a764e5dc6f4a235d5d",
     "title": "ChatGPT’s Skydive voice control is now on Windows",
     "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [&#8230;]",
@@ -72,6 +144,18 @@
     "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644"
   },
   {
+    "id": "39d44f378dee0292c20ee9",
+    "title": "Huawei is once again the world's number 1 smartwatch brand, with over 21 percent market share",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wVDJIRlBFcjl5M1ljTlBVNWlYem54VU5RaUo3OWVXaHZlcWdCcVhxQzNoTFZoak0zaU5JN3RnaU1paTBHbjR6LTFPZnVPbFVrNVhxYXgyVHRVMFBBa2JNRVpRcDhWQnhzX2RCYzZLSFR2QTRJeEFBYzJXcmI?oc=5",
+    "source": "TechPana",
+    "published": "2026-12-18T21:23:34Z",
+    "category": "Technology",
+    "topic": "Technology",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "79ec5dcd8c9bf25fb6b4a2",
     "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
     "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
@@ -84,6 +168,18 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png"
   },
   {
+    "id": "01dae2f91099842a23e1cf",
+    "title": "As South Africa blasts Nigeria and Kenya over their G20 silence, Nigeria moves to grab $3 billion in US investment and help Trump break Gulf energy dependence",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcGhEVkpqaGxoNHJreXNFS1dleUt3VVgyMEZySllreGJ3M2NubzZtNGdrbHZKc2dxeGVGSXNzWU5JNkFvX00xSTdJUm02REtXVE44N3VwWHhSSVdDcjE4WGswMXAxZFVRSElVSmxoWUFINV9IWlZIUzBXQVRKSFhPYlNvQzF5eTljMFpDZzh5RTJzNEI0TDRiSzRNb3I1ZkRscEtjcE1OMldyWFRHX2U4WmVVUmZuVGhsX01sc0xrbG11c2xoN0tDSDZpZ1I2TjY5WllN?oc=5",
+    "source": "Business Insider Africa",
+    "published": "2026-12-18T21:17:10Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "325a81a5387b8e98c9f664",
     "title": "How the American South out-studied Hawaiʻi on Japan",
     "summary": "",
@@ -92,6 +188,18 @@
     "published": "2026-12-18T21:00:00Z",
     "category": "World",
     "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "b000301c19ea632827e27f",
+    "title": "Kiran Timsina appointed as Executive Director of the Software Development and Operation Center",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbGZYQnZVNTFmby1SUEtYTkZONUptT0NpSUpkVVJLYmFiWU1haS00aFBGek0wNmpjaHhmSTlxemxmT3dxbzMyYWJpTk5iU0NIZHoyVkxNZXlpRHFFS3pzNHBUU1ozSDFXSjJPek4xc3VqWjZkbEd6NWFFSlJZS0l1RmtWWHgyRkZHZl9XckR5ZVRDazV5R2xfX0ZJZ2MxVWc?oc=5",
+    "source": "TechPana",
+    "published": "2026-12-18T20:53:01Z",
+    "category": "Technology",
+    "topic": "Technology",
     "country": "",
     "image": ""
   },
@@ -228,6 +336,18 @@
     "image": "https://techcrunch.com/wp-content/uploads/2026/10/55592280883_eb4cee0d80_k.jpg?resize=1200,800"
   },
   {
+    "id": "f45d54757e87adf85df141",
+    "title": "Florida’s economy, global diplomacy, and protests at the G20 Summit",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9RZUNONzBoYU52Zk52QzZJRFBvNG9lYU1NZEVtbk9oa3NjdkxhUlRUdWJOOTctUnNpdDh4UWN3a2NCd3U5dWVsQWZrSDFNTjNQQmdnamZhQWI2eXVEU0tMSkpGU0h0QXR5QWhDQXNjUTdaN3JLaHlFcExKUQ?oc=5",
+    "source": "WMNF 88.5 FM",
+    "published": "2026-12-18T19:26:10Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "041a8a88be46b8ec3bfb9d",
     "title": "Landslide kills 20 in Peru as El Niño continues to devastate Latin America",
     "summary": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the east",
@@ -348,6 +468,30 @@
     "image": ""
   },
   {
+    "id": "57eb2075dfbf6634e99c41",
+    "title": "TU's policy to become a digital and research university, financial incentives for patent holders, and a 'Maker Space' to be built in Balkhu.",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaEpWcHAzYk1zWlI4REZ1OUdCVk1nRDFBOG9NQWRRVGpzMExLTl8xMnc0V1ZfMWxpRXZiVTI2WVRaMHlJOURza3UtaEszZWFKYTlTOVFEaUVubzY2YUhCdzg3QVpucWRrZjQ1ejZxUVphVW1iNXNiWG9WYkFna2NydzdIQlhGZWVmNlYwa2xab1kxdjUyVS1CNDJWRTBVMUVTSHV5Zg?oc=5",
+    "source": "TechPana",
+    "published": "2026-12-18T18:22:04Z",
+    "category": "Technology",
+    "topic": "Technology",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "9345c481d7f2030b48c850",
+    "title": "This time it’s different, just like the last time: What history tells us about the AI boom",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUHMtMi1WRFFGcEZFMXRFVEhUR0pKb1VzUU5NLUVOQjYwVVQ5SzBRRXlXNkdSMllpdm4wWmRlNi1tbm9BTHhQNXZmYUZyWUdhX1NfZURpWGhuUmxRTnZaWFNqOUlPa2VEd3ZmNVA5eFhFcmhkeEdTelZMUFdncThBSTFieG9tVEVYYjZSVmZhcFNxelg0T3kzNTVuNA?oc=5",
+    "source": "T. Rowe Price",
+    "published": "2026-12-18T18:18:01Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "b92c9735a684ca898d998f",
     "title": "Japan Launches ¥32 Billion AI-for-Science Flagship Program, 31 Projects to Build Foundational Scientific Models",
     "summary": "",
@@ -378,6 +522,18 @@
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOcEJQNmRHXzZHa080bU1GUlVWeGRaVU1SS2ZQZDBjX2dnQ3JzSTBJeGpDdDZrckQ0Nmg2Y05EeVlPWmxiOEhncTVBSmxfdENsdUlSeUt1QXZFMW4zeElBYUFQaTBEek5IU1Zfc0ZEcDY2RDFyclJMVWpKQkVubDBuOWhTenFMaEpveHFLbk9LcGZFU0Fjbm1uU0hsM0lPMXZIOU5OdElfNWFiUEg4UGozZXJ4TDZTMF9TbmJ5OGZsUllCSkxwT3R3cVZpQWxyUU0tMWx2NFNZVDFKd2owRlpURU80cTFvTzhqcktFaU9icjdQUQ?oc=5",
     "source": "Legal 500",
     "published": "2026-12-18T17:59:55Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "ad782221f8f42065986494",
+    "title": "Peru Overtakes Chile as China’s Molybdenum Ore Imports Double to $1.7bn",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ2lYcmZQT3RGekstYVV6MnlId2RKMklGSWZYQXZfTkVwYmVXMml1RHNyU0hCYkVnOTI5SEpLWlltOV8tQVl5c0FiMkFndXkydE1Rb2VVYzRQQmphMEt5WWMyUG82RzRlcFp2YnBsY0RUcnRNREkySDRhMEIwcTd0TE5HSk1oX0ZHWVFLODhfSHlHanA5dzJ1UGRR?oc=5",
+    "source": "The China-Global South Project",
+    "published": "2026-12-18T17:43:16Z",
     "category": "World",
     "topic": "Americas",
     "country": "",
@@ -442,6 +598,18 @@
     "topic": "TechCrunch",
     "country": "",
     "image": "https://techcrunch.com/wp-content/uploads/2024/01/GettyImages-1424868032.jpg?resize=1200,800"
+  },
+  {
+    "id": "8a84d91fa82cd608749fa0",
+    "title": "BlackBerry Stock Soars Nearly 15% as Record QNX Sales Flip Overnight Selloff Into One of Friday's Top Gains",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSWRqMmYxZEJ5cHN6WlJGOGdiMXQ5YWhPTktXZ0xIZWx0UEI2eHhYSjhfSnRIOWxaTzk1VlRCSUdHRXlaUHpsejlGbnFDM3lRNHE3eElTLUg2c0pmQ29iQk1IUTZKdC12N3p0QnJuMXdQS2dHbGdGTXpmTUo5YlJOSDB3?oc=5",
+    "source": "International Business Times Australia",
+    "published": "2026-12-18T17:01:14Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
   },
   {
     "id": "3a7f5f9bf932be8c4668e9",
@@ -1284,6 +1452,18 @@
     "image": ""
   },
   {
+    "id": "8bd85f26cc3e0f6c21524e",
+    "title": "Invest in Nigeria Summit 2026: Highlights Special",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZGc3MHdxSTh4VDZzNzU3al95VEpnTEJkRkxkenlvX0ZZZ1hHVENHYVZSQW5VTDhoVS1HZG9aS2JnanBCWnpZRUJYb1FfX05KZ3hkNjZDVW1zeV94UU5rcnpPU05MWDBFdjQ2ZjREVGtKMlBtLWV0enpOX1ZtazM1VlJ6emJZZ1k3d2JuVUxsOG1qM2llQWJVaA?oc=5",
+    "source": "CNBC Africa",
+    "published": "2026-12-18T09:27:38Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "69eb8d22e8a8023fd41397",
     "title": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
     "summary": "World Central Kitchen founder José Andrés reflects on his latest visit to Gaza and what it will take to rebuild.",
@@ -1640,6 +1820,18 @@
     "published": "2026-12-18T05:23:23Z",
     "category": "World",
     "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "0e1aff304ea1b67ded5f5c",
+    "title": "7 Best AI Tools to Turn Product Photos and Concept Sketches Into 3D Models in Seconds",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZm04WU5sUFlGZGNUSmlBNWpuSWdFTHBhWkJGcFpRanZZREtrRU52bFp2UmJ4TjFFclZLT3R3X0xiVDkySElOVlNRMmtTSjFydXhfeGprTkdnZEhTbE4wc3NVREtkVlJqRGk0RVV0NEZ1alljNzdGX2V5YWdOLTFzSTYzeFRrZnBhd2M2S1dhWTZnQkpKdmJmRVgzRnhGTGdfVHpjTVlqNzlacjB0OF93?oc=5",
+    "source": "TechBullion",
+    "published": "2026-12-18T05:06:33Z",
+    "category": "Technology",
+    "topic": "Technology",
     "country": "",
     "image": ""
   },
@@ -2876,6 +3068,18 @@
     "published": "2026-12-17T16:54:17Z",
     "category": "Technology",
     "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "bf686e4af10dabc0b19530",
+    "title": "Northern Trust Is Down Nearly 13% in a Month and These 3 Custody Banks Keep Growing Their Dividends",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVkFpZDFTYlFXXzkta3B6LVBDRF9WY0I5aHVKd1NIamgzYVlsY1JVNkYtc3Zfa0RwRUVDVHZ0cXhmVTljZFBaOHJnRWF5TTh1elYzY3ZZeUdna1duNTU4Y1pzZDk0d016Vld2LURMc0tlekVHMkN0RlRuSDM5N1dXOGNWSE8ybXJYZEJfc285Q01iTXFDS1hXZ0lKaVhQZ0NrLW53SlROU3dOMnVyTmRNOFl0NndJdzN2UlB2cEMxUmlCZjBRd2V0dThaTmR5TGk0eVZILXRvVk9ydw?oc=5",
+    "source": "24/7 Wall St.",
+    "published": "2026-12-17T16:47:00Z",
+    "category": "Finance",
+    "topic": "Corporate results",
     "country": "",
     "image": ""
   },
@@ -4484,6 +4688,18 @@
     "published": "2026-12-17T08:00:00Z",
     "category": "Finance",
     "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "217a67cb00ddac9ddb2f3f",
+    "title": "Global economy enters 2027 increasingly dependent on AI investment, Atradius says",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXTTg4TEhlNmpRODBkNlYyTDhyWWZ6WXYyNkhzWEJDTUU3enRPNm00OVdLUXREVlpMZkJoVXVLLUFwOXB1OXYyX0EydF9zTGxmUWp4bUIxOEM?oc=5",
+    "source": "Webull",
+    "published": "2026-12-17T08:00:00Z",
+    "category": "World",
+    "topic": "Middle East",
     "country": "",
     "image": ""
   },

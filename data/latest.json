@@ -1,6 +1,102 @@
 {
-  "last_updated": "2026-12-18T23:11:40.003868Z",
+  "last_updated": "2026-12-19T02:19:49.556846Z",
   "articles": [
+    {
+      "id": "804d6958c587a6628166a0",
+      "title": "Expanding our safeguards on AI research",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+      "source": "Anthropic",
+      "published": "2026-12-19T01:45:19Z",
+      "category": "Technology",
+      "topic": "Artificial intelligence",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "3dc5165d151c1d7d15c8a4",
+      "title": "What Colossal didn’t say about its dire wolves",
+      "summary": "The dire wolf story is coming apart.",
+      "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "source": "TechCrunch",
+      "published": "2026-12-19T01:10:18Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/04/BenLamm_DW.jpg?resize=1200,903"
+    },
+    {
+      "id": "ce4f5c93d251e836ddd159",
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-19T00:33:50Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg"
+    },
+    {
+      "id": "da1a2bfb0891841bf69b77",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-19T00:12:39Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg"
+    },
+    {
+      "id": "aec9b3356666164c21e036",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-18T23:54:54Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg"
+    },
+    {
+      "id": "3d091fb072595fc749fd91",
+      "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
+      "summary": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
+      "source": "NPR",
+      "published": "2026-12-18T23:51:57Z",
+      "category": "World",
+      "topic": "NPR",
+      "country": "",
+      "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+    },
+    {
+      "id": "1169268bea83ed9d7ca3a0",
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option [&#8230;",
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "source": "The Verge",
+      "published": "2026-12-18T23:47:42Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "d28fc1877bc1c49fc87a1a",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch",
+      "published": "2026-12-18T23:43:27Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800"
+    },
     {
       "id": "a6e5a764e5dc6f4a235d5d",
       "title": "ChatGPT’s Skydive voice control is now on Windows",
@@ -12,18 +108,6 @@
       "topic": "The Verge",
       "country": "",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "aec9b3356666164c21e036",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "summary": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-18T22:41:40Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg"
     },
     {
       "id": "459b9f1e320ff2ad340c5e",
@@ -86,6 +170,18 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
     },
     {
+      "id": "39d44f378dee0292c20ee9",
+      "title": "Huawei is once again the world's number 1 smartwatch brand, with over 21 percent market share",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wVDJIRlBFcjl5M1ljTlBVNWlYem54VU5RaUo3OWVXaHZlcWdCcVhxQzNoTFZoak0zaU5JN3RnaU1paTBHbjR6LTFPZnVPbFVrNVhxYXgyVHRVMFBBa2JNRVpRcDhWQnhzX2RCYzZLSFR2QTRJeEFBYzJXcmI?oc=5",
+      "source": "TechPana",
+      "published": "2026-12-18T21:23:34Z",
+      "category": "Technology",
+      "topic": "Technology",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "79ec5dcd8c9bf25fb6b4a2",
       "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
       "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
@@ -96,6 +192,18 @@
       "topic": "BBC News",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png"
+    },
+    {
+      "id": "01dae2f91099842a23e1cf",
+      "title": "As South Africa blasts Nigeria and Kenya over their G20 silence, Nigeria moves to grab $3 billion in US investment and help Trump break Gulf energy dependence",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcGhEVkpqaGxoNHJreXNFS1dleUt3VVgyMEZySllreGJ3M2NubzZtNGdrbHZKc2dxeGVGSXNzWU5JNkFvX00xSTdJUm02REtXVE44N3VwWHhSSVdDcjE4WGswMXAxZFVRSElVSmxoWUFINV9IWlZIUzBXQVRKSFhPYlNvQzF5eTljMFpDZzh5RTJzNEI0TDRiSzRNb3I1ZkRscEtjcE1OMldyWFRHX2U4WmVVUmZuVGhsX01sc0xrbG11c2xoN0tDSDZpZ1I2TjY5WllN?oc=5",
+      "source": "Business Insider Africa",
+      "published": "2026-12-18T21:17:10Z",
+      "category": "World",
+      "topic": "Africa",
+      "country": "",
+      "image": ""
     },
     {
       "id": "325a81a5387b8e98c9f664",
@@ -118,6 +226,18 @@
       "published": "2026-12-18T20:57:50Z",
       "category": "Finance",
       "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "b000301c19ea632827e27f",
+      "title": "Kiran Timsina appointed as Executive Director of the Software Development and Operation Center",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbGZYQnZVNTFmby1SUEtYTkZONUptT0NpSUpkVVJLYmFiWU1haS00aFBGek0wNmpjaHhmSTlxemxmT3dxbzMyYWJpTk5iU0NIZHoyVkxNZXlpRHFFS3pzNHBUU1ozSDFXSjJPek4xc3VqWjZkbEd6NWFFSlJZS0l1RmtWWHgyRkZHZl9XckR5ZVRDazV5R2xfX0ZJZ2MxVWc?oc=5",
+      "source": "TechPana",
+      "published": "2026-12-18T20:53:01Z",
+      "category": "Technology",
+      "topic": "Technology",
       "country": "",
       "image": ""
     },
@@ -156,18 +276,6 @@
       "topic": "Middle East",
       "country": "",
       "image": ""
-    },
-    {
-      "id": "ce4f5c93d251e836ddd159",
-      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-      "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-18T20:23:54Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg"
     },
     {
       "id": "bb837a35126961f1805986",
@@ -252,6 +360,18 @@
       "topic": "TechCrunch",
       "country": "",
       "image": "https://techcrunch.com/wp-content/uploads/2026/10/55592280883_eb4cee0d80_k.jpg?resize=1200,800"
+    },
+    {
+      "id": "f45d54757e87adf85df141",
+      "title": "Florida’s economy, global diplomacy, and protests at the G20 Summit",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9RZUNONzBoYU52Zk52QzZJRFBvNG9lYU1NZEVtbk9oa3NjdkxhUlRUdWJOOTctUnNpdDh4UWN3a2NCd3U5dWVsQWZrSDFNTjNQQmdnamZhQWI2eXVEU0tMSkpGU0h0QXR5QWhDQXNjUTdaN3JLaHlFcExKUQ?oc=5",
+      "source": "WMNF 88.5 FM",
+      "published": "2026-12-18T19:26:10Z",
+      "category": "World",
+      "topic": "World affairs",
+      "country": "",
+      "image": ""
     },
     {
       "id": "041a8a88be46b8ec3bfb9d",
@@ -374,6 +494,30 @@
       "image": ""
     },
     {
+      "id": "57eb2075dfbf6634e99c41",
+      "title": "TU's policy to become a digital and research university, financial incentives for patent holders, and a 'Maker Space' to be built in Balkhu.",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaEpWcHAzYk1zWlI4REZ1OUdCVk1nRDFBOG9NQWRRVGpzMExLTl8xMnc0V1ZfMWxpRXZiVTI2WVRaMHlJOURza3UtaEszZWFKYTlTOVFEaUVubzY2YUhCdzg3QVpucWRrZjQ1ejZxUVphVW1iNXNiWG9WYkFna2NydzdIQlhGZWVmNlYwa2xab1kxdjUyVS1CNDJWRTBVMUVTSHV5Zg?oc=5",
+      "source": "TechPana",
+      "published": "2026-12-18T18:22:04Z",
+      "category": "Technology",
+      "topic": "Technology",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "9345c481d7f2030b48c850",
+      "title": "This time it’s different, just like the last time: What history tells us about the AI boom",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUHMtMi1WRFFGcEZFMXRFVEhUR0pKb1VzUU5NLUVOQjYwVVQ5SzBRRXlXNkdSMllpdm4wWmRlNi1tbm9BTHhQNXZmYUZyWUdhX1NfZURpWGhuUmxRTnZaWFNqOUlPa2VEd3ZmNVA5eFhFcmhkeEdTelZMUFdncThBSTFieG9tVEVYYjZSVmZhcFNxelg0T3kzNTVuNA?oc=5",
+      "source": "T. Rowe Price",
+      "published": "2026-12-18T18:18:01Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "b92c9735a684ca898d998f",
       "title": "Japan Launches ¥32 Billion AI-for-Science Flagship Program, 31 Projects to Build Foundational Scientific Models",
       "summary": "",
@@ -434,6 +578,18 @@
       "image": ""
     },
     {
+      "id": "ad782221f8f42065986494",
+      "title": "Peru Overtakes Chile as China’s Molybdenum Ore Imports Double to $1.7bn",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ2lYcmZQT3RGekstYVV6MnlId2RKMklGSWZYQXZfTkVwYmVXMml1RHNyU0hCYkVnOTI5SEpLWlltOV8tQVl5c0FiMkFndXkydE1Rb2VVYzRQQmphMEt5WWMyUG82RzRlcFp2YnBsY0RUcnRNREkySDRhMEIwcTd0TE5HSk1oX0ZHWVFLODhfSHlHanA5dzJ1UGRR?oc=5",
+      "source": "The China-Global South Project",
+      "published": "2026-12-18T17:43:16Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "d015f85f6b5c7de34c0d5c",
       "title": "U.S.-Africa Business Summits generate US$10 Billion in deals, investment",
       "summary": "",
@@ -442,6 +598,18 @@
       "published": "2026-12-18T17:27:37Z",
       "category": "World",
       "topic": "Africa",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "23b3a08eaf16987400f253",
+      "title": "Chile Wants to Triple Data Center Capacity. Can Santiago Deliver?",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTGJyYngwTTNvTUxuZGJYZXZsRi1uUUxKZWlxd1QxdWh6TUFVc09PZTdZaDY4VF9MWG9VVnpoX1NMWVhUVGdRaXUxUExHM2dCUVRudHlwVk5UUUtPbzFQWjhIS05pMklPY21FQU41aVlNMlhiekwxNGJyQW9ieHY5WUFTN2pTbHlSeVpQbG5oREZCZGlRMEhHWU45cG4wX1VoeTI3amhBRTR3WXN5YlRqdDFhSDFsUQ?oc=5",
+      "source": "LatinAmerican Post",
+      "published": "2026-12-18T17:26:18Z",
+      "category": "World",
+      "topic": "Americas",
       "country": "",
       "image": ""
     },
@@ -470,18 +638,6 @@
       "image": "https://i.guim.co.uk/img/media/9a7d855fc69e741316920971e3b70e7ece2aad10/0_0_4132_3281/master/4132.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=85d7dfa6da801383bb01b3a49ccc3f2e"
     },
     {
-      "id": "23b3a08eaf16987400f253",
-      "title": "Chile Wants to Triple Data Center Capacity. Can Santiago Deliver?",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTGJyYngwTTNvTUxuZGJYZXZsRi1uUUxKZWlxd1QxdWh6TUFVc09PZTdZaDY4VF9MWG9VVnpoX1NMWVhUVGdRaXUxUExHM2dCUVRudHlwVk5UUUtPbzFQWjhIS05pMklPY21FQU41aVlNMlhiekwxNGJyQW9ieHY5WUFTN2pTbHlSeVpQbG5oREZCZGlRMEhHWU45cG4wX1VoeTI3amhBRTR3WXN5YlRqdDFhSDFsUQ?oc=5",
-      "source": "LatinAmerican Post",
-      "published": "2026-12-18T17:17:48Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
       "id": "12f0df82160800b3acf630",
       "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
       "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
@@ -492,6 +648,18 @@
       "topic": "TechCrunch",
       "country": "",
       "image": "https://techcrunch.com/wp-content/uploads/2024/01/GettyImages-1424868032.jpg?resize=1200,800"
+    },
+    {
+      "id": "8a84d91fa82cd608749fa0",
+      "title": "BlackBerry Stock Soars Nearly 15% as Record QNX Sales Flip Overnight Selloff Into One of Friday's Top Gains",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSWRqMmYxZEJ5cHN6WlJGOGdiMXQ5YWhPTktXZ0xIZWx0UEI2eHhYSjhfSnRIOWxaTzk1VlRCSUdHRXlaUHpsejlGbnFDM3lRNHE3eElTLUg2c0pmQ29iQk1IUTZKdC12N3p0QnJuMXdQS2dHbGdGTXpmTUo5YlJOSDB3?oc=5",
+      "source": "International Business Times Australia",
+      "published": "2026-12-18T17:01:14Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
     },
     {
       "id": "f05d3ce12dde790466460e",
@@ -782,6 +950,18 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268891_Snap_Specs_JSoares_0021.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
+      "id": "f2a3929bd65d397f5380e8",
+      "title": "5 questions that shaped growth and competitiveness in 2026",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ3gwNEhwSGJPOFoxc1BVX0tDdHF5a1NGdlFJd1pnNGl5cHh3aWpkNU9aTF90R1NvNHZ0bzNNeVBkQ09Hb0lOZnloVzg0aFFOTEZjR1hDblNhaXIxMkhyUUJiRF9XLTN4aWZDWWU2OXhCMzJGT2lBWHpWSXVzdGpKNmdnbDlvdDRMazMtZzNCWUM3SnFtR1FGOTA2Zlk5LWp2eGRTVU5VcTUzUDNWSjRr?oc=5",
+      "source": "World Economic Forum",
+      "published": "2026-12-18T14:32:43Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "00eeee2bded08068abebc4",
       "title": "Mars Snacking launches creative agency review for Kellanova brands",
       "summary": "",
@@ -876,18 +1056,6 @@
       "topic": "The Verge",
       "country": "",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_505522.png?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "f2a3929bd65d397f5380e8",
-      "title": "5 questions that shaped growth and competitiveness in 2026",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ3gwNEhwSGJPOFoxc1BVX0tDdHF5a1NGdlFJd1pnNGl5cHh3aWpkNU9aTF90R1NvNHZ0bzNNeVBkQ09Hb0lOZnloVzg0aFFOTEZjR1hDblNhaXIxMkhyUUJiRF9XLTN4aWZDWWU2OXhCMzJGT2lBWHpWSXVzdGpKNmdnbDlvdDRMazMtZzNCWUM3SnFtR1FGOTA2Zlk5LWp2eGRTVU5VcTUzUDNWSjRr?oc=5",
-      "source": "World Economic Forum",
-      "published": "2026-12-18T13:48:21Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
     },
     {
       "id": "63d5fa134ffbb8b9d3c65e",
@@ -1272,174 +1440,6 @@
       "topic": "BBC Business",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg"
-    },
-    {
-      "id": "783adaec868e2ef842e47d",
-      "title": "Turkish business leaders warn against EU industrial scheme exclusion",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQelVqRVJwZVVhTlFDOHRQZ2NjMmd6NW5QV1JzN1E2cDVDUjhjclp5Z1pOVm5PMXhveTZLaTZYQThpd3lWQUZIdWNtYTI0Y3k0N3ZZQWpTamt3UVY4NldrUF9sOENwTEVYa1YxcHNmRnkwMWl3TWJhVFJvYTJXekRRdDl1SEhzLVJKZUlwWnlaaWRJMjdIMjRmclZCMmx1VFAxLXI0M2tBaFdIcmNOTkE?oc=5",
-      "source": "Yeni Safak English",
-      "published": "2026-12-18T10:22:56Z",
-      "category": "World",
-      "topic": "Europe",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "86c8f7e83e5ab9ebc56068",
-      "title": "2 Unstoppable Growth Stocks to Buy in December's Market Sell-Off",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUl95TlplZ0pyd1g2aWZPZ1MtQkF0ZkdsN3FFMUxERDZQcHN2RlZ6Z1g4SGNlTklhVWRBQk1fZ25xUldwTHROSkFpT3NvWFdXRFpNckpiQUR6UWdYQWUzVzM2QlFjYjBSUHNpUXpob2FPRXNySHlJWlVyYmJJNVR4dnBfek1McGRtQTBoNVd3?oc=5",
-      "source": "Nasdaq",
-      "published": "2026-12-18T10:22:00Z",
-      "category": "Finance",
-      "topic": "Global finance",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "926747c79ede3ca9c0e72b",
-      "title": "Opinion | The Corroding Foundations of American Capitalism",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdG5WMzRJWnhfWEJGYTQ4akZ3RmF1RXlBOWhWalJBaE5DbVl0OVlBUjZ5eGlYTWotNUkzUTdsUVM4WWY5d3FaVGV4X05QQ1hTMFNJVERmXzItSmQwQkVoeW5KTUZvd1Z4T3VtMENfTmo2LVV4NDlzVGVyeDVDNG1VQ3dOQUwzNUhFdTV5YU1R?oc=5",
-      "source": "The New York Times",
-      "published": "2026-12-18T10:02:21Z",
-      "category": "World",
-      "topic": "World affairs",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "2c2322d59e712551dbd846",
-      "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
-      "summary": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
-      "source": "NPR",
-      "published": "2026-12-18T10:00:00Z",
-      "category": "World",
-      "topic": "NPR",
-      "country": "",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2001+0+0/resize/3000x2001!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa4%2F55%2F8b929e20498fb32f361b2de57f73%2Fdsc8774.jpg"
-    },
-    {
-      "id": "95e10a629031d716bfa7a0",
-      "title": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
-      "summary": "Volume of goods rose 0.3% in November, despite food sales falling 1.1% as rush from stockpiling campaign petered out Retail sales unexpectedly rose again last month as a rush to get hold of Grand Theft Auto VI replaced a spike in food sales from the government’s Be Ready campaign. The Office for National Statistics (ONS) said the volume of goods sold in Grea",
-      "url": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
-      "source": "The Guardian",
-      "published": "2026-12-18T09:41:21Z",
-      "category": "Economy",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/fdf1433105c683b553aae21ca9689ce2e06376f8/514_0_4729_3783/master/4729.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=636659715ee0b8799239df1208d6eec2"
-    },
-    {
-      "id": "06bd6619cde53fa8dc0570",
-      "title": "AFRICA FINANCE IN BRIEF: $1bn bank funding, Ethiopia’s rating upgrade and fresh investment deals",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPelp3RXBQeE51SmlNb29EaU5NVFAwRnRiYk9FTTdiTmJ1OTFOVmJNTGw2RnVTdDlORkFLLUh2OHJCZDdQQWE0UlZXbDRkWW9JN1N1b011VnI5a0l3dnY1ZjVnQlo4QVp5ZWRJQTJtTDJ3ZzZ5WXEzTUNDMEFWZnM3dDF0dEZzY2tRN3A5dWE3cmNqamxWbG1OamdqY2ZkU21XcFZDOEFxaXlSTU9HLUpibFpJd3F2QVhFYVU3bGtpdTdJYU1OOHRQeWhPYw?oc=5",
-      "source": "Business News Nigeria",
-      "published": "2026-12-18T09:40:51Z",
-      "category": "World",
-      "topic": "Africa",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "db10df9b2c610f22741bd9",
-      "title": "Indra Group is set to deploy its advanced digital control tower at Singapore Airport",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONkVqclF3VWM5NllZeS1CdGVtS05BQ2s5RVFMSjZzb3BoSmtiMmI0RFU4bTRZc2h2Z1NjTnA5TG96bGhkdVBLUTBWWm43dDBtYjZBOURheTVURXZOaGRIWGZ4RUN4MG02ZGZfMXdtVVBzM0JwQWY2NXgyenZMQ3hLQ3d1dXpVSW1aYmZ1TGNXemNsQlVDYmpQWVBmM2o2djd1REhMdTlFV2pvWHM3VGdtdmxyc0J6aEFFUk5MOTc2ODBKWE9iNUJncWNQa2FUQUtIUW9DVXgweDVJUW9kbUd2ODhiMlBlSm40SmZyUFVtWG8?oc=5",
-      "source": "Atalayar",
-      "published": "2026-12-18T09:30:00Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "69eb8d22e8a8023fd41397",
-      "title": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
-      "summary": "World Central Kitchen founder José Andrés reflects on his latest visit to Gaza and what it will take to rebuild.",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
-      "source": "NPR",
-      "published": "2026-12-18T09:11:00Z",
-      "category": "World",
-      "topic": "NPR",
-      "country": "",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/6720x4480!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg"
-    },
-    {
-      "id": "d680a6c3dd08e73e0612a6",
-      "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
-      "summary": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the Nations and Regions.\"",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
-      "source": "NPR",
-      "published": "2026-12-18T09:06:24Z",
-      "category": "World",
-      "topic": "NPR",
-      "country": "",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/3500x2333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fe7%2Fec5ac24c44c593097287570ce914%2Fap19353393659588.jpg"
-    },
-    {
-      "id": "9a83adf2e6c918b591b85e",
-      "title": "UK immigration used child refugees’ images without consent to test AI age verification",
-      "summary": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to test AI technology designed to verify the ages of asylum seekers, according to an official response to concerns about the “ racist bias ” in its “flawed” system. The Home Office said ",
-      "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
-      "source": "The Guardian",
-      "published": "2026-12-18T09:00:02Z",
-      "category": "Technology",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/39952824b3751d8fe2de000c9f6162a4e0db60ca/688_0_6880_5504/master/6880.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a96031d038684327258a1d556657ce23"
-    },
-    {
-      "id": "aae5ea9dc5ad860beac04d",
-      "title": "RBI board discusses economy, inflation and KYC, AML framework review",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcl94NE1iU0Q1QUpoUG1zaDFMLXVBSklvRmZkekt2VmF0ejQyVXRJX2owbnpIeUx4TnMzd3pMS2o3a1hYc0VsUWZZdElJaXZMSzZxSnA2MjJTMVJMXzJoUlZTTGRucF9PMlFuU2F6WUVUTjBXaG1xekVnbGF6bGJ1Z1Y2THVqeVBhd25YZDI4ZVVPSDJvYjgwMktxYlNBcTU0dmxqTm9yaUp4T2h2Q29DX2RZSXo1Z0pRc3RhdlNfdzNSR2Q0ODJmbnJSSERKc2w1Sm5wRnZ3QjRIM1BQSjdxdWxyZWRnWkgtQ2xORktSa093VDJDdnfSAfwBQVVfeXFMTk90QWc1SjNjZDdtd1czRHpjNjlGWUdHMFpTM0RISEJ1OGNGRFdkUWNmOXNsZHJRUnM0eEZXb1ZDbDVYRlZpTDdOUHM0U3dVUGR5S3ZOeHFKcFJpUTcyRnktYjhaelI5UVg0dm9rOGRfczNyX3piY2ZsSHJ6X3QwQk1EMUt6dXNzSVdsbVhPRGdOWEhUUGhQcURWZGFhSnJjMVBRSGhGZFI4Snoyem1adzJXUGYzLVhFMXBVYzh3LTI1Q1BhZ09qRDNQZ2tOYjU5cUhlanBESG1fUWRJUUljbEhHelM4YmwxZVRyUGptUjZXcGtibTdGM0w2Z2o4?oc=5",
-      "source": "BusinessLine",
-      "published": "2026-12-18T08:57:18Z",
-      "category": "Economy",
-      "topic": "Global economy",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "124bf7a66996ed44defbc1",
-      "title": "'Access to 50% of global economy': Piyush Goyal hails 'landmark' trade deals with Canada, US and EU",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQYmdTa1FKLVhyY2ZoUFlucXRacWRSMVFhc1FINFU4MEV5QVd0eENLSFRoMVRkV04wU29CUmxpamRZZjVVWkt6UGxjQjJMa3hORWVrSm9rTVRrOVFOWHNTd0xjNmpoUlJNQV9zN2pxSlAtcm1MUGNERGxLZWQ0M1BfT2hQbDBYWEJnNklBN2hmVFppTEVyaERPSEV4Y3JDLUtrMVR5VGJYYXhFWnVOc053ZWRfeDdwMkRmN0xpQlpWTzhOb3Q5bzVnbGRNdEdXY2VoazdHSUZUeHctdWVwWmZkZ2lWV216aEVsZWtsdzIxUy15WTNFYlpFRExvRmVIV3h2OWdqbm5jcXBSQdIBjwJBVV95cUxPLW1YdThqcFdYWThhRHRjOHpXYnVpNmY4M2t3TDF0aHJvTjFEbjh0VHFWUjlxeHdnU2t3NW9CVXdYVjBCZVRPQ1Rick1MWXVpT1VjTVBjRkt5aVYwcUdmbFUtaWNzZkZJMHg1T3dFZGhwUzg1VVk4WThTb3JjUmI4cXpyS0VreHg3Zk5mR0lOUTRpOUxvSzhoRURBbW5UZnp1d25tcnY5RU1sNzh3bk1fNmI4RXMydVlEZjBEYlJmcFlaaTFzZU5TQkF6UW9mVHFoaU54T3ROOUstWFg4LUxwM3pUN1Q5Vm9pLTJjX2pFU2V4X3cyRkNlajlQZ2YxckpTSHlRN2FSZjZjNU1VWVFR?oc=5",
-      "source": "The Times of India",
-      "published": "2026-12-18T08:51:00Z",
-      "category": "World",
-      "topic": "Europe",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "01b2d110e50e08c282fbc1",
-      "title": "Union Finance Minister Smt. Nirmala Sitharaman concludes successful visit to Singapore, focusing on strengthening investment and financial cooperation",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvT2xrelpjZmd4dFNTN1NvblFSSjBHVUcwZ3Fad1ViVWZoeHZNSXBobmZzMnN4X3h3bjVQcnhnWVk4ZUNvdi03d2pnWEVOWnJqaXgyUWNfcnItMTZiOGowSl9fZ0hzTVdUMnlpOGF4VDFpb1Yza1FWRV9pb1dZQQ?oc=5",
-      "source": "Press Information Bureau",
-      "published": "2026-12-18T08:50:00Z",
-      "category": "World",
-      "topic": "World affairs",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "35a12a36fda38d9a155c77",
-      "title": "Vietnam fast-tracks Gia Binh airport in Bac Ninh ahead of 2027 APEC meetings",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzbWREU1pxalNrRnhiSDNIS0xQRnhQOE1XMjBEY1k0eC1CZXdMX05vZWZyamhBeEpzVDhSVkJZLWRFUXhKMHVSU3dmTFBQZ2xhRTlUNzNCd05raWlDOWFLNTktWTRVRHhHWV83VFl4R3l3Q1k?oc=5",
-      "source": "Avi-Go",
-      "published": "2026-12-18T08:49:01Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
     }
   ],
   "countries": [
