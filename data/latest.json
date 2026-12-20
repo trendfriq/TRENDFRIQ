@@ -1,6 +1,54 @@
 {
-  "last_updated": "2026-12-19T21:44:56.973522Z",
+  "last_updated": "2026-12-20T00:09:40.268188Z",
   "articles": [
+    {
+      "id": "9867e4ef6cdf2f58dd16f7",
+      "title": "Earnings growth outpaces share price gains in emerging markets",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbEUwWWtXOUdJT3FOMEZFV3k3YkNZS29ZRDNkMVlvOEhUOXlTYXVjcEhoZUQyWEdxZGtlU3VsQmJtSlI3N2lOZWVUMWxCb25lZTdyT1M4WkQ0aHBmSWl6VDJSdVZUeWJfdDZiOWpPM1YyZ1NabnpsME1QdFlITzhuWHduRzk0QXdabHQ0dGZoaU5tZ3JOcm5PM1lJblpWcDVmTkNzYw?oc=5",
+      "source": "联合早报",
+      "published": "2026-12-19T23:10:17Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "4e3d67c685016ee3165e5b",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-19T23:05:29Z",
+      "category": "Technology",
+      "topic": "BBC Technology",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg"
+    },
+    {
+      "id": "c7a5ace93166dfea82a06e",
+      "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
+      "summary": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+      "source": "NPR",
+      "published": "2026-12-19T22:27:10Z",
+      "category": "World",
+      "topic": "NPR",
+      "country": "",
+      "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+    },
+    {
+      "id": "14fb8362cca513e32cd30f",
+      "title": "El Niño could cost global economy US$11 trillion over the next six years",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWElvMlltTlhtaE9pYlpYWkQ0WUtWbFRXMzhIckQwc2l1RlRpRmF0VjNUVzdPMnY2UnVwWnVRZENmcVhBUWZOLTRncWJ1SDRxMmFVdDZ6cHBBQkg5Y1FvTEM1U0hyemJlTDZDM3dvbnZwWGpsRFVvZ2R1VnkzcGJRLTZnWGdhYzNGS2FzeE0xYlVuREdmQWhoN19rRlN1bThqaXFzNEd3?oc=5",
+      "source": "Herald.co.zw",
+      "published": "2026-12-19T22:07:27Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
     {
       "id": "65fe5a468b57983eb6a5c4",
       "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
@@ -48,6 +96,18 @@
       "topic": "BBC News",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg"
+    },
+    {
+      "id": "bcc22da199c0f61322abc8",
+      "title": "Iran War Could Usher in a New Energy World Order",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaUk3V2NHd3FSenpNeUhXcmthcWNiZ1JZRlZwcmVweHF1cDNnSG9sQkRGOHVFdVBNOG1aMUNkeTdsMFMxX3BkUUtQeS12a1l3VHVnTlFBWlczNmwySEJGaEJMZ1A4Ul9aaW9GandCTGwtcGlma1hFV3d3RVZZVEdsZTZ3OG9iRENFbVRpQ1pYMkotRm94T0hvczZhNHJzUmVKNEUzVGhjUzZPY2E3TTZlVXlpSEtBM3NOekhR?oc=5",
+      "source": "The New York Times",
+      "published": "2026-12-19T20:26:52Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
     },
     {
       "id": "dee0a60b25195ed253e2c2",
@@ -566,6 +626,18 @@
       "image": ""
     },
     {
+      "id": "0259f8a85a784979870847",
+      "title": "This time it’s different, just like the last time: What history tells us about the AI boom",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV2pEd0g2cl9EMTZZTDNGUGp5NXV1ZmotWTdkNGlLenBMY2JILXIxQVFYVGJwN21jR05BcHZLRUVIS2o2U2VfOEh4Q1dlckUzR2dFQlJZTk84NGYxbXVLSlYtWUVwWUF1VnpCc0FESUtWMDUtTVV5NGQybVpKQUNFaDhiVFZiX0NC?oc=5",
+      "source": "T. Rowe Price",
+      "published": "2026-12-19T09:22:30Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "79bde33afb668b955b89b3",
       "title": "Saudi firms turn to AI to drive business efficiency and productivity, Snowflake says",
       "summary": "",
@@ -746,18 +818,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
     },
     {
-      "id": "bcc22da199c0f61322abc8",
-      "title": "Iran War Could Usher in a New Energy World Order",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaUk3V2NHd3FSenpNeUhXcmthcWNiZ1JZRlZwcmVweHF1cDNnSG9sQkRGOHVFdVBNOG1aMUNkeTdsMFMxX3BkUUtQeS12a1l3VHVnTlFBWlczNmwySEJGaEJMZ1A4Ul9aaW9GandCTGwtcGlma1hFV3d3RVZZVEdsZTZ3OG9iRENFbVRpQ1pYMkotRm94T0hvczZhNHJzUmVKNEUzVGhjUzZPY2E3TTZlVXlpSEtBM3NOekhR?oc=5",
-      "source": "The New York Times",
-      "published": "2026-12-19T05:13:00Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
       "id": "055fb0388c0f1a937cfb87",
       "title": "11-day residential training to be conducted with the goal of producing AI researchers in Nepal",
       "summary": "",
@@ -926,6 +986,18 @@
       "image": ""
     },
     {
+      "id": "3a57c8e49b879dc8d47747",
+      "title": "New AI model 'Gemini 3.7 Flash' launched to automate software coding and professional tasks",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTWURhd3pDVU95dkktU05oblNycHQzNWdtREw3elRxUW94Tnh5Uk5MUWpPV3ZlOEc5bXpvLUhQc19FRFB6Vmc0OUFHQ2V5Wk9zbU4tUzRZV3N5Q1NZRGpBOEQ3MW9rZWhVS0QyeWFfeWNGdw?oc=5",
+      "source": "TechPana",
+      "published": "2026-12-19T02:21:09Z",
+      "category": "Technology",
+      "topic": "Technology",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "7052fed8920979ed3e1809",
       "title": "Anthropic tightens safeguards on Claude use for AI research",
       "summary": "",
@@ -946,6 +1018,18 @@
       "published": "2026-12-19T01:45:19Z",
       "category": "Technology",
       "topic": "Artificial intelligence",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "ad4fd317ddd9e993769988",
+      "title": "30 employees to be in the 'Software Development and Operation Center' that builds government software",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jZzNRY09sUDZZandsTEIxX3hQa1M1RE9udW5nSnZxajk5YTA3eks5UUlxbXBhYy1lMG1pRzJ3SWlpMW9NZlNsTERXTGJLRG5zYlhyM012eUF0N2RwenZUdXAzYUJOdGtuZzhKa0ctNGRiNnQzaks2WQ?oc=5",
+      "source": "TechPana",
+      "published": "2026-12-19T01:21:17Z",
+      "category": "Technology",
+      "topic": "Technology",
       "country": "",
       "image": ""
     },
@@ -996,6 +1080,18 @@
       "topic": "BBC News",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg"
+    },
+    {
+      "id": "065c6809b1fbba6eb6dc1e",
+      "title": "Opinion: Idaho’s budgeting process– throwing together feathers, hoping for a duck",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOeFBwTmxneUtpNV9zRTJvX21COW9UNFRtN1loU1FBemFaTWU4ZlVJV2VwMWpMekliaUNjUVR0ejVlVFhORG8yM1A1dThHM0oyWnVoN0lPR3BlYlM4bEdpcUJ1NU82NnZFemFpR1Jia3FoMmZCYXd4ZlcwQXR2UHRrSVBWcnA5VnFyUFNrOVdZYzhjbjZBeXVGeHdKUWRjRkx4S1JnTFpuQ2NEY2x6UE4zZUpuVF9IT041aUphNmNFZlV4czl0MmVrUUdRZ1VEZ3poVzBVWGlwNUJTZ245dEdXTEk0cUdKT19SOE5MbXNYRlJWaURidnF5U1NDTzRqMVk?oc=5",
+      "source": "The Herald Journal",
+      "published": "2026-12-19T00:00:00Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
     },
     {
       "id": "aec9b3356666164c21e036",
@@ -1152,6 +1248,18 @@
       "topic": "TechCrunch",
       "country": "",
       "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644"
+    },
+    {
+      "id": "8b9da2f519c0d6d1b2737f",
+      "title": "Mexican SMEs Face Tighter IP Rules Under LFPPI, USMCA",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdUo4VU9xYTUzek1iUlg1WkJzWlByNHhvSk9zQWo1Nkg2WV9KWTcwRUtXOWpuQVVnV1ZPbEJWS1F3dUFXeUJnMjBhLWRqTm0wbXZ2aGJoczJOMW55QjJERk01bGN1RThmMjgyQVA5MjFIekpOaXJ5aTlWZ3loRzZyNTF0a2FLNjBjMEFsZFVFcHpoeUZya01SbXkzVExQbS1hWFh4TmRsMWFaUQ?oc=5",
+      "source": "Mexico Business News",
+      "published": "2026-12-18T21:44:35Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
     },
     {
       "id": "39d44f378dee0292c20ee9",
@@ -1330,114 +1438,6 @@
       "published": "2026-12-18T20:17:00Z",
       "category": "Economy",
       "topic": "Global economy",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "fed915f56653bad1611288",
-      "title": "Crude Prices Slip as Middle East Oil Flows Remain Resilient",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZDlla0VMVUp4OXNmOHRqNi1iT2lGSDJ1a08wYkVJZjVJcFBkVnFxZ0ZjbnNvem5VVHl3S3ZObHdjOEhUTm5mYXlBeTh5eWJQNnRJb1lGVDZxVXBJXzJQdDdwMU50c3RTV0xvRnNmN0VBcmNaX1lmMzdXOFpJNU9SZ2FxdDRpYWRoa0VsemM1N2ZjdXlVZlRTZUF3R1BuSE1TVlZ1c2FB?oc=5",
-      "source": "Barchart.com",
-      "published": "2026-12-18T20:15:38Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "edf81b5f95d8019d8f8d54",
-      "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-      "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday. The development comes despite a US judge ruling he could not be s",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-      "source": "The Guardian",
-      "published": "2026-12-18T20:06:26Z",
-      "category": "World",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/7ed364a2f3e83f4e855b77a14807ebc4f3a06742/336_0_3363_2691/master/3363.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c93a60be167dc5e78f8539e9fdc03d36"
-    },
-    {
-      "id": "112950f810608be6647445",
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-18T19:57:35Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddbe/live/feea8d00-fb17-11f1-ba4c-1bc97b323afe.jpg"
-    },
-    {
-      "id": "2c631a0759f50e9a1a8f45",
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-18T19:55:02Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg"
-    },
-    {
-      "id": "5680a354f20d7894fc8313",
-      "title": "No More New Wars (Except With Cuba) (CAC:IND)",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRUxUQnIzbC1FbE00UWpnYnhvMFRScmFJcEFzQkdkdUJ4WWxvdnJ3blppb3UzbTZNaWNnU2t1UTlQU1UzSmd4T3gzWkFwZTQwaTNtR0ZnampiZXZTT2w0TGFBcHVZLVJZQlYwbTFlT3FKbEVTaF9jM2FTTHlHbTF4SU50V0ZGclhSZUN6NWwyRG1aRFYzdS1JcQ?oc=5",
-      "source": "Seeking Alpha",
-      "published": "2026-12-18T19:39:52Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "ffd356a741eaf93bb4ef25",
-      "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-      "summary": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind. We must slow AI development – now A leading researcher in Google’s elite artificial intelligence division has resigned with a warning that the industry could trigger an “AI Chernobyl”. Neel Nanda said he ",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-      "source": "The Guardian",
-      "published": "2026-12-18T19:37:05Z",
-      "category": "Technology",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/fdf5bbe4cc6fe819c0f9b399a501a2411cc3c174/238_0_3781_3024/master/3781.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f0d8378a19b1f61e3d5c450d04da3bfd"
-    },
-    {
-      "id": "3c014d1d3749c75a4aa3c1",
-      "title": "Nike Inc. Latest Results: Revenue falls 11% to $11.02 billion, net income drops 31%",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHhhaEZSeG5jdl9WZXU5XzVCeG91TDBjanJGbHRxV3lMRXJTQXNhUkJxa0ViQXRPZ3JvMHpxNU9nY3hva1FBU2lGcTMwRE16eC1FWGRkNUtxREpXUFc4a2tGR0UxZ2t5OWJKb2hjRjJDSTdROHlTc1I0d3lfbU9XSm5zUXdFSjBXSkZBT1l4OGZHQkZ3bmRVYkplci1fVkc2eV9DZW8wbUkwckdQZlpZNS1KNFJxTHBfT0RwMzJZTQ?oc=5",
-      "source": "scanx.trade",
-      "published": "2026-12-18T19:30:51Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "badbccc828437647c40015",
-      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-      "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-      "source": "TechCrunch",
-      "published": "2026-12-18T19:29:10Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/55592280883_eb4cee0d80_k.jpg?resize=1200,800"
-    },
-    {
-      "id": "f45d54757e87adf85df141",
-      "title": "Florida’s economy, global diplomacy, and protests at the G20 Summit",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9RZUNONzBoYU52Zk52QzZJRFBvNG9lYU1NZEVtbk9oa3NjdkxhUlRUdWJOOTctUnNpdDh4UWN3a2NCd3U5dWVsQWZrSDFNTjNQQmdnamZhQWI2eXVEU0tMSkpGU0h0QXR5QWhDQXNjUTdaN3JLaHlFcExKUQ?oc=5",
-      "source": "WMNF 88.5 FM",
-      "published": "2026-12-18T19:26:10Z",
-      "category": "World",
-      "topic": "World affairs",
       "country": "",
       "image": ""
     }
