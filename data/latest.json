@@ -1,6 +1,102 @@
 {
-  "last_updated": "2026-12-20T23:23:27.627779Z",
+  "last_updated": "2026-12-21T02:35:00.992639Z",
   "articles": [
+    {
+      "id": "07e44abd1b4fe77c222568",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up ",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "source": "The Verge",
+      "published": "2026-12-21T02:03:04Z",
+      "category": "Technology",
+      "topic": "The Verge",
+      "country": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "ac41100ba3f28589866954",
+      "title": "Asia Pacific businesses embed AI to manage geopolitical risk and rising raw material prices",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcll0NmZaeXIyU1M3QmJYYTVkVDdDa3pVYlBWN1JxZGdFWGNvX09XY2JFWU4tVDZJWTRHSGU1OE1zNmRMdk5aM3V2T28tdTFNQzdNV3I2dndjb2dHZTVmV2IybnBFUmYxeDZJbGlLYzcyRUpPMS14TDZqRjZMakJ4VXBtR0tnUENwblVCeTlrQW03VXFSMllaUldaejZMX2dYWTFaTEZMQzRvZlh2enZvM0pyYVRWcHRLMmxVNkRHUS1nakdKc2F2eldpQXNXaXU3d2MtMw?oc=5",
+      "source": "Thailand Business News",
+      "published": "2026-12-21T02:00:00Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "1502e7ab6d6947452fcf6f",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source": "TechCrunch",
+      "published": "2026-12-21T01:00:00Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800"
+    },
+    {
+      "id": "5cc4679d4cc7469e210073",
+      "title": "The walls are closing in on the global economy",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdXlxZWYydjVxbElhOThNZXVTTUNVLU9sVExidzFXZnV1S1AwYUxFQnE2RnBQb3NILW5UVXhjWXEzV3Y0d3NPX1RlaV8zRUxDTXhPTEJadXBQX1hEbHBqTDFRa3VRalYxM0NMa2dnblJ1b0hDRkdpc1dua3JPQzl2dHowVFdGVlRQRTYxMVQzQnc1OWNoRVUtOFFua0MtMHNlS0NaQ0NrbWh3QW8yT0ZLUQ?oc=5",
+      "source": "SMH.com.au",
+      "published": "2026-12-21T00:58:47Z",
+      "category": "Economy",
+      "topic": "Global economy",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "cb9b1271c6404bf1c09b85",
+      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uVTVjbGFfb3dfM0Ntb3ZIVWdLYTVhSzFKSHlkWlZXVnZfUzl0T3FBSTZMNldIR01UdWRJTWFlNlZLUzlMZm43a1JxS3c5VElDb2MwSEVjcVBlMjg?oc=5",
+      "source": "BBC",
+      "published": "2026-12-21T00:28:22Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "fd8075ce181970da7ad9b9",
+      "title": "US Senate passes export-control bill amid Nvidia concerns",
+      "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is ",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+      "source": "The Guardian",
+      "published": "2026-12-21T00:19:42Z",
+      "category": "Technology",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/ad3ba3a683f5fbb4b9e6cc29e5bddcace08680ac/205_0_4655_3724/master/4655.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=452ef850fbe95385c27ae5f70b805911"
+    },
+    {
+      "id": "4fa7c1aa84edb19e724984",
+      "title": "Cyberattack disrupts Australian Home Affairs online services",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSFVHb21fRkoxbXN6Uk1vSW5leEszRnZnQlUwT19sdU50SXVfcmdUelQybnNQUGo1NEx5ZkpIQzFleFBZQTljeXZJaEU3dUNrcXNSc3JTenRuYjhSX1Q5clZIQkFzVmUxNGx4eXhCN3JET3F5Q3RQRHlPc1VQdzg2V2lxbGU2VEJVVGtj?oc=5",
+      "source": "Ticker News",
+      "published": "2026-12-20T23:52:31Z",
+      "category": "World",
+      "topic": "World affairs",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "91e565871f88497588ba0a",
+      "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+      "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake Ontario to Lake America. Amid an escalating trade war with Canada that he started, Donald Trump signed an executi",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+      "source": "The Guardian",
+      "published": "2026-12-20T23:07:02Z",
+      "category": "World",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/e44905997f5cadb38f09f93a87fc8f2f8d371861/74_0_4006_3207/master/4006.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e1bb57149ee10664aa2e488b3cc09edc"
+    },
     {
       "id": "b08b4ea639187d5de07b70",
       "title": "Customer Demand Has Fine Print That Startup Founders Cannot Afford to Ignore",
@@ -22,6 +118,18 @@
       "published": "2026-12-20T23:00:00Z",
       "category": "World",
       "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "14dc6e7954aab3528f21ba",
+      "title": "2026: Asia’s Year in Review",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmbXB0MW00cHVEakp4XzZPVzFDd3ItVkl1QTU2Z2FDY1JoS1BrX2Z0OXdldFB2MElxbE50TENFS0pna003QlN5SXFmZm5kY0tMYklURUFLbVZDbDEyLThvQUFrUmZEaGUtNllwM250dGlwUjRFMHdSdm5B?oc=5",
+      "source": "QSR Media Asia",
+      "published": "2026-12-20T23:00:00Z",
+      "category": "Brands",
+      "topic": "Brands & business",
       "country": "",
       "image": ""
     },
@@ -70,6 +178,18 @@
       "published": "2026-12-20T21:31:37Z",
       "category": "World",
       "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "cf4e1ded503f2d56fc9c6f",
+      "title": "Press Release: TaylorMade-adidas Golf Company Completes Acquisition of Adams Golf",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMGY3aXIwRjcxOWZuWS1fa0xnMGxWOUR4RlBaTlhTNENIb0NVdFhkRkRBOVZTR0JWdnloVkwzclF4Vm8tSDM0UEtQNVl0WWNmY3VaMjNPa1lIV1FmZmliV2hOTlFhQzJNblpQN1VoekZ3RUFmTTVPcGpaVi1fSWNtSFFpVWtGNVA2TG9SckswTlNUZzZuMUh5RFc4bGtRUTJtckIzN1lKdTRwMEk?oc=5",
+      "source": "GolfWRX",
+      "published": "2026-12-20T21:09:21Z",
+      "category": "Brands",
+      "topic": "Brands & business",
       "country": "",
       "image": ""
     },
@@ -314,6 +434,18 @@
       "image": ""
     },
     {
+      "id": "bdafcd04abacb77f6666bb",
+      "title": "Coffee rivals square off in Italy ahead of Starbucks invasion",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWndQbjNqdFNVd05CRkJZVnQyUDJ5eVdRLUtiYVNGUDlMZE4yVlhtS1Y5LXA3bEp4eHJza2RoSG9ET1FEMzdpT2tiVTUtQlEzSHpiaTZuQTNTUWpxUTV0akd6cG9SZVZtTzlDZ0dKbWVVelNyOWMyZzBTZ3dfQTFJM2JFTkRSSHpsNGZIV1FKQlNDaDRGU244V3hJTFVVRGFxOU1vbw?oc=5",
+      "source": "Yeni Safak English",
+      "published": "2026-12-20T15:51:53Z",
+      "category": "World",
+      "topic": "Europe",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "d54dbf4a207bbe8bfbcb16",
       "title": "Global Monetary Tightening — Central Banks Accelerate Rate Hikes Amid Persistent Inflation",
       "summary": "",
@@ -346,6 +478,18 @@
       "published": "2026-12-20T15:34:02Z",
       "category": "World",
       "topic": "Europe",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "3fe7e94d3eb003857c758e",
+      "title": "The U.S. is uniting its biggest neighbors — just not as it intended",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXYyVFloTW55cDdiRm5yVC0xQlRWbUhwcjdPdDE1bWFVd3BqNWVvQTV4cWttUVZGbVp2bG1lSnhfdHVleUloREdHWlZkN0Fnb1FsVWlpVXVrWGR0cS1jZ0JkY0x3akdpX0xnWmE3YWdpcGVUaVZGODNmNUxmbktEUjNCSnJfRjhzenBBS2JZSjhwcjlkRVdYU21IeXk3d0VFVEZwVQ?oc=5",
+      "source": "The Seattle Times",
+      "published": "2026-12-20T15:30:02Z",
+      "category": "World",
+      "topic": "Americas",
       "country": "",
       "image": ""
     },
@@ -554,18 +698,6 @@
       "image": ""
     },
     {
-      "id": "50f358fa99025fc18b0b7b",
-      "title": "Tanzania invites Algerian businesses to tap its vast regional markets",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWDhLTklybXRtZTZESVZLa1dwQlRWX2FBRFdDTUh6ZzF0dFIwTDI1ZE1VNFVQbm1aZ0FsWmpFdXQwMllxY2lwUXdBUHZHR0VhOGk1OW04WjNiOFo1dkZNT2dDd2ZMVk1qS0tBSHg4LUVpai1GU0p6ZEkwYmhZZHRmQUpYZFA5QjV5Z1gwLVJKSmVpNEFoWVM3X2Jn?oc=5",
-      "source": "Daily News",
-      "published": "2026-12-20T12:00:40Z",
-      "category": "World",
-      "topic": "Africa",
-      "country": "",
-      "image": ""
-    },
-    {
       "id": "060a7d18b484284fd022f4",
       "title": "How long can organisations keep your data, and should you be concerned?",
       "summary": "You may have stopped buying from a retailer or closed an account, but your data could still be held for many years Customers of everything from toilet roll brands to football clubs have been caught up in data hacks in recent weeks. Many may have forgotten having had anything to do with a company or organisation until they got an email telling them their info",
@@ -596,6 +728,18 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRXVGSFVtUGVSWU1aSHdrYnpqSUJOOUYyWmM1S18yamFmanBBY0F1aVNkM0pkamo2d3NNaHgtR3ZBbTEwMmg3aGc0aHd4X3pzYUM1QUVrejN2LXNmYUdYQUFRU1R1VnRmdHZSNVFnSmR5aDI4dnNTelBKRVdsQjlBWEFGTllYeWlTcVV4MjZtX0N5T2lneFpuMEw0VERDdXQxRHpv?oc=5",
       "source": "Bantu Gazette",
       "published": "2026-12-20T11:53:31Z",
+      "category": "World",
+      "topic": "Africa",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "50f358fa99025fc18b0b7b",
+      "title": "Tanzania invites Algerian businesses to tap its vast regional markets",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWDhLTklybXRtZTZESVZLa1dwQlRWX2FBRFdDTUh6ZzF0dFIwTDI1ZE1VNFVQbm1aZ0FsWmpFdXQwMllxY2lwUXdBUHZHR0VhOGk1OW04WjNiOFo1dkZNT2dDd2ZMVk1qS0tBSHg4LUVpai1GU0p6ZEkwYmhZZHRmQUpYZFA5QjV5Z1gwLVJKSmVpNEFoWVM3X2Jn?oc=5",
+      "source": "Daily News",
+      "published": "2026-12-20T11:41:42Z",
       "category": "World",
       "topic": "Africa",
       "country": "",
@@ -1296,150 +1440,6 @@
       "topic": "TechCrunch",
       "country": "",
       "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
-    },
-    {
-      "id": "68ddb449a3cf30dbceb1b9",
-      "title": "China tells US to stop interfering in Hong Kong affairs",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMUlWUzlxTVVJeWhGekZhYVRMbTNtNUJzU240dzZwYU5GYkJ5N3VETmpZdGREeHZaNFdBcUZ5ZWdyZGd2NFRyTnhEbnlibjJtODVLalJnUDE4aXUzQ2gyUm1KRVlvc2pPdzFVZHh4bkpSSzZfdW5QQlB3bHBhMVFsMVpVZVlhQi1BaW9PQTJJQWdIMzFjRS1xSmNR?oc=5",
-      "source": "Yeni Safak English",
-      "published": "2026-12-19T19:37:38Z",
-      "category": "World",
-      "topic": "World affairs",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "e88253ea9c947f5ef2bb53",
-      "title": "Mira ERP adds a new loan management module, digitizing over 700 cooperatives",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcGxZa3pGdE91eGpab1hrdE52RXVQSVJBX2lMNFh0X01BYkxqQXdDbXJLdHJjUGdsUUpFSXNmeXdreDN2UEhsdlk5RHVHRkg5TjVNa0thNkhxd2R3dzdyMTJnSkcwOHByUFdaWll5VUhCcnFpcGJfQlFSX0hJODFCSVZ0eE1KWnlzZjJqS180dXI3YzlpZHZVbVMwX1J0elU?oc=5",
-      "source": "TechPana",
-      "published": "2026-12-19T19:34:49Z",
-      "category": "Technology",
-      "topic": "Technology",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "863b5ae581e82e8f7a4119",
-      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-19T19:12:38Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg"
-    },
-    {
-      "id": "59cfc73998e26e3fd67a71",
-      "title": "SpaceX boosted revenue but isn't profitable, first-ever earnings report shows",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMGl3bVhNVVpvSnhTTzFheWFsSkJqWkJsVEgtMUlBZjBJWkk2X19OS2JEY0tKdDFfMjRpUS14cDhCTG5nQVlIc09UMXlneXNka2tKcGUxbmxBdU90b3Nsc2ZmdExmbjN1aTFnYkVDMy1lOTFmWk9iQ1VnaGZCYXp0ajNPX0FjWGhoWkhhVmNGcTY0NmtUXzZEVzVyTkQ3UzjSAaQBQVVfeXFMTUI4dXF2UzNpRThfT00wMW04Vm5IZFlLeUlMdlU2WUtnWWllSG5neTM3SnhTRVFLSGttOW9pQ1NmSm1VRVpXNzlFLW5XSE9ySEl3alBUZGxQTzNPUldHY0hNczJ4Z2JfbnAwVV9EdzVnYlNBLVhQNHU3ako2WmowWTZDUUQ4VFM4OUh3V2lqdlRUcHRlX0h5bThPUGhzdlA5d0NGMmY?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-19T19:08:29Z",
-      "category": "Finance",
-      "topic": "Corporate results",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "2e74b245d747babd5174ff",
-      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-19T19:07:20Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "id": "f51a37aa4ad109a25954bf",
-      "title": "Haier Becomes the World's Number One Smart Home Enterprise",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcGdLdmxRZU53Rm83bkhHSG13SlFtaEpxam1IX3JlNnl2UnZkLXdXLWZfNzFQZ1RJNkoyaHM4SkVSMTBza1Y0OVJNUDNlZEJwU2o5bTQ5ajgxQ3ZKZnJLSEgzUWd4U0dRN0FLUkpUWmx2SnR2bGpSRUszVDhjMnBwTllLYlNtOUZRV1E?oc=5",
-      "source": "TechPana",
-      "published": "2026-12-19T19:03:18Z",
-      "category": "Technology",
-      "topic": "Technology",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "b0a93ed2b760c1e9e8e4fb",
-      "title": "Bangladesh wins 12 awards at Asia-Pacific ICT competition",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPenlNUU9WM2JYMmN2TUY0cnJpWHdNQjNiSVVNOW1iNnlSQXROMkxXZzVLaUItc21OUmp1UXR3eXVxVW84bGdobjg3XzBlNVlxeF9UUVdGTFZuMlFFOXVIbFJwTE9RNWZyVi1QV1JhTDZyMzQwQ3hHbEE5czhMSGFXZmhzaGZBSTRJZWVlUWhub2hLLXg1OUcxU0drWnU3RFp0bVJvSW0zT0RJSzYzN2RSN2pDOA?oc=5",
-      "source": "The Daily Star",
-      "published": "2026-12-19T18:38:02Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "812b19e6255fe14e8cf858",
-      "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-      "summary": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño , Ecuador’s president, Daniel Noboa, has said. At least nine people died on Friday in San Vicente, i",
-      "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-      "source": "The Guardian",
-      "published": "2026-12-19T18:33:08Z",
-      "category": "World",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/75399dd701267a901971babd7435739eb68a0052/48_44_5609_4487/master/5609.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1161fa732d360b7cde0423df98859e80"
-    },
-    {
-      "id": "2b6c27542470f72d00948a",
-      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-      "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
-      "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
-      "source": "TechCrunch",
-      "published": "2026-12-19T18:00:00Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/x4-classic-doggy-wallpaper.jpeg?resize=1200,675"
-    },
-    {
-      "id": "a653e8f5d852eb30f0d047",
-      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest [&#8230;]",
-      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-      "source": "The Verge",
-      "published": "2026-12-19T18:00:00Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "203fa607d5a28b1fd18c1f",
-      "title": "Lemme Acquisition: $1B Deal and the PR Behind the Sale",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxWDlZelVzQUNMcjBQemFXX1dQM2w4NGNVTW1mMzZEd0pmX09lM1Rac2p3QmItWWttRFlERG5CNlZSU2NvME9lTEZZYWU4QmNDcHNuUEFUaTZKczVuOFpKNzBYTDNQSEYw?oc=5",
-      "source": "Everything-PR",
-      "published": "2026-12-19T17:48:48Z",
-      "category": "Brands",
-      "topic": "Brands & business",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "fa47e16fcacb48fa498326",
-      "title": "BMO Viewpoint: While You Were Out Doing Some Last-Minute Holiday Shopping",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYmFhcV9KQld2NXJfdGQ2aXhVenR2WUpvVTJnRXk3RDlwV0IwS2xBNUJMV3g1cjRkU2dFU2RXSG83QXN1bjd0ZXZ2alYwcnd1ay1kLVoybkFiRkZ1QnRTUEVUUDlFaFBRYWphdmNMdEtpS2xqU0dxSEhPTzNIN2dyMFpn?oc=5",
-      "source": "The Dark Side Of The Boom",
-      "published": "2026-12-19T17:30:43Z",
-      "category": "Economy",
-      "topic": "Global economy",
-      "country": "",
-      "image": ""
     }
   ],
   "countries": [
@@ -6601,5 +6601,5 @@
       "source": "World Bank"
     }
   ],
-  "source_count": 22
+  "source_count": 20
 }

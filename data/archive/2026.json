@@ -1,5 +1,101 @@
 [
   {
+    "id": "07e44abd1b4fe77c222568",
+    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up ",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "source": "The Verge",
+    "published": "2026-12-21T02:03:04Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "ac41100ba3f28589866954",
+    "title": "Asia Pacific businesses embed AI to manage geopolitical risk and rising raw material prices",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcll0NmZaeXIyU1M3QmJYYTVkVDdDa3pVYlBWN1JxZGdFWGNvX09XY2JFWU4tVDZJWTRHSGU1OE1zNmRMdk5aM3V2T28tdTFNQzdNV3I2dndjb2dHZTVmV2IybnBFUmYxeDZJbGlLYzcyRUpPMS14TDZqRjZMakJ4VXBtR0tnUENwblVCeTlrQW03VXFSMllaUldaejZMX2dYWTFaTEZMQzRvZlh2enZvM0pyYVRWcHRLMmxVNkRHUS1nakdKc2F2eldpQXNXaXU3d2MtMw?oc=5",
+    "source": "Thailand Business News",
+    "published": "2026-12-21T02:00:00Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "1502e7ab6d6947452fcf6f",
+    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+    "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "source": "TechCrunch",
+    "published": "2026-12-21T01:00:00Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800"
+  },
+  {
+    "id": "5cc4679d4cc7469e210073",
+    "title": "The walls are closing in on the global economy",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdXlxZWYydjVxbElhOThNZXVTTUNVLU9sVExidzFXZnV1S1AwYUxFQnE2RnBQb3NILW5UVXhjWXEzV3Y0d3NPX1RlaV8zRUxDTXhPTEJadXBQX1hEbHBqTDFRa3VRalYxM0NMa2dnblJ1b0hDRkdpc1dua3JPQzl2dHowVFdGVlRQRTYxMVQzQnc1OWNoRVUtOFFua0MtMHNlS0NaQ0NrbWh3QW8yT0ZLUQ?oc=5",
+    "source": "SMH.com.au",
+    "published": "2026-12-21T00:58:47Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "cb9b1271c6404bf1c09b85",
+    "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uVTVjbGFfb3dfM0Ntb3ZIVWdLYTVhSzFKSHlkWlZXVnZfUzl0T3FBSTZMNldIR01UdWRJTWFlNlZLUzlMZm43a1JxS3c5VElDb2MwSEVjcVBlMjg?oc=5",
+    "source": "BBC",
+    "published": "2026-12-21T00:28:22Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "fd8075ce181970da7ad9b9",
+    "title": "US Senate passes export-control bill amid Nvidia concerns",
+    "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is ",
+    "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+    "source": "The Guardian",
+    "published": "2026-12-21T00:19:42Z",
+    "category": "Technology",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/ad3ba3a683f5fbb4b9e6cc29e5bddcace08680ac/205_0_4655_3724/master/4655.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=452ef850fbe95385c27ae5f70b805911"
+  },
+  {
+    "id": "4fa7c1aa84edb19e724984",
+    "title": "Cyberattack disrupts Australian Home Affairs online services",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSFVHb21fRkoxbXN6Uk1vSW5leEszRnZnQlUwT19sdU50SXVfcmdUelQybnNQUGo1NEx5ZkpIQzFleFBZQTljeXZJaEU3dUNrcXNSc3JTenRuYjhSX1Q5clZIQkFzVmUxNGx4eXhCN3JET3F5Q3RQRHlPc1VQdzg2V2lxbGU2VEJVVGtj?oc=5",
+    "source": "Ticker News",
+    "published": "2026-12-20T23:52:31Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "91e565871f88497588ba0a",
+    "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+    "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake Ontario to Lake America. Amid an escalating trade war with Canada that he started, Donald Trump signed an executi",
+    "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+    "source": "The Guardian",
+    "published": "2026-12-20T23:07:02Z",
+    "category": "World",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/e44905997f5cadb38f09f93a87fc8f2f8d371861/74_0_4006_3207/master/4006.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e1bb57149ee10664aa2e488b3cc09edc"
+  },
+  {
     "id": "b08b4ea639187d5de07b70",
     "title": "Customer Demand Has Fine Print That Startup Founders Cannot Afford to Ignore",
     "summary": "",
@@ -20,6 +116,18 @@
     "published": "2026-12-20T23:00:00Z",
     "category": "World",
     "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "14dc6e7954aab3528f21ba",
+    "title": "2026: Asia’s Year in Review",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmbXB0MW00cHVEakp4XzZPVzFDd3ItVkl1QTU2Z2FDY1JoS1BrX2Z0OXdldFB2MElxbE50TENFS0pna003QlN5SXFmZm5kY0tMYklURUFLbVZDbDEyLThvQUFrUmZEaGUtNllwM250dGlwUjRFMHdSdm5B?oc=5",
+    "source": "QSR Media Asia",
+    "published": "2026-12-20T23:00:00Z",
+    "category": "Brands",
+    "topic": "Brands & business",
     "country": "",
     "image": ""
   },
@@ -240,6 +348,18 @@
     "image": ""
   },
   {
+    "id": "bdafcd04abacb77f6666bb",
+    "title": "Coffee rivals square off in Italy ahead of Starbucks invasion",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWndQbjNqdFNVd05CRkJZVnQyUDJ5eVdRLUtiYVNGUDlMZE4yVlhtS1Y5LXA3bEp4eHJza2RoSG9ET1FEMzdpT2tiVTUtQlEzSHpiaTZuQTNTUWpxUTV0akd6cG9SZVZtTzlDZ0dKbWVVelNyOWMyZzBTZ3dfQTFJM2JFTkRSSHpsNGZIV1FKQlNDaDRGU244V3hJTFVVRGFxOU1vbw?oc=5",
+    "source": "Yeni Safak English",
+    "published": "2026-12-20T15:51:53Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "c6dcc552771270a9db4948",
     "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
     "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
@@ -272,6 +392,18 @@
     "published": "2026-12-20T15:34:02Z",
     "category": "World",
     "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "3fe7e94d3eb003857c758e",
+    "title": "The U.S. is uniting its biggest neighbors — just not as it intended",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXYyVFloTW55cDdiRm5yVC0xQlRWbUhwcjdPdDE1bWFVd3BqNWVvQTV4cWttUVZGbVp2bG1lSnhfdHVleUloREdHWlZkN0Fnb1FsVWlpVXVrWGR0cS1jZ0JkY0x3akdpX0xnWmE3YWdpcGVUaVZGODNmNUxmbktEUjNCSnJfRjhzenBBS2JZSjhwcjlkRVdYU21IeXk3d0VFVEZwVQ?oc=5",
+    "source": "The Seattle Times",
+    "published": "2026-12-20T15:30:02Z",
+    "category": "World",
+    "topic": "Americas",
     "country": "",
     "image": ""
   },
@@ -2254,6 +2386,18 @@
     "topic": "TechCrunch",
     "country": "",
     "image": "https://techcrunch.com/wp-content/uploads/2025/04/BenLamm_DW.jpg?resize=1200,903"
+  },
+  {
+    "id": "f5b25ea35f2b218f7ad6dc",
+    "title": "MWC Doha '26: Can AI infrastructure and data centers transform the Middle East?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOR2t1dHVVV0NLaGpNQUtHZ3lmY3AzcmQ2RGhISy1uQVY1akxRczc2Ul9ZUENGNlNpTVdiOHJIc0ZzNlhpZnRjWnN1b0FwLURMamRCOTB1RzB4NXhnYzJidmZUTjhDa2lIR244VmlQME0zdU8yVzEzM0lzaVVCRk0yUmZCTWxRMmZxUW9TeTdMVW1DQngyMm9xVlNpSVBTLUZDTEpmbU1lOUk5cEItNEk0OEJuQ25QT1dpR1lwbVhJVnM2c2N3MWFVbC1PLUR2WDZYYzZzWHVGczZxbXhrTGpKdnp3WHZRRmw3bm9n?oc=5",
+    "source": "S&P Global",
+    "published": "2026-12-19T01:06:51Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
   },
   {
     "id": "37d79f00cd4fca2724b71a",
@@ -4380,6 +4524,18 @@
     "image": "https://i.guim.co.uk/img/media/eff4199f01028bd95a5624189315de516e607fa7/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=8fae07e77dbfc95f8d775eb2a4fa28b7"
   },
   {
+    "id": "5d222de6d9a08a3a8c137a",
+    "title": "Harbor Mid Cap Core ETF Q3 2026 Commentary",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeGtEVTItQjhob0x6Q2FQR0lDYlFyTFlacnRnY0QyWFBHM2FaWUlFRjVncVBkN3lfWDJOd0FLeUE2UkdJaGpnaXZRSF9CYnZVWDMwa2xUeS04YWh2VDF6Y0Ztb0U4SWEzaHNKbXFlN0xZeHM3Rkk1SlM2ZHFLUy14cWJILWtWMTJtVVdr?oc=5",
+    "source": "Seeking Alpha",
+    "published": "2026-12-18T08:23:00Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "50841241362c699acfceef",
     "title": "Bridging Corporate Innovation Gap: Can Startups Help Businesses Turn Challenges into Growth?",
     "summary": "",
@@ -4556,6 +4712,30 @@
     "published": "2026-12-18T08:00:00Z",
     "category": "Finance",
     "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "8778f3e0500402c744e2a0",
+    "title": "Brunswick (NYSE:BC) Stock Forecast & Analyst Predictions",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nVG45X0pQSHRVTUh5ZTJqWlg5YlpzRVpTYUoxbEFTaUhlOGg2dW1lVjd4TERCa01lMmhwZDFkb2RyUXFrVjlFd1hlZTU1a1MyQXF2YkFRQmFUcmtEV2xLY1lzdWdWZ3Bpb0N2T0M3UVpNVFpQOC1lVS1oUDc5VHM?oc=5",
+    "source": "Simply Wall St",
+    "published": "2026-12-18T08:00:00Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "bfbce0d42eeef1232815bd",
+    "title": "US growth outlook brightens but risks are mounting",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPenRYbVVidzhLTkVVbXN2VHd4VjY3ZGlZWjBFa0NCQ2xPcEhneHlWZVhud3p2cUVMcWNsdkEzLTlpcmVxREZBbDBkOGFEa0wySEx4YkdoMkdzT3N6NXRnQ19waFNqM3BCdkE1bmczY1pHNVNxQkxoRnpkMk15cERnSklGLTc0ZlZvMzFxeEEtalR1UWF3R0VWNjZCWXFqMUk0VERZWHdpaHplWTdFdmlldQ?oc=5",
+    "source": "Deloitte",
+    "published": "2026-12-18T08:00:00Z",
+    "category": "Economy",
+    "topic": "Global economy",
     "country": "",
     "image": ""
   },
