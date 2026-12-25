@@ -1,6 +1,150 @@
 {
-  "last_updated": "2026-12-25T14:42:25.493135Z",
+  "last_updated": "2026-12-25T20:15:54.715501Z",
   "articles": [
+    {
+      "id": "75e52bf72b46c7325e5687",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-25T19:26:38Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg"
+    },
+    {
+      "id": "f606663ef61505dc72a3c5",
+      "title": "India is threatening Israel's tech advantage, but it could also be its gateway to America",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BWDV6TjFlV0FQZWRGZGdrUTNmNEtENVZENHhVa0VTenRESDV0TXhuU05oRHFJMkJ2eTRxdDMwS0dLSE5wS0plbFJjZE53SHRrd0x6Q1FXZVVqWHFIQWRGNnN3?oc=5",
+      "source": "Ynetnews",
+      "published": "2026-12-25T18:52:56Z",
+      "category": "Technology",
+      "topic": "Technology",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "dc2952bc80c98bb2507547",
+      "title": "What should investors ask when AI does the work?",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcUlPMkk3OEw5SEx3LUQ2Vng0VV9HOV9lczk5LXBhZ2x0MHdhcFdQS1VBc09zRWdweDhUUEtDT0hYN0NPMFp2V0VLTFBUZVJkT2RiS0NINFUyQWVjTWZRTGNkamxLUWVBOGxMUmJUTGpBOUthMVU5eEFLdWJ1d0xyUmZ4OFdGcFlKN2xPRHhvOA?oc=5",
+      "source": "Fast Company Middle East",
+      "published": "2026-12-25T17:56:59Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "a4a257cc709531d28074b1",
+      "title": "Kazakhstan concludes 2026 chairmanship of UNESCO Asia-Pacific Group",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5SSFotd29OLTY3TlM1NTlDYzlBLV9VRDJkQVZvUXlDMnFzRlI0Zm9LWmlwbmZlbnZuOGdRenY3R1l2MVZxX1NPODllX1VqQ0hrdzc3ZzdwWEdmUEplSm1Cd2pBNnR2Um1lLWZnSkdYbFZYWlMtU3ZRdXZzd1NJQQ?oc=5",
+      "source": "jiji press",
+      "published": "2026-12-25T17:49:46Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "1c664f2b5312d48287ef75",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-25T17:30:13Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png"
+    },
+    {
+      "id": "ece2c92a52a9b6bb46f6cf",
+      "title": "2027 business outlook: proving AI value, driving efficiency and building resilience",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRVMyakhiMnJpUTJSR0VqcnhiQ3d2YUJuZzdTVGtodEx4SU1vcnZFUElKNDdwa3lTUnBEenRCWGhlWWlSek1UZXc0RGpqU2dQQkhzNVcxb3Nabkc2ZXdTX1dPY3l2WlZKTmlxbFFTNHQ0MzVDWUgxb3hTMVg5RjZCSU9TejZIMThDbzY3VHUxQ0xuZnZFd0JjWUJFMFYtSm1NdEpnS0N4OXRaZlctZjVBanVRanpGUQ?oc=5",
+      "source": "Fast Company Middle East",
+      "published": "2026-12-25T16:24:57Z",
+      "category": "World",
+      "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "02e4c2b62e4047d3b65e4b",
+      "title": "Why Riyadh Air swept the 2026 premium airline cabin awards",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYU44QWowdnB3elJsbDM0dC1oUUpTVk1yb2YxYUJvN1RHWHhXSmIxMkdvMzhaN2RNYkdJeUNsMHVPeG55REo5aHBuWExHcEhhR1kyQ0l5SGVXc3NNNGdwX0c5clpBeVJ4eGlNOGVFVnlDRU1NZnFLUjdnVUFHYXRvUDJHR2tqemwyMTk2a2FaQVY?oc=5",
+      "source": "Aerospace Global News",
+      "published": "2026-12-25T16:23:00Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "133392b9d0b4e85bbfe2e5",
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-25T16:09:00Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "id": "0e1078505c152af73c6af5",
+      "title": "3 US Exchange Stocks Investors Watch When Volatility Drives Trading Volume",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSjlHTEYzdHBrY0dzVkdjWkhEVWR2a2pkSkdydEVtNXFreTBiVGlNVmhZVU9aTkJWZ3VBOVVoMGNVOEZ1LVc3MnlhcVJMTWE0Q094WWZ2QkVaZk5wbDJsX1BIbjBaNnJpYmlHYUhkdmtTVWJzOEowOW5ILUZUa0tla3N4bXRIT0pHT3BUSlhNLV9MVllydEhEdlZCTzJaVFkwUzNtNFZvZzdPU21UaUtoakY5a3pKVWxrR2ZKUjhEYjQtVjJjVWNDaUd0YUNXZllCQ0V1c0x0WXV1UHpMN0hIT0psb1YwNk5OLUhmQkJLONIB9AFBVV95cUxNSjdDM3hNX1pMZkZHdGg1Y0VLWWs0ZUZWbXVZNG1KVkhmNkV3S0E5dEU5a2c2c2gwWk0xSzFuYUtWTEFCZG5WY1NUSmRnaGtkRzR3VWJYdl8xQThZZmQ2TkZWRXBlelZuY2tVUGxrbUkzcndBOGRRX2R2UHFPUmI0ZUVDY09ZQUdFSG1YVG1faVRJbkZRendvYXd5N291SXFTV3k0M1poYzhZaGFySWhZbVMybDI3ekljZ3MwaXp2OXhLLV9YcUJneHB5bDEtUnRrclZXaVpVOGM5S0FSRTY1RWZtZ01JT0Z0Q2ZqeWp5cTJSd1lH?oc=5",
+      "source": "Simply Wall St",
+      "published": "2026-12-25T16:08:00Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "ea0b1a716959218fd0e3ed",
+      "title": "Think Emerging Markets Is Just Asia? Think Again",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaU1rTlBKaDByR1d4RmtQdE1zSzQ5SnJYY29QSzNHMG9hVXJpZ3doZE5kS0NodVdGajZKN05YSV8wVFJMbEducTJIUm5jNXhvQVVaZGVvQUtHLTJjOXpPcGczU3BJYm9GdFh3OWVXb3ZLUEg4M1ZWQXgwc20xMlc1Znh2STI3eE93NWQ1Q1NyVldWNTUxcGFILUdRaWlob0NjLTJqXzJNZVJITXl5WXBreTNaQQ?oc=5",
+      "source": "Seeking Alpha",
+      "published": "2026-12-25T15:20:00Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "e8798151830f2f1b1be8c8",
+      "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+      "summary": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas address, as Queen Camilla missed the traditional Christmas Day service at Sandringham as she recovered from t",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+      "source": "The Guardian",
+      "published": "2026-12-25T15:10:36Z",
+      "category": "Technology",
+      "topic": "The Guardian",
+      "country": "",
+      "image": "https://i.guim.co.uk/img/media/ad40eba8098c56bf2ac875480e9d25d1185988a8/508_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fe8ea7e397a19434a010fd5d1371eb3b"
+    },
+    {
+      "id": "29406ec881c22af62d18a3",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYW1MTW5TaV9sSUhOeDJyZ2pBblFzS0JGb0NnamI4QVRNZXMtZXVDUXo2ZG1HNlVLbUpwbV9kSHZFOFU0RlRDWlZrV21xMl8wb2JWUHRrNkdNSjA?oc=5",
+      "source": "BBC",
+      "published": "2026-12-25T14:55:53Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
     {
       "id": "e1c50a479a448a05ce5f31",
       "title": "H.I.G. Capital Builds Waveborn Creator Economy Platform as Brands Expand Digital Partnerships",
@@ -24,6 +168,18 @@
       "topic": "BBC Technology",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "id": "3de15174fb791e43583b53",
+      "title": "China warns of global economic chaos over US chip law",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44alk5MDBSbWNrU3JUYWtOeUM0M2FhWkZFQWZUMEp2THZaUVBzbGkyOC1Ra2EtMFRrYVFiQVF0S0RPUi1NZmJoQ2x0R1EzX0JpdHdJVFh6ZEdBd0U?oc=5",
+      "source": "BBC",
+      "published": "2026-12-25T14:01:20Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
     },
     {
       "id": "ffd420c927af430451d842",
@@ -62,28 +218,28 @@
       "image": ""
     },
     {
-      "id": "1c664f2b5312d48287ef75",
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-25T13:26:26Z",
+      "id": "c2c8743a8a60a69f6d3f1d",
+      "title": "Japan’s Cabinet Approves Record $937B Budget For Fiscal Year 2027",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYzdQZ2N0Xy1uLTMzTEZva2lPcC1pSFotaHU1MGpyRjRPcnZ1SEdBYjhmQ0VuYmhtM1Z3Xzdsa1E0cVhSTHl4WDJPWlJTdEtwV21lM1lSN2Fzay02ekJ0Y2FzTEtqVDNueUtVUXVzUC1OemJjYllnLWJwamt2dDJwRWhoUDloU1ZDdXpzVWkxa3hIcFpaWEdsNmNtTExMZDhoS3NHVkcycENRdWF2di02X0pR?oc=5",
+      "source": "Forbes Middle East",
+      "published": "2026-12-25T13:26:27Z",
       "category": "World",
-      "topic": "BBC News",
+      "topic": "Middle East",
       "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png"
+      "image": ""
     },
     {
       "id": "523362927da6fdee61e86e",
       "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+      "summary": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
       "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "published": "2026-12-25T13:03:48Z",
       "category": "World",
       "topic": "BBC News",
       "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c285/live/f7c7f3f0-008a-11f2-857b-116d6e26972c.jpg"
     },
     {
       "id": "2cd0c62e6691e64f4ad087",
@@ -106,6 +262,18 @@
       "published": "2026-12-25T12:53:52Z",
       "category": "World",
       "topic": "World affairs",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "fc36958809bbefd763c557",
+      "title": "The global economy in 2027: resilience under strain",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVGh1MzVjQjZJdTROSTBCb0o4YjdCd2xhRWk1bVZEVkNINk4zclFROHJ4WUd1WURHc0JoOW94T0JqY2dMR1FFWUZTN3FfTlRHZFFvcl9uTTRVRmdKS3NFLVk0S2dqX3BqOVREU3lqeFJLcHVlR1dVVGJqbTk1TGlBYmU0S3dPaUZFejlITVVwamJudWhVZzllRF9fSQ?oc=5",
+      "source": "Al Majalla",
+      "published": "2026-12-25T12:39:02Z",
+      "category": "World",
+      "topic": "Middle East",
       "country": "",
       "image": ""
     },
@@ -158,6 +326,18 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
+      "id": "2c25b1202e59c231e8014c",
+      "title": "Conagra Brands Q2 Earnings: Dividend Yield and Income Potential",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNd0JwY1ZmX3NHR2dsN2FuWWtzZlY3Sm9Sa21OOUozY1hGdkE2UVNmM2ZZYVYzQVBZTXZFQlVzQXRpZTh6Z2hBMnl0Zmt2cHpYaElZR1F6SU5CU2h4cm1vZlVNWmQ0QlZVM0VDd1RQWnFJbklORHA3OVY4enh4SGpBTTJ3Q0NCdl9GLW90cXZoS0ZremlVU3FOdFZoODlXT2lTbDB6OVVvMGljbW9XMWtaeUNhUFRSYnB0X0d1cg?oc=5",
+      "source": "scanx.trade",
+      "published": "2026-12-25T11:08:47Z",
+      "category": "Finance",
+      "topic": "Corporate results",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "45cc2a1c7373f02a0fb79a",
       "title": "A new model for Ukraine’s post-war economy",
       "summary": "",
@@ -192,6 +372,18 @@
       "topic": "NPR",
       "country": "",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3532x2355+0+0/resize/3532x2355!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F88%2Fdc4ab83644fc8f3b155ef19e2803%2Fap26358833896783.jpg"
+    },
+    {
+      "id": "b56630d57e760938a084a4",
+      "title": "Stock valuations near historic lows, but market awaits rebound catalyst",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU0FOMkw3SXJTb1k1aDAtcGpaeEZyaG00eUlrYk40S1BnUnZtWnN5Zng3SVJiM1FqTk0xV296Rk9JbXFPVm9mYktjVURacFFlc1BsYUJqSnl2dnBwcTlobUQ1NDBhV3BPUnFWRmNtelM3ZFg1V2xacy1yTFBmcXMwUGtNWUFUSzZIS2p4VkQtOGdRTnhqeHUteEwwaEpTT2w2OW4xMG1kX2s?oc=5",
+      "source": "Theinvestor",
+      "published": "2026-12-25T10:23:19Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
     },
     {
       "id": "3f777f3c59e95df1af9c07",
@@ -285,7 +477,7 @@
       "source": "Yeni Safak English",
       "published": "2026-12-25T07:27:58Z",
       "category": "World",
-      "topic": "Middle East",
+      "topic": "Europe",
       "country": "",
       "image": ""
     },
@@ -334,6 +526,18 @@
       "published": "2026-12-25T05:38:06Z",
       "category": "Economy",
       "topic": "Global economy",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "0eab08222ac65b161b6fd6",
+      "title": "How the 4.5-hour 'Adobe Must Die' video exposed the software rental business",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdDJSZzFBcXI0WFVoLXFDNE1xV19BY01WUkZMU016QV9WTFlkSUF3NlpGMFhrS0JiYkltNlRGZ2M5UHBWZUtlY19hUDktS2hvSzVrbDhIZjQzYnJhU0VzeGlBc2VFRHZhckR5aFZHQ0VXR29YMnJHSVVaR0QzZk9Wag?oc=5",
+      "source": "TechPana",
+      "published": "2026-12-25T05:31:52Z",
+      "category": "Technology",
+      "topic": "Technology",
       "country": "",
       "image": ""
     },
@@ -394,6 +598,18 @@
       "published": "2026-12-25T04:58:22Z",
       "category": "World",
       "topic": "World affairs",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "94782615941f7124a50cfc",
+      "title": "Global growth to be marginally higher in 2026 supported by tech-related investments: RBI Governor",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaFJ2QVFNZUJVa1Rvb0NlWmhiYmNhNWNRMlVlYUNHSGY0c3UwcWlrYlVpRmR2RFI5dmdEUmprQ1NkUGlYUUpkdUtISTFYLWJPVVdXT1Y4bUt0ck5HN3NueF9QQUxobWhPMG92ZnpfdGVPUVNvYUpPXy04b05OS3B1X3preFlkbVMzWnY3LU4yU3VicmpKOUw2UV93UEZNZ05oOUlGaHQ4UUd2Y2c1cW1PTHlkVlF5WGE0WS13TmJNbw?oc=5",
+      "source": "DD News",
+      "published": "2026-12-25T04:49:47Z",
+      "category": "Economy",
+      "topic": "Global economy",
       "country": "",
       "image": ""
     },
@@ -650,14 +866,14 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860"
     },
     {
-      "id": "29406ec881c22af62d18a3",
-      "title": "Why are tensions high between the US and Cuba right now?",
+      "id": "625ba8dea273d460dd51e9",
+      "title": "AI could transform Canadian startups in 2027, but six financial warning signs threaten their survival",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYW1MTW5TaV9sSUhOeDJyZ2pBblFzS0JGb0NnamI4QVRNZXMtZXVDUXo2ZG1HNlVLbUpwbV9kSHZFOFU0RlRDWlZrV21xMl8wb2JWUHRrNkdNSjA?oc=5",
-      "source": "BBC",
-      "published": "2026-12-24T21:56:13Z",
-      "category": "World",
-      "topic": "Americas",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWVNVOUJpZ1BpYkxxT3QxT0h0ZDVxS3RnX0JiY0FFb0xQX1FVRWNWWjJxM1A0QzJGOFREZGo1bkFyOWhmeTl3eHUweTBJS0hlY0NGOHJwUkNERjVJNDM1Wm9laUVxa3pNUmdmamZxeWZjbFpMWEhGTXNlSlF5aTF0cG5lVzZaN21xSm5tejZHRjR3SlBnVzVmT2dqcktUbzNYSXM2NGVwOUZ1ZzhWRExRaDl5RlNWMW45dHVhU3hiMHlaVUFEQmdKNTUyWnpmSzlod095bDR0VQ?oc=5",
+      "source": "Digital Journal",
+      "published": "2026-12-24T22:26:30Z",
+      "category": "Technology",
+      "topic": "Technology",
       "country": "",
       "image": ""
     },
@@ -708,6 +924,18 @@
       "topic": "NPR",
       "country": "",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa0%2F7c%2F60ad5fc84d45bc9b3d956870ece5%2Ffarflungpostcard-machakoskenya.jpg"
+    },
+    {
+      "id": "27c5ad83f239cfb5b7ef62",
+      "title": "Mecalux and MIT launch Intelligent Logistics Systems Lab",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNTFjS0Z0WEF4cnhzUjhBeUJzSXdkSlhqa0lxWF9VUHVQNVMxYUc5WGZ0c3NuMURUTW9MdGZDY0ljLWI3cUI3X0RycTZuWERoLTR4bl9uaDdNeGxxSTJJSHE5bllWLXI0SWI0cldLYmhzV1d5aXoxY0gzbnRzWU9UQ3VjMkdPOWhEa01WWHRsNWppZw?oc=5",
+      "source": "The Robot Report",
+      "published": "2026-12-24T21:18:50Z",
+      "category": "Technology",
+      "topic": "Artificial intelligence",
+      "country": "",
+      "image": ""
     },
     {
       "id": "ec940fe24754f26a730b03",
@@ -1118,6 +1346,18 @@
       "image": ""
     },
     {
+      "id": "c54d89a7983fc505b559b2",
+      "title": "China urges US to honor WTO rules",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIZlpONzR1Q19DTHo0ZmRpbjdtbkg2NDUwOXhBRVRpSlFpMUdHYkd5VDFmM3ZOYURweTRUckVBa2RBNGhnT3liYi1vRmJvM0lxWTZRRDlyWVVpak9HRV9RNVdJX1o2ZHZJSDl4dDlSa2ZzZzNadzltb2xhQzJqUQ?oc=5",
+      "source": "China Daily",
+      "published": "2026-12-24T15:49:48Z",
+      "category": "World",
+      "topic": "World affairs",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "a57f4acfde25c07aeea621",
       "title": "Santa rally lifts Wall Street after London stock market hits two-week closing high – as it happened",
       "summary": "Rolling coverage of the latest economic and financial news What is a Santa rally and why does it happen? US and China agree to extend trade truce for another six months Today’s Santa rally means the FTSE 100 is heading towards a sixth consecutive year of gains – something it has only managed once before, between 1984 and 1989. So reports Susannah Streeter, c",
@@ -1200,246 +1440,6 @@
       "topic": "BBC Business",
       "country": "",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg"
-    },
-    {
-      "id": "a5ead848da9a20660731e8",
-      "title": "India shows resilience amid global uncertainties, but inflation risks deepen: RBI Bulletin",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSU91ZFZzZkFMaENBSE42NkJHanR1OW0zaW1GQ1ViT2ZaX3AtLURsa3VESTBvaUIzWi1sNjJDWTJ0QXg2S1RqcmJlTS1RdjdUZWQzQmRSTnVad21TX3hRRFVYOFcwQzhUalJDaHNXMVRpdmQ3N3U5Z0g1V0pxNmxCd29oUDIxcUxtaGVqbi1acDc3a0gyZWFWOE5GeUJ4SF85dkdaUm51dFhnMk9DVDdpNUZrQzBpRkc5UU9wQjJR0gHLAUFVX3lxTFBUUVRFZC1xY0Y4Y2hBZGkwMURWRFdwbXVWaW51OXVVR3h3d202REUzN2NnaktLdzB3VXNKdWp6WnBCa2hEZ3c2NUFHQ3pZTEhlcDZxU21MeFhlZ2dTVFNObW9ETkZDRFh2OHNLUUxWWFB1VnQxaVRycE1GeG9ubmQxZTY1M2ZpUXp2SGU3b2FhVEJkODZqWFVSNnk3SEw5Z0huSkF4TWtaNEwzTE1ENmFaWGpkcXFMS1A4d3dSN1UxbUt6ZndDS0VtTjkw?oc=5",
-      "source": "PSU Watch",
-      "published": "2026-12-24T15:27:46Z",
-      "category": "Economy",
-      "topic": "Global economy",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "26aac0de614aa3af344994",
-      "title": "East Asia Research Expands Undergraduate Research",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQbF9veW1oMmdwVW5Ea3JwYXpIR0FKeTdFam5uTkd3TVB6SkNVa0x6Nkk4akNEQUFXeENjaEtibEtaQWFvdUxMSTF0RGpxR01sdXRVQUcwelN5SE85TU0tVDZzelljV3QzZ0RoYV9oUG5FajZEdlg3OTRBZ1RUMTJKeTZzaU1JaERJczdURmJ4RHFCMzJ0MUx4RUpEYTJnWXprdWJhcmxGNG1waHZ1aUt5dTNOdXRpZkpQTmhKMllTQkxjRHRoZExScUNVeEV5NkwxOFlwUEltMHlGZ3ppUUVOSjQxN0lIN251OW4zaWJoaC1rbWllRTR3NlRKUWVqTTNVZmNSUFl3ZjVJbld4SzA1VzVidzVfbEEyYy1xcVNPRndMVE5MMnRFd19DOHE5anVxMC12VUpRZ0thaTZkSXVFUG81emNUS0JTVHc?oc=5",
-      "source": "GlobeNewswire",
-      "published": "2026-12-24T15:26:00Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "9ababe55a91bc533575c0c",
-      "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-      "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked to the El Niño weather phenomenon. The workers had been trapped since early on Tuesday at the",
-      "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-      "source": "The Guardian",
-      "published": "2026-12-24T15:23:55Z",
-      "category": "World",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/dc4e671bdeb5f5711cc9716eef924b246f3f435a/684_0_4159_3327/master/4159.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=536acce5e250b734affc4f1a5651ae4c"
-    },
-    {
-      "id": "79caff53bc4b10ef87cfd3",
-      "title": "What Africa can learn from Latin America in building economic resilience {Business Africa}}",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTDlYZWh0Q2piMVhTMjhlWW50aC1WNV9ORmpBR2xjUGliM2dzcU5SYk54VjNTLWcwWDVvLVNXVVg4Wm1YdnhmZWZHU1h0NkJHMXVNZFRrYlBTLWhwdlNXM2lQb2JUT3lrOTdKMUJsMlYteDhLRi1hcDM4ZlNzRkktYVpuSXpfajZ1ZTh1bFlUZzZYMHlxa0lYSjRZRi05RGxreGlGSlk1YWZiaWk4VFJtNkY1NUpRY3gxMlRjSEtIc1Jndw?oc=5",
-      "source": "Euronews.com",
-      "published": "2026-12-24T15:14:52Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "1c253118db024a893e0243",
-      "title": "OTECH LAUNCHES NEW DATA CENTER AS OMANTEL GROUP ACCELERATES DIGITAL INFRASTRUCTURE INVESTMENTS",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPT0dmSHFqX3JISDBhbklRZkZfdkZDMVVQd1R4OVJLMUpRM1lzNzJ1eTJKRkhieDBBNXJzQm1ia2xPYXctR0VrQktNWmMxSUY0Z09FUkdqUW5PSV82bnAwZWNFME80ZlNmR19OWkhiYW5kV1AwQ21zbjR6bFdwZ3VrMm00djNxOE8yUVB4bGdRUDhFTzA5UHNDZDRaWHFCZlk4S3h4V1N6dk96VlhUZElaQS12WER2V2VVVHgxMjQ3RzNQS01lRDFCZDdfU0dWS1VZRUk0Vk4tRk5lcEtGZ0JTYWg3NURwU2FPeDYtcm80TmhVU1JnSzdacjVsRXF1Uk5wX0l6Qg?oc=5",
-      "source": "Business Insider",
-      "published": "2026-12-24T15:00:00Z",
-      "category": "World",
-      "topic": "Middle East",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "ffc4db7543a2a95299df3e",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch",
-      "published": "2026-12-24T15:00:00Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749"
-    },
-    {
-      "id": "b066845f92b249f34146cd",
-      "title": "‘Christmastown USA’ built its economy on a snowy fantasy. Warming winters are rewriting the script",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUVdmRWFZcTVEUnA1N1JYb3g3cWJ6R0RpX3B5QU42RjNyM1FjRmpMcGNkUEVacWtKUDcwSy1vSEVOcUJ1ay0tWlhWSHZhX09POUkya0hrNTh1dE41bmYwNjI1eW9CeWhIVHVOa3BUVWlxVk9MUmhqMUtSaS10NERJTVpqWkhoWkRwOXZWdzNNRFdCU002RzVLcHZzMTBiRk1p?oc=5",
-      "source": "The Guardian",
-      "published": "2026-12-24T15:00:00Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "233c49fd21aa298b97955f",
-      "title": "Should India’s AI Safety Institute Get Powers To Test AI Models Before Launch? Govt Seeks Views",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZnN1ckNIYVFjb3hjSXloeG5LRnZURE5YWlN2VjhTVHhmYy13aXQ3ME1mZ0RVNVJkUXFwQk9namtQNkZMQWpvME5xekxOVHJBT0VVTWV6ejlkLThxZHZMUXl2ckFfOXZTUzNHTGRNQnp4X3VEeFd3N2pVcjZ3NmNERW0zeXNUNjlQdVNLR3lSYlNxWVBjUE1vUjZuV3hLbUVreVpUakYtdFBaYkRYbnlLU1g4QzU1eFB2UzBfT191d18yekZaUUJ3dEE5cjNaWHhUQWZVdndfMnA?oc=5",
-      "source": "NDTV Profit",
-      "published": "2026-12-24T14:55:34Z",
-      "category": "Technology",
-      "topic": "Artificial intelligence",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "abc6ce23d96df4b81fd374",
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-24T14:53:43Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3401/live/a9730cb0-ff97-11f1-9dfe-497ae87e6995.jpg"
-    },
-    {
-      "id": "74b354e51c2786affe22c1",
-      "title": "TUSIAD urges EU to explicitly include Türkiye in ‘Made in EU’ plan | Business News",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMlFOQTZJVk1tRUtPbEwycXU1ams1dWI2OUZwWDJIQnFNb0pxZmdFSnZCSks0WVBFdFR0d3pmQy1wVXJzYlFZSzZJbXNaN3J3SW1SRlZWTFM3b3FjNzlkMVp3VmRhcktzajZONVVESFc0Qmh1aktycXV2Wmg3NnZIRkFOd0tBOGh1V0ltVnlGU1VFRk5WT2FFNkk4OVBETHdfX05fSU1raE4?oc=5",
-      "source": "Yeni Safak English",
-      "published": "2026-12-24T14:47:56Z",
-      "category": "World",
-      "topic": "Europe",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "4650eae94939817ba92da2",
-      "title": "OpenAI job postings hint at physical retail stores as AI hardware launch approaches",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRkJsY2RzcTZpVHFWaUJsQ0RQQmZZT1ZiakM4OVlIR0d0STBZRVQ2elZrczdDYjlRV0Z5aldOU3NaclVMejhlYTBFVnBxV0VaNDVZZ2ZMXzRncXRsOVc1YURMTTczOHI0SlczRk9DTDRtY3RRZDVqR2NfNk56aGNaUjJkQ1Jkd2JrTXlvMU84VHFJcUV0ZjI4bEp0SVBSdUgtcWV0a2pOc2ZQemVNMkVSOUtXS1lHSUl0TnFsWGJOUkNXYngtZ1RBVUxGWWl2cmpaSFRzQk15OUt2VFFXelhUZFR3cW0wZXJFMkE?oc=5",
-      "source": "Proactive financial news",
-      "published": "2026-12-24T14:46:00Z",
-      "category": "Brands",
-      "topic": "Brands & business",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "319263160f178b3ed1ff6c",
-      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-      "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-      "source": "NPR",
-      "published": "2026-12-24T14:40:34Z",
-      "category": "World",
-      "topic": "NPR",
-      "country": "",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2F87%2F6271b4094a57ab9f840861349890%2Fap26357481254003.jpg"
-    },
-    {
-      "id": "664e357a8b66878047b502",
-      "title": "Iran: Repression intensifies a year after protest crackdown",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYWoxemdiVUU4YUExTTVDNlZJSm5kQXN1aURMX3pPeWJoeDlBcV9TQy1mUmRtVTBGME5vbTBSZXI5SmtEWWdUa1Y2Z2FNTEduZ0VJNlUySWpMOG9UWHRDdGR5WnAxLS1jMWR2WGRjUlFlZ2QzYnBRMlJCYnF4UWVNWjhlT2hXT0J0UGNGZ3BOcDlvYk42cGtjcGJaN3c?oc=5",
-      "source": "The European Sting",
-      "published": "2026-12-24T14:27:04Z",
-      "category": "World",
-      "topic": "World affairs",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "8b29a8cb9400fba08d1285",
-      "title": "US and China agree to extend trade truce by six months",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "published": "2026-12-24T14:25:11Z",
-      "category": "Finance",
-      "topic": "BBC Business",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg"
-    },
-    {
-      "id": "af9e053f3fec4d67d4b730",
-      "title": "US and China agree to extend trade truce by six months",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1X3l4NWdPQUNGU1MyLUw0cHRnNl9SME9HYzVMQ1owekxxOUM2X0lDWVI5bllqUWdjOEozN1hYaWlpeEgwQ0UxWmVLd1BkdVBTTXV4VmpBZFkxSjQ?oc=5",
-      "source": "BBC",
-      "published": "2026-12-24T14:25:11Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "c3485574c9b7bab6e8ba2a",
-      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-      "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-24T14:22:48Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg"
-    },
-    {
-      "id": "0137d68a16ed62199f1919",
-      "title": "Global Growth Holds Up, but Economic Buffers Are Wearing Thin",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMTBLa3FhRXZud0Q0X3R0U2NIcEJQdGNPRjZVUTk2cElpZEVieE5mWEd2QTh0Y0dSTlF3Vy1MV0I5aDNkYWFSeXB6WFZOcWNZRzBDNEl0eURxanFEZVlnWXUtY0xrYW1leEppd0xGZ1NrZEdsNnFSLXdHT1hXTDhkMC1ib2xnUDhSUmJRb2NIZlpMWDFRT0puNG82d2JMWHc?oc=5",
-      "source": "kalkine.ca",
-      "published": "2026-12-24T14:14:00Z",
-      "category": "Economy",
-      "topic": "Global economy",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "e3466d1a642f30987fe1ac",
-      "title": "Why Large Companies Need Startups, According to Tech Entrepreneur Ivan Montik",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nSDB2VVpqVWpJMHlFdXhJWEZrbmJKUTBnQUZuX0xheWt4Yy1aeHRabXNnYlI4SXhjd0dxczk5TFcyYzdyY1JPWmRMelJld21RNFJWVzFNRVNfMUs2a3BKZEF4VFRVem95cW1NYUM0bjhneXY5UlE?oc=5",
-      "source": "shattered.io",
-      "published": "2026-12-24T14:13:30Z",
-      "category": "Technology",
-      "topic": "Technology",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "ac09e840ac40826f9c3bcb",
-      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-      "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. Meta said it fundamentally disa",
-      "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-      "source": "The Guardian",
-      "published": "2026-12-24T14:01:14Z",
-      "category": "Technology",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/a7f6aef141b7eca9a7ab54e6631eca44ffde7b95/279_0_2788_2231/master/2788.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c24f75ab86e197ceba1b026e932cf753"
-    },
-    {
-      "id": "eee9b0780fa8f195b0da98",
-      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
-      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-      "source": "TechCrunch",
-      "published": "2026-12-24T13:45:26Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/zuckerberg-2173579243.jpg?resize=1200,704"
     }
   ],
   "countries": [
@@ -6601,5 +6601,5 @@
       "source": "World Bank"
     }
   ],
-  "source_count": 22
+  "source_count": 21
 }
