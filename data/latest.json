@@ -1,6 +1,90 @@
 {
-  "last_updated": "2026-12-25T20:15:54.715501Z",
+  "last_updated": "2026-12-26T00:14:48.141425Z",
   "articles": [
+    {
+      "id": "8a42d90043d9a11616d38d",
+      "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81eVM1RHRma2ppQ0RFMTZucjA5YXd5Q0VtUklKR1h2aTk2Tk5Hb0JDdENBNHMxZFhUcXJLWGg5LS01eEprRU1OZ0VfSlQtQVlQWElHQm05WXJjN0U?oc=5",
+      "source": "BBC",
+      "published": "2026-12-26T00:00:17Z",
+      "category": "World",
+      "topic": "Americas",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "64893b38136b1b11123945",
+      "title": "A look back at the European unicorns of 2026",
+      "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "source": "TechCrunch",
+      "published": "2026-12-25T23:45:00Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-1464151513.jpg?resize=1200,800"
+    },
+    {
+      "id": "fb66b7d2b18afd17183652",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "published": "2026-12-25T23:25:29Z",
+      "category": "Technology",
+      "topic": "TechCrunch",
+      "country": "",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800"
+    },
+    {
+      "id": "1a50a51f4c0107d9313bfe",
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-25T23:21:36Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg"
+    },
+    {
+      "id": "501f496ba7391a0426696f",
+      "title": "Sang Baichuan: High-Standard Opening Up Calls for More Transparent Decision-Making",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGTFI0X2tGMnRVV1BleXdTRWhGa04tcVprTmVFRGxiYnk4Uk5tRThnYW93aEZ1UGZfWktWSVFwU3BMcFNSa01VVHZhMWJYcWUza185ZHo0Yk5hSjJ3U25oV2ZyNXNmc24zU29zeWVMQW0wd2Fv?oc=5",
+      "source": "Pekingnology",
+      "published": "2026-12-25T22:20:30Z",
+      "category": "World",
+      "topic": "World affairs",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "98e36b18f15b19db3faa5e",
+      "title": "China warns US chip law will cause ‘global economic chaos’",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOenhqWXg2ZHNzZHFrMllQWVltZHpmanZLMk5ZMzZTM2lET3ZRWHRiV0VsSHE1T1pjY0pTOUlfcXJ6MThXSWhIcHg2TEpoa0dHSVhaeHd6R0xMUnliS2dMWmpXY2RiVkNjek9STUhvQkNQTldEbVF4ZVVIWDJ3ZW9LcHdoRmdvMGRtV3ZKLWFtVml3bUpCRGZLbE9LbkstQXg4OVE5SWVpQWEzSXgw?oc=5",
+      "source": "The Telegraph",
+      "published": "2026-12-25T21:38:00Z",
+      "category": "World",
+      "topic": "World affairs",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "1c664f2b5312d48287ef75",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-25T21:15:05Z",
+      "category": "World",
+      "topic": "BBC News",
+      "country": "",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png"
+    },
     {
       "id": "75e52bf72b46c7325e5687",
       "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
@@ -43,23 +127,23 @@
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5SSFotd29OLTY3TlM1NTlDYzlBLV9VRDJkQVZvUXlDMnFzRlI0Zm9LWmlwbmZlbnZuOGdRenY3R1l2MVZxX1NPODllX1VqQ0hrdzc3ZzdwWEdmUEplSm1Cd2pBNnR2Um1lLWZnSkdYbFZYWlMtU3ZRdXZzd1NJQQ?oc=5",
       "source": "jiji press",
-      "published": "2026-12-25T17:49:46Z",
+      "published": "2026-12-25T17:49:18Z",
       "category": "World",
       "topic": "Asia Pacific",
       "country": "",
       "image": ""
     },
     {
-      "id": "1c664f2b5312d48287ef75",
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-25T17:30:13Z",
-      "category": "World",
-      "topic": "BBC News",
+      "id": "dfa6e6db4655c2294f36dd",
+      "title": "How to Invest Like Legends | Henry Kravis' 10 Golden Rules for SP:SPX by moonypto",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUEZTcGgtbFlQdWlkblFWWFVxV01HRlNWNFZENWd0YllrQl83a0poMTZIUTUxenQtZ2tQbHBqVWk4dFRrUEJTOVViWWY3ejhGMlB0RV9LY0F6ZzZDekx0ZzdjVnFDV0MtUy01X2RCWkgtLW11T3BIdzM5WlJiX2VBdEdJUkQxenZOM04wU2I3RlJPQ2d4LTNJWVZJakcyQjNoMkpSNl9R?oc=5",
+      "source": "TradingView",
+      "published": "2026-12-25T16:55:54Z",
+      "category": "Finance",
+      "topic": "Global finance",
       "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png"
+      "image": ""
     },
     {
       "id": "ece2c92a52a9b6bb46f6cf",
@@ -122,6 +206,18 @@
       "image": ""
     },
     {
+      "id": "0cee741755dc7e5a0253f1",
+      "title": "Think Emerging Markets Is Just Asia? Think Again",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY212QTRUY0RIYXhidkp1bV94Nno4OTJOeGFDWlZTYnU5aG02ZEwtNWc1a1VKU2dKOWNDajZFUGRUS0thSk9UTW00QzVjU2hRby11S2NkSnh3X05BZ2FEOFBOZ2Z4LVljc05kZnpGRlNLRjRERThvTFlBcURZdkRUSDM3bFQ5SEk3NGdVLVpkUnlLRkhrSnZ3Q1doS2lQQ3hneVl0RTNsb25iUmUtM0xfcQ?oc=5",
+      "source": "Seeking Alpha",
+      "published": "2026-12-25T15:20:00Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "e8798151830f2f1b1be8c8",
       "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
       "summary": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas address, as Queen Camilla missed the traditional Christmas Day service at Sandringham as she recovered from t",
@@ -151,7 +247,7 @@
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNWJWTHhEWUVnZXM2NGE5ZklJMHJnLTBmM1ZUNHdLNy1HRnBnUDhBem5aaVh6TkNnLUUteFEwdjByMUE3Ym81QnNXdHVhX0E4X01IT1hqbDdRNTdBbmRGUHllLWV5RXJmM1Z6WHRtN1lLY050blRidkcyY19VQVJieFZXaWotQmpzVFdVLTJUM2hGWEtfSlBBLWJSMWxjQU5kY1FyMVlRWFlBaTFWQjFmYTRTU2U2LS1QSTc3Z09SMVZ3eHBlX0ZUWGVFYV9rSlB5c290U2pmdG5pM0dHd0JhYWI2R1puMmZ1anF6bA?oc=5",
       "source": "The London Economic",
-      "published": "2026-12-25T14:06:19Z",
+      "published": "2026-12-25T14:10:44Z",
       "category": "Brands",
       "topic": "Brands & business",
       "country": "",
@@ -177,7 +273,7 @@
       "source": "BBC",
       "published": "2026-12-25T14:01:20Z",
       "category": "World",
-      "topic": "Americas",
+      "topic": "World affairs",
       "country": "",
       "image": ""
     },
@@ -326,6 +422,18 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
+      "id": "63413f8fee6b418b10bf84",
+      "title": "Africa’s richest man’s $16 billion refinery could more than double East African nation’s annual foreign investment to $7.2 billion",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQR3pVMmM4UFdFRzVMUHNISEJCMjJuRUwzTlk2TXVUbXdNWDZQNlZhRTdyWjZ1LVAwVFJlWEVrUDhudFRmb2VUclVQYmpiZkVTUHlnbmFzVjFWYXlscGZRZHFtZ1NFTHEtcjliNXE1Tzd4ZHluMU5EY21STDRpSTcwUGZkSk01amR1QUZWOE1sZG9KOU9IZ05rM0JWalpnS1JCaGl1UzUwQlFpMTRHNWlIaEVNa1VlMU40TEJFX2FLajJVbHh0T1I0X0JtRHJSZmo2Mnp6TXdR?oc=5",
+      "source": "Business Insider Africa",
+      "published": "2026-12-25T11:20:40Z",
+      "category": "World",
+      "topic": "Africa",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "2c25b1202e59c231e8014c",
       "title": "Conagra Brands Q2 Earnings: Dividend Yield and Income Potential",
       "summary": "",
@@ -372,6 +480,18 @@
       "topic": "NPR",
       "country": "",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3532x2355+0+0/resize/3532x2355!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F88%2Fdc4ab83644fc8f3b155ef19e2803%2Fap26358833896783.jpg"
+    },
+    {
+      "id": "04a30e8205e77e79056bd8",
+      "title": "At China summit, Trump calls Putin 'my friend' amid Ukraine war",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcnNoSzcxZmxzUHozZl9pd0I2ZF84bklmMjJHQVo4Vk1CWENZdWlhaXVYcE5ndXdoUmxwc3FWWGJFM1dLN2QwakE5cHN3NXhIeHVoU0RFT0l3Vk94WHhRTDBFV0ZYVlhRc29TLVpkX1BoV1Q4M0JBQ2VaQzhGTWV5WVB6SXZVNkZET1BDeDlUN0NGYWIzNF9QcVk1R2lRUFJ6bDdtQnpn0gGrAUFVX3lxTE9tUzNoaTJpa0tpSmFlQ09wZk13Qng2SlJXX2d2NldEYVdxdm5kQ09FTWRWWG5ycjdSNmxmU1VfUlA0eUZPb1ptanBxaGc1MEV6S3M5amxqRUlhMG95VE9FQmxLdVhja25lcWtsbFQxQXd1Nzlfdm5DOEhQNkpzdHV2R2JiVmtvbkRFSlJNOE9FSXROdHVuSVo1SUZSeXNfSVhsdFJKYkhjcnhtVQ?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-25T10:40:01Z",
+      "category": "World",
+      "topic": "Asia Pacific",
+      "country": "",
+      "image": ""
     },
     {
       "id": "b56630d57e760938a084a4",
@@ -442,6 +562,18 @@
       "published": "2026-12-25T08:15:21Z",
       "category": "World",
       "topic": "World affairs",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "70605210331900e15257cf",
+      "title": "These Two Calgary Pipeline Companies are Eyeing Growth as Profits Soar",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRGFNQ041UXk1SURLRG1XUURHY1dkQWJpTzNTajBNTHAyeVQ1czdmdzVRbW5sN1Z3OU5UOHBBeDNnYkY2VHZDX2ZveUxGZHk4M00wTHJXN2RNeE13T1hCWnFuTEpYM0FEaEdCVEczRWozTzhzT0lmMmFCb1Y5S0E5ODFBR3pBQWQ4T2J4WVV0TmRabzh1b1hObUlyT2k1aXR6b1E?oc=5",
+      "source": "EnergyNow",
+      "published": "2026-12-25T08:15:17Z",
+      "category": "Finance",
+      "topic": "Corporate results",
       "country": "",
       "image": ""
     },
@@ -806,6 +938,18 @@
       "image": ""
     },
     {
+      "id": "4638a97b7b0355ee58526d",
+      "title": "META_TITLE_QUOTE",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sN2tteWlQSG1BaUd3b3htYzFzVkZZX0JDZGVnRU9pcTFCMHAtSDRMRkUwSTFpNllqYWZnM0NLdTFCNVVzRVdDVVVxd0pOZw?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T23:26:08Z",
+      "category": "Finance",
+      "topic": "Global finance",
+      "country": "",
+      "image": ""
+    },
+    {
       "id": "08b3d7fc9fd06275795b4a",
       "title": "DR Congo floods kill at least 115 in Kinshasa",
       "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
@@ -958,6 +1102,18 @@
       "published": "2026-12-24T21:00:00Z",
       "category": "World",
       "topic": "Middle East",
+      "country": "",
+      "image": ""
+    },
+    {
+      "id": "ab07774c2d6514736763fc",
+      "title": "The Next Competitor for Korean SaaS Startups Could Be Their Own Customers",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lQnNSakR1aXNFNlVMQU83aUl4LU11RmljV042NmtSYWlzbXhIVWk0bzRkRnVyaGNhSVNkdUFiazdzVjNwWllEOUNScGhhQWtzWkdBRzhCWmJPMElPVEdEaDdmSVJqc1FSbXhDTjdzZElVc3RLeXc?oc=5",
+      "source": "KoreaTechDesk",
+      "published": "2026-12-24T21:00:00Z",
+      "category": "Technology",
+      "topic": "Technology",
       "country": "",
       "image": ""
     },
@@ -1284,162 +1440,6 @@
       "topic": "Corporate results",
       "country": "",
       "image": ""
-    },
-    {
-      "id": "4927ba4a6cd2e685904e7e",
-      "title": "Africa’s Investment Outlook Improves, But Risks Persist – Report",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QTk54QUNsQkcwd0RSaDVGOGp2UjJTbzdUTFVqS0pnMVk3aWhPTGdKZ1VmMzNvb1BYTl9ZRFc2VVc2WDFIRXVXNDcxY282M3pITmJWdndxdG5RZjVNemNvWm9NZ21kbkcxSG5OZFNjOFZWZw?oc=5",
-      "source": "Business Today Kenya",
-      "published": "2026-12-24T16:24:52Z",
-      "category": "World",
-      "topic": "Africa",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "29df7f315178c478f162a7",
-      "title": "Cuba forecasts 12% economic contraction as US military tensions rise",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMWZucWM1bWdlUUNGQmRHcGZ6aHNVUmdvYzNuTlZSaDhBdGJVMFpFYVc4ZTZjREFWQUs4RUtoRldqckx1Und0TU9JS2J2NVZKcXFFRDE2X0RKaVVjZDFuTWlmcUhXS0YxYjVkM1dkWjUwOWQ1aTBBZjNINlZuMWl6QzBPeVI?oc=5",
-      "source": "Beinsure",
-      "published": "2026-12-24T16:17:17Z",
-      "category": "World",
-      "topic": "Americas",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "7d4a715e87ef99d0d05d8d",
-      "title": "Why tech made us feel insane this year",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "source": "TechCrunch",
-      "published": "2026-12-24T16:01:28Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/12/dumpster-fire-1480869940.jpg?resize=1200,788"
-    },
-    {
-      "id": "0ca17f4af64de4f2ff66ac",
-      "title": "Africa’s expensive skies: The hidden economic cost of disconnected African markets",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYTZGa2ZnZnU5ZVJVNFhreklnNGhUdlpPNWd5aDR6R21UNEVYUU9VRWVCZUhxRk0zYmlQaDlGM3cxOGwtMF9mWDFjczhGQXBhOV9NVXV5cXFVbWpERERNR0pwRzJKQjVUSWIyeTY4TUlPR1J1WWlBc0k1eGFGN18zdkJTN0JIYnFjYzRxclBTLWVaaUF6YXRpVXVR0gGYAUFVX3lxTFBjWWFzeFppaVVmSUMtWndDVHJ3RG5DVV9sQWVtbGdFSHdkT2ItWTVxLVVFZzYxX0Iyd0RJNnlFRGZhbWN1eXFUdTJGaUsxM0Fsc3RMMk5HWkpnOXZPeTB0Y3NHS3J0akNBNVVSSGVnTnVsTXdmbzZZdGVzbkgtWG5OVkhLSEM0Mjk3M1dTZS1WdFItQjIxdmFj?oc=5",
-      "source": "Modern Ghana",
-      "published": "2026-12-24T15:59:00Z",
-      "category": "World",
-      "topic": "Africa",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "683cbdebeff7db8bfb199a",
-      "title": "The high cost of doing business in Africa: What governments must get right",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN1pIREx5ODlJYmlFY0tFaGhGUTRROTZhcExCTU5NNXlDWVcwQ1NCVXJRNk9Ca19pZFVFTUp0dnNpWUt4SDVDb3JlbWRqOTIxWUlsZzM4d0JYakY5VFFJU1Y2SVBpT0wwLUFVMEs0c1FmY3BVN29uNmMxVXZhZFZIWjZFWVczYk9OUHNGLTRIOXM1R2FGbG9Z0gGWAUFVX3lxTE8xd28xUngzeGhpQ0tZakNTTDRUd2tBOFdGSmZkN2k0Ym56ak5sa0ZiUzh0Yjk2Vmp2Q0JJWHV0UGRMTkNFNThPSlJWcVg4UXV6b3dIc2lwLXNCdE1lUVgxQ2pydEd6WnRVQTM2R3ltVDJnR2gwaGxFbG1TanZLRy1kS2JTUU5neHFtNDd0N01ZUjNubEoxdw?oc=5",
-      "source": "Modern Ghana",
-      "published": "2026-12-24T15:59:00Z",
-      "category": "World",
-      "topic": "Africa",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "c54d89a7983fc505b559b2",
-      "title": "China urges US to honor WTO rules",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIZlpONzR1Q19DTHo0ZmRpbjdtbkg2NDUwOXhBRVRpSlFpMUdHYkd5VDFmM3ZOYURweTRUckVBa2RBNGhnT3liYi1vRmJvM0lxWTZRRDlyWVVpak9HRV9RNVdJX1o2ZHZJSDl4dDlSa2ZzZzNadzltb2xhQzJqUQ?oc=5",
-      "source": "China Daily",
-      "published": "2026-12-24T15:49:48Z",
-      "category": "World",
-      "topic": "World affairs",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "a57f4acfde25c07aeea621",
-      "title": "Santa rally lifts Wall Street after London stock market hits two-week closing high – as it happened",
-      "summary": "Rolling coverage of the latest economic and financial news What is a Santa rally and why does it happen? US and China agree to extend trade truce for another six months Today’s Santa rally means the FTSE 100 is heading towards a sixth consecutive year of gains – something it has only managed once before, between 1984 and 1989. So reports Susannah Streeter, c",
-      "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
-      "source": "The Guardian",
-      "published": "2026-12-24T15:44:59Z",
-      "category": "Economy",
-      "topic": "The Guardian",
-      "country": "",
-      "image": "https://i.guim.co.uk/img/media/6c951da06f409d7a614af46410f602f9fa45485e/1328_0_6640_5312/master/6640.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=602b7080495c4406ca4ce68f6f8fe85e"
-    },
-    {
-      "id": "6e74df99a0d51459f8ac0c",
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-      "source": "TechCrunch",
-      "published": "2026-12-24T15:40:17Z",
-      "category": "Technology",
-      "topic": "TechCrunch",
-      "country": "",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/11/Roblox-wallpaper-on-a-users-laptop.jpg?w=1200"
-    },
-    {
-      "id": "a5fdb2f6561739f108f4bd",
-      "title": "Anthropic's efficiency gains strengthen its competitive advantage, says Jefferies",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUHQ4N0c5a01PWlJmVHZ4YWdXWkdUZmd0ZHZ4WUpSWUpnd2loaHgwcU43bDZwRHZNR0JvZDg1NnlacXFKb1JLN28zMG5PZ3hySFctcnRDSjROWHBVMXJQcWJQcnNqcTJzXzJ2VnZvS2Z2YlRQLUMwa1RvZnRoYmpzY3EzYjNJTFhXdzk5MTA5WF9icHZEQ1hYbnIxalBfZ2R5?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "published": "2026-12-24T15:38:00Z",
-      "category": "Technology",
-      "topic": "Artificial intelligence",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "d57e5d8d675e15343cfafb",
-      "title": "East Asia Research Expands Undergraduate Research Conference Programme in Singapore Following Successful 10th Asia-Pacific Conference on Economics & Finance",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOR1dyblAwakp1ZkJGaGVhRUNaZjNYUjAtam5WaWFwd0NMTlhNd0RyTUNrbnZLOEdPbHhQdWludDgwZVBiMzNVbENvSnM3d05pQ1daM1FNZ3k2a0F1RERLYTZ5SVRZYXNQNzlYa2t2WFdfRFZzMnk2N2REM1c2VkdvNkJFUU1GTDZuSlNxSGtXM0NWWjVwa3QtMHIxb1hkdW1kbm1OVnlfRnVvOWpIa2IwMTdjbm0xbkY2VkVKS01odUtDWnZhNjhlc2NNWDA3MzdEUDhZUDFreHFZYmtSR0cyZS1JWlp4U1JCRGZtOWdaazctNHphUkRVd1VtSi1LaEdzM2xGZU5sMHV0Tk11b3BFNUs3bU5HUWlSdFdpblZLMmtNR3p5SVdFQzFLLXFvTENhcXhkWGRvLS05cC1jbkNUUVZFd092VUpqQVJrZtIB0gJBVV95cUxNUnl0SktvV2NQWE1JLUxFdWlwaVpFMW5pdzFxcmtSVl9MRzdTUmxBMDUzd25oLW05MENNQjJ0LUdIN05JcDdoc2NzQWhISFA3ZmdUVzZCQUtoc0pKYVl4T2hyRUk1ZFFUU1A3SGVsdDkteFVER1VQUTktbUMxUGVSWTZEek94d1E5MXBfSTQxS0ltWUZUdURfTml1dXlmNzN3ZGNqeGd4aEFIeGhFdmpyV0tVeF8ta2JEUVM3STY1QWJ5cV9MWVpuN0tMRHJLMjlZMEN4YVIzMWlmQnlCSGhNNURjMDRmUE5HOGI2WDFqQUhzaHkwaTA3NUEyTUlBTWxoQVRUVHFJdWZKS2c2aFZGWG81Qzk1NUN5a3VjM1UxMGJJUTVzNGRmN0ZRMXVET1FtM1N0Z1N2QkY0dzNJX2ZwUUEtT2xpcXcxZVlreHR2RFFEUQ?oc=5",
-      "source": "The Manila Times",
-      "published": "2026-12-24T15:37:10Z",
-      "category": "World",
-      "topic": "Asia Pacific",
-      "country": "",
-      "image": ""
-    },
-    {
-      "id": "b87f615ace2a4207b1d3fb",
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-24T15:31:12Z",
-      "category": "World",
-      "topic": "BBC News",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "15b896cc3ae5bac42eeff2",
-      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s [&#8230;]",
-      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "source": "The Verge",
-      "published": "2026-12-24T15:30:00Z",
-      "category": "Technology",
-      "topic": "The Verge",
-      "country": "",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Aqaras-Thermostat-Hub-W200-Deal-Image.png?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "22df9d878eef14e7f23eb4",
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "published": "2026-12-24T15:28:06Z",
-      "category": "Finance",
-      "topic": "BBC Business",
-      "country": "",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg"
     }
   ],
   "countries": [
@@ -6601,5 +6601,5 @@
       "source": "World Bank"
     }
   ],
-  "source_count": 21
+  "source_count": 22
 }
