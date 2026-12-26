@@ -1,5 +1,113 @@
 [
   {
+    "id": "c6caf96f59b1a3418f4ad4",
+    "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-26T21:38:10Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg"
+  },
+  {
+    "id": "0f9f14b037ed8a615b887e",
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "source": "TechCrunch",
+    "published": "2026-12-26T21:30:32Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800"
+  },
+  {
+    "id": "131fe978206c956e6acd42",
+    "title": "It’s a tough time for influencers",
+    "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+    "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+    "source": "TechCrunch",
+    "published": "2026-12-26T20:56:38Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2024/05/GettyImages-1502799666.jpg?resize=1200,633"
+  },
+  {
+    "id": "a0c3d31fea72fdaaeff891",
+    "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+    "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+    "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-26T20:45:16Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg"
+  },
+  {
+    "id": "d09d6b83632af7f6e241b1",
+    "title": "Iran Threatens US AI Centers in the Middle East if War Resumes: What Was Said",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUXNyZUN3dndZVjZ6SzFVeE85ejFvRXdwYk5XaDl4SmIzQnF4SzFuWklnYW9XZHFiQnoteTExUXNoTWZ5V3lHMjZldUFUaWRiTUcwaVRTZDFESWoyQTlqOGhCdy1YWmx2XzFCeV9FX0xjc0x0cHVmT2g3MzJfNVkwcm1QbWFrQkV4dlcwZVZxbUV0RWlsWkxFVzFLMlkwQ3lDaXhxSWdDR05vLXVlYlVwYktmZEg?oc=5",
+    "source": "Around Prague",
+    "published": "2026-12-26T20:13:39Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "ca00577a794f4e3398455d",
+    "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+    "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+    "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-26T19:03:59Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg"
+  },
+  {
+    "id": "71a67b355a98c127cda945",
+    "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+    "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+    "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-26T18:27:47Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg"
+  },
+  {
+    "id": "4323d7f063e522b2204206",
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "source": "TechCrunch",
+    "published": "2026-12-26T18:25:12Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859"
+  },
+  {
+    "id": "53c3e7b66d4fe83946beca",
+    "title": "MTN Group surpasses 320 million customers as it advances Ambition 2030 strategy",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTGFQemk0S0NZalMxVHNrLTVXZmNsWUpRY3pnVGhWRkNHdzFFQ1Ewa0I2YjVGU2diWlBmWGt1bUgwMmYtcmVXM2xDMW5zMUFJeWxkekE4TTNaUnA2UjUtWHppSDNqU3JyMGtfS0lJaXJyc1E3YThPc2FpZWhUQTNFOUU4dDBzVXpTLXQ2eHZfNUpKSHROZ2ltU0N6clZzNWViN2JKZDZrSkw3VW14bklBSW1mellTVXlzTUE?oc=5",
+    "source": "Tech Review Africa",
+    "published": "2026-12-26T18:19:14Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "fd50458b1af2b29ffe8d66",
     "title": "Boxing Day sales footfall down 11% year on year",
     "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
@@ -20,6 +128,18 @@
     "published": "2026-12-26T17:59:00Z",
     "category": "World",
     "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "da0e23f0196feaae52fffe",
+    "title": "Europe Accounts for More Than 43% of Airbnb Listings Worldwide",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU3k1ZVZGWjlXOTFxREx6NDdzNGNqb1k2QXVsaGJ1WmFVRmY5dDFVZEhsQTNweEg0dlotc1dWaXQ5RGluZERZc29NR3pJWlBQNGhPbHptbzRFUk5TcVhzSGZPdXdmOC10NldCemR5YlFYYzVHeFRwcVJDZ3hBZjV3UTItb1N6NjNOYVVxeG9xVEplTHVGWlh3djdlTQ?oc=5",
+    "source": "logos-pres",
+    "published": "2026-12-26T17:23:07Z",
+    "category": "World",
+    "topic": "Europe",
     "country": "",
     "image": ""
   },
@@ -82,6 +202,18 @@
     "topic": "BBC News",
     "country": "",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg"
+  },
+  {
+    "id": "be8785c426798356bbcf9c",
+    "title": "Meta Brings Muse AI Agent to Messenger and Facebook Chat for Seamless Shopping — TrendKia",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1HQ2lvSjFtUU1CNXd4eUlUeVhmSTk0TkZWbGZEb1RRTlMxaFNxWDRiYl9Nd2FrWi1EU05r?oc=5",
+    "source": "Howl.link",
+    "published": "2026-12-26T16:35:01Z",
+    "category": "Technology",
+    "topic": "Technology",
+    "country": "",
+    "image": ""
   },
   {
     "id": "458577b4eab5d0f276e06c",
@@ -354,6 +486,18 @@
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMVlFYUNwa1ROZjZ2eENhTDVWeXhsYnp4bmw3eUc4ckt0MkZlTU5SWDZKM0pjZ1dVaGJSQlVzejNHLXV5TjJjR1Z0Y0V6dF9YNlRsRE05eG41UUxXc0M0UWhsNWpXWU5xSE5xLVJZNjcyR1ExVmNWdEhiOXNNU2hkZGhnek5vdHRnblcteEp0ME5WWGRFaU1wUXV3?oc=5",
     "source": "Yeni Safak English",
     "published": "2026-12-26T11:30:29Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "98cd79eb373a001f42d36e",
+    "title": "Brexit bombshell as UK poised to overtake EU giant — and it’s bad news for Andy Burnham",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdFRhV0djTWNkOS0xSGQ3OFhuQnZmVjRRVzJXMXNQSUxCOENDb3hma3htSzRDM2RVYWhEMHpjOFZ0SWRYT3U2MG9wTktrWG5YakJPSHBmZnppcXYtMDBfX2sxZW1QSGRhZU9pZlFoTzFIQVM5NWw3cE1VSFVvQzlnVmNLQWJmQdIBiwFBVV95cUxPdTJWWU82YlczS0tUakpqWUp0WFhXWk1VQkdzR2lsQ0xIaWIwNFJjdFdSTFBpMmdKSmZGRmtLaE0zX1R2VFFuTUZwYjU0UGhKUHE0VFpVR0dyRkRYY1NHQUE4QjZfVTFxV1FCNmFlMUVTcVVtV0dRcklDMEFyaENXdXZNRVJEN1B4UlhF?oc=5",
+    "source": "Daily Express",
+    "published": "2026-12-26T11:29:00Z",
     "category": "World",
     "topic": "Europe",
     "country": "",
@@ -908,6 +1052,18 @@
     "published": "2026-12-26T01:40:00Z",
     "category": "Finance",
     "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "d2126d562b279e5dfb6c74",
+    "title": "The quest to achieve affordability in an age of shocks is a treacherous one",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTTMyN25WT3FBX3AzRTlGamhjaTBhdFEtRVp1c21ySXgxMEd5MUJuZ1hJZUVadVlZQTk1NS1uUUlEVGt0bE9UaDhRWUVWSFdxdWxyZm9jLXV1UVpZdk00MXRfQWQzRWQzVWxpLXhlRncwSUN3VWNtYmRKTF9kTGFLUG1uamVSZFNtMFE?oc=5",
+    "source": "The Japan Times",
+    "published": "2026-12-26T01:36:00Z",
+    "category": "Economy",
+    "topic": "Global economy",
     "country": "",
     "image": ""
   },
@@ -2352,6 +2508,18 @@
     "image": ""
   },
   {
+    "id": "74685eb8ba4ac23c1373a5",
+    "title": "META_TITLE_QUOTE",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ucXRlT013TUFhTmhNV2ljVVFmanZhOXRUWDFQaXpWdGxxV2cyVzVXcDE3Q2o1a3Z1ZEl5dWk4RE93WUtnc3BMYkR2VQ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-24T20:24:09Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "ffdffe951dbdbbf1c3b738",
     "title": "Imperial Oil Eyes Earlier Development of Major Alberta Oil Sands Project - Posts Record $2.45 Billion Quarterly Profit as Strong Refining Margins Boost Earnings",
     "summary": "",
@@ -2502,6 +2670,18 @@
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN3lONnpWNktCTXpMWHZFZUx3SFpsREVEOG9LSFptZUlWZ2ZuQmRLYzVadEhLZ3RYa0tSZ2N2TTBDV3hEeTJvWUlLS3VoS014UUtua0I0SG1vcFdaTEdPazF3UlVjcDNsQUxVQ1czQkxvdEVwdFpBQ1BuazJSZUZKYzVLZ21YaTNDN1BTYmd6clR3SmxlV28wRVNR?oc=5",
     "source": "Nasdaq",
     "published": "2026-12-24T18:31:00Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "6f1e875aa26faa870680ce",
+    "title": "Top Wall Street Forecasters Revamp Lamb Weston Expectations Ahead Of Q2 Earnings",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPczRWNnViQ0hWU3dPYjFvUjFLV0JjbDB0WTdkX3FSY3FFSFhNNUwta3ZoQmgtZXM0amZ1M2tuNnFIdGNTYjcwVmJzVEdOZVkxbi1icmgtbU9nVVVWNERFNTczLXVXODIxc1k3ZnlSU1JyNFVyV1pxYWtkdlhwQ1Excld4aUtaMEVpT0RXVTJ0QnQ0ZERlMDFFdmNQYTBwaU1LR0RkVVVCOXZHUGVrY0RpamJzR083NkZRNW5PRVpTZ29MRkdqdXNuZFA1YVB0TUJyT1E?oc=5",
+    "source": "NewsBreak: Local News & Alerts",
+    "published": "2026-12-24T18:17:07Z",
     "category": "Finance",
     "topic": "Corporate results",
     "country": "",
@@ -3708,6 +3888,18 @@
     "image": ""
   },
   {
+    "id": "0a7e1d403cb879f2eb7955",
+    "title": "Talen Energy (Nasdaq:TLN) - Stock Analysis",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NZ3NWVFo5YlIzaURyZ3dUaEM0SkhiNW1TRXcwWDIyWVlDTlRmR2dwTWlGdEx1bHo3NFkwdTVJZUExU0J0TFpSbWxLR1lMMFNWOURIU196QlRWMGw3aVpYTXRocWNiWWV4cm1faWh4VDRvYU0?oc=5",
+    "source": "Simply Wall St",
+    "published": "2026-12-24T08:29:39Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "8c2a2f91cace96d40e7740",
     "title": "How India sailed through the Iran war, oil prices and global trade tensions to clock 8% growth",
     "summary": "",
@@ -4152,6 +4344,18 @@
     "image": ""
   },
   {
+    "id": "ad5e33faa50acbda9ebde0",
+    "title": "What is OpenAI’s new GPT-Ada model, and how does its Voyager partnership programme work?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRzE1dElXandmMVZ3cXdNaW9MaFpGdENXQ05OTjUxaUljSTdPbEN4VlVVQlRzdDBQMXktY0hzNzlFaVU4aHpGWWJTQllpeWdMMUhiRWF6TGlWY3U5U1U0cUxVQ1oyR09WczZ6eE8tMFVReDhwRV8weWprVUw4V0JFNEh5WlQzUVFPM1hfM0hmbGtObnRkd3J0VkRvRTVySWRINVp3M1NBTi1jUnNWZHVqeC1vY0I1NnpSTDEyNDg5OG5yUlFi0gHLAUFVX3lxTE55a3U5ZFkxcWQzLXhrVGJLM2JYdGl1TXBsU1VBV285dnRfR3ZhS3M2T2xyY2xHeURGZ1NPdFVsV1NVWHFSTVJZdHE2WDVPc1hXQkhpVWZETDY2UmdGb3lYX1JQVy1jTmN3UW9iSlpRbnZjM2IwOGo2NWdGTk1PNDAtRlZyNHVWVFpfWXlUV19QNldXNXdBalRWeU9SZzFlUDdYV0dwNExuRHc5TTVQVjBVeVBQQUJjRVBJMWFuMXdYUW1KakNjUmJCNEhz?oc=5",
+    "source": "The Indian Express",
+    "published": "2026-12-24T03:29:00Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "9ecf907d663d5f4684d63c",
     "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
     "summary": "",
@@ -4256,6 +4460,18 @@
     "published": "2026-12-24T02:16:03Z",
     "category": "Finance",
     "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "fe025dc30ce23c8160eb35",
+    "title": "Xtreme One’s XFC 55 Streaming Deal Expands Global Reach and Fighter Pipeline",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaWNsLTgtMkxaWDVrWGwwT2hXN0RERFJOMHBqMTRYak16MmkwQ3QxNHJpZlhaQ0Y0R0owSTV2SFAzdFMtbV9XZDUwWXRmQU51SXUtVUpFcnNWT2t6Q05UNy00bXB6WE1PZEhDbjVSRndQb2xRY2JPbWtaek51RndTQTRkVVItWUREaFVSTkR5a1gzdzRxNm1SdWgwOVl0UVpYbmc5MjNMUnVodFFQVjhuNw?oc=5",
+    "source": "citybuzz -",
+    "published": "2026-12-24T02:14:33Z",
+    "category": "Brands",
+    "topic": "Brands & business",
     "country": "",
     "image": ""
   },
