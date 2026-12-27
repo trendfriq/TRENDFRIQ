@@ -1,5 +1,245 @@
 [
   {
+    "id": "0139c8b9b1b8fff212cabe",
+    "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+    "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+    "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+    "source": "NPR",
+    "published": "2026-12-27T19:07:38Z",
+    "category": "World",
+    "topic": "NPR",
+    "country": "",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2Fa9%2F6cf2b7404c608b1806c648917e55%2Fap26355333235106.jpg"
+  },
+  {
+    "id": "f47567dab1f9744c4ebe58",
+    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+    "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+    "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-27T18:18:37Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
+  },
+  {
+    "id": "78f59d87a8ef489326f599",
+    "title": "Is It Better to Buy Intel Stock Before or After Its Next Earnings Report?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcmFZNlpXeThPNTNYcjA0QzlyR2R1U2ZkTVFGSGJtS1NWa2dyUXBNTzFsZ0ZLUzR4N2pfeDltb0hQUFI0MEk1WlNTQzE0eHhUbG8xS3pHcFFwNkFYYy1BRHIyMDY1bVduSXFCRUVfS1JLaGJXQnBwU2VHYm5NRk1IQ2lRTFJNWUhfMWhaRzQxblJqczd2Rmc?oc=5",
+    "source": "Nasdaq",
+    "published": "2026-12-27T17:41:00Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "453f653d636630a75f00bd",
+    "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+    "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+    "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+    "source": "TechCrunch",
+    "published": "2026-12-27T17:18:49Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2019/01/GettyImages-960174266.jpg?resize=1200,800"
+  },
+  {
+    "id": "cc3a9d33b373a06dd3dd28",
+    "title": "Dominican Republic shatters tourism record, welcomes 12 million visitors for first time",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPblNyUHZzQ25lYTNaM3JhN19MOFF0UTBLN1hhU01jX2ladzNNLWw5SlRaVHJ0dmlfQUN0Tkl5SXg1bXVpanpVRGwzTk5pT1JUeEdpcUN0TExfS1VHblg3YTNuemhjaW9xYjBLUzJrNGhKRFVFN0JrX0EyNTVMbU51d191a1BzVi14Q3pjSFVHX0xqeDcyMmNhRHYtTGZpa3ZwaVNueE9FOTFqSEcySHFuY0RGTHktcDltYVFwLVUzbldzYTNxN2YxWjhlNVo?oc=5",
+    "source": "Caribbean National Weekly",
+    "published": "2026-12-27T17:03:20Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "feac6f0f4d6c1a5298abe3",
+    "title": "Asia-Pacific ends 2026 on high cyber alert",
+    "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "source": "TechCrunch",
+    "published": "2026-12-27T17:00:00Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646"
+  },
+  {
+    "id": "85c08fde4a5986227c94e4",
+    "title": "StatsGuru: EU deal may reverse India's widening trade deficit trend",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMDR2RmJ1RDNYckdEWkNURHVlOHczcDFhQkhsb0VTbXlpbWJaUDVHdl9NcHNzUVk2YmJ6Skl6VkZsZkIxbW44SzYxQ3BPSmxwSmQ4bzE5Qkd1d25tS213SG1Vd3M1bVVIVXhLSmM0WDBweGxwclBXX183dURZd0RWQ3ZYckhHYVdmaTc3NFBobU95Tk0wRU5rVlU0YnJGY1JOTExkczg2dzNCZXlkTm5JXzliblktNlJPMFN1Q0J5TkM3eW1wQlgzX1g2WWxEd9IB0wFBVV95cUxOdHNkTlQtUmM3UWJMbTdEQkNsWGNQQXNiWUFiN0FyOW5LSzBZWWZLQ09kRXpfdHdNYS04X2hTZDhhd1gzdmtDWkNkSXZuMGRmeXVJZUN2WmNLcGVtUXEwcmRkb2dtZDlVVURUZ3VSdjdjN0c1WFNOWHBOdnJXNVJSME1PTU5PN3NqMEpBc2piSGhXOHBSMER6ZmdyLTBvM2ZMWnZYcnVjb2pxampmQ3E4bks0LWpQaExzeFBjd1NnR2N1My1WaVV0blBtSnBPelNEZ21B?oc=5",
+    "source": "Business Standard",
+    "published": "2026-12-27T16:50:43Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "9d7e42ebb09694f9120738",
+    "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+    "summary": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert ",
+    "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+    "source": "The Guardian",
+    "published": "2026-12-27T16:48:23Z",
+    "category": "World",
+    "topic": "The Guardian",
+    "country": "",
+    "image": "https://i.guim.co.uk/img/media/a1a0ef587e5d6c37e99eb525b123a41093768d8f/158_0_1737_1390/master/1737.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7266997dc9d4c31fa7ab0b23bcd0ddc1"
+  },
+  {
+    "id": "b1f0f1c80cbe8068ba2b37",
+    "title": "Micron Is Down More Than 30% From Its Peak. Is It Time to Buy the Stock?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZFFHckdabm0zMVFNRWRvSXQyY0FvcTVqbFA1dE43RzBrUXRHcmpiekZ3NXRXUXNMTkNOS3Y5bnQzMXYzT3V6aGFSdTZ4cXhCVElhdGxGd1F5T1V3cUdkT2ZNYklnNTQ5X2xjamRzdXJIdDk5YTJCSEpWd3lMcG5od2Zpek0?oc=5",
+    "source": "Nasdaq",
+    "published": "2026-12-27T16:25:00Z",
+    "category": "Finance",
+    "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "d57ee52324591aeddc3762",
+    "title": "Historic Paris BHV department store closes after 170 years",
+    "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+    "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-27T16:09:39Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg"
+  },
+  {
+    "id": "b6ab64d56fba4e555fc2c1",
+    "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+    "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+    "source": "TechCrunch",
+    "published": "2026-12-27T16:00:00Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600"
+  },
+  {
+    "id": "890b7cd7d8a1b07a8274da",
+    "title": "Europe is betting on its factory know-how in the AI robot race against the US and China",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CUzlyVkM1Rkl4Y1plMUt4MXByVzdrMkZ6cjRfVnk5TV9hS1EtTWN1VElFelItNGlmWEh2REhtQ0Z1b21xOXZ0clhWZWw5N2ZWVGRtOHRQVldMUC1IRG5mODZCWVlrNy1ZZ2tPZ3dxLUIxNEk?oc=5",
+    "source": "Irish Examiner",
+    "published": "2026-12-27T15:59:00Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "4a3f8843bd7d433fe2ecc5",
+    "title": "Will 2027 Be Latin America’s Year For India?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ3ZGbDVDcFQ1WFd2anREZFJWbVRoUkNrbUtOd0VxRy1iSjFmRTh0TjZ5SnNoRFVLYlFweGxQVk1KNlljc1M5eW1qcGRCYTNNckJxY3ZFUEptTmxCb1ZjV1JLaFNvWGNtaEgwWkpfamdrbzRuWGlvdmFXYnVFWjQwYlpKeVZjSHU0My1VWHFB?oc=5",
+    "source": "StratNews Global",
+    "published": "2026-12-27T15:48:22Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "f7f55851ef9433917066a6",
+    "title": "'Why is she leaving?': Rubio mocks Kamlager-Dove's dramatic walkout after fiery clash | REWIND 2026",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNV3BsMUlFTURiRVlOWGpZMlJxbTVtaEIzaW40WVJGdFNFYVBLYlc5YW1TSWg5VWcyajF6MFFHQjJ0X294bnZDcUt4djZaR21iUGt1OTdOZlBpRWJpVnR3aEFBYWpIYmZDMWNTUnRQSmpoVjlEYUlaaF8zZElja2xJdzROQlFTWll6OWFRQWlCX19WRkpRSE05aVViY0JRR0FGa05oZU5BS2ZldjhjbnZ4WnZDVDQtTE03dURFMVlkSFhCd3VSUkdtcVhWSmg3OHppSUxWTGxkYzhWY2xOcl9rM0lDWUk1WTJWM3V0b3pzU2Y5akNJZ3JFVHo5elEyb0Eta3RfWtIBigJBVV95cUxNUUxnME9HcEp6NTN4VXBFZmZiS1pERlZqRDhYenA3ajAtWng0VFVFbjIwQmlGTWRSVnFwN25xWVJ3Z1VrT3hDT28xdm1OdlBwMGNfNVZpVlo3Y0NXbGJRTEY3SGRvMnFuby1DQ0dXNk9SNm9ZekxsSFJrZ1lmYmNHUWhjdE13OUtleUk3bHhnWlJoWWZWU1BkUXF5b09SRS12ZV9IVHZjMlJiT2xpdVRqeGlZdGRCdGhfUWhzM0RGRlY0RFpobGFZSTAxV3M2YVdSRE5WMFVETnplQjVSZlRFZFpobWd3N2FjZGtObzY4RG9YdjloMnN6OGJqUlZOczhfdnFybnpkamtZZw?oc=5",
+    "source": "The Economic Times",
+    "published": "2026-12-27T15:31:40Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "75e9ea41940e8e248a792f",
+    "title": "Rostam Azizi: Case for Africa that owns its economic future",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSTM2enlRa0k1cDFvaHRJMTFuTXY0cjFjdlVhZWpTVThJVzl3LVg4a3dObGw2VFVUOUtCc3Y5TTRDak1nZnd0TDJNUHdvb01DX3B0d1ptTlQtREM1LTRZYklmckUtTUVBMFdwOUZxQVV5QmpTSmZnd0wwSXJ4c1NveWx1SU9sZTAzaVFMNnY5WDd3NUN4NDhyejE4cWg5MGZ5S04zUjdmbThxNnNWOGVlUXJzVkdOaWU5X1BObFlVRU9xNnM?oc=5",
+    "source": "Business Daily",
+    "published": "2026-12-27T15:30:00Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "65d567264d7d9ae9f3c133",
+    "title": "Salaam Somali Bank Takes Centre Stage in Somalia’s Economic Transformation",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMTNUWTNzYk15WFphc19Sc1Z6cThGY21RazdwSF82RnA5VzFEMDZpMFBmNjUwXzdva0NrXzNjcG1ZT2pxRWRkckJQRUVWYUJjSTZYLTNBWmFRXzBYT2tlbXZJXzJkNHJKb0h0bE1vdk1tMEF2bTR4UEppcFNXVGVqbFkyYmJiNkM1LUlJcDFLaXRGT2FkcWUzUm5HbXVtcXdCaGI3TGl2aUFlUVBsT3hXZlhwaUtpM2tSWHllbVVsMA?oc=5",
+    "source": "Garowe Online",
+    "published": "2026-12-27T15:23:50Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "3a4b9f3bbfcbdda95d0cdb",
+    "title": "Egypt's PM Welcomes Bahraini Investment, Pledges To Remove All Obstacles",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaTdRVk8xSlp4M3BOZmFadFB0cHZYallRaDQyNVNaWWk5UVM3bXF2ZHM5M1BpeThXYzlZUTBfSVYyY1dQRldzVzBDRmxrdzJHc3RrWEZubTNKSnozLU5ZSVNDbkxQZDdHaGZOUWdpUldSV0hZcnBOeWRaRmZFdlNrTG15SzdqM1N0XzJ0RER6M1g?oc=5",
+    "source": "Sada Elbalad English",
+    "published": "2026-12-27T15:20:02Z",
+    "category": "World",
+    "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "3ee1f2eb81ef364bc9af16",
+    "title": "See How Trump’s Policies Are Remaking Global Business Ties",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVmNrMFRiR2FZcFlFMVhuQnVJbDdxOEhaTG45VGZsR0Rid2p4N3EydG5hQjN4cm40OUNOVC14RE9HVmdVMXBDTG8yeWplR3Q4ZjFCT19UdWtrOW5Mb2xRNkFILU1lc1pTMWVMSzhLX2tvbjhVRk5sa1dtd1ctOHFkTjhWcl9kMktsQnNsanN2Zmd5STNKM3pOZElJdDRCWmF5aXc?oc=5",
+    "source": "WSJ",
+    "published": "2026-12-27T15:18:38Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "5a351ea61ba7b8cdacf051",
+    "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+    "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+    "source": "TechCrunch",
+    "published": "2026-12-27T15:00:00Z",
+    "category": "Technology",
+    "topic": "TechCrunch",
+    "country": "",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600"
+  },
+  {
+    "id": "46216ceac0217e378216ec",
+    "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+    "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
+    "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+    "source": "NPR",
+    "published": "2026-12-27T14:56:47Z",
+    "category": "World",
+    "topic": "NPR",
+    "country": "",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F97%2F04%2F69984d3848a69d342b854ba83f6b%2Fap26360749655859.jpg"
+  },
+  {
     "id": "6f633a71e49e7fc2c0ea3f",
     "title": "UK to overtake Germany economy, as it shrinks for a fifth year in a row",
     "summary": "",
@@ -8,6 +248,54 @@
     "published": "2026-12-27T14:46:24Z",
     "category": "World",
     "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "3b8d3d66772480e7142828",
+    "title": "EU Commission lifts Poland's last red zones for African swine fever",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNekgtcHU2RFZZS2dqT2xLOElnTXZGckpKVlNUMlN4ZzVtU0dfUUNaSXdWWGhDWk54Wnc4M0NZbjBINzdXUEFyOFM1bndPaG5xc3loUXYzNnNtbmNhX2VULW9yYmpVdmRISVBKdHd0MWozVTNGQ2lTaDBVXzJVUEJWVTR4cmlPdXVPLWpLcG9qcjFLVFoyMm9leG5LN3N2UE1vQ01xM0JSVzVyV2R1?oc=5",
+    "source": "logos-pres",
+    "published": "2026-12-27T14:41:46Z",
+    "category": "World",
+    "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "6ddba3a363111b748bbb0e",
+    "title": "Communication Minister directs to improve telecom services nationwide within a year, insists on seeing daily progress",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zZXFxam1LbmRWRjc5MVRKYUM5SnVGUVJ6YWo2UWE5UlN2cng1WnRqSjg5Z2hDeDAtUkF0anJGMGhFRXMyR2hLdUdhTEUwOGxhSWNsSEJWWFZFVWU4UXNPVmxaSEtYcUE?oc=5",
+    "source": "TechPana",
+    "published": "2026-12-27T14:37:40Z",
+    "category": "Technology",
+    "topic": "Technology",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "bd563f48826eaf5cbc1061",
+    "title": "The de-Claude moment: Is Anthropic seeking to control who gets access to frontier AI?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb0M1ZXFQUW13amFLd2hISTdsR2VuNVpybUF3Mk1oa3NPM05DWW53b0V3dG5yNlZYRGRoNjFhREVsa1hCMVprM3pnQ3FvMGFqaVN1UWxicUJNTXZDMTJmU09OUjlZbW9MeGtNdjNBaWRpT3BobC0yRGZMX3RFcXpJTVF2ZDEyT2NQRk9xWWstTnRFNWkzVkRVUVRfOFFVYzI0bURhQlhsZWZFa0hpdjFEVWlYLUhXNFNUZXh0aNIBwwFBVV95cUxOT1BTYWMzY3c0b0ZnVlBHQS0yVGJvN3VRdG5iZ095UlFBX0VrUGpCbEZtYzZ5U29lOG1oYnRlWlZrZFl0R1RaVnJMYkUwLW1mV1I4eTBRV0JBTHlCUXZsWmtVelJPRGc3dTY4amllUHl6eDgyWUhjbTQyZ1dDYUZ6d0xidEJpM3F3VE43WWU2S0hpTHNZU0NyVGphMWZ4Zi03aS0wbHVlV01RSWt2SWRMZmRHb2dPOWxwSHZkZTdUalZDMm8?oc=5",
+    "source": "The Indian Express",
+    "published": "2026-12-27T14:29:00Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "f32b0d31d9fd6c203f6292",
+    "title": "After a resilient 2026, fresh AI dangers await the global economy",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTWk4dzlzMlRKYW41ZjRIWlNPaGFXY29JU0ZPVmZtZkJ3UHhhLWcxWllyNUFabXFPbWJKNGluODNlSnlzZ1B3SUJxYksxaDNJZmRURVl5bVhYV01sejhGbWNOclhNNWQ0SV9Ga1BBN0hYVTg3U2R3OXJCRmFUUHdhYXU3VHMxY3pIZlZxWHVIQkhhengwSHc5dFkyblhqQU9DaFRvVg?oc=5",
+    "source": "The Times",
+    "published": "2026-12-27T14:16:50Z",
+    "category": "Economy",
+    "topic": "Global economy",
     "country": "",
     "image": ""
   },
@@ -144,6 +432,18 @@
     "image": ""
   },
   {
+    "id": "cac05a7608d0bf19635b1c",
+    "title": "Inflation, AI and political pressure will test central bankers’ mettle in 2027",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV1hVX3lKWEJHNFJ6TVFDZmsyVk56eU1HVHh2SWxrSHdOSERyb2M5WmlBak9EY1dBdXVJX0I5eGcxbzFLcGplNG9LNjRpQnkxZER4SWxnVDh3cVQ4cG04bVM4UjJsSXAwNFlMX28xMXlOUUdDNklGVmdTM3lvRklqejNnMEhRa0h0ajRsMlYyZ1RXQk9SSzBMNmRaZ1JTMkNFdDN4SHZ4eE9JZEVBR1FBd3BzNmY2VVNwOTJSOERRNG5GSk1h?oc=5",
+    "source": "News24",
+    "published": "2026-12-27T12:42:37Z",
+    "category": "Economy",
+    "topic": "Global economy",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "f2d1b2c8a4a7e2ced147da",
     "title": "PwC Plans to Invest Over $20 Million Annually in Egypt’s Technology Centre",
     "summary": "",
@@ -226,6 +526,30 @@
     "topic": "The Verge",
     "country": "",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "f9527622c1396308781b94",
+    "title": "Libya Africa Investment Portfolio Recovers US$ 2 Million from Gabon Radio",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWnJFS0ZnTmFodmdWaVdVZEZaLW5hNWc1Y2VHU2xsR2tRR0hHZmFvaTRaNmRXdE1OaXVHQ3NGaThOaEJoMWVRVTVhdmhDVDZxV1ZESjFZVk91NzZ3WEFWWkRXaDIxeWtVQl9EVEZqQmdmbXgyZ0RVTDk4RmZjUWk1RDJDY0hyTU9vVDdVWVBVWEtpZkhjUWItYy0wR2NkVXNBTHFpLW40TEg5OGhnOVA1N1NWcEtSX1RF?oc=5",
+    "source": "Libya Herald",
+    "published": "2026-12-27T11:49:00Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "072b60a468105e6eb18555",
+    "title": "BOAD: The Bank Confirms a Ransomware Cyberattack",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdThFcjUzR1V3Z0RiWW9QWXBjV3ZmM1laN2FRSnp5dGJvU2lDeWF0UmozaHNVam50TzR0QTlwRVlEbU1MbzFoUkI4WVpvWkRmN2RlTjFFcnlNcVhZM09xWFFFNkNOMGZCdDRlOTVsTGM1SU80b29WdUxYWnNUeng0MHNOLWZCUlltMzNVWmNkdHhsSXNVU1pTZw?oc=5",
+    "source": "Financial Afrik",
+    "published": "2026-12-27T11:11:21Z",
+    "category": "World",
+    "topic": "Africa",
+    "country": "",
+    "image": ""
   },
   {
     "id": "06b79907867da32051de9b",
@@ -348,6 +672,18 @@
     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3772x2348+0+0/resize/3772x2348!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F40%2Ffc%2Fcf65f0af460993ba33decfe7ee57%2Fgettyimages-167251908.jpg"
   },
   {
+    "id": "43a0006788740b3877a34f",
+    "title": "SC business news highlights of 2026 by month",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSy1ZVXBYS3JRSU15TU5FeDJSQkR3bHNNSGVkbnZLbjlxMTN2cTVDV1pIVTFleHotRDVISU5kckVtQTl0ZUR3RlFWZEZBWnA2MFhmQmRmTDJ0ejZqZVhxOVZkOVZjYVpHeExYVGxNSmFybkFvQ0pGVExkeHRjWWFmWW15S1VKSVVPNzVxZ2pkMW1TNktmcDY1M3hXcHhVeFpDTzdKMzJveFlvZVBaWDcwcGttcWtEYl84WWNZZUNVZ0UyZlQyOUxoYQ?oc=5",
+    "source": "Post and Courier",
+    "published": "2026-12-27T09:45:00Z",
+    "category": "World",
+    "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "2b771c19dafd27c6cea3be",
     "title": "Three trade breakthroughs, one strategic shift: India’s expanding global economic footprint",
     "summary": "",
@@ -356,6 +692,18 @@
     "published": "2026-12-27T09:44:00Z",
     "category": "World",
     "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "d22273eafac2f6db478a4f",
+    "title": "MAN Backs Dangote’s $68bn African Expansion Plan, Calls For Local Industry Participation",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdldFYmtPOXpzQm9MdTYxcUw2TUN1WGFCTnJTRnZLTWl5d0Fid2EtdlVpbmg0cTJzRlRRcUttc1ZzUWdOR2JwZ2NGSUdOS19GdVFfN1BCNFVmWUdLdzZjNEFPN0t1S0lfbEU5aElWUmRYaF9ZZk4wOHFGTkZvbjYzaVNPUjQ4Ty0yWFVrRG5POXE4dk1MREU5eEFqLWU2MnhRLUNkcDN5UnZRVk0?oc=5",
+    "source": "Arise News",
+    "published": "2026-12-27T09:29:08Z",
+    "category": "World",
+    "topic": "Africa",
     "country": "",
     "image": ""
   },
@@ -420,6 +768,18 @@
     "image": ""
   },
   {
+    "id": "5d0251d6d6cade9323e7c4",
+    "title": "Record rush to court before no-fault evictions ended",
+    "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+    "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-27T08:03:38Z",
+    "category": "Finance",
+    "topic": "BBC Business",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1609/live/761b3f00-f8a7-11f1-94a5-a7bbb50a8a75.jpg"
+  },
+  {
     "id": "28811d4741e4faee42b708",
     "title": "Mahindra Holidays Gets ₹59.95 Crore Tax Demand for AY 2023-24 After Assessment Order, Sees No Material Impact",
     "summary": "",
@@ -428,6 +788,18 @@
     "published": "2026-12-27T08:01:44Z",
     "category": "Finance",
     "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "1a3a637636aa5f64f2990d",
+    "title": "South Africa is at the mercy of the United States and everyone else",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWGFvb05oTmZtUGVWaGFWVmUyUjNhbDFyY1hmTTNUMGlxeDgwc1YwOXRZaGx6Q3M4U1pVNFRHRnM3UlpuRzdaZlI4NWtwSGhVUVI4ZENSYnZieGNiUUZuZWFLZHY5UjBEOURYbDd0ckpXU183aTNORnpUc09QVkVIUDVBSllNb3ZIbVg5QTZvbmRudjVSSmtGcVFrOS02dGtMTW51Q19FLWNTaTdDaGc?oc=5",
+    "source": "Daily Investor",
+    "published": "2026-12-27T08:00:00Z",
+    "category": "World",
+    "topic": "Africa",
     "country": "",
     "image": ""
   },
@@ -572,6 +944,18 @@
     "published": "2026-12-27T06:21:19Z",
     "category": "World",
     "topic": "Americas",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "d45d26f931a4989211ca97",
+    "title": "Alexander Aviation Associates Launches Public MCP Server for AI-Assisted Aviation Insurance Quote Requests",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RYmZIb19ETlN3emdUQ0lBSTRyTGJsVzBlU3RyOERVeDRjTFZPcXF3eTVZcHM1QW9MTVpoNTZHcDk1VVZzT0xYa2pDUEU0Y084NVFyZjA0MmpaS09USGJwVWwxMHZkamtWTWpJUlA5N2diaFE?oc=5",
+    "source": "Avi-Go",
+    "published": "2026-12-27T06:18:33Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
     "country": "",
     "image": ""
   },
@@ -852,6 +1236,18 @@
     "image": ""
   },
   {
+    "id": "30b3c1d30e847a909fa185",
+    "title": "HK ready to anchor a new era of global bay area cooperation",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSeG9sMFIxUlJoNzg2WFRKZm9FVjl1V0k1ZWVUb1E4ZWhRRU5XNEpCZGQtclJhdTNET0xnM3E2bUpHQkx6dmhDZkZid0h0WFBPeXBaRFVB?oc=5",
+    "source": "chinadailyhk",
+    "published": "2026-12-27T00:52:00Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "e986c20bd5d1efc5df5800",
     "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
     "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
@@ -872,6 +1268,18 @@
     "published": "2026-12-27T00:20:00Z",
     "category": "Finance",
     "topic": "Global finance",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "1a8d87eae1332c14d28d3f",
+    "title": "DrJaguar8 | BREAKING NEWS: America's Three-Front Geopolitical Risk: China, the Middle East and Cuba Threaten Wall Street's Year-End Optimism 122626",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRnd4Tk9FZDhFeG0wNkF0WEl5MzRxYkZ6WDBUaF80WHJzYnZHcmJQOW5HMnRCdjQ5QUxQZmRmRF8xUGYza2NKTWYyY2ZINWQwLW1BUXFjSTVnTTBQRDhCbEc3T05XLXZJdnM2NWQtY1ZBakZPYUViMVBNUkUtR0VPQl9sNWVTXzZZUnY1ckF6QW55ZUFzVElNTkxQSFFkQWtSd3UtaVhWeWJOMllsdkQxTFZNbEFiSFhVR2xRTHJKT3pEYUda?oc=5",
+    "source": "Moomoo",
+    "published": "2026-12-27T00:11:08Z",
+    "category": "World",
+    "topic": "Middle East",
     "country": "",
     "image": ""
   },
@@ -1004,6 +1412,18 @@
     "published": "2026-12-26T21:08:31Z",
     "category": "World",
     "topic": "Africa",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "4f1ae30449bbfd7393905f",
+    "title": "Abu Dhabi’s Open Innovation AI seeks $3 billion valuation in stake sale",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY0UtWGN1V3ZVa0ROSGZ4RksyNUx5OWxxUFl2a2RabkN3ZW5GNGFoMGRYcUItbndoTDUwTG1oSUZaRGNVZXJtN2gxOFpXTjN5OHVpdmNuQ1RUYWwySHhGanVMenVrTnFaTjlzSkxjcDEtSGZoRTFORVoxTnkxYVZkNkdHcXh5X0JmSGJZUmF3?oc=5",
+    "source": "FWDstart",
+    "published": "2026-12-26T21:06:48Z",
+    "category": "Technology",
+    "topic": "Technology",
     "country": "",
     "image": ""
   },
@@ -1592,6 +2012,18 @@
     "published": "2026-12-26T11:29:00Z",
     "category": "World",
     "topic": "Europe",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "2316d6dd36db6656e916f3",
+    "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Yd05lTllWU2hXRTI3b2NNUldCY29NOGM5eTJDenZGbVZoQlVHZXA1N1J6WEhxcUUyYnY1b0NXc24wTllIR0lyRU9EcXhaTlcxVHpFU2w0ZTNKWUlETTZKNGFucWhWRjk2dDMtZ1lJS0NZVzFxa1J1TGl1MNIBe0FVX3lxTE5Yd05lTllWU2hXRTI3b2NNUldCY29NOGM5eTJDenZGbVZoQlVHZXA1N1J6WEhxcUUyYnY1b0NXc24wTllIR0lyRU9EcXhaTlcxVHpFU2w0ZTNKWUlETTZKNGFucWhWRjk2dDMtZ1lJS0NZVzFxa1J1TGl1MA?oc=5",
+    "source": "MarkTechPost",
+    "published": "2026-12-26T11:16:24Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
     "country": "",
     "image": ""
   },
@@ -2472,6 +2904,18 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg"
   },
   {
+    "id": "093775aff7c6fc173d2631",
+    "title": "Canada’s Enbridge Tops Profit Estimates on Gas Transmission Strength",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNXBqdzd6anJnd0ZISk4zSGJlY3FsUnJvTW1TYnFoR29RR3ZxekJwVS1JOTZiNlBMV1FXVGt3VGVUVzEyR0twcmRIMUJhWG1iaHBVd2FiOUtYaHhtWkdNcG9kaERyZ1c2V2dtZjNZd2RtSzlTajJyUDV0dmkySnhhSlpEOXBIOFFhaG9HQVFfQWtodWE4THA3aWFNWW1QWXM?oc=5",
+    "source": "EnergyNow.com",
+    "published": "2026-12-25T20:27:39Z",
+    "category": "Finance",
+    "topic": "Corporate results",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "15dbf385a42940945e0b1a",
     "title": "Textile Industry Market Size to Reach USD 1,611 Billion by 2033 at a 4.30% CAGR, Driven by Rising Demand for Clothing and Textile Goods - Verified Market Research®",
     "summary": "",
@@ -2566,6 +3010,18 @@
     "topic": "The Guardian",
     "country": "",
     "image": "https://i.guim.co.uk/img/media/eaea0f3b0e7d7779e0045f25390f88b348c64d25/688_0_6880_5504/master/6880.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=ec822f9b4da7d044a6c6c3939e37e692"
+  },
+  {
+    "id": "17d5973e5433844d9917a6",
+    "title": "Brutal job market hits Black women hardest, with long-term unemployment soaring",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeHp4ZGs4REtMZDl4bm4xN2E5U0RqVmhiNmViVlBpTGFxNVg0VlRoLV9jbXlNMEprQnJUNDNfU3pFX24wUTg0Z3FTWnNDU2U3cEVnUFdhZDJfUTQ1LXZjNUR5Y0ZUQ3c0czlmZUptR1R6aFZGcUQybmtQcWR1MjJxdVp4ejF6dXplU2pidnZRdmRfVjRMWm83TzRhLUzSAaIBQVVfeXFMUDdYMGZBMlQ3NEF2VW0zVV8wZFRBb09TZ2d6bTVSaTB1Q00wM0RZX3dLVXZvSFVZXzdyZG5FcHN4aTA4S3lKOV9BcmVuOGRxM1NrV1VxdjA5azBybzEycDR4MjItV21sd2Uxa3V6N01ZblNDWm4wQk54THFjV1A4Z0M5c3lac3dqMUlNMXU1a0dTZGlPa0RkM2JJSjZvel8yZDFn?oc=5",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "published": "2026-12-25T17:08:27Z",
+    "category": "World",
+    "topic": "Asia Pacific",
+    "country": "",
+    "image": ""
   },
   {
     "id": "b3c42ab76234082d0b0e8f",
@@ -2880,6 +3336,18 @@
     "image": ""
   },
   {
+    "id": "2ef595310ab8f02ec6bcbb",
+    "title": "AI race, record investments, security concerns shape global tech sector in 2026",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT3hrVXNralh2VncwUEg1MXNQb3dxNW9KZHlmU0htWVFlTS02OGJkM0VMRjZkVW9SUE5UM1YzOGxtQ2E2MXBfWDRmOV9tb0VqX0E5ZV85Rkc2MmVjYUJJMFBVX04xblRVM3JoWnFHQUdlS0FkellfaVlxaXQwYi13NmlZNzRvUEhQclV6bC1iSUpxSE1BYV9iM0x4djZhMG9rZzFLQkpIVHVtT1VmWHRXcGRjV3k0WWMyak4yakpxTjhuWmM?oc=5",
+    "source": "Anadolu Ajansı",
+    "published": "2026-12-25T12:29:16Z",
+    "category": "Technology",
+    "topic": "Artificial intelligence",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "b7109aef09426246c25809",
     "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
     "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
@@ -2948,6 +3416,18 @@
     "published": "2026-12-25T11:52:52Z",
     "category": "Technology",
     "topic": "Technology",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "10c490cedd6a23f72f22dc",
+    "title": "Top daily losses: US stocks posting the largest losses today",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55eno3aGpLNUlyZGdwS3ZQR19FbEhTc1JueWhGZzRBdFpZSWVLLUNiMGZBNGxZbnFVcGZ5LU5fVEQtWE5jTUdoYTZ0aURGVGJrdlpYUDl4blhvOTFac0E3VQ?oc=5",
+    "source": "Yahoo Finance UK",
+    "published": "2026-12-25T11:49:18Z",
+    "category": "Finance",
+    "topic": "Global finance",
     "country": "",
     "image": ""
   },
@@ -3060,6 +3540,18 @@
     "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
+    "id": "72c6306f610e445d28ac67",
+    "title": "Encompass Design India Reports 83% PAT Growth; Brands Business Drives 60% of EBITDA",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLWZ1ZDQ4ZDg4MUdseWZLRC0wQ1N5Nmt1ZHNfN3FlSWhmbnY0anlEZ3BYeThaS19EYnZJZExqUDB1SDVMbFV6c01WR1BpY1RQdFZnQkl4RUUxTEFOQlpUdTFERTV3bVRyb2Z3T2RRU21TMS1GeXJrRkVxdlFaeDVjUmFxM3hfWGRrLXNaeDM2eWFHaFFZWXk1UjJlbVhmdEkyellvbTlISzlYbjVBZGhmakJXUW40cnJvOG1SUXVkaTLSAcYBQVVfeXFMTWNnWm1DTmdMQWdXM1dmZk1RSXV6WjFoejZUemxkZ1N2U29tNjE5RHVmX1VIYzlnNUpRWG93b21EbUpHM1pic0liNVR0NmE3OGNKN0Q2WEZfRzRoUDBOS0hkeGlLVzFaQXB5R3luREJWX3MtS3pZd1pVVWxLdnlLd3pNclpEN0Y4bnZ2RlNBenREblhUYUV4SnV3Y2l2X3V4c1lmUVZ0TW81ZEFtaGFhNS1NY2JuQUM3RTZGbjV4aVpnMnUydGdB?oc=5",
+    "source": "Lokmat Times",
+    "published": "2026-12-25T09:46:45Z",
+    "category": "Brands",
+    "topic": "Brands & business",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "287ad5e991bcf4340b382e",
     "title": "Mexico and the US push for an interim trade deal ahead of the G20 summit",
     "summary": "",
@@ -3120,6 +3612,18 @@
     "image": ""
   },
   {
+    "id": "62753d8d2724c8593a097b",
+    "title": "Japan - Government, Economy, Politics",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUemRhUFNGYXpYZ3BQbENWSVdlalJjeEUtRzNaeVNXOUJ6a0hHTTRvSmZWUGF3empKWTlCOTlUNXUtM0lvMF9oWmM2aC1taUx4QzdvcFZSLUI1b05EeEIxTXBwamFraHhWWjUxWmNB?oc=5",
+    "source": "Britannica",
+    "published": "2026-12-25T08:00:00Z",
+    "category": "World",
+    "topic": "World affairs",
+    "country": "",
+    "image": ""
+  },
+  {
     "id": "d4869cfa0481b5f5bf3593",
     "title": "Isabel Schnabel flags ECB rate mistakes and AI debt risks",
     "summary": "",
@@ -3152,6 +3656,18 @@
     "published": "2026-12-25T07:02:50Z",
     "category": "World",
     "topic": "Middle East",
+    "country": "",
+    "image": ""
+  },
+  {
+    "id": "781a558bdfe5a617bd1f50",
+    "title": "Palantir (PLTR) Stock Forecast & Price Prediction for 2026, 2027, 2028–2030, 2040 and Beyond",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSnVQa21OR1FpUHN2QWY4aWZ6dDRCUFZ4c0l4anNvV0dSMk1jUk1OWGFqRGREOXBRdkF6ZThHMTAyeF9NVmxUdkVuWS1BNEhIOGQ1UmV5bTREOU4tV1BFOXR6bFVKeFpiZkkwZ0NjSzRfWEs5MHVaVVQ2RWozb2w1azlTdWZrQQ?oc=5",
+    "source": "LiteFinance",
+    "published": "2026-12-25T06:53:56Z",
+    "category": "Finance",
+    "topic": "Corporate results",
     "country": "",
     "image": ""
   },
