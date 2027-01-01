@@ -1,11 +1,15 @@
 {
   "years": [
     {
+      "year": "2027",
+      "count": 14
+    },
+    {
       "year": "2026",
-      "count": 14053
+      "count": 14069
     }
   ],
-  "total": 14053,
+  "total": 14083,
   "collections": [
     {
       "name": "Library of Congress Newspapers",
