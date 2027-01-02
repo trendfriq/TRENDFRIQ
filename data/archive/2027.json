@@ -1,5 +1,77 @@
 [
   {
+    "id": "32148a5dfc904254952d6d",
+    "title": "The U.S. and Israel have launched new strikes against Iran",
+    "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+    "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+    "source": "NPR",
+    "published": "2027-01-01T23:48:46Z",
+    "category": "World",
+    "topic": "NPR",
+    "country": "",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbc%2F15%2F50d90a3045339407b82cdbd086ec%2Fap27001471451475.jpg"
+  },
+  {
+    "id": "157a93b234be8f32d60ef5",
+    "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+    "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+    "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2027-01-01T23:42:46Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg"
+  },
+  {
+    "id": "be938dec1610f1a2177c31",
+    "title": "Avalanches kill dozens in the Indian Himalayas",
+    "summary": "Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week.",
+    "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+    "source": "NPR",
+    "published": "2027-01-01T23:13:48Z",
+    "category": "World",
+    "topic": "NPR",
+    "country": "",
+    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
+    "id": "c3e4367c2df641c557cf47",
+    "title": "For decades, this sculptor has carved the faces of famous Georgians in huge boulders",
+    "summary": "Near the Republic of Georgia's border with Russia, a sculptor has been spent 40 years carving monumental statues of his eminent countrymen in stone.",
+    "url": "https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders",
+    "source": "NPR",
+    "published": "2027-01-01T22:42:49Z",
+    "category": "World",
+    "topic": "NPR",
+    "country": "",
+    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
+    "id": "866a936d2cbc04786895d1",
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone [&#8230;]",
+    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "source": "The Verge",
+    "published": "2027-01-01T21:08:31Z",
+    "category": "Technology",
+    "topic": "The Verge",
+    "country": "",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+    "id": "f0985852d136cd9e215190",
+    "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+    "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+    "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2027-01-01T19:52:32Z",
+    "category": "World",
+    "topic": "BBC News",
+    "country": "",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d297/live/04098230-05dd-11f2-8a05-a59d269f810f.jpg"
+  },
+  {
     "id": "4761c0f5fb6e0cceeb96e0",
     "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
     "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
